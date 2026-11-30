@@ -14,6 +14,7 @@ const course=courseCatalog[courseId];
 const list=document.getElementById('lessonList');
 const player=document.getElementById('lessonPlayer');
 const progressKey='xiaolinLessonProgressV1';
+const commentKey='xiaolinLessonCommentsV1';
 let saved={};
 try{saved=JSON.parse(localStorage.getItem(progressKey)||'{}')}catch(e){saved={}}
 if(!saved[courseId])saved[courseId]=[];
@@ -32,6 +33,15 @@ function renderList(){
  document.getElementById('completionCount').textContent=done+' / '+course.count;
  document.getElementById('curriculumProgress').style.width=pct+'%';
 }
+function renderComments(){
+ const key=courseId+'-'+current;
+ let all={};try{all=JSON.parse(localStorage.getItem(commentKey)||'{}')}catch(e){all={}}
+ const items=Array.isArray(all[key])?all[key]:[];
+ const list=document.getElementById('commentList');list.innerHTML='';
+ document.getElementById('commentCount').textContent=items.length+' '+(items.length===1?'comment':'comments');
+ if(!items.length){const empty=document.createElement('p');empty.className='no-comments';empty.textContent='No comments yet. Be the first to start the discussion.';list.appendChild(empty);return;}
+ items.slice().reverse().forEach(item=>{const article=document.createElement('article');article.className='student-comment';const top=document.createElement('div');top.className='student-comment-top';const name=document.createElement('strong');name.textContent=item.name;const date=document.createElement('time');date.textContent=item.date;top.append(name,date);const body=document.createElement('p');body.textContent=item.text;article.append(top,body);list.appendChild(article);});
+}
 function selectLesson(i){
  current=Math.max(0,Math.min(course.count-1,i));
  player.src='https://www.youtube-nocookie.com/embed/videoseries?list='+course.playlist+'&index='+current;
@@ -41,7 +51,7 @@ function selectLesson(i){
  document.getElementById('markLesson').textContent=completed().includes(current)?'✓ Completed — undo':'✓ Mark as complete';
  document.getElementById('previousLesson').disabled=current===0;
  document.getElementById('nextLesson').textContent=current===course.count-1?'Finish course':'Next lesson →';
- renderList();
+ renderList();renderComments();
  const active=list.querySelector('.lesson-row.active');if(active)active.scrollIntoView({block:'nearest'});
 }
 function toggleComplete(){
@@ -70,4 +80,9 @@ if(!course){
 document.getElementById('previousLesson').addEventListener('click',()=>selectLesson(current-1));
 document.getElementById('nextLesson').addEventListener('click',()=>selectLesson(current===course.count-1?0:current+1));
 document.getElementById('markLesson').addEventListener('click',toggleComplete);
+document.getElementById('commentForm').addEventListener('submit',e=>{
+ e.preventDefault();const name=document.getElementById('studentName').value.trim();const value=document.getElementById('studentComment').value.trim();if(!name||!value)return;
+ const key=courseId+'-'+current;let all={};try{all=JSON.parse(localStorage.getItem(commentKey)||'{}')}catch(err){all={}}
+ if(!Array.isArray(all[key]))all[key]=[];all[key].push({name,text:value,date:new Date().toLocaleString()});localStorage.setItem(commentKey,JSON.stringify(all));document.getElementById('studentComment').value='';renderComments();
+});
 document.getElementById('year').textContent=new Date().getFullYear();
