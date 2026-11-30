@@ -102,3 +102,26 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .classroom-footer a{color:#982b2d;font-weight:700}
 @media(max-width:850px){.classroom-layout{grid-template-columns:260px minmax(0,1fr);gap:14px}.classroom-shell{padding:24px 15px}.lesson-panel{padding:17px}.lesson-navigation{flex-wrap:wrap}.lesson-navigation button{flex:1}}
 @media(max-width:650px){.classroom-header{height:65px;padding:0 16px}.classroom-shell{padding:20px 12px 40px}.classroom-coursebar h1{font-size:23px}.classroom-layout{grid-template-columns:1fr}.curriculum-panel{position:static}.lesson-list{max-height:245px}.lesson-panel{padding:15px}.lesson-panel h2{font-size:20px}.lesson-navigation{display:grid;grid-template-columns:1fr 1fr}.lesson-navigation #markLesson{grid-column:1/-1;grid-row:1}.classroom-footer{padding:20px 15px;gap:10px;flex-wrap:wrap}}
+
+/* Lesson discussion below the video */
+.discussion-panel{margin-top:22px;padding:21px;background:#fcfaf7;border:1px solid #eee6dc;border-radius:9px}
+.discussion-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.discussion-heading h3{font-size:19px;margin:6px 0 0}
+.comment-count{font-size:10px;font-weight:700;color:#8b292d;background:#f7eae6;padding:7px 10px;border-radius:20px}
+.discussion-intro{font-size:12px;color:#766e67;margin:10px 0 17px}
+.comment-form{display:grid;gap:8px}
+.comment-form label{font-size:11px;font-weight:700;color:#514940;margin-top:5px}
+.comment-form input,.comment-form textarea{width:100%;border:1px solid #e4dbd1;border-radius:6px;padding:11px 12px;font:12px "DM Sans",sans-serif;color:#332e29;background:#fff;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid #ead1cc;border-color:#a33b3d}
+.comment-form-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:5px}
+.comment-form-footer small,.comment-storage-note{font-size:10px;color:#93877c;line-height:1.6}
+.comment-form-footer .button{border:0;cursor:pointer;padding:11px 15px;font-size:10px}
+.comment-list{display:grid;gap:10px;margin-top:17px}
+.no-comments{font-size:11px;color:#94887d;background:#fff;padding:14px;border-radius:6px;margin:0}
+.student-comment{background:#fff;border:1px solid #eee7df;border-radius:7px;padding:13px}
+.student-comment-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.student-comment-top strong{font-size:11px;color:#4a4038}
+.student-comment-top time{font-size:9px;color:#9a8e82}
+.student-comment p{font-size:12px;line-height:1.65;color:#5f564e;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.comment-storage-note{margin:13px 0 0}
+@media(max-width:650px){.discussion-panel{padding:15px}.comment-form-footer{align-items:flex-start;flex-direction:column}.comment-form-footer .button{width:100%}}
