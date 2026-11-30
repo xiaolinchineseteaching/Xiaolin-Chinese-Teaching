@@ -125,3 +125,20 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .student-comment p{font-size:12px;line-height:1.65;color:#5f564e;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .comment-storage-note{margin:13px 0 0}
 @media(max-width:650px){.discussion-panel{padding:15px}.comment-form-footer{align-items:flex-start;flex-direction:column}.comment-form-footer .button{width:100%}}
+
+/* Lesson quiz section */
+.lesson-quiz-panel{margin-top:22px;padding:21px;background:#fff;border:1px solid #e9e2da;border-radius:9px}
+.quiz-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.quiz-panel-heading h3{font-size:19px;margin:6px 0 0}
+.quiz-coming-label{font-size:9px;font-weight:800;letter-spacing:.1em;color:#8b292d;background:#f8eeeb;padding:7px 10px;border-radius:20px}
+.lesson-quiz-panel>p{font-size:12px;line-height:1.7;color:#766e67;margin:12px 0}
+.quiz-types-preview{display:flex;flex-wrap:wrap;gap:8px}
+.quiz-types-preview span{font-size:10px;font-weight:600;color:#65584d;background:#f7f3ee;border:1px solid #eee5da;border-radius:5px;padding:8px 10px}
+.comment-replies{margin:12px 0 0 14px;padding-left:12px;border-left:2px solid #eadbd2;display:grid;gap:8px}
+.comment-reply{background:#faf7f3;border-radius:6px;padding:10px}
+.comment-reply strong{font-size:10px;color:#8b292d}.comment-reply time{float:right;font-size:9px;color:#998d82}
+.comment-reply p{font-size:11px;color:#5f564e;line-height:1.6;margin:5px 0 0;white-space:pre-wrap}
+.reply-form{display:grid;grid-template-columns:minmax(90px,.35fr) minmax(130px,1fr) auto;gap:7px;margin-top:10px}
+.reply-form input{min-width:0;border:1px solid #e5ddd4;border-radius:5px;padding:9px;font:11px "DM Sans",sans-serif}
+.reply-form button{border:0;border-radius:5px;padding:0 12px;background:#eee5dc;color:#6b4d3f;font-size:10px;font-weight:700;cursor:pointer}
+@media(max-width:650px){.lesson-quiz-panel{padding:15px}.reply-form{grid-template-columns:1fr}.reply-form button{padding:10px}}
