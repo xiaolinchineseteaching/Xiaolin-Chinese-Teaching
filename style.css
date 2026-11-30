@@ -4,3 +4,63 @@
 .progress-summary>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:15px}.progress-summary>div:first-child div{display:grid;gap:4px}.progress-summary>div:first-child strong{font-size:16px}.progress-summary>div:first-child span,.progress-summary small{font-size:12px;color:#82766d}.progress-summary>div:first-child>strong{font-size:25px;color:#a62d2d}.progress-track{height:9px;background:#f0e9e1;border-radius:20px;margin:15px 0 9px;overflow:hidden}.progress-track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#a72c2c,#d8ad62);border-radius:20px;transition:width .3s}
 .course-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid rgba(100,70,45,.12);font-size:12px;color:#76695e}.course-card-foot button{border:0;background:transparent;color:#a52e2e;font:700 13px 'DM Sans',sans-serif;cursor:pointer}.lesson-workspace{margin-top:30px;padding:25px;background:#fff;border:1px solid #eee3d7;border-radius:18px;box-shadow:0 12px 36px rgba(52,35,22,.06)}.lesson-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:18px}.lesson-heading h3{font-size:25px;margin:5px 0}.lesson-heading p{margin:0;color:#796e65;font-size:14px}.lesson-status{background:#f8f0e5;color:#986b2d;border-radius:30px;padding:8px 12px;font-size:11px;font-weight:700;white-space:nowrap}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#1e1a18;border-radius:12px;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lesson-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:17px}.button-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #cdbca8;background:transparent;color:#59483b;border-radius:6px;padding:13px 18px;font-weight:700;font-size:13px;text-decoration:none;cursor:pointer}.button-outline:hover{background:#f7f1e9}.quiz-select-label{display:block;margin:18px 0 7px;font-size:12px;color:#8b796b;font-weight:700}.quiz-type-select{width:100%;border:1px solid #e5d8c9;border-radius:7px;padding:12px;background:#fff;font:500 14px 'DM Sans',sans-serif;color:#493b31}.quiz-box #quizContent h3{margin:8px 0 18px;font-size:21px}.quiz-box .answers{display:grid;gap:9px}.quiz-box .answers button{width:100%;text-align:left;background:#fff;border:1px solid #e8ddd1;border-radius:7px;padding:13px 14px;color:#43372f;cursor:pointer;font:500 14px 'DM Sans',sans-serif}.quiz-box .answers button.selected{border-color:#a52e2e;background:#fff5f2}.quiz-feedback{min-height:24px;margin:14px 0;font-size:13px;font-weight:600}.quiz-feedback.good{color:#287447}.quiz-feedback.try-again{color:#a52e2e}.quiz-controls{display:flex;gap:10px;flex-wrap:wrap}.matching-list{display:grid;gap:10px}.matching-list label{display:grid;grid-template-columns:55px 20px 1fr;align-items:center;gap:8px;font-size:14px;font-weight:700}.matching-list select{min-width:0;padding:10px;border:1px solid #e4d8cb;border-radius:6px;background:#fff}.word-bank{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.word-chip{border:1px solid #d8c5ae;background:#fff8ef;border-radius:6px;padding:9px 13px;font:600 15px 'Noto Sans SC',sans-serif;cursor:pointer}.word-chip:disabled{opacity:.35;cursor:default}.sentence-answer{min-height:48px;padding:13px;border:1px dashed #cdbba5;border-radius:7px;font:600 17px 'Noto Sans SC',sans-serif;color:#514238}.small-reset{border:0;background:none;color:#a52e2e;font-weight:700;margin-top:9px;cursor:pointer}.uploads-frame{margin-top:10px}.all-videos .lesson-actions{margin-bottom:8px}
 @media(max-width:700px){.lesson-workspace{padding:16px}.lesson-heading{display:block}.lesson-status{display:inline-block;margin-top:12px}.lesson-actions>*{width:100%;text-align:center}.progress-summary{padding:16px}.matching-list label{grid-template-columns:45px 12px 1fr}}
+
+
+/* 2026 professional platform refresh */
+:root{--red:#982b2d;--red-dark:#752023;--ink:#252321;--muted:#746d66;--cream:#fbf8f3;--line:#eae3da;--gold:#c6a064;--green:#557a62}
+body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
+.announcement{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;background:#782326;padding:10px 16px;font-size:10px;letter-spacing:.07em}
+.site-header{height:78px;padding:0 max(5%,calc((100% - 1240px)/2));box-shadow:0 4px 20px rgba(40,25,15,.035)}
+.site-header nav{gap:25px}.site-header nav a{font-size:12px;font-weight:600;color:#504943}
+.header-actions{display:flex;align-items:center;gap:17px}.login-link{font-size:12px;font-weight:700;color:#574a42}.header-cta{background:#982b2d;color:white;border:1px solid #982b2d;border-radius:5px;padding:12px 16px}
+.header-cta:hover{background:#752023;color:#fff}
+.hero{max-width:1440px;margin:auto;padding:85px max(8%,calc((100% - 1180px)/2));min-height:590px;grid-template-columns:1.05fr .95fr;background:radial-gradient(circle at 82% 35%,#f2e8d8 0,transparent 33%),linear-gradient(110deg,#fcfaf7,#fff)}
+h1{font-size:clamp(45px,5vw,68px);line-height:1.08;letter-spacing:-.055em}
+.hero-lead{font-size:15px;line-height:1.85;max-width:500px}
+.hero-art{height:390px;border-radius:44% 44% 18px 18px;background:linear-gradient(145deg,#f3e8d9,#e8d8c3);box-shadow:inset 0 0 0 1px #dfd0bd}
+.hero-art:before{inset:18px;border-radius:44% 44% 12px 12px}
+.hero-character{font:700 76px "Noto Sans SC";color:#982b2d;z-index:1;letter-spacing:.08em;text-shadow:0 8px 25px #8c2b2b18}
+.art-orbit{position:absolute;border:1px solid #c9a77c;border-radius:50%;z-index:0}
+.orbit-one{width:245px;height:245px}.orbit-two{width:300px;height:300px;border-style:dashed;opacity:.6}
+.hero-seal{display:grid;place-items:center;width:29px;height:29px;background:#f0e5d5;color:#982b2d;border-radius:50%;font:16px "Noto Sans SC"}
+.trust-strip{max-width:1240px;margin:auto;padding:25px 20px}
+.section,.vocab-section{max-width:1440px;margin:auto;padding:82px max(8%,calc((100% - 1180px)/2))}
+.section-heading h2{font-size:clamp(29px,3vw,39px);letter-spacing:-.045em}
+.section-heading>p{max-width:340px;font-size:12px}
+.course-intro-banner{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#f7f0e7;border:1px solid #eadfce;border-radius:12px;padding:18px 22px;margin-bottom:22px}
+.course-intro-banner div{display:grid;gap:5px}.course-intro-banner strong{font-size:14px}.course-intro-banner span{font-size:11px;color:#786e63}.course-intro-banner>a{font-size:11px;font-weight:700;color:#982b2d;white-space:nowrap}
+.progress-summary{border-radius:12px;box-shadow:0 8px 28px rgba(52,35,22,.035)}
+.course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.course-card{border-radius:12px;padding:23px;min-height:225px;background:#fff;border-color:#ece5dc;box-shadow:0 5px 18px rgba(44,31,19,.025)}
+.course-card:hover{box-shadow:0 14px 34px rgba(44,31,19,.09);border-color:#d8c5ae}
+.course-card h3{font-size:20px;line-height:1.3}.course-card p{font-size:12px;min-height:54px}
+.course-card.beginner{background:linear-gradient(145deg,#fff,#fcf7f1)}.course-card.intermediate{background:linear-gradient(145deg,#fff,#f7f7f3)}.course-card.advanced{background:linear-gradient(145deg,#fff,#f9f4f1)}
+.course-card-foot{font-size:11px}.course-card-foot button{font-size:12px}
+.lesson-workspace{border-radius:14px;padding:27px}.lesson-heading h3{font-size:24px}
+.vocab-section{background:#faf7f2;max-width:none}
+.vocab-section>*{max-width:1180px;margin-left:auto;margin-right:auto}
+.vocab-table-wrap{border-radius:10px;box-shadow:0 6px 20px rgba(40,25,15,.03)}
+.quiz-section{padding:82px max(8%,calc((100% - 1180px)/2));grid-template-columns:.9fr 1.1fr;background:#292523}
+.quiz-box{border-radius:13px;box-shadow:0 16px 50px rgba(0,0,0,.12)}
+.membership-section{padding-top:84px;padding-bottom:88px}
+.membership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.membership-card{border:1px solid #e9e1d7;border-radius:13px;padding:27px;background:#fff;box-shadow:0 7px 24px rgba(50,35,20,.035)}
+.membership-card h3{font-size:22px;margin:15px 0 7px}.plan-label{font-size:9px;letter-spacing:.14em;font-weight:800;color:#9b7650}
+.plan-price{font-size:34px;font-weight:800;letter-spacing:-.05em;color:#2d2926}.plan-price small{font-size:12px;font-weight:500;letter-spacing:0;color:#82776d}
+.membership-card p{font-size:12px;color:#786f67;line-height:1.7;min-height:42px}
+.membership-card ul{padding-left:18px;min-height:130px;margin:17px 0;color:#5f5851;font-size:12px;line-height:2}
+.membership-card .button{width:100%;text-align:center}.premium-card{border:2px solid #982b2d;background:linear-gradient(160deg,#fff,#fcf5f2)}
+.account-section{display:grid;grid-template-columns:1fr .8fr;gap:9%;align-items:center;background:#292523;color:#fff;padding:65px max(8%,calc((100% - 1180px)/2))}
+.account-section h2{font-size:34px;line-height:1.2;max-width:520px;margin:15px 0}.account-section p{font-size:13px;color:#c8bfb7;line-height:1.8;max-width:490px}
+.account-preview{background:#fff;color:#292523;padding:28px;border-radius:13px;text-align:center}
+.account-icon{width:53px;height:53px;display:grid;place-items:center;background:#982b2d;color:white;border-radius:50%;font:26px "Noto Sans SC";margin:0 auto 14px}
+.account-preview h3{margin:0 0 8px}.account-preview p{color:#766e67;font-size:12px;margin:0 auto 18px}
+.coming-soon{display:inline-block;padding:8px 12px;background:#f7eee5;border-radius:30px;color:#8d603d;font-size:9px;font-weight:800;letter-spacing:.09em}
+.all-videos{padding-top:75px;padding-bottom:75px}
+.closing-cta{padding:48px max(8%,calc((100% - 1180px)/2));background:linear-gradient(110deg,#842528,#a43535)}
+footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2));flex-wrap:wrap}
+.footer-links{display:flex;gap:18px}.footer-links a{font-size:10px;color:#786e66}
+.button{border-radius:6px}.button-red{background:#982b2d}.button-red:hover{background:#752023}
+.button-outline{border-radius:6px}
+@media(max-width:900px){.site-header{padding:0 4%}.site-header nav{gap:13px}.header-actions{gap:10px}.hero,.section,.quiz-section,.account-section{padding-left:6%;padding-right:6%}.membership-grid{gap:12px}.membership-card{padding:20px}}
+@media(max-width:700px){.announcement{gap:4px;flex-direction:column}.site-header{height:70px}.site-header nav{top:70px}.header-actions{margin-left:auto}.login-link{display:none}.hero{padding-top:55px;grid-template-columns:1fr}.hero-art{width:90%;height:290px}.course-intro-banner{align-items:flex-start;flex-direction:column}.course-grid{grid-template-columns:1fr}.membership-grid{grid-template-columns:1fr}.membership-card ul{min-height:0}.account-section{grid-template-columns:1fr;gap:25px;padding-top:55px;padding-bottom:55px}.account-section h2{font-size:29px}.footer-links{order:3;width:100%}footer>span{order:4}}
