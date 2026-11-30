@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Study Xiaolin Chinese Teaching video lessons one by one.">
+<title>Course classroom | Xiaolin Chinese Teaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="classroom-body">
+<header class="classroom-header">
+<a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
+<a class="back-to-courses" href="index.html#courses">← Back to courses</a>
+</header>
+<main class="classroom-shell">
+<section class="classroom-coursebar">
+<div><div class="eyebrow">YOUR COURSE CLASSROOM</div><h1 id="courseName">Loading course…</h1><p id="courseDescription">Choose a lesson from the curriculum to begin.</p></div>
+<div class="classroom-course-meta"><strong id="courseCount">—</strong><span>video lessons</span></div>
+</section>
+<div class="classroom-layout">
+<aside class="curriculum-panel">
+<div class="curriculum-title"><div><span class="eyebrow">COURSE CONTENTS</span><h2>Curriculum</h2></div><span id="completionCount" class="curriculum-count">0 / 0</span></div>
+<div class="curriculum-progress"><span id="curriculumProgress"></span></div>
+<div id="lessonList" class="lesson-list" aria-label="Course lessons"></div>
+</aside>
+<section class="lesson-panel">
+<div class="lesson-topline"><span id="lessonPosition">LESSON 01</span><span id="lessonDoneStatus">NOT COMPLETED</span></div>
+<h2 id="lessonName">Video lesson</h2>
+<div class="classroom-player"><iframe id="lessonPlayer" title="Course video lesson" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<div class="lesson-navigation">
+<button id="previousLesson" class="button button-outline" type="button">← Previous lesson</button>
+<button id="markLesson" class="button button-red" type="button">✓ Mark as complete</button>
+<button id="nextLesson" class="button button-dark" type="button">Next lesson →</button>
+</div>
+<div class="lesson-information">
+<h3>About this lesson</h3>
+<p id="lessonNote">Watch the video, practise what you learned, and mark the lesson complete when you are finished.</p>
+<p class="lesson-disclaimer">Lesson numbers follow the order of the supplied YouTube playlist. Individual video titles will be added after the playlist titles have been checked.</p>
+<a id="openYoutube" href="#" target="_blank" rel="noopener">Open this course playlist on YouTube ↗</a>
+</div>
+</section>
+</div>
+</main>
+<footer class="classroom-footer"><span>© <span id="year"></span> Xiaolin Chinese Teaching</span><a href="index.html#courses">Browse more courses</a></footer>
+<script src="course.js"></script>
+</body></html>
