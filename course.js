@@ -1,0 +1,73 @@
+const courseCatalog = {
+ hsk1:{name:'HSK 1 · Beginner',description:'Build your foundation with essential words and simple sentences.',playlist:'PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ',count:44},
+ hsk2:{name:'HSK 2 · Elementary',description:'Expand everyday vocabulary and communicate in familiar situations.',playlist:'PL-xEf99u1CLCCLw5msAli-QpVSiSg26pJ',count:38},
+ hsk3:{name:'HSK 3 · Pre-intermediate',description:'Build longer sentences and strengthen reading and listening skills.',playlist:'PL-xEf99u1CLDb07zt6ec5oWYTJzTJaBc5',count:61},
+ hsk4a:{name:'HSK 4 上 · Intermediate · Part 1',description:'Study the first part of HSK 4 vocabulary, grammar and practical communication.',playlist:'PL-xEf99u1CLBhAwsUphT2_NPqlllbfwQf',count:35},
+ hsk4b:{name:'HSK 4 下 · Intermediate · Part 2',description:'Continue HSK 4 with the second part of the course.',playlist:'PL-xEf99u1CLDe4v2LaMTXIly3IkSGf7hJ',count:31},
+ hsk5a:{name:'HSK 5 上 · Upper intermediate · Part 1',description:'Develop advanced reading, vocabulary and expression in the first part of HSK 5.',playlist:'PL-xEf99u1CLAtQ0c2E3aznv74MUAHynHY',count:73},
+ hsk5b:{name:'HSK 5 下 · Upper intermediate · Part 2',description:'Continue your HSK 5 studies with the second part of the course.',playlist:'PL-xEf99u1CLDn66TTalCF-uiWHKl78igD',count:51},
+ hsk6:{name:'HSK 6 · Advanced',description:'Challenge yourself with advanced Chinese and exam preparation.',playlist:'PL-xEf99u1CLBhzKejzQkvF5UfiT87SW7c',count:13}
+};
+const params=new URLSearchParams(window.location.search);
+const courseId=params.get('course')||'hsk1';
+const course=courseCatalog[courseId];
+const list=document.getElementById('lessonList');
+const player=document.getElementById('lessonPlayer');
+const progressKey='xiaolinLessonProgressV1';
+let saved={};
+try{saved=JSON.parse(localStorage.getItem(progressKey)||'{}')}catch(e){saved={}}
+if(!saved[courseId])saved[courseId]=[];
+let current=0;
+const completed=()=>saved[courseId]||[];
+const lessonLabel=i=>'Video lesson '+String(i+1).padStart(2,'0');
+function save(){localStorage.setItem(progressKey,JSON.stringify(saved))}
+function renderList(){
+ list.innerHTML='';
+ for(let i=0;i<course.count;i++){
+  const b=document.createElement('button');b.type='button';b.className='lesson-row'+(i===current?' active':'')+(completed().includes(i)?' completed':'');
+  b.innerHTML='<span class="lesson-row-number">'+String(i+1).padStart(2,'0')+'</span><span class="lesson-row-title">'+lessonLabel(i)+'</span><span class="lesson-row-check">'+(completed().includes(i)?'✓':'')+'</span>';
+  b.addEventListener('click',()=>selectLesson(i));list.appendChild(b);
+ }
+ const done=completed().length,pct=Math.round(done/course.count*100);
+ document.getElementById('completionCount').textContent=done+' / '+course.count;
+ document.getElementById('curriculumProgress').style.width=pct+'%';
+}
+function selectLesson(i){
+ current=Math.max(0,Math.min(course.count-1,i));
+ player.src='https://www.youtube-nocookie.com/embed/videoseries?list='+course.playlist+'&index='+current;
+ document.getElementById('lessonPosition').textContent='LESSON '+String(current+1).padStart(2,'0')+' OF '+String(course.count).padStart(2,'0');
+ document.getElementById('lessonName').textContent=lessonLabel(current);
+ document.getElementById('lessonDoneStatus').textContent=completed().includes(current)?'COMPLETED':'NOT COMPLETED';
+ document.getElementById('markLesson').textContent=completed().includes(current)?'✓ Completed — undo':'✓ Mark as complete';
+ document.getElementById('previousLesson').disabled=current===0;
+ document.getElementById('nextLesson').textContent=current===course.count-1?'Finish course':'Next lesson →';
+ renderList();
+ const active=list.querySelector('.lesson-row.active');if(active)active.scrollIntoView({block:'nearest'});
+}
+function toggleComplete(){
+ const done=completed(),at=done.indexOf(current);
+ if(at>=0)done.splice(at,1);else done.push(current);
+ saved[courseId]=done;save();selectLesson(current);
+}
+if(!course){
+ document.getElementById('courseName').textContent='Course coming soon';
+ document.getElementById('courseDescription').textContent='This course is being organized. Please return to the course library.';
+ document.getElementById('courseCount').textContent='—';
+ list.innerHTML='<p class="course-unavailable">The individual lesson list is not ready yet.</p>';
+ document.getElementById('lessonName').textContent='Course lessons are being prepared';
+ document.getElementById('lessonNote').textContent='We will add the confirmed playlist and lesson order when the course content is ready.';
+ document.getElementById('lessonPlayer').style.display='none';
+ document.querySelector('.lesson-navigation').style.display='none';
+}else{
+ document.title=course.name+' | Xiaolin Chinese Teaching';
+ document.getElementById('courseName').textContent=course.name;
+ document.getElementById('courseDescription').textContent=course.description;
+ document.getElementById('courseCount').textContent=course.count;
+ document.getElementById('openYoutube').href='https://www.youtube.com/playlist?list='+course.playlist;
+ document.getElementById('lessonNote').textContent='Watch this video in order, then use Next lesson to continue. Your completed lesson markers are saved in this browser for now.';
+ renderList();selectLesson(0);
+}
+document.getElementById('previousLesson').addEventListener('click',()=>selectLesson(current-1));
+document.getElementById('nextLesson').addEventListener('click',()=>selectLesson(current===course.count-1?0:current+1));
+document.getElementById('markLesson').addEventListener('click',toggleComplete);
+document.getElementById('year').textContent=new Date().getFullYear();
