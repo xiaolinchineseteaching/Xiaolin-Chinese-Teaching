@@ -8,6 +8,98 @@ const courseCatalog = {
  hsk5b:{name:'HSK 5 下 · Upper intermediate · Part 2',description:'Continue your HSK 5 studies with the second part of the course.',playlist:'PL-xEf99u1CLDn66TTalCF-uiWHKl78igD',count:51},
  hsk6:{name:'HSK 6 · Advanced',description:'Challenge yourself with advanced Chinese and exam preparation.',playlist:'PL-xEf99u1CLBhzKejzQkvF5UfiT87SW7c',count:13}
 };
+const hsk1Lessons = [
+  "Basic Chinese HSK 1 Day 1 - Initial (1) #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 2 - Final (1) & Tones #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 3- Chinese Syllables #XiaolinChineseTeaching",
+  "Basic Chinese HSK 1 Day 4 - Initial 2 & Final 2 #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 5 - The Neutral Tone - #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 6 - Strokes of Chinese Character #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 7 - Lesson 1 - Hello #xiaolinchineseteaching #hsk #hsk1 #xiaolin #chinese",
+  "Basic Chinese HSK 1 Day 8 - Lesson 2 - Thank you (谢谢）- #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 9 - Lesson3 - What's your name? #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 10 - Lesson 3 - 你叫什么名字？ #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 11 - Lesson 3 - #Workbook #exercises #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 12 - Lesson4 she is my Chinese teacher #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 13 - Lesson 4 - #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 14 - Lesson4 - Workbook #exercise #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 15 - Lesson5 - 她女儿今年二十岁 #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 16 - Lesson5 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 17 - Lesson5 - 她女儿今年二十岁了 #workbook #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 17 - Lesson6 我会说汉语 #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day18 - Lesson6 - 我会说汉语 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day19 — Lesson6 #workbook #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day19 - Lesson7 #Vocabulary #XiaolinChineseTeaching",
+  "Basic Chinese HSK 1 Day20 - Lesson7 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day21 - Lesson7 #workbook #xiaolinchineseteaching",
+  "#HSK 1 #Lesson 8 #我想喝茶",
+  "Basic Chinese HSK 1 Day-22 Lesson8 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 23 - Lesson9 - #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 24 - Lesson9 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 25 - Lesson9 - #workbook #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 25- Lesson10 - 我能坐这儿吗 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 26 - Lesson10 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 27 - Lesson10 #workbook #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Da y27 - Lesson11 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day28 - Lesson11 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 29 - Lesson12 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 30 - Lesson12 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 31 - Lesson13 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 32 - Lesson13 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 33 - Lesson14 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 34 - Lesson14 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 35 - Lesson15 #vocabulary #text #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 36 - Lesson15 #grammar #notes #xiaolinchineseteaching",
+  "Basic Chinese HSK 1 Day 37 - Lesson15 #workbook #xiaolinchineseteaching",
+  "HSK 1 Mock Test - Listening test with answer #xiaolinchineseteaching",
+  "HSK 1 Mock Test—Listening test with answer #H11008 #xiaolinchineseteaching"
+];
+const hsk1VideoIds = [
+  "D0Uq-X3ayQY",
+  "fJtIXsISjNg",
+  "3qWTee40aUY",
+  "5-eMVhsD1ng",
+  "WBrFEtcWX7Q",
+  "tzc5ImgYG2E",
+  "BgVJ9AdicY8",
+  "bJhPGNmEhZw",
+  "10E7Lki2YK0",
+  "fDN9jrEp92I",
+  "NGvdGC0nUDk",
+  "9C-VFaycWbU",
+  "mRQPifv_V20",
+  "b9slENO7Pgs",
+  "MikYIvGVQ2Q",
+  "yqxP_ZWoWsY",
+  "bNkAzOuqSbg",
+  "dgtdwuKOxj8",
+  "4bitpz00dew",
+  "SpuM1Pr0QxM",
+  "4uhlUmSxE6s",
+  "dFpTAuyBOvQ",
+  "_qYNfR9V-bM",
+  "NqEAKsVjXHc",
+  "EEErxVWzsc4",
+  "wM4Sz7Z3SyY",
+  "m_K50KkI6gc",
+  "Wy-uquyqO5Y",
+  "4SgwiLcxbmg",
+  "pF0hXtbjYOo",
+  "HANMRGck698",
+  "epcADKFlXCs",
+  "ro_OOOKkLOw",
+  "RykaPzUfCXU",
+  "dIy9PtKkQ-0",
+  "Di4yuEvS3CU",
+  "gJOf1Ff6MLM",
+  "ROA7v689SO4",
+  "sjZiOtf51Q4",
+  "pf6jYN9HIvM",
+  "c9LCq5hmFTM",
+  "oZEu--A_gqU",
+  "4oXb1qyGvDA",
+  "Lum1uyo_DbU"
+];
 const params=new URLSearchParams(window.location.search);
 const courseId=params.get('course')||'hsk1';
 const course=courseCatalog[courseId];
@@ -21,14 +113,14 @@ window.onYouTubeIframeAPIReady=function(){
  if(!course)return;
  ytPlayer=new YT.Player('lessonPlayer',{width:'100%',height:'100%',videoId:'',playerVars:{playsinline:1,rel:0},events:{onReady:function(){ytReady=true;cueCurrentLesson();}}});
 };
-function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}
+function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){if(courseId==='hsk1'&&hsk1VideoIds[current]){ytPlayer.cueVideoById(hsk1VideoIds[current]);}else{ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}}
 
 let saved={};
 try{saved=JSON.parse(localStorage.getItem(progressKey)||'{}')}catch(e){saved={}}
 if(!saved[courseId])saved[courseId]=[];
 let current=0;
 const completed=()=>saved[courseId]||[];
-const lessonLabel=i=>'Video lesson '+String(i+1).padStart(2,'0');
+const lessonLabel=i=>courseId==='hsk1'?(hsk1Lessons[i]||('Video lesson '+String(i+1).padStart(2,'0'))):('Video lesson '+String(i+1).padStart(2,'0'));
 function save(){localStorage.setItem(progressKey,JSON.stringify(saved))}
 function renderList(){
  list.innerHTML='';
