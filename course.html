@@ -28,6 +28,17 @@
 <div class="lesson-topline"><span id="lessonPosition">LESSON 01</span><span id="lessonDoneStatus">NOT COMPLETED</span></div>
 <h2 id="lessonName">Video lesson</h2>
 <div class="classroom-player"><iframe id="lessonPlayer" title="Course video lesson" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<section class="discussion-panel" aria-labelledby="discussionTitle">
+ <div class="discussion-heading"><div><span class="eyebrow">LEARN TOGETHER</span><h3 id="discussionTitle">Student discussion</h3></div><span id="commentCount" class="comment-count">0 comments</span></div>
+ <p class="discussion-intro">Ask a question or share what you learned in this lesson.</p>
+ <form id="commentForm" class="comment-form">
+  <label for="studentName">Your name</label><input id="studentName" name="studentName" maxlength="40" placeholder="Enter your name" required>
+  <label for="studentComment">Your comment</label><textarea id="studentComment" name="studentComment" rows="3" maxlength="1000" placeholder="Write a question or comment…" required></textarea>
+  <div class="comment-form-footer"><small>Be kind and respectful to other learners.</small><button class="button button-red" type="submit">Post comment</button></div>
+ </form>
+ <div id="commentList" class="comment-list" aria-live="polite"><p class="no-comments">No comments yet. Be the first to start the discussion.</p></div>
+ <p class="comment-storage-note">Prototype: comments are currently saved in this browser only. Shared class discussions will be connected when student accounts and the online database are added.</p>
+</section>
 <div class="lesson-navigation">
 <button id="previousLesson" class="button button-outline" type="button">← Previous lesson</button>
 <button id="markLesson" class="button button-red" type="button">✓ Mark as complete</button>
