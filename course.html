@@ -27,7 +27,12 @@
 <section class="lesson-panel">
 <div class="lesson-topline"><span id="lessonPosition">LESSON 01</span><span id="lessonDoneStatus">NOT COMPLETED</span></div>
 <h2 id="lessonName">Video lesson</h2>
-<div class="classroom-player"><iframe id="lessonPlayer" title="Course video lesson" src="about:blank" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<div class="classroom-player"><div id="lessonPlayer"></div></div>
+<section class="lesson-quiz-panel" aria-labelledby="lessonQuizTitle">
+ <div class="quiz-panel-heading"><div><span class="eyebrow">CHECK YOUR UNDERSTANDING</span><h3 id="lessonQuizTitle">Lesson quiz</h3></div><span class="quiz-coming-label">PRACTICE</span></div>
+ <p id="lessonQuizMessage">A short quiz will follow this lesson. Questions will be matched to the actual video content after the lesson titles and materials are verified.</p>
+ <div class="quiz-types-preview"><span>Multiple choice</span><span>True or false</span><span>Matching</span><span>Sentence order</span></div>
+</section>
 <section class="discussion-panel" aria-labelledby="discussionTitle">
  <div class="discussion-heading"><div><span class="eyebrow">LEARN TOGETHER</span><h3 id="discussionTitle">Student discussion</h3></div><span id="commentCount" class="comment-count">0 comments</span></div>
  <p class="discussion-intro">Ask a question or share what you learned in this lesson.</p>
@@ -54,5 +59,6 @@
 </div>
 </main>
 <footer class="classroom-footer"><span>© <span id="year"></span> Xiaolin Chinese Teaching</span><a href="index.html#courses">Browse more courses</a></footer>
+<script src="https://www.youtube.com/iframe_api"></script>
 <script src="course.js"></script>
 </body></html>
