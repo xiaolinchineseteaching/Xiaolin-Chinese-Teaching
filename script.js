@@ -17,7 +17,7 @@ let completed = JSON.parse(localStorage.getItem(progressKey)||'[]');
 const courseGrid=document.getElementById('courseGrid');
 function renderCourses(){
  courseGrid.innerHTML=courses.map((c,i)=>`<article class="course-card ${i<3?'beginner':i<6?'intermediate':'advanced'}"><div class="course-top"><span class="course-icon">${['初','二','三','四','五','六','口','听','文','听','文'][i]}</span><span class="level-tag">${c.level}</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="course-card-foot"><span>${completed.includes(c.id)?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos')}</span><button type="button" data-course="${c.id}">Open course →</button></div></article>`).join('');
- courseGrid.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>openCourse(b.dataset.course)));
+ courseGrid.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>{window.location.href='course.html?course='+encodeURIComponent(b.dataset.course)}));
  updateProgress();
 }
 function updateProgress(){const n=completed.length;const pct=Math.round(n/courses.length*100);document.getElementById('progressText').textContent=`${n} of ${courses.length} course sections completed`;document.getElementById('progressPercent').textContent=pct+'%';document.getElementById('overallProgress').style.width=pct+'%';}
