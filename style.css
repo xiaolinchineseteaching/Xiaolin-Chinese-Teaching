@@ -315,11 +315,11 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .nav-course-trigger{font-size:12px;color:#514c47;display:flex;align-items:center;gap:5px}
 .nav-course-trigger:hover{color:var(--red)}
 .nav-course-dropdown{display:none;position:absolute;top:100%;left:-16px;min-width:205px;padding:9px;background:#fff;border:1px solid var(--line);border-radius:5px;box-shadow:0 14px 35px rgba(35,25,15,.12);z-index:30}
-.nav-course-menu:hover .nav-course-dropdown,.nav-course-menu:focus-within .nav-course-dropdown{display:grid}
+.nav-course-menu:hover .nav-course-dropdown,.nav-course-menu:focus-within .nav-course-dropdown,.nav-course-menu.is-open .nav-course-dropdown{display:grid}
 .nav-course-dropdown a{padding:11px 12px;font-size:12px;color:#514c47;border-radius:3px;white-space:nowrap}
 .nav-course-dropdown a:hover{background:var(--cream);color:var(--red)}
 .course-filter-bar{display:flex;align-items:center;gap:14px;margin:26px 0 10px}
 .course-filter-bar label{font-size:12px;font-weight:700;color:var(--ink)}
 .course-filter-bar select{min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;font:inherit;font-size:12px;color:var(--ink)}
 .course-filter-message{min-height:18px;font-size:11px;color:var(--muted);margin:8px 0 16px}
-@media(max-width:760px){.nav-course-menu{display:block;width:100%}.nav-course-trigger{padding:12px 0}.nav-course-dropdown{position:static;box-shadow:none;border:0;border-left:2px solid var(--line);border-radius:0;margin:0 0 8px 10px;padding:0 0 0 8px}.nav-course-menu:hover .nav-course-dropdown{display:grid}.course-filter-bar{align-items:flex-start;flex-direction:column}.course-filter-bar select{width:100%}}
+@media(max-width:760px){.nav-course-menu{display:block;width:100%}.nav-course-trigger{padding:12px 0}.nav-course-dropdown{position:static;box-shadow:none;border:0;border-left:2px solid var(--line);border-radius:0;margin:0 0 8px 10px;padding:0 0 0 8px}.nav-course-menu:hover .nav-course-dropdown,.nav-course-menu:focus-within .nav-course-dropdown,.nav-course-menu.is-open .nav-course-dropdown{display:grid}.course-filter-bar{align-items:flex-start;flex-direction:column}.course-filter-bar select{width:100%}}
