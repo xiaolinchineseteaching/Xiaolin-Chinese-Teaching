@@ -11556,18 +11556,18 @@ const pick=arr=>arr[Math.floor(Math.random()*arr.length)];
 function renderQuiz(retryCurrent=false){
  const selectedLevel=document.getElementById('hskLevel').value;
  const badge=document.getElementById('levelBadge');
- badge.textContent=selectedLevel?'HSK '+selectedLevel:'Choose level';
+ badge.textContent=selectedLevel?'HSK '+selectedLevel:tr('chooseLevel');
  const el=document.getElementById('quizContent');
  const feedback=document.getElementById('quizFeedback');
  const selectedType=document.getElementById('quizType').value;
  if(!selectedLevel||!selectedType){
   currentQuestion=null;quizState={};feedback.textContent='';
-  el.innerHTML='<div class="practice-level-empty"><p>Please select an HSK level and a question type to begin the quiz.</p></div>';
+  el.innerHTML='<div class="practice-level-empty"><p>'+tr('selectBegin')+'</p></div>';
   document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('startQuiz').disabled=true;return;
  }
  if(selectedLevel!=='1'&&selectedLevel!=='2'){
   currentQuestion=null;quizState={};
-  el.innerHTML=`<div class="practice-level-empty"><h3>HSK ${selectedLevel} practice is coming soon</h3><p>The current Vocabulary Corner contains HSK 1 and HSK 2 entries. HSK ${selectedLevel} questions will appear here when that level’s vocabulary and examples are added.</p><p>Please choose <strong>HSK 1 or HSK 2</strong> to practise the available questions.</p></div>`;
+  el.innerHTML=`<div class="practice-level-empty"><h3>${tr('coming').replace('{n}',selectedLevel)}</h3><p>${tr('levelInfo').replaceAll('{n}',selectedLevel)}</p><p><strong>${tr('chooseAvailable')}</strong></p></div>`;
   feedback.textContent='';
   document.getElementById('checkQuiz').disabled=true;
   document.getElementById('nextQuiz').disabled=true;
@@ -11577,35 +11577,35 @@ function renderQuiz(retryCurrent=false){
  document.getElementById('nextQuiz').disabled=false;
  quizMode=selectedType;
  const pool=quizBank[quizMode].filter(item=>String(item.level)===selectedLevel);
- if(!pool.length){el.innerHTML='<div class="practice-level-empty"><p>Questions for this selection are being prepared.</p></div>';return;}
+ if(!pool.length){el.innerHTML='<div class="practice-level-empty"><p>'+tr('preparing')+'</p></div>';return;}
  if(!retryCurrent){currentQuestion=pick(pool);questionIndex=pool.indexOf(currentQuestion)+1;}quizState={};
  const q=currentQuestion;
  document.getElementById('quizFeedback').textContent='';
- document.getElementById('checkQuiz').textContent='Check answer';
+ document.getElementById('checkQuiz').textContent=tr('check');
  document.getElementById('checkQuiz').dataset.retry='false';
- let html=`<p class="question-label">${({mcq:'VOCABULARY',tf:'TRUE OR FALSE',matching:'MATCHING',reorder:'REARRANGE THE SENTENCE'})[quizMode]}</p><p class="question-number">Question ${questionIndex} of ${pool.length}</p><h3>${q.q||'Match each Chinese word with its English meaning.'}</h3>`;
+ let html=`<p class="question-label">${({mcq:tr('mcqType').toUpperCase(),tf:tr('tfType').toUpperCase(),matching:tr('matchingType').toUpperCase(),reorder:tr('reorderType').toUpperCase()})[quizMode]}</p><p class="question-number">${tr('question')} ${questionIndex} of ${pool.length}</p><h3>${q.q||tr('matchPrompt')}</h3>`;
  if(quizMode==='mcq'){
   html+=q.example?`<p class="practice-example">${q.example}</p>`:'';
   html+=`<div class="answers">${q.options.map((o,i)=>`<button type="button" data-option="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}</div>`;
  }else if(quizMode==='tf'){
-  html+=`<div class="answers">${['True','False'].map((o,i)=>`<button type="button" data-option="${i}">${o}</button>`).join('')}</div>`;
+  html+=`<div class="answers">${[currentLanguage==='my'?'မှန်':'True',currentLanguage==='my'?'မှား':currentLanguage==='zh'?'正确':'False'].map((o,i)=>`<button type="button" data-option="${i}">${o}</button>`).join('')}</div>`;
  }else if(quizMode==='matching'){
   const meanings=q.pairs.map(x=>x[1]).sort(()=>Math.random()-.5);
-  html+='<div class="matching-list">'+q.pairs.map((p,i)=>`<label>${p[0]} <span>→</span><select data-match="${i}"><option value="">Choose meaning</option>${meanings.map(x=>`<option>${x}</option>`).join('')}</select></label>`).join('')+'</div>';
+  html+='<div class="matching-list">'+q.pairs.map((p,i)=>`<label>${p[0]} <span>→</span><select data-match="${i}"><option value="">${tr('chooseMeaning')}</option>${meanings.map(x=>`<option>${x}</option>`).join('')}</select></label>`).join('')+'</div>';
  }else{
   const words=[...q.words].sort(()=>Math.random()-.5);
-  html+=`<div class="word-bank">${words.map((w,i)=>`<button type="button" class="word-chip" data-word="${w}" data-id="${i}">${w}</button>`).join('')}</div><div class="sentence-answer" id="sentenceAnswer">Tap the words in the correct order</div><button type="button" class="small-reset" id="resetWords">Reset sentence</button>`;
+  html+=`<div class="word-bank">${words.map((w,i)=>`<button type="button" class="word-chip" data-word="${w}" data-id="${i}">${w}</button>`).join('')}</div><div class="sentence-answer" id="sentenceAnswer">${tr('tapWords')}</div><button type="button" class="small-reset" id="resetWords">${tr('reset')}</button>`;
  }
  el.innerHTML=html;
  el.querySelectorAll('[data-option]').forEach(b=>b.addEventListener('click',()=>{el.querySelectorAll('[data-option]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');quizState.answer=Number(b.dataset.option)}));
  el.querySelectorAll('[data-match]').forEach(s=>s.addEventListener('change',()=>quizState.matches=[...el.querySelectorAll('[data-match]')].map(x=>x.value)));
  el.querySelectorAll('[data-word]').forEach(b=>b.addEventListener('click',()=>{if(b.disabled)return;b.disabled=true;quizState.words=(quizState.words||[]).concat(b.dataset.word);document.getElementById('sentenceAnswer').textContent=quizState.words.join('')}));
- document.getElementById('resetWords')?.addEventListener('click',()=>{quizState.words=[];el.querySelectorAll('[data-word]').forEach(b=>b.disabled=false);document.getElementById('sentenceAnswer').textContent='Tap the words in the correct order';});
+ document.getElementById('resetWords')?.addEventListener('click',()=>{quizState.words=[];el.querySelectorAll('[data-word]').forEach(b=>b.disabled=false);document.getElementById('sentenceAnswer').textContent=tr('tapWords');});
 }
 function updateStartState(){
  const ready=!!document.getElementById('hskLevel').value&&!!document.getElementById('quizType').value;
  document.getElementById('startQuiz').disabled=!ready;
- document.getElementById('quizContent').innerHTML='<div class="practice-level-empty"><p>Please select an HSK level and a question type, then press START.</p></div>';
+ document.getElementById('quizContent').innerHTML='<div class="practice-level-empty"><p>'+tr('empty')+'</p></div>';
  document.getElementById('quizFeedback').textContent='';
  document.getElementById('checkQuiz').disabled=true;
  document.getElementById('nextQuiz').disabled=true;
@@ -11623,7 +11623,7 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
  else ok=(quizState.words||[]).join('')===q.answer;
  const f=document.getElementById('quizFeedback');
  if(ok){
-  const praise=['Well done!','Great job!','Amazing!','Perfect!','Excellent!','Fantastic!','Brilliant!','You got it!'];
+  const praise=tr('correct');
   const message=praise[Math.floor(Math.random()*praise.length)];
   f.textContent=message+' '+q.why;
   f.className='quiz-feedback good';
@@ -11634,7 +11634,7 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
    window.speechSynthesis.speak(cheer);
   }
  }else{
-  const motivation=['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'];
+  const motivation=tr('wrong');
   const message=motivation[Math.floor(Math.random()*motivation.length)];
   const hints={
    mcq:'Read the example sentence carefully. Think about how the Chinese word is used in that situation.',
@@ -11643,10 +11643,10 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
    reorder:'Start by finding the subject, then place the time or place phrase and verb in a natural Chinese word order.'
   };
   f.className='quiz-feedback try-again';
-  f.innerHTML='<span>'+message+'</span> <button type="button" class="quiz-hint-button" id="showQuizHint">Hint</button><p class="quiz-hint-text" id="quizHintText" hidden></p>';
+  f.dataset.state='wrong';f.innerHTML='<span>'+message+'</span> <button type="button" class="quiz-hint-button" id="showQuizHint">'+tr('hint')+'</button><p class="quiz-hint-text" id="quizHintText" hidden></p>';
   document.getElementById('showQuizHint').addEventListener('click',()=>{
    const hint=document.getElementById('quizHintText');
-   hint.textContent=q.hint||hints[quizMode]||'Read the question again and look for clues in the words provided.';
+   hint.textContent=({mcq:tr('hintMcq'),tf:tr('hintTf'),matching:tr('hintMatching'),reorder:tr('hintReorder')})[quizMode]||tr('hintFallback');
    hint.hidden=false;
    document.getElementById('showQuizHint').disabled=true;
   });
@@ -11657,7 +11657,7 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
    window.speechSynthesis.speak(cheer);
   }
  }
- if(!ok){checkButton.textContent='Try again';checkButton.dataset.retry='true';}
+ if(!ok){checkButton.textContent=tr('tryAgain');checkButton.dataset.retry='true';}else{document.getElementById('quizFeedback').dataset.state='correct';}
 });
 document.getElementById('nextQuiz').addEventListener('click',()=>renderQuiz());
 document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;
