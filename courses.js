@@ -13,9 +13,12 @@ const courses = [
 ];
 const progressKey='xiaolinCourseProgressV2';
 let completed=JSON.parse(localStorage.getItem(progressKey)||'[]');
+let activeCategory='all';
 const courseGrid=document.getElementById('courseGrid');
 function renderCourses(){
- courseGrid.innerHTML=courses.map((c,i)=>`<article class="course-card ${i<3?'beginner':i<6?'intermediate':'advanced'}"><div class="course-top"><span class="course-icon">${['初','二','三','四','五','六','口','听','文','听','文'][i]}</span><span class="level-tag">${c.level}</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="course-card-foot"><span>${completed.includes(c.id)?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos')}</span><button type="button" data-course="${c.id}">Open classroom →</button></div></article>`).join('');
+ const visible=courses.filter(c=>activeCategory==='all'||(activeCategory==='hsk'&&c.id.startsWith('hsk')));
+ document.getElementById('courseFilterMessage').textContent=visible.length?'Showing '+visible.length+' course units.':({hanyu:'Hanyu courses will be added here soon.', 'developing-chinese':'Developing Chinese courses will be added here soon.',psle:'PSLE Chinese courses will be added here soon.'}[activeCategory]||'No courses are available in this category yet.');
+ courseGrid.innerHTML=visible.map((c)=>`<article class="course-card ${i<3?'beginner':i<6?'intermediate':'advanced'}"><div class="course-top"><span class="course-icon">${['初','二','三','四','五','六','口','听','文','听','文'][i]}</span><span class="level-tag">${c.level}</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="course-card-foot"><span>${completed.includes(c.id)?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos')}</span><button type="button" data-course="${c.id}">Open classroom →</button></div></article>`).join('');
  courseGrid.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>openCourse(b.dataset.course)));
  updateProgress();
 }
@@ -28,8 +31,10 @@ function openCourse(id){
  document.getElementById('coursePlayer').src=url;document.getElementById('lessonTitle').textContent=title;document.getElementById('lessonDescription').textContent=currentCourse.desc+(currentCourse.type==='search'?' Select a relevant result in YouTube to start learning.':' Play the playlist below; use the playlist menu to choose a lesson.');document.getElementById('lessonStatus').textContent=completed.includes(id)?'Course completed':'Ready to learn';document.getElementById('completeLesson').textContent=completed.includes(id)?'✓ Completed — mark incomplete':'✓ Mark this course complete';
 }
 document.getElementById('completeLesson').addEventListener('click',()=>{if(completed.includes(currentCourse.id))completed=completed.filter(x=>x!==currentCourse.id);else completed.push(currentCourse.id);localStorage.setItem(progressKey,JSON.stringify(completed));renderCourses();openCourse(currentCourse.id);});
+const params=new URLSearchParams(location.search);activeCategory=params.get('category')||'all';if(!['all','hsk','hanyu','developing-chinese','psle'].includes(activeCategory))activeCategory='all';
+const categorySelect=document.getElementById('courseCategory');categorySelect.value=activeCategory;categorySelect.addEventListener('change',()=>{activeCategory=categorySelect.value;renderCourses();});
 renderCourses();
-const params=new URLSearchParams(location.search);openCourse(params.get('course')||'hsk1');
+const requestedCourse=params.get('course')||'hsk1';openCourse(courses.some(c=>c.id===requestedCourse)?requestedCourse:'hsk1');
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
