@@ -5023,6 +5023,631 @@ const vocabulary=[
         "burmese": "ဒီနေ့ နည်းနည်း ပင်ပန်းတယ်လို့ ခံစားရတယ်။"
       }
     ]
+  },
+  {
+    "word": "咖啡",
+    "pinyin": "kāfēi",
+    "english": "coffee",
+    "burmese": "ကော်ဖီ",
+    "level": 2,
+    "example": "我每天早上喝一杯咖啡。",
+    "examplePinyin": "Wǒ měitiān zǎoshang hē yì bēi kāfēi.",
+    "exampleEnglish": "I drink a cup of coffee every morning.",
+    "exampleBurmese": "မနက်တိုင်း ကော်ဖီတစ်ခွက် သောက်တယ်。",
+    "examples": [
+      {
+        "chinese": "我每天早上喝一杯咖啡。",
+        "pinyin": "Wǒ měitiān zǎoshang hē yì bēi kāfēi.",
+        "english": "I drink a cup of coffee every morning.",
+        "burmese": "မနက်တိုင်း ကော်ဖီတစ်ခွက် သောက်တယ်。"
+      },
+      {
+        "chinese": "这家咖啡店很安静。",
+        "pinyin": "Zhè jiā kāfēi diàn hěn ānjìng.",
+        "english": "This coffee shop is very quiet.",
+        "burmese": "ဒီကော်ဖီဆိုင်က အရမ်းတိတ်ဆိတ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "开始",
+    "pinyin": "kāishǐ",
+    "english": "begin; to start; beginning",
+    "burmese": "စတင်သည်၊ အစပြုသည်၊ စတင်ခြင်း",
+    "level": 2,
+    "example": "电影八点开始。",
+    "examplePinyin": "Diànyǐng bā diǎn kāishǐ.",
+    "exampleEnglish": "The movie starts at eight.",
+    "exampleBurmese": "ရုပ်ရှင်က ရှစ်နာရီမှာ စတယ်။",
+    "examples": [
+      {
+        "chinese": "电影八点开始。",
+        "pinyin": "Diànyǐng bā diǎn kāishǐ.",
+        "english": "The movie starts at eight.",
+        "burmese": "ရုပ်ရှင်က ရှစ်နာရီမှာ စတယ်။"
+      },
+      {
+        "chinese": "我们现在开始上课吧。",
+        "pinyin": "Wǒmen xiànzài kāishǐ shàngkè ba.",
+        "english": "Let’s start the lesson now.",
+        "burmese": "အခု သင်ခန်းစာ စကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "考试",
+    "pinyin": "kǎoshì",
+    "english": "test; exam; to give or take a test",
+    "burmese": "စာမေးပွဲ၊ စာမေးပွဲဖြေသည်",
+    "level": 2,
+    "example": "明天我们有汉语考试。",
+    "examplePinyin": "Míngtiān wǒmen yǒu Hànyǔ kǎoshì.",
+    "exampleEnglish": "We have a Chinese exam tomorrow.",
+    "exampleBurmese": "မနက်ဖြန် ကျွန်တော်တို့ တရုတ်စာ စာမေးပွဲရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "明天我们有汉语考试。",
+        "pinyin": "Míngtiān wǒmen yǒu Hànyǔ kǎoshì.",
+        "english": "We have a Chinese exam tomorrow.",
+        "burmese": "မနက်ဖြန် ကျွန်တော်တို့ တရုတ်စာ စာမေးပွဲရှိတယ်။"
+      },
+      {
+        "chinese": "她正在房间里准备考试。",
+        "pinyin": "Tā zhèngzài fángjiān lǐ zhǔnbèi kǎoshì.",
+        "english": "She is preparing for the exam in her room.",
+        "burmese": "သူမ အခန်းထဲမှာ စာမေးပွဲအတွက် ပြင်ဆင်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "可能",
+    "pinyin": "kěnéng",
+    "english": "possible; maybe",
+    "burmese": "ဖြစ်နိုင်သော၊ ဖြစ်ကောင်းဖြစ်နိုင်သည်",
+    "level": 2,
+    "example": "他今天可能不来。",
+    "examplePinyin": "Tā jīntiān kěnéng bù lái.",
+    "exampleEnglish": "He might not come today.",
+    "exampleBurmese": "သူ ဒီနေ့ မလာနိုင်လောက်ဘူး။",
+    "examples": [
+      {
+        "chinese": "他今天可能不来。",
+        "pinyin": "Tā jīntiān kěnéng bù lái.",
+        "english": "He might not come today.",
+        "burmese": "သူ ဒီနေ့ မလာနိုင်လောက်ဘူး။"
+      },
+      {
+        "chinese": "明天可能会下雨。",
+        "pinyin": "Míngtiān kěnéng huì xiàyǔ.",
+        "english": "It may rain tomorrow.",
+        "burmese": "မနက်ဖြန် မိုးရွာနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "可以",
+    "pinyin": "kěyǐ",
+    "english": "can; may; possible; okay",
+    "burmese": "နိုင်သည်၊ ခွင့်ပြုသည်၊ ဖြစ်နိုင်သည်၊ ရပါတယ်",
+    "level": 2,
+    "example": "我可以坐这里吗？",
+    "examplePinyin": "Wǒ kěyǐ zuò zhèlǐ ma?",
+    "exampleEnglish": "May I sit here?",
+    "exampleBurmese": "ဒီမှာ ထိုင်လို့ရမလား။",
+    "examples": [
+      {
+        "chinese": "我可以坐这里吗？",
+        "pinyin": "Wǒ kěyǐ zuò zhèlǐ ma?",
+        "english": "May I sit here?",
+        "burmese": "ဒီမှာ ထိုင်လို့ရမလား။"
+      },
+      {
+        "chinese": "你今天可以早点回家。",
+        "pinyin": "Nǐ jīntiān kěyǐ zǎodiǎn huí jiā.",
+        "english": "You can go home a little earlier today.",
+        "burmese": "ဒီနေ့ မင်း အိမ်ကို နည်းနည်းစောစော ပြန်လို့ရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "课",
+    "pinyin": "kè",
+    "english": "class; subject; lesson; course",
+    "burmese": "အတန်း၊ ဘာသာရပ်၊ သင်ခန်းစာ၊ သင်တန်း",
+    "level": 2,
+    "example": "我们的中文课九点开始。",
+    "examplePinyin": "Wǒmen de Zhōngwén kè jiǔ diǎn kāishǐ.",
+    "exampleEnglish": "Our Chinese class starts at nine.",
+    "exampleBurmese": "ကျွန်တော်တို့ တရုတ်စာအတန်းက ကိုးနာရီမှာ စတယ်။",
+    "examples": [
+      {
+        "chinese": "我们的中文课九点开始。",
+        "pinyin": "Wǒmen de Zhōngwén kè jiǔ diǎn kāishǐ.",
+        "english": "Our Chinese class starts at nine.",
+        "burmese": "ကျွန်တော်တို့ တရုတ်စာအတန်းက ကိုးနာရီမှာ စတယ်။"
+      },
+      {
+        "chinese": "今天下午我有三节课。",
+        "pinyin": "Jīntiān xiàwǔ wǒ yǒu sān jié kè.",
+        "english": "I have three classes this afternoon.",
+        "burmese": "ဒီနေ့ နေ့လယ်ပိုင်းမှာ အတန်းသုံးချိန် ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "快",
+    "pinyin": "kuài",
+    "english": "fast; quick; swift",
+    "burmese": "မြန်သော၊ လျင်မြန်သော",
+    "level": 2,
+    "example": "这辆公共汽车开得很快。",
+    "examplePinyin": "Zhè liàng gōnggòng qìchē kāi de hěn kuài.",
+    "exampleEnglish": "This bus is moving very fast.",
+    "exampleBurmese": "ဒီဘတ်စ်ကားက အရမ်းမြန်မြန် မောင်းနေတယ်။",
+    "examples": [
+      {
+        "chinese": "这辆公共汽车开得很快。",
+        "pinyin": "Zhè liàng gōnggòng qìchē kāi de hěn kuài.",
+        "english": "This bus is moving very fast.",
+        "burmese": "ဒီဘတ်စ်ကားက အရမ်းမြန်မြန် မောင်းနေတယ်။"
+      },
+      {
+        "chinese": "快一点儿，我们要迟到了。",
+        "pinyin": "Kuài yìdiǎnr, wǒmen yào chídào le.",
+        "english": "Hurry up a little; we’re going to be late.",
+        "burmese": "နည်းနည်း မြန်မြန်လုပ်ပါ၊ ကျွန်တော်တို့ နောက်ကျတော့မယ်။"
+      }
+    ]
+  },
+  {
+    "word": "快乐",
+    "pinyin": "kuàilè",
+    "english": "happy",
+    "burmese": "ပျော်ရွှင်သော",
+    "level": 2,
+    "example": "祝你生日快乐！",
+    "examplePinyin": "Zhù nǐ shēngrì kuàilè!",
+    "exampleEnglish": "Happy birthday!",
+    "exampleBurmese": "မွေးနေ့မှာ ပျော်ရွှင်ပါစေ။",
+    "examples": [
+      {
+        "chinese": "祝你生日快乐！",
+        "pinyin": "Zhù nǐ shēngrì kuàilè!",
+        "english": "Happy birthday!",
+        "burmese": "မွေးနေ့မှာ ပျော်ရွှင်ပါစေ။"
+      },
+      {
+        "chinese": "和家人在一起，我觉得很快乐。",
+        "pinyin": "Hé jiārén zài yìqǐ, wǒ juéde hěn kuàilè.",
+        "english": "I feel happy when I’m with my family.",
+        "burmese": "မိသားစုနဲ့အတူရှိရင် ကျွန်တော်/ကျွန်မ ပျော်ရွှင်တယ်လို့ ခံစားရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "累",
+    "pinyin": "lèi",
+    "english": "tired",
+    "burmese": "ပင်ပန်းသော၊ နွမ်းနယ်သော",
+    "level": 2,
+    "example": "工作了一整天，我很累。",
+    "examplePinyin": "Gōngzuò le yì zhěng tiān, wǒ hěn lèi.",
+    "exampleEnglish": "I’m tired after working all day.",
+    "exampleBurmese": "တစ်နေ့လုံး အလုပ်လုပ်ပြီးတော့ အရမ်းပင်ပန်းနေတယ်။",
+    "examples": [
+      {
+        "chinese": "工作了一整天，我很累。",
+        "pinyin": "Gōngzuò le yì zhěng tiān, wǒ hěn lèi.",
+        "english": "I’m tired after working all day.",
+        "burmese": "တစ်နေ့လုံး အလုပ်လုပ်ပြီးတော့ အရမ်းပင်ပန်းနေတယ်။"
+      },
+      {
+        "chinese": "你累了就休息一下吧。",
+        "pinyin": "Nǐ lèi le jiù xiūxi yíxià ba.",
+        "english": "If you’re tired, take a rest.",
+        "burmese": "ပင်ပန်းရင် ခဏနားလိုက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "离",
+    "pinyin": "lí",
+    "english": "leave; depart; go away; apart from",
+    "burmese": "ခွာသည်၊ ထွက်ခွာသည်၊ ...နှင့် အကွာအဝေး",
+    "level": 2,
+    "example": "我家离学校不远。",
+    "examplePinyin": "Wǒ jiā lí xuéxiào bù yuǎn.",
+    "exampleEnglish": "My home is not far from the school.",
+    "exampleBurmese": "ကျွန်တော့်အိမ်က ကျောင်းနဲ့ မဝေးဘူး။",
+    "examples": [
+      {
+        "chinese": "我家离学校不远。",
+        "pinyin": "Wǒ jiā lí xuéxiào bù yuǎn.",
+        "english": "My home is not far from the school.",
+        "burmese": "ကျွန်တော့်အိမ်က ကျောင်းနဲ့ မဝေးဘူး။"
+      },
+      {
+        "chinese": "火车还有十分钟就要离开车站了。",
+        "pinyin": "Huǒchē hái yǒu shí fēnzhōng jiù yào líkāi chēzhàn le.",
+        "english": "The train will leave the station in ten minutes.",
+        "burmese": "ရထားက ဆယ်မိနစ်နေရင် ဘူတာကနေ ထွက်တော့မယ်။"
+      }
+    ]
+  },
+  {
+    "word": "两",
+    "pinyin": "liǎng",
+    "english": "two; 2; both; (unit of weight equal to 50 grams)",
+    "burmese": "နှစ်၊ နှစ်ခု၊ နှစ်ဖက်စလုံး၊ အလေးချိန် ၅၀ ဂရမ်နှင့်ညီသော တရုတ်ယူနစ်",
+    "level": 2,
+    "example": "我买了两本中文书。",
+    "examplePinyin": "Wǒ mǎi le liǎng běn Zhōngwén shū.",
+    "exampleEnglish": "I bought two Chinese books.",
+    "exampleBurmese": "တရုတ်စာအုပ် နှစ်အုပ် ဝယ်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "我买了两本中文书。",
+        "pinyin": "Wǒ mǎi le liǎng běn Zhōngwén shū.",
+        "english": "I bought two Chinese books.",
+        "burmese": "တရုတ်စာအုပ် နှစ်အုပ် ဝယ်ခဲ့တယ်။"
+      },
+      {
+        "chinese": "我们两个人一起去机场。",
+        "pinyin": "Wǒmen liǎng ge rén yìqǐ qù jīchǎng.",
+        "english": "The two of us are going to the airport together.",
+        "burmese": "ကျွန်တော်တို့ နှစ်ယောက် လေဆိပ်ကို အတူသွားမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "零",
+    "pinyin": "líng",
+    "english": "zero; remnant",
+    "burmese": "သုည၊ အကြွင်းအကျန်",
+    "level": 2,
+    "example": "今天的气温是零度。",
+    "examplePinyin": "Jīntiān de qìwēn shì líng dù.",
+    "exampleEnglish": "Today’s temperature is zero degrees.",
+    "exampleBurmese": "ဒီနေ့ အပူချိန်က သုညဒီဂရီ ဖြစ်တယ်။",
+    "examples": [
+      {
+        "chinese": "今天的气温是零度。",
+        "pinyin": "Jīntiān de qìwēn shì líng dù.",
+        "english": "Today’s temperature is zero degrees.",
+        "burmese": "ဒီနေ့ အပူချိန်က သုညဒီဂရီ ဖြစ်တယ်။"
+      },
+      {
+        "chinese": "这个电话号码中间有两个零。",
+        "pinyin": "Zhège diànhuà hàomǎ zhōngjiān yǒu liǎng ge líng.",
+        "english": "There are two zeros in the middle of this phone number.",
+        "burmese": "ဒီဖုန်းနံပါတ် အလယ်မှာ သုညနှစ်လုံး ပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "路",
+    "pinyin": "lù",
+    "english": "road; path; journey; route",
+    "burmese": "လမ်း၊ ခရီးလမ်း၊ လမ်းကြောင်း",
+    "level": 2,
+    "example": "这条路很宽。",
+    "examplePinyin": "Zhè tiáo lù hěn kuān.",
+    "exampleEnglish": "This road is very wide.",
+    "exampleBurmese": "ဒီလမ်းက အရမ်းကျယ်တယ်။",
+    "examples": [
+      {
+        "chinese": "这条路很宽。",
+        "pinyin": "Zhè tiáo lù hěn kuān.",
+        "english": "This road is very wide.",
+        "burmese": "ဒီလမ်းက အရမ်းကျယ်တယ်။"
+      },
+      {
+        "chinese": "去火车站的路怎么走？",
+        "pinyin": "Qù huǒchēzhàn de lù zěnme zǒu?",
+        "english": "How do I get to the train station?",
+        "burmese": "ရထားဘူတာကို သွားတဲ့လမ်း ဘယ်လိုသွားရမလဲ။"
+      }
+    ]
+  },
+  {
+    "word": "旅游",
+    "pinyin": "lǚyóu",
+    "english": "trip; journey; tour",
+    "burmese": "ခရီးသွားခြင်း၊ လည်ပတ်ခြင်း",
+    "level": 2,
+    "example": "暑假我们想去中国旅游。",
+    "examplePinyin": "Shǔjià wǒmen xiǎng qù Zhōngguó lǚyóu.",
+    "exampleEnglish": "We want to travel to China during the summer holiday.",
+    "exampleBurmese": "နွေရာသီကျောင်းပိတ်ရက်မှာ တရုတ်နိုင်ငံကို ခရီးသွားချင်တယ်။",
+    "examples": [
+      {
+        "chinese": "暑假我们想去中国旅游。",
+        "pinyin": "Shǔjià wǒmen xiǎng qù Zhōngguó lǚyóu.",
+        "english": "We want to travel to China during the summer holiday.",
+        "burmese": "နွေရာသီကျောင်းပိတ်ရက်မှာ တရုတ်နိုင်ငံကို ခရီးသွားချင်တယ်။"
+      },
+      {
+        "chinese": "他们去年一起去北京旅游了。",
+        "pinyin": "Tāmen qùnián yìqǐ qù Běijīng lǚyóu le.",
+        "english": "They travelled to Beijing together last year.",
+        "burmese": "သူတို့ မနှစ်က ဘေဂျင်းကို အတူခရီးသွားခဲ့ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "卖",
+    "pinyin": "mài",
+    "english": "to sell",
+    "burmese": "ရောင်းသည်",
+    "level": 2,
+    "example": "这家商店卖水果和牛奶。",
+    "examplePinyin": "Zhè jiā shāngdiàn mài shuǐguǒ hé niúnǎi.",
+    "exampleEnglish": "This shop sells fruit and milk.",
+    "exampleBurmese": "ဒီဆိုင်မှာ သစ်သီးနဲ့ နို့ ရောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "这家商店卖水果和牛奶。",
+        "pinyin": "Zhè jiā shāngdiàn mài shuǐguǒ hé niúnǎi.",
+        "english": "This shop sells fruit and milk.",
+        "burmese": "ဒီဆိုင်မှာ သစ်သီးနဲ့ နို့ ရောင်းတယ်။"
+      },
+      {
+        "chinese": "他想把旧自行车卖掉。",
+        "pinyin": "Tā xiǎng bǎ jiù zìxíngchē mài diào.",
+        "english": "He wants to sell his old bicycle.",
+        "burmese": "သူ့စက်ဘီးအဟောင်းကို ရောင်းချင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "慢",
+    "pinyin": "màn",
+    "english": "slow",
+    "burmese": "နှေးသော၊ ဖြည်းသော",
+    "level": 2,
+    "example": "请说慢一点儿。",
+    "examplePinyin": "Qǐng shuō màn yìdiǎnr.",
+    "exampleEnglish": "Please speak a little more slowly.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး နည်းနည်း ဖြည်းဖြည်း ပြောပါ။",
+    "examples": [
+      {
+        "chinese": "请说慢一点儿。",
+        "pinyin": "Qǐng shuō màn yìdiǎnr.",
+        "english": "Please speak a little more slowly.",
+        "burmese": "ကျေးဇူးပြုပြီး နည်းနည်း ဖြည်းဖြည်း ပြောပါ။"
+      },
+      {
+        "chinese": "今天公共汽车开得很慢。",
+        "pinyin": "Jīntiān gōnggòng qìchē kāi de hěn màn.",
+        "english": "The bus is moving very slowly today.",
+        "burmese": "ဒီနေ့ ဘတ်စ်ကားက အရမ်းနှေးနှေး သွားနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "忙",
+    "pinyin": "máng",
+    "english": "busy",
+    "burmese": "အလုပ်များသော၊ မအားလပ်သော",
+    "level": 2,
+    "example": "妈妈今天很忙。",
+    "examplePinyin": "Māma jīntiān hěn máng.",
+    "exampleEnglish": "Mom is very busy today.",
+    "exampleBurmese": "အမေ ဒီနေ့ အရမ်းအလုပ်များတယ်။",
+    "examples": [
+      {
+        "chinese": "妈妈今天很忙。",
+        "pinyin": "Māma jīntiān hěn máng.",
+        "english": "Mom is very busy today.",
+        "burmese": "အမေ ဒီနေ့ အရမ်းအလုပ်များတယ်။"
+      },
+      {
+        "chinese": "你忙完以后给我打电话。",
+        "pinyin": "Nǐ máng wán yǐhòu gěi wǒ dǎ diànhuà.",
+        "english": "Call me after you finish your work.",
+        "burmese": "အလုပ်ပြီးသွားရင် ကျွန်တော့်ကို ဖုန်းဆက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "每",
+    "pinyin": "měi",
+    "english": "each; every",
+    "burmese": "တစ်ခုစီ၊ တိုင်း",
+    "level": 2,
+    "example": "我每天早上跑步。",
+    "examplePinyin": "Wǒ měitiān zǎoshang pǎobù.",
+    "exampleEnglish": "I run every morning.",
+    "exampleBurmese": "မနက်တိုင်း ပြေးလေ့ကျင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "我每天早上跑步。",
+        "pinyin": "Wǒ měitiān zǎoshang pǎobù.",
+        "english": "I run every morning.",
+        "burmese": "မနက်တိုင်း ပြေးလေ့ကျင့်တယ်။"
+      },
+      {
+        "chinese": "每个学生都有一本词典。",
+        "pinyin": "Měi ge xuésheng dōu yǒu yì běn cídiǎn.",
+        "english": "Every student has a dictionary.",
+        "burmese": "ကျောင်းသားတိုင်းမှာ အဘိဓာန်တစ်အုပ်စီ ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "妹妹",
+    "pinyin": "mèimei",
+    "english": "younger sister",
+    "burmese": "ညီမ၊ နှမ",
+    "level": 2,
+    "example": "我妹妹今年十岁。",
+    "examplePinyin": "Wǒ mèimei jīnnián shí suì.",
+    "exampleEnglish": "My younger sister is ten years old this year.",
+    "exampleBurmese": "ကျွန်တော့်ညီမ ဒီနှစ် ဆယ်နှစ်ရှိပြီ။",
+    "examples": [
+      {
+        "chinese": "我妹妹今年十岁。",
+        "pinyin": "Wǒ mèimei jīnnián shí suì.",
+        "english": "My younger sister is ten years old this year.",
+        "burmese": "ကျွန်တော့်ညီမ ဒီနှစ် ဆယ်နှစ်ရှိပြီ။"
+      },
+      {
+        "chinese": "妹妹喜欢在晚上看书。",
+        "pinyin": "Mèimei xǐhuan zài wǎnshang kàn shū.",
+        "english": "My younger sister likes reading at night.",
+        "burmese": "ညီမက ညဘက်မှာ စာဖတ်ရတာ ကြိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "门",
+    "pinyin": "mén",
+    "english": "door; opening",
+    "burmese": "တံခါး၊ ဝင်ပေါက်",
+    "level": 2,
+    "example": "请把门关上。",
+    "examplePinyin": "Qǐng bǎ mén guān shàng.",
+    "exampleEnglish": "Please close the door.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး တံခါးပိတ်ပါ။",
+    "examples": [
+      {
+        "chinese": "请把门关上。",
+        "pinyin": "Qǐng bǎ mén guān shàng.",
+        "english": "Please close the door.",
+        "burmese": "ကျေးဇူးပြုပြီး တံခါးပိတ်ပါ။"
+      },
+      {
+        "chinese": "教室的门开着。",
+        "pinyin": "Jiàoshì de mén kāi zhe.",
+        "english": "The classroom door is open.",
+        "burmese": "စာသင်ခန်းတံခါး ဖွင့်ထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "面条",
+    "pinyin": "miàntiáo",
+    "english": "noodles",
+    "burmese": "ခေါက်ဆွဲ",
+    "level": 2,
+    "example": "我午饭想吃一碗面条。",
+    "examplePinyin": "Wǒ wǔfàn xiǎng chī yì wǎn miàntiáo.",
+    "exampleEnglish": "I’d like a bowl of noodles for lunch.",
+    "exampleBurmese": "နေ့လယ်စာအတွက် ခေါက်ဆွဲတစ်ပန်းကန် စားချင်တယ်။",
+    "examples": [
+      {
+        "chinese": "我午饭想吃一碗面条。",
+        "pinyin": "Wǒ wǔfàn xiǎng chī yì wǎn miàntiáo.",
+        "english": "I’d like a bowl of noodles for lunch.",
+        "burmese": "နေ့လယ်စာအတွက် ခေါက်ဆွဲတစ်ပန်းကန် စားချင်တယ်။"
+      },
+      {
+        "chinese": "这家店的牛肉面条很好吃。",
+        "pinyin": "Zhè jiā diàn de niúròu miàntiáo hěn hǎochī.",
+        "english": "The beef noodles at this shop are delicious.",
+        "burmese": "ဒီဆိုင်က အမဲသားခေါက်ဆွဲက အရမ်းစားကောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "男",
+    "pinyin": "nán",
+    "english": "male",
+    "burmese": "အမျိုးသား၊ ယောက်ျား",
+    "level": 2,
+    "example": "那个男孩子是我的弟弟。",
+    "examplePinyin": "Nàge nán háizi shì wǒ de dìdi.",
+    "exampleEnglish": "That boy is my younger brother.",
+    "exampleBurmese": "အဲဒီကောင်လေးက ကျွန်တော့်ညီပါ။",
+    "examples": [
+      {
+        "chinese": "那个男孩子是我的弟弟。",
+        "pinyin": "Nàge nán háizi shì wǒ de dìdi.",
+        "english": "That boy is my younger brother.",
+        "burmese": "အဲဒီကောင်လေးက ကျွန်တော့်ညီပါ။"
+      },
+      {
+        "chinese": "男学生在教室左边，女学生在右边。",
+        "pinyin": "Nán xuésheng zài jiàoshì zuǒbiān, nǚ xuésheng zài yòubiān.",
+        "english": "The male students are on the left side of the classroom, and the female students are on the right.",
+        "burmese": "ကျောင်းသားတွေက စာသင်ခန်းရဲ့ ဘယ်ဘက်မှာရှိပြီး ကျောင်းသူတွေက ညာဘက်မှာ ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "您",
+    "pinyin": "nín",
+    "english": "you (polite)",
+    "burmese": "သင်၊ ခင်ဗျား (ယဉ်ကျေးသော အသုံးအနှုန်း)",
+    "level": 2,
+    "example": "您好，请问您贵姓？",
+    "examplePinyin": "Nín hǎo, qǐngwèn nín guì xìng?",
+    "exampleEnglish": "Hello, may I ask your surname?",
+    "exampleBurmese": "မင်္ဂလာပါ၊ ခင်ဗျားရဲ့ မျိုးရိုးနာမည်ကို မေးလို့ရမလား။",
+    "examples": [
+      {
+        "chinese": "您好，请问您贵姓？",
+        "pinyin": "Nín hǎo, qǐngwèn nín guì xìng?",
+        "english": "Hello, may I ask your surname?",
+        "burmese": "မင်္ဂလာပါ၊ ခင်ဗျားရဲ့ မျိုးရိုးနာမည်ကို မေးလို့ရမလား။"
+      },
+      {
+        "chinese": "老师，您今天有时间吗？",
+        "pinyin": "Lǎoshī, nín jīntiān yǒu shíjiān ma?",
+        "english": "Teacher, do you have time today?",
+        "burmese": "ဆရာ/ဆရာမ၊ ဒီနေ့ အချိန်ရှိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "牛奶",
+    "pinyin": "niúnǎi",
+    "english": "cow's milk",
+    "burmese": "နွားနို့",
+    "level": 2,
+    "example": "我每天早上喝牛奶。",
+    "examplePinyin": "Wǒ měitiān zǎoshang hē niúnǎi.",
+    "exampleEnglish": "I drink milk every morning.",
+    "exampleBurmese": "မနက်တိုင်း နွားနို့ သောက်တယ်။",
+    "examples": [
+      {
+        "chinese": "我每天早上喝牛奶。",
+        "pinyin": "Wǒ měitiān zǎoshang hē niúnǎi.",
+        "english": "I drink milk every morning.",
+        "burmese": "မနက်တိုင်း နွားနို့ သောက်တယ်။"
+      },
+      {
+        "chinese": "冰箱里还有一些牛奶。",
+        "pinyin": "Bīngxiāng lǐ hái yǒu yìxiē niúnǎi.",
+        "english": "There is still some milk in the refrigerator.",
+        "burmese": "ရေခဲသေတ္တာထဲမှာ နွားနို့ နည်းနည်း ကျန်သေးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "女",
+    "pinyin": "nǚ",
+    "english": "woman",
+    "burmese": "အမျိုးသမီး၊ မိန်းမ",
+    "level": 2,
+    "example": "那位女老师教我们中文。",
+    "examplePinyin": "Nà wèi nǚ lǎoshī jiāo wǒmen Zhōngwén.",
+    "exampleEnglish": "That female teacher teaches us Chinese.",
+    "exampleBurmese": "အဲဒီဆရာမက ကျွန်တော်တို့ကို တရုတ်စာ သင်ပေးတယ်။",
+    "examples": [
+      {
+        "chinese": "那位女老师教我们中文。",
+        "pinyin": "Nà wèi nǚ lǎoshī jiāo wǒmen Zhōngwén.",
+        "english": "That female teacher teaches us Chinese.",
+        "burmese": "အဲဒီဆရာမက ကျွန်တော်တို့ကို တရုတ်စာ သင်ပေးတယ်။"
+      },
+      {
+        "chinese": "这家公司的女员工很多。",
+        "pinyin": "Zhè jiā gōngsī de nǚ yuángōng hěn duō.",
+        "english": "This company has many female employees.",
+        "burmese": "ဒီကုမ္ပဏီမှာ အမျိုးသမီးဝန်ထမ်း အများကြီး ရှိတယ်။"
+      }
+    ]
   }
 ];
 const search=document.getElementById('vocabSearch');
