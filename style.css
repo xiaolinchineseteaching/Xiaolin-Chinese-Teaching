@@ -235,3 +235,10 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .quiz-start-button{min-width:150px;min-height:44px;margin-bottom:8px}
 @media(max-width:900px){.quiz-section{grid-template-columns:1fr;gap:30px;padding:58px 6%}.quiz-intro>p{max-width:600px}.quiz-box{width:100%}}
 @media(max-width:560px){.quiz-box{padding:24px 18px}.quiz-selection-row{grid-template-columns:1fr;gap:12px}}
+
+
+/* Center the start action and give the white practice panel more width. */
+.quiz-section{grid-template-columns:minmax(220px,.62fr) minmax(0,1.7fr);gap:4%}
+.quiz-box{width:100%;max-width:none;padding-left:clamp(28px,4vw,56px);padding-right:clamp(28px,4vw,56px)}
+.quiz-start-button{display:block;margin:18px auto 12px;min-width:180px}
+@media(max-width:900px){.quiz-section{grid-template-columns:1fr}.quiz-box{width:100%}}
