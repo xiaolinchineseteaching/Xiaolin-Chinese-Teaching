@@ -11550,7 +11550,10 @@ function applyPageLanguage(){
  const f=document.getElementById('quizFeedback');if(f&&f.dataset.state!=='wrong')f.textContent='';
  if(currentQuestion)renderQuiz(true);
 }
-document.getElementById('pageLanguage').addEventListener('change',e=>{currentLanguage=e.target.value;applyPageLanguage()});
+const languageFlags={en:{src:'https://flagcdn.com/w40/gb.png',alt:'United Kingdom flag'},my:{src:'https://flagcdn.com/w40/mm.png',alt:'Myanmar flag'},zh:{src:'https://flagcdn.com/w40/cn.png',alt:'China flag'}};
+function updateLanguageFlag(language){const flag=document.getElementById('languageFlag');const item=languageFlags[language]||languageFlags.en;if(flag){flag.src=item.src;flag.alt=item.alt}}
+document.getElementById('pageLanguage').addEventListener('change',e=>{currentLanguage=e.target.value;updateLanguageFlag(currentLanguage);applyPageLanguage()});
+updateLanguageFlag(currentLanguage);
 let quizMode='',quizState={},currentQuestion=null,questionIndex=0;
 const pick=arr=>arr[Math.floor(Math.random()*arr.length)];
 function renderQuiz(retryCurrent=false){
