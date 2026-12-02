@@ -14,23 +14,26 @@ const courses = [
 const progressKey='xiaolinCourseProgressV2';
 let completed=JSON.parse(localStorage.getItem(progressKey)||'[]');
 const courseGrid=document.getElementById('courseGrid');
+let currentCourse=null;
+function isComplete(id){return completed.includes(id);}
 function renderCourses(){
- courseGrid.innerHTML=courses.map((c,i)=>`<article class="course-card ${i<3?'beginner':i<6?'intermediate':'advanced'}"><div class="course-top"><span class="course-icon">${['初','二','三','四','五','六','口','听','文','听','文'][i]}</span><span class="level-tag">${c.level}</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="course-card-foot"><span>${completed.includes(c.id)?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos')}</span><button type="button" data-course="${c.id}">Open classroom →</button></div></article>`).join('');
+ courseGrid.innerHTML=courses.map((c,i)=>{const done=isComplete(c.id),pct=done?100:0;return '<article class="course-card '+(i<3?'beginner':i<6?'intermediate':'advanced')+' '+(currentCourse&&currentCourse.id===c.id?'selected-course':'')+'"><div class="course-top"><span class="course-icon">'+['初','二','三','四','五','六','口','听','文','听','文'][i]+'</span><span class="level-tag">'+c.level+'</span></div><h3>'+c.title+'</h3><p>'+c.desc+'</p><div class="course-card-progress"><div><span>Course progress</span><strong>'+pct+'%</strong></div><div class="course-mini-track"><span style="width:'+pct+'%"></span></div></div><div class="course-card-foot"><span>'+(done?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos'))+'</span><button type="button" data-course="'+c.id+'">'+(currentCourse&&currentCourse.id===c.id?'Selected · Open':'Open classroom →')+'</button></div></article>';}).join('');
  courseGrid.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>openCourse(b.dataset.course)));
  updateProgress();
 }
-function updateProgress(){const n=completed.length,pct=Math.round(n/courses.length*100);document.getElementById('progressText').textContent=`${n} of ${courses.length} course sections completed`;document.getElementById('progressPercent').textContent=pct+'%';document.getElementById('overallProgress').style.width=pct+'%';}
-let currentCourse=courses[0];
+function updateProgress(){const n=completed.filter(id=>courses.some(c=>c.id===id)).length,pct=Math.round(n/courses.length*100);document.getElementById('progressText').textContent=n+' of '+courses.length+' individual courses completed';document.getElementById('progressPercent').textContent=pct+'%';document.getElementById('overallProgress').style.width=pct+'%';}
 function openCourse(id){
  currentCourse=courses.find(c=>c.id===id)||courses[0];let url,title;
- if(currentCourse.type==='playlist'){url=`https://www.youtube-nocookie.com/embed/videoseries?list=${currentCourse.playlist}`;title=currentCourse.title+' playlist';document.getElementById('openPlaylist').href=`https://www.youtube.com/playlist?list=${currentCourse.playlist}`;}
- else{url=`https://www.youtube-nocookie.com/embed?listType=search&list=${encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query)}`;title=currentCourse.title+' videos';document.getElementById('openPlaylist').href=`https://www.youtube.com/results?search_query=${encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query)}`;}
- document.getElementById('coursePlayer').src=url;document.getElementById('lessonTitle').textContent=title;document.getElementById('lessonDescription').textContent=currentCourse.desc+(currentCourse.type==='search'?' Select a relevant result in YouTube to start learning.':' Play the playlist below; use the playlist menu to choose a lesson.');document.getElementById('lessonStatus').textContent=completed.includes(id)?'Course completed':'Ready to learn';document.getElementById('completeLesson').textContent=completed.includes(id)?'✓ Completed — mark incomplete':'✓ Mark this course complete';
+ if(currentCourse.type==='playlist'){url='https://www.youtube-nocookie.com/embed/videoseries?list='+currentCourse.playlist;title=currentCourse.title+' playlist';document.getElementById('openPlaylist').href='https://www.youtube.com/playlist?list='+currentCourse.playlist;}
+ else{url='https://www.youtube-nocookie.com/embed?listType=search&list='+encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query);title=currentCourse.title+' videos';document.getElementById('openPlaylist').href='https://www.youtube.com/results?search_query='+encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query);}
+ document.getElementById('coursePlayer').src=url;document.getElementById('lessonTitle').textContent=title;document.getElementById('lessonDescription').textContent=currentCourse.desc+(currentCourse.type==='search'?' Select a relevant result in YouTube to start learning.':' Play the playlist below; use the playlist menu to choose a lesson.');
+ const done=isComplete(id),pct=done?100:0;document.getElementById('lessonStatus').textContent=done?'Course completed':'In progress · 0%';
+ document.getElementById('selectedCourseProgress').innerHTML='<div class="selected-progress-label"><strong>'+currentCourse.title+'</strong><span>'+pct+'% complete</span></div><div class="selected-progress-track"><span style="width:'+pct+'%"></span></div><small>'+(done?'You have marked this course as complete.':'Mark this course complete when you finish studying its playlist.')+'</small>';
+ document.getElementById('completeLesson').textContent=done?'✓ Completed — mark incomplete':'✓ Mark this course complete';
+ renderCourses();
 }
-document.getElementById('completeLesson').addEventListener('click',()=>{if(completed.includes(currentCourse.id))completed=completed.filter(x=>x!==currentCourse.id);else completed.push(currentCourse.id);localStorage.setItem(progressKey,JSON.stringify(completed));renderCourses();openCourse(currentCourse.id);});
-const params=new URLSearchParams(location.search);
-renderCourses();
-const requestedCourse=params.get('course')||'hsk1';openCourse(courses.some(c=>c.id===requestedCourse)?requestedCourse:'hsk1');
+document.getElementById('completeLesson').addEventListener('click',()=>{if(isComplete(currentCourse.id))completed=completed.filter(x=>x!==currentCourse.id);else completed.push(currentCourse.id);localStorage.setItem(progressKey,JSON.stringify(completed));openCourse(currentCourse.id);});
+const params=new URLSearchParams(location.search);const requestedCourse=params.get('course')||'hsk1';openCourse(courses.some(c=>c.id===requestedCourse)?requestedCourse:'hsk1');
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
