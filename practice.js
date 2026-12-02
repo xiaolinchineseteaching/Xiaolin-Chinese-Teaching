@@ -11608,8 +11608,16 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
    window.speechSynthesis.speak(cheer);
   }
  }else{
-  f.textContent='Not quite. '+q.why;
+  const motivation=['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'];
+  const message=motivation[Math.floor(Math.random()*motivation.length)];
+  f.textContent=message+' '+q.why;
   f.className='quiz-feedback try-again';
+  if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
+   window.speechSynthesis.cancel();
+   const cheer=new SpeechSynthesisUtterance(message);
+   cheer.lang='en-US';cheer.rate=0.92;cheer.pitch=1.08;cheer.volume=1;
+   window.speechSynthesis.speak(cheer);
+  }
  }
  if(!ok){checkButton.textContent='Try again';checkButton.dataset.retry='true';}
 });
