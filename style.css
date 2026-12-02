@@ -1,156 +1,72 @@
- :root{--red:#a9322c;--red-dark:#84251f;--ink:#252321;--muted:#77716b;--cream:#faf7f2;--line:#e9e3db;--gold:#c69b58}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);font-family:"DM Sans",sans-serif;background:#fff}a{color:inherit;text-decoration:none}.announcement{background:#7f2823;color:#fff;text-align:center;padding:9px 16px;font-size:11px;letter-spacing:.09em}.site-header{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 7%;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:11px}.brand-mark{width:42px;height:42px;background:var(--red);color:#fff;display:grid;place-items:center;border-radius:50%;font-family:"Noto Sans SC";font-size:22px}.brand strong{display:block;font-size:17px;letter-spacing:-.04em}.brand small{display:block;font-size:8px;letter-spacing:.19em;color:var(--muted);margin-top:3px}.site-header nav{display:flex;gap:29px}.site-header nav a{font-size:12px;color:#514c47}.site-header nav a:hover,.text-link:hover{color:var(--red)}.header-cta{font-size:12px;font-weight:700;color:var(--red);border:1px solid #dfc4bd;padding:12px 17px;border-radius:3px}.header-cta span{margin-left:9px}.menu-toggle{display:none;background:none;border:0;font-size:24px}.hero{padding:78px 10% 72px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:5%;background:linear-gradient(110deg,#fcfaf7 0%,#fff 72%);min-height:540px}.eyebrow{font-size:9px;letter-spacing:.18em;font-weight:700;color:var(--red);display:flex;align-items:center;gap:9px}.eyebrow span{width:7px;height:7px;background:var(--gold);border-radius:50%}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(43px,5.3vw,69px);line-height:1.06;letter-spacing:-.065em;margin:24px 0 19px;font-weight:700}h1 em,h2 em{font-family:Georgia,serif;color:var(--red);font-weight:400}.hero-lead{font-size:14px;line-height:1.9;color:var(--muted);max-width:450px}.hero-actions{display:flex;align-items:center;gap:25px;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;gap:22px;padding:15px 21px;font-size:11px;font-weight:700;border-radius:3px;transition:.2s}.button-red{background:var(--red);color:white}.button-red:hover{background:var(--red-dark);transform:translateY(-2px)}.text-link{font-size:11px;font-weight:700}.hero-note{display:flex;align-items:center;gap:12px;color:#8b847d;font-size:10px;margin-top:45px}.avatar-stack{display:flex}.avatar-stack i{font-style:normal;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#eadfd1;border:2px solid #fff;margin-right:-6px;font-family:"Noto Sans SC";font-size:10px;color:#7c4139}.hero-art{height:350px;position:relative;background:#f1e9de;border-radius:48% 48% 5px 5px;display:flex;align-items:center;justify-content:center;overflow:visible}.hero-art:before{content:"";position:absolute;inset:22px;border:1px solid #d9cbb8;border-radius:48% 48% 3px 3px}.circle-seal{width:190px;height:190px;border:1px solid #c9a77c;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--red);font-family:"Noto Sans SC";font-size:66px;line-height:1;background:#f8f2e9;box-shadow:0 10px 35px #8d6c4217;z-index:1}.circle-seal small{font:700 9px "DM Sans";letter-spacing:.3em;margin-top:12px}.art-card{position:absolute;background:white;padding:14px 17px;box-shadow:0 12px 35px #46311a12;z-index:2}.art-card-top{top:35px;left:-28px;display:flex;flex-direction:column;gap:4px}.mini-label{font-size:8px;letter-spacing:.15em;color:var(--gold);font-weight:700}.art-card-top strong{font:600 28px "Noto Sans SC";color:var(--red)}.art-card-top span:last-child{font-size:9px;color:var(--muted)}.art-card-bottom{bottom:28px;right:-25px;display:flex;align-items:center;gap:10px}.sound-icon{font-size:23px;color:var(--red)}.art-card-bottom strong,.art-card-bottom small{display:block;font-size:9px}.art-card-bottom small{color:var(--muted);margin-top:4px}.art-stamp{position:absolute;right:28px;top:22px;font:32px "Noto Sans SC";color:#b88d5e;opacity:.55}.trust-strip{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 10%;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.trust-strip div{padding-left:25px;border-left:1px solid var(--line)}.trust-strip div:first-child{border:0;padding-left:0}.trust-strip strong,.trust-strip span{display:block}.trust-strip strong{font-size:13px}.trust-strip span{font-size:9px;color:var(--muted);margin-top:5px}.section{padding:85px 10%}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.section-heading h2,.video-copy h2{font-size:36px;letter-spacing:-.05em;margin:12px 0 0}.section-heading>p{font-size:11px;line-height:1.8;color:var(--muted);max-width:260px;margin:0 0 4px}.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.course-card{padding:26px 25px 23px;border:1px solid var(--line);min-height:220px;transition:.2s}.course-card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #3b2b1a0d}.beginner{background:#fbf6f0}.intermediate{background:#f5f6f3}.advanced{background:#f8f4f1}.course-top{display:flex;align-items:center;justify-content:space-between}.course-icon{width:37px;height:37px;border-radius:50%;background:#fff;display:grid;place-items:center;font:18px "Noto Sans SC";color:var(--red)}.level-tag{font-size:8px;letter-spacing:.14em;color:#9a7a56;font-weight:700}.course-card h3{font-size:23px;margin:22px 0 8px}.course-card p{font-size:11px;color:var(--muted);line-height:1.8;min-height:40px}.course-card>a{display:inline-block;font-size:10px;color:var(--red);font-weight:700;margin-top:8px}.course-card>a b{margin-left:8px}.vocab-section{padding:82px 10%;background:var(--cream)}.vocab-tools{display:flex;gap:10px;margin-bottom:16px}.search-wrap{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:0 13px;flex:1}.search-wrap span{font-size:22px;color:#9b8c7e}.search-wrap input{height:43px;border:0;outline:0;width:100%;font:11px "DM Sans"}.vocab-tools select{border:1px solid var(--line);background:white;padding:0 15px;font:11px "DM Sans";color:#514c47}.vocab-table-wrap{background:#fff;border:1px solid var(--line);overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:590px;text-align:left}th{font-size:8px;letter-spacing:.13em;color:#9b9186;background:#fdfbf8;padding:15px 18px}td{padding:15px 18px;border-top:1px solid #f0ece6;font-size:11px;color:#5f5952}td:first-child{font:600 19px "Noto Sans SC";color:var(--red)}.level-pill{background:#f7eee7;color:#986b4d;padding:5px 8px;font-size:9px;border-radius:20px}.table-note{font-size:9px;color:#968e85;margin-top:12px}.quiz-section{background:#292624;color:white;padding:76px 10%;display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}.eyebrow.light{color:#d5ad78}.quiz-intro h2{font-size:42px;line-height:1.1;letter-spacing:-.05em;margin:17px 0}.quiz-intro>p{color:#c0b9b1;font-size:12px;line-height:1.8;max-width:330px}.quiz-types{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px;color:#e5d6c5;font-size:10px}.quiz-box{background:#fff;color:var(--ink);padding:28px 30px;border-radius:4px}.quiz-box-head{display:flex;justify-content:space-between;font-size:8px;letter-spacing:.12em;font-weight:700;color:#968b80}.question-count{color:var(--red)}.quiz-progress{height:3px;background:#eee8e1;margin:15px 0 25px}.quiz-progress span{display:block;width:100%;height:100%;background:var(--gold)}.question-label{font-size:8px;letter-spacing:.16em;color:var(--red);font-weight:700}.quiz-box h3{font-size:21px;margin:8px 0 18px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answers button{border:1px solid var(--line);background:white;text-align:left;padding:13px 12px;font:11px "DM Sans";color:#5f5952;border-radius:3px;cursor:pointer}.answers button:hover,.answers button.selected{border-color:var(--red);background:#fbf3f1}.answers button.correct{border-color:#4c8965;background:#eef7f0}.quiz-feedback{font-size:10px;min-height:22px;margin-top:13px;color:#4c8965}.check-button{width:100%;border:0;cursor:pointer;margin-top:4px}.video-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:10%;align-items:center}.video-copy p{font-size:12px;line-height:1.9;color:var(--muted);max-width:340px;margin:18px 0 22px}.button-dark{background:#2d2926;color:#fff}.video-placeholder{min-height:260px;background:linear-gradient(135deg,#eee4d7,#d9c5ac);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#6e5341;position:relative;overflow:hidden}.video-placeholder:before,.video-placeholder:after{content:"中";font:170px "Noto Sans SC";position:absolute;color:#fff;opacity:.15;transform:rotate(-15deg)}.video-placeholder:after{content:"文";right:20px;bottom:-70px}.play-circle{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:white;padding-left:3px;margin-bottom:15px;z-index:1}.video-placeholder>span,.video-placeholder>strong,.video-placeholder>small{z-index:1}.video-placeholder>span{font-size:8px;letter-spacing:.2em}.video-placeholder>strong{font-size:20px;margin:7px 0}.video-placeholder>small{font-size:9px;color:#806d5d}.closing-cta{background:var(--red);color:#fff;padding:43px 10%;display:flex;align-items:center;justify-content:space-between}.closing-cta h2{font:34px "Noto Sans SC";margin:12px 0 6px}.closing-cta p{font-size:11px;color:#f0d8d3;margin:0}.button-white{background:#fff;color:var(--red)}footer{padding:30px 10%;display:flex;align-items:center;justify-content:space-between;gap:20px}footer p,footer>span{font-size:9px;color:#938b83;margin:0}.footer-brand .brand-mark{width:35px;height:35px;font-size:18px}.footer-brand strong{font-size:14px}.footer-brand small{font-size:7px}@media(max-width:850px){.site-header{padding:0 5%}.site-header nav{gap:14px}.hero,.section,.vocab-section,.quiz-section{padding-left:6%;padding-right:6%}.hero{gap:3%}.hero-art{height:300px}.circle-seal{width:155px;height:155px;font-size:55px}.trust-strip{padding-left:6%;padding-right:6%}.art-card-top{left:-12px}.art-card-bottom{right:-12px}}@media(max-width:650px){.announcement{font-size:9px}.site-header{height:70px}.menu-toggle{display:block;margin-left:auto;margin-right:14px}.site-header nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 7%;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.site-header nav.open{display:flex}.header-cta{font-size:10px;padding:10px}.hero{grid-template-columns:1fr;padding-top:55px;gap:45px}.hero-art{width:88%;margin:auto;height:280px}.hero-note{margin-top:30px}.trust-strip{grid-template-columns:1fr 1fr;gap:18px;padding-top:22px;padding-bottom:22px}.trust-strip div:nth-child(3){border:0;padding-left:0}.section,.vocab-section{padding-top:60px;padding-bottom:60px}.section-heading{display:block}.section-heading>p{margin-top:12px}.section-heading h2,.video-copy h2{font-size:31px}.course-grid{grid-template-columns:1fr}.course-card{min-height:0}.quiz-section{grid-template-columns:1fr;gap:30px;padding-top:58px;padding-bottom:58px}.quiz-intro h2{font-size:36px}.quiz-box{padding:23px 19px}.answers{grid-template-columns:1fr 1fr}.video-section{grid-template-columns:1fr;gap:30px}.video-placeholder{min-height:220px}.closing-cta{padding:34px 6%;align-items:flex-start;gap:22px;flex-direction:column}.closing-cta h2{font-size:28px}footer{padding:28px 6%;flex-wrap:wrap}footer p{order:3;width:100%}}
-/* Course library, lesson player, progress and quiz extensions */
-.progress-summary{background:#fff;border:1px solid #eee3d7;border-radius:16px;padding:20px 22px;margin:0 0 24px;box-shadow:0 8px 28px rgba(52,35,22,.04)}
-.progress-summary>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:15px}.progress-summary>div:first-child div{display:grid;gap:4px}.progress-summary>div:first-child strong{font-size:16px}.progress-summary>div:first-child span,.progress-summary small{font-size:12px;color:#82766d}.progress-summary>div:first-child>strong{font-size:25px;color:#a62d2d}.progress-track{height:9px;background:#f0e9e1;border-radius:20px;margin:15px 0 9px;overflow:hidden}.progress-track span{display:block;width:0;height:100%;background:linear-gradient(90deg,#a72c2c,#d8ad62);border-radius:20px;transition:width .3s}
-.course-card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;padding-top:14px;border-top:1px solid rgba(100,70,45,.12);font-size:12px;color:#76695e}.course-card-foot button{border:0;background:transparent;color:#a52e2e;font:700 13px 'DM Sans',sans-serif;cursor:pointer}.lesson-workspace{margin-top:30px;padding:25px;background:#fff;border:1px solid #eee3d7;border-radius:18px;box-shadow:0 12px 36px rgba(52,35,22,.06)}.lesson-heading{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:18px}.lesson-heading h3{font-size:25px;margin:5px 0}.lesson-heading p{margin:0;color:#796e65;font-size:14px}.lesson-status{background:#f8f0e5;color:#986b2d;border-radius:30px;padding:8px 12px;font-size:11px;font-weight:700;white-space:nowrap}.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#1e1a18;border-radius:12px;overflow:hidden}.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.lesson-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:17px}.button-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid #cdbca8;background:transparent;color:#59483b;border-radius:6px;padding:13px 18px;font-weight:700;font-size:13px;text-decoration:none;cursor:pointer}.button-outline:hover{background:#f7f1e9}.quiz-select-label{display:block;margin:18px 0 7px;font-size:12px;color:#8b796b;font-weight:700}.quiz-type-select{width:100%;border:1px solid #e5d8c9;border-radius:7px;padding:12px;background:#fff;font:500 14px 'DM Sans',sans-serif;color:#493b31}.quiz-box #quizContent h3{margin:8px 0 18px;font-size:21px}.quiz-box .answers{display:grid;gap:9px}.quiz-box .answers button{width:100%;text-align:left;background:#fff;border:1px solid #e8ddd1;border-radius:7px;padding:13px 14px;color:#43372f;cursor:pointer;font:500 14px 'DM Sans',sans-serif}.quiz-box .answers button.selected{border-color:#a52e2e;background:#fff5f2}.quiz-feedback{min-height:24px;margin:14px 0;font-size:13px;font-weight:600}.quiz-feedback.good{color:#287447}.quiz-feedback.try-again{color:#a52e2e}.quiz-controls{display:flex;gap:10px;flex-wrap:wrap}.matching-list{display:grid;gap:10px}.matching-list label{display:grid;grid-template-columns:55px 20px 1fr;align-items:center;gap:8px;font-size:14px;font-weight:700}.matching-list select{min-width:0;padding:10px;border:1px solid #e4d8cb;border-radius:6px;background:#fff}.word-bank{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.word-chip{border:1px solid #d8c5ae;background:#fff8ef;border-radius:6px;padding:9px 13px;font:600 15px 'Noto Sans SC',sans-serif;cursor:pointer}.word-chip:disabled{opacity:.35;cursor:default}.sentence-answer{min-height:48px;padding:13px;border:1px dashed #cdbba5;border-radius:7px;font:600 17px 'Noto Sans SC',sans-serif;color:#514238}.small-reset{border:0;background:none;color:#a52e2e;font-weight:700;margin-top:9px;cursor:pointer}.uploads-frame{margin-top:10px}.all-videos .lesson-actions{margin-bottom:8px}
-@media(max-width:700px){.lesson-workspace{padding:16px}.lesson-heading{display:block}.lesson-status{display:inline-block;margin-top:12px}.lesson-actions>*{width:100%;text-align:center}.progress-summary{padding:16px}.matching-list label{grid-template-columns:45px 12px 1fr}}
+const channel = 'https://www.youtube.com/@XiaolinChineseTeaching';
+const courses = [
+ {id:'hsk1',title:'HSK 1 · Beginner',level:'BEGINNER',desc:'Build your foundation with essential words and simple sentences.',playlist:'PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ',videoCount:44,units:['HSK 1 course playlist'],type:'playlist'},
+ {id:'hsk2',title:'HSK 2 · Elementary',level:'ELEMENTARY',desc:'Expand everyday vocabulary and communicate in familiar situations.',playlist:'PL-xEf99u1CLCCLw5msAli-QpVSiSg26pJ',videoCount:38,units:['HSK 2 course playlist'],type:'playlist'},
+ {id:'hsk3',title:'HSK 3 · Pre-intermediate',level:'PRE-INTERMEDIATE',desc:'Build longer sentences and strengthen reading and listening skills.',playlist:'PL-xEf99u1CLDb07zt6ec5oWYTJzTJaBc5',videoCount:61,units:['HSK 3 course playlist'],type:'playlist'},
+ {id:'hsk4a',title:'HSK 4 上 · Intermediate',level:'INTERMEDIATE · PART 1',desc:'Study the first part of HSK 4 vocabulary, grammar and practical communication.',playlist:'PL-xEf99u1CLBhAwsUphT2_NPqlllbfwQf',videoCount:35,units:['HSK 4 上 playlist'],type:'playlist'},
+ {id:'hsk4b',title:'HSK 4 下 · Intermediate',level:'INTERMEDIATE · PART 2',desc:'Continue HSK 4 with the second part of the course.',playlist:'PL-xEf99u1CLDe4v2LaMTXIly3IkSGf7hJ',videoCount:31,units:['HSK 4 下 playlist'],type:'playlist'},
+ {id:'hsk5a',title:'HSK 5 上 · Upper intermediate',level:'UPPER INTERMEDIATE · PART 1',desc:'Develop advanced reading, vocabulary and expression in the first part of HSK 5.',playlist:'PL-xEf99u1CLAtQ0c2E3aznv74MUAHynHY',videoCount:73,units:['HSK 5 上 playlist'],type:'playlist'},
+ {id:'hsk5b',title:'HSK 5 下 · Upper intermediate',level:'UPPER INTERMEDIATE · PART 2',desc:'Continue your HSK 5 studies with the second part of the course.',playlist:'PL-xEf99u1CLDn66TTalCF-uiWHKl78igD',videoCount:51,units:['HSK 5 下 playlist'],type:'playlist'},
+ {id:'hsk6',title:'HSK 6 · Advanced',level:'ADVANCED',desc:'Challenge yourself with advanced Chinese and exam preparation.',playlist:'PL-xEf99u1CLBhzKejzQkvF5UfiT87SW7c',videoCount:13,units:['HSK 6 course playlist'],type:'playlist'},
+ {id:'hskk',title:'HSKK · Speaking tests',level:'SPEAKING',desc:'Practise spoken Chinese with elementary, intermediate and advanced mock tests.',query:'HSKK mock test',units:['HSKK mock test search'],type:'search'},
+ {id:'listening',title:'HSK Listening & Mock Tests',level:'EXAM PRACTICE',desc:'Find listening practice and mock tests across HSK levels 1–6.',query:'HSK listening mock test',units:['Listening practice search'],type:'search'},
+ {id:'grammar',title:'Grammar, vocabulary & podcasts',level:'EXTRA PRACTICE',desc:'Explore grammar explanations, vocabulary lessons, podcasts and other channel topics.',query:'Chinese grammar vocabulary podcast',units:['Grammar and podcast search'],type:'search'}
+];
+const progressKey='xiaolinCourseProgressV2';
+let completed = JSON.parse(localStorage.getItem(progressKey)||'[]');
+const courseGrid=document.getElementById('courseGrid');
+function renderCourses(){
+ courseGrid.innerHTML=courses.map((c,i)=>`<article class="course-card ${i<3?'beginner':i<6?'intermediate':'advanced'}"><div class="course-top"><span class="course-icon">${['初','二','三','四','五','六','口','听','文','听','文'][i]}</span><span class="level-tag">${c.level}</span></div><h3>${c.title}</h3><p>${c.desc}</p><div class="course-card-foot"><span>${completed.includes(c.id)?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos')}</span><button type="button" data-course="${c.id}">Open classroom →</button></div></article>`).join('');
+ courseGrid.querySelectorAll('[data-course]').forEach(b=>b.addEventListener('click',()=>{const selected=courses.find(c=>c.id===b.dataset.course);if(selected&&selected.type==='playlist'){window.location.href='course.html?course='+encodeURIComponent(b.dataset.course)}else{openCourse(b.dataset.course);document.getElementById('lessonWorkspace').scrollIntoView({behavior:'smooth',block:'start'})}}));
+ updateProgress();
+}
+function updateProgress(){const n=completed.length;const pct=Math.round(n/courses.length*100);document.getElementById('progressText').textContent=`${n} of ${courses.length} course sections completed`;document.getElementById('progressPercent').textContent=pct+'%';document.getElementById('overallProgress').style.width=pct+'%';}
+let currentCourse=courses[0];
+function openCourse(id){currentCourse=courses.find(c=>c.id===id)||courses[0];let url,title;
+ if(currentCourse.type==='playlist'){url=`https://www.youtube-nocookie.com/embed/videoseries?list=${currentCourse.playlist}`;title=currentCourse.title+' playlist';document.getElementById('openPlaylist').href=`https://www.youtube.com/playlist?list=${currentCourse.playlist}`;}
+ else {url=`https://www.youtube-nocookie.com/embed?listType=search&list=${encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query)}`;title=currentCourse.title+' videos';document.getElementById('openPlaylist').href=`https://www.youtube.com/results?search_query=${encodeURIComponent('Xiaolin Chinese Teaching '+currentCourse.query)}`;}
+ document.getElementById('coursePlayer').src=url;document.getElementById('lessonTitle').textContent=title;document.getElementById('lessonDescription').textContent=currentCourse.desc+(currentCourse.type==='search'?' Select a relevant result in YouTube to start learning.':' Play the playlist below; use the playlist menu to choose a lesson.');document.getElementById('lessonStatus').textContent=completed.includes(id)?'Course completed':'Ready to learn';document.getElementById('completeLesson').textContent=completed.includes(id)?'✓ Completed — mark incomplete':'✓ Mark this course complete';}
+document.getElementById('completeLesson').addEventListener('click',()=>{if(completed.includes(currentCourse.id)){completed=completed.filter(x=>x!==currentCourse.id)}else{completed.push(currentCourse.id)}localStorage.setItem(progressKey,JSON.stringify(completed));renderCourses();document.getElementById('lessonStatus').textContent=completed.includes(currentCourse.id)?'Unit completed':'Ready to learn';document.getElementById('completeLesson').textContent=completed.includes(currentCourse.id)?'✓ Completed — mark incomplete':'✓ Mark this course complete';});
+renderCourses();openCourse('hsk1');
 
+const vocabulary=[
+ {word:'你好',pinyin:'nǐ hǎo',english:'hello',burmese:'မင်္ဂလာပါ',level:1},{word:'谢谢',pinyin:'xiè xie',english:'thank you',burmese:'ကျေးဇူးတင်ပါတယ်',level:1},{word:'再见',pinyin:'zài jiàn',english:'goodbye',burmese:'နှုတ်ဆက်ပါတယ်',level:1},{word:'学习',pinyin:'xué xí',english:'to study; to learn',burmese:'လေ့လာသည်',level:1},{word:'朋友',pinyin:'péng you',english:'friend',burmese:'သူငယ်ချင်း',level:2},{word:'帮助',pinyin:'bāng zhù',english:'to help',burmese:'ကူညီသည်',level:2},{word:'重要',pinyin:'zhòng yào',english:'important',burmese:'အရေးကြီးသော',level:3},{word:'提高',pinyin:'tí gāo',english:'to improve; to raise',burmese:'တိုးတက်စေသည်',level:3},{word:'环境',pinyin:'huán jìng',english:'environment',burmese:'ပတ်ဝန်းကျင်',level:4}
+];
+const rows=document.getElementById('vocabRows'),search=document.getElementById('vocabSearch'),filter=document.getElementById('levelFilter');
+function renderVocabulary(){const term=search.value.trim().toLowerCase(),level=filter.value;const found=vocabulary.filter(v=>(level==='all'||String(v.level)===level)&&[v.word,v.pinyin,v.english,v.burmese].some(x=>x.toLowerCase().includes(term)));rows.innerHTML=found.length?found.map(v=>`<tr><td>${v.word}</td><td>${v.pinyin}</td><td>${v.english}</td><td>${v.burmese}</td><td><span class="level-pill">HSK ${v.level}</span></td></tr>`).join(''):'<tr><td colspan="5">No matching words. Try another search.</td></tr>';}
+search.addEventListener('input',renderVocabulary);filter.addEventListener('change',renderVocabulary);renderVocabulary();
 
-/* 2026 professional platform refresh */
-:root{--red:#982b2d;--red-dark:#752023;--ink:#252321;--muted:#746d66;--cream:#fbf8f3;--line:#eae3da;--gold:#c6a064;--green:#557a62}
-body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff}
-.announcement{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;background:#782326;padding:10px 16px;font-size:10px;letter-spacing:.07em}
-.site-header{height:78px;padding:0 max(5%,calc((100% - 1240px)/2));box-shadow:0 4px 20px rgba(40,25,15,.035)}
-.site-header nav{gap:25px}.site-header nav a{font-size:12px;font-weight:600;color:#504943}
-.header-actions{display:flex;align-items:center;gap:17px}.login-link{font-size:12px;font-weight:700;color:#574a42}.header-cta{background:#982b2d;color:white;border:1px solid #982b2d;border-radius:5px;padding:12px 16px}
-.header-cta:hover{background:#752023;color:#fff}
-.hero{max-width:1440px;margin:auto;padding:85px max(8%,calc((100% - 1180px)/2));min-height:590px;grid-template-columns:1.05fr .95fr;background:radial-gradient(circle at 82% 35%,#f2e8d8 0,transparent 33%),linear-gradient(110deg,#fcfaf7,#fff)}
-h1{font-size:clamp(45px,5vw,68px);line-height:1.08;letter-spacing:-.055em}
-.hero-lead{font-size:15px;line-height:1.85;max-width:500px}
-.hero-art{height:390px;border-radius:44% 44% 18px 18px;background:linear-gradient(145deg,#f3e8d9,#e8d8c3);box-shadow:inset 0 0 0 1px #dfd0bd}
-.hero-art:before{inset:18px;border-radius:44% 44% 12px 12px}
-.hero-character{font:700 76px "Noto Sans SC";color:#982b2d;z-index:1;letter-spacing:.08em;text-shadow:0 8px 25px #8c2b2b18}
-.art-orbit{position:absolute;border:1px solid #c9a77c;border-radius:50%;z-index:0}
-.orbit-one{width:245px;height:245px}.orbit-two{width:300px;height:300px;border-style:dashed;opacity:.6}
-.hero-seal{display:grid;place-items:center;width:29px;height:29px;background:#f0e5d5;color:#982b2d;border-radius:50%;font:16px "Noto Sans SC"}
-.trust-strip{max-width:1240px;margin:auto;padding:25px 20px}
-.section,.vocab-section{max-width:1440px;margin:auto;padding:82px max(8%,calc((100% - 1180px)/2))}
-.section-heading h2{font-size:clamp(29px,3vw,39px);letter-spacing:-.045em}
-.section-heading>p{max-width:340px;font-size:12px}
-.course-intro-banner{display:flex;justify-content:space-between;align-items:center;gap:20px;background:#f7f0e7;border:1px solid #eadfce;border-radius:12px;padding:18px 22px;margin-bottom:22px}
-.course-intro-banner div{display:grid;gap:5px}.course-intro-banner strong{font-size:14px}.course-intro-banner span{font-size:11px;color:#786e63}.course-intro-banner>a{font-size:11px;font-weight:700;color:#982b2d;white-space:nowrap}
-.progress-summary{border-radius:12px;box-shadow:0 8px 28px rgba(52,35,22,.035)}
-.course-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.course-card{border-radius:12px;padding:23px;min-height:225px;background:#fff;border-color:#ece5dc;box-shadow:0 5px 18px rgba(44,31,19,.025)}
-.course-card:hover{box-shadow:0 14px 34px rgba(44,31,19,.09);border-color:#d8c5ae}
-.course-card h3{font-size:20px;line-height:1.3}.course-card p{font-size:12px;min-height:54px}
-.course-card.beginner{background:linear-gradient(145deg,#fff,#fcf7f1)}.course-card.intermediate{background:linear-gradient(145deg,#fff,#f7f7f3)}.course-card.advanced{background:linear-gradient(145deg,#fff,#f9f4f1)}
-.course-card-foot{font-size:11px}.course-card-foot button{font-size:12px}
-.lesson-workspace{border-radius:14px;padding:27px}.lesson-heading h3{font-size:24px}
-.vocab-section{background:#faf7f2;max-width:none}
-.vocab-section>*{max-width:1180px;margin-left:auto;margin-right:auto}
-.vocab-table-wrap{border-radius:10px;box-shadow:0 6px 20px rgba(40,25,15,.03)}
-.quiz-section{padding:82px max(8%,calc((100% - 1180px)/2));grid-template-columns:.9fr 1.1fr;background:#292523}
-.quiz-box{border-radius:13px;box-shadow:0 16px 50px rgba(0,0,0,.12)}
-.membership-section{padding-top:84px;padding-bottom:88px}
-.membership-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.membership-card{border:1px solid #e9e1d7;border-radius:13px;padding:27px;background:#fff;box-shadow:0 7px 24px rgba(50,35,20,.035)}
-.membership-card h3{font-size:22px;margin:15px 0 7px}.plan-label{font-size:9px;letter-spacing:.14em;font-weight:800;color:#9b7650}
-.plan-price{font-size:34px;font-weight:800;letter-spacing:-.05em;color:#2d2926}.plan-price small{font-size:12px;font-weight:500;letter-spacing:0;color:#82776d}
-.membership-card p{font-size:12px;color:#786f67;line-height:1.7;min-height:42px}
-.membership-card ul{padding-left:18px;min-height:130px;margin:17px 0;color:#5f5851;font-size:12px;line-height:2}
-.membership-card .button{width:100%;text-align:center}.premium-card{border:2px solid #982b2d;background:linear-gradient(160deg,#fff,#fcf5f2)}
-.account-section{display:grid;grid-template-columns:1fr .8fr;gap:9%;align-items:center;background:#292523;color:#fff;padding:65px max(8%,calc((100% - 1180px)/2))}
-.account-section h2{font-size:34px;line-height:1.2;max-width:520px;margin:15px 0}.account-section p{font-size:13px;color:#c8bfb7;line-height:1.8;max-width:490px}
-.account-preview{background:#fff;color:#292523;padding:28px;border-radius:13px;text-align:center}
-.account-icon{width:53px;height:53px;display:grid;place-items:center;background:#982b2d;color:white;border-radius:50%;font:26px "Noto Sans SC";margin:0 auto 14px}
-.account-preview h3{margin:0 0 8px}.account-preview p{color:#766e67;font-size:12px;margin:0 auto 18px}
-.coming-soon{display:inline-block;padding:8px 12px;background:#f7eee5;border-radius:30px;color:#8d603d;font-size:9px;font-weight:800;letter-spacing:.09em}
-.all-videos{padding-top:75px;padding-bottom:75px}
-.closing-cta{padding:48px max(8%,calc((100% - 1180px)/2));background:linear-gradient(110deg,#842528,#a43535)}
-footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2));flex-wrap:wrap}
-.footer-links{display:flex;gap:18px}.footer-links a{font-size:10px;color:#786e66}
-.button{border-radius:6px}.button-red{background:#982b2d}.button-red:hover{background:#752023}
-.button-outline{border-radius:6px}
-@media(max-width:900px){.site-header{padding:0 4%}.site-header nav{gap:13px}.header-actions{gap:10px}.hero,.section,.quiz-section,.account-section{padding-left:6%;padding-right:6%}.membership-grid{gap:12px}.membership-card{padding:20px}}
-@media(max-width:700px){.announcement{gap:4px;flex-direction:column}.site-header{height:70px}.site-header nav{top:70px}.header-actions{margin-left:auto}.login-link{display:none}.hero{padding-top:55px;grid-template-columns:1fr}.hero-art{width:90%;height:290px}.course-intro-banner{align-items:flex-start;flex-direction:column}.course-grid{grid-template-columns:1fr}.membership-grid{grid-template-columns:1fr}.membership-card ul{min-height:0}.account-section{grid-template-columns:1fr;gap:25px;padding-top:55px;padding-bottom:55px}.account-section h2{font-size:29px}.footer-links{order:3;width:100%}footer>span{order:4}}
+const quizBank={
+ mcq:{type:'MULTIPLE CHOICE',q:'What does “谢谢” mean?',options:['Hello','Thank you','Goodbye','Good morning'],answer:1,why:'谢谢 (xiè xie) means “Thank you”.'},
+ tf:{type:'TRUE OR FALSE',q:'“再见” means “Goodbye” in English.',options:['True','False'],answer:0,why:'再见 (zài jiàn) is a common way to say “Goodbye”.'},
+ matching:{type:'MATCHING',q:'Match each Chinese word with its English meaning.',pairs:[['你好','Hello'],['谢谢','Thank you'],['再见','Goodbye']],answer:true,why:'你好 = Hello; 谢谢 = Thank you; 再见 = Goodbye.'},
+ reorder:{type:'REARRANGE THE SENTENCE',q:'Arrange these words to make “I learn Chinese”.',words:['中文','我','学习'],answer:'我学习中文',why:'我学习中文 (wǒ xué xí zhōng wén) means “I learn Chinese”.'}
+};
+let quizMode='mcq',quizState={};
+function renderQuiz(){quizMode=document.getElementById('quizType').value;quizState={};const q=quizBank[quizMode],el=document.getElementById('quizContent');document.getElementById('quizFeedback').textContent='';let html=`<p class="question-label">${q.type}</p><h3>${q.q}</h3>`;
+ if(quizMode==='matching'){html+='<div class="matching-list">'+q.pairs.map((p,i)=>`<label>${p[0]} <span>→</span><select data-match="${i}"><option value="">Choose meaning</option>${['Hello','Thank you','Goodbye'].map(x=>`<option>${x}</option>`).join('')}</select></label>`).join('')+'</div>';}
+ else if(quizMode==='reorder'){html+=`<div class="word-bank">${q.words.map(w=>`<button type="button" class="word-chip" data-word="${w}">${w}</button>`).join('')}</div><div class="sentence-answer" id="sentenceAnswer">Tap the words in the correct order</div><button type="button" class="small-reset" id="resetWords">Reset sentence</button>`;}
+ else {html+=`<div class="answers">${q.options.map((o,i)=>`<button type="button" data-option="${i}">${String.fromCharCode(65+i)}. ${o}</button>`).join('')}</div>`;}
+ el.innerHTML=html;
+ el.querySelectorAll('[data-option]').forEach(b=>b.addEventListener('click',()=>{el.querySelectorAll('[data-option]').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');quizState.answer=Number(b.dataset.option)}));
+ el.querySelectorAll('[data-match]').forEach(s=>s.addEventListener('change',()=>quizState.matches=[...el.querySelectorAll('[data-match]')].map(x=>x.value)));
+ el.querySelectorAll('[data-word]').forEach(b=>b.addEventListener('click',()=>{if(b.disabled)return;b.disabled=true;quizState.words=(quizState.words||[]).concat(b.dataset.word);document.getElementById('sentenceAnswer').textContent=quizState.words.join(' ')}));
+ document.getElementById('resetWords')?.addEventListener('click',()=>{quizState.words=[];el.querySelectorAll('[data-word]').forEach(b=>b.disabled=false);document.getElementById('sentenceAnswer').textContent='Tap the words in the correct order';});
+}
+document.getElementById('quizType').addEventListener('change',renderQuiz);
+document.getElementById('checkQuiz').addEventListener('click',()=>{const q=quizBank[quizMode];let ok=false;if(quizMode==='mcq'||quizMode==='tf')ok=quizState.answer===q.answer;else if(quizMode==='matching')ok=JSON.stringify(quizState.matches||[])===JSON.stringify(['Hello','Thank you','Goodbye']);else ok=(quizState.words||[]).join('')===q.answer;const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');});
+document.getElementById('nextQuiz').addEventListener('click',()=>{const sel=document.getElementById('quizType');sel.selectedIndex=(sel.selectedIndex+1)%sel.options.length;renderQuiz();});
+renderQuiz();
+document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
 
-
-/* Dedicated course classroom */
-.classroom-body{background:#f6f4f0;min-height:100vh}
-.classroom-header{height:74px;background:#fff;border-bottom:1px solid #e9e2da;display:flex;align-items:center;justify-content:space-between;padding:0 max(4%,calc((100% - 1360px)/2))}
-.back-to-courses{font-size:12px;font-weight:700;color:#8e292c}
-.classroom-shell{max-width:1360px;margin:0 auto;padding:34px 28px 60px}
-.classroom-coursebar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 0 25px;border-bottom:1px solid #e5ded5}
-.classroom-coursebar h1{font-size:30px;letter-spacing:-.04em;margin:8px 0}.classroom-coursebar p{font-size:13px;color:#766e67;margin:0}
-.classroom-course-meta{background:#fff;border:1px solid #e9e1d8;border-radius:9px;padding:12px 17px;display:grid;text-align:center;min-width:100px}
-.classroom-course-meta strong{font-size:22px;color:#982b2d}.classroom-course-meta span{font-size:10px;color:#81776d}
-.classroom-layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px;margin-top:24px;align-items:start}
-.curriculum-panel,.lesson-panel{background:#fff;border:1px solid #e9e2da;border-radius:11px;overflow:hidden}
-.curriculum-panel{position:sticky;top:18px}
-.curriculum-title{padding:20px 18px 13px;display:flex;align-items:center;justify-content:space-between}
-.curriculum-title h2{font-size:19px;margin:5px 0 0}.curriculum-count{font-size:11px;font-weight:700;color:#8b292d;background:#f8eeeb;padding:6px 9px;border-radius:20px}
-.curriculum-progress{height:4px;background:#f0ece7;margin:0 18px 12px;border-radius:8px;overflow:hidden}.curriculum-progress span{display:block;width:0;height:100%;background:#a6383b;transition:width .2s}
-.lesson-list{max-height:660px;overflow:auto;border-top:1px solid #f0ece7}
-.lesson-row{width:100%;border:0;border-bottom:1px solid #f2eee9;background:#fff;display:grid;grid-template-columns:34px 1fr 20px;align-items:center;gap:9px;padding:12px 15px;text-align:left;cursor:pointer;color:#514a44}
-.lesson-row:hover{background:#fbf7f3}.lesson-row.active{background:#f8efeb;border-left:3px solid #982b2d;padding-left:12px;color:#842528}
-.lesson-row-number{width:29px;height:29px;display:grid;place-items:center;border-radius:6px;background:#f4f0eb;color:#786e65;font-size:10px;font-weight:800}
-.lesson-row.active .lesson-row-number{background:#982b2d;color:white}
-.lesson-row-title{font-size:12px;font-weight:600}.lesson-row-check{font-size:14px;color:#4e8862;font-weight:800}
-.lesson-topline{display:flex;justify-content:space-between;gap:10px;color:#8d8176;font-size:9px;letter-spacing:.12em;font-weight:800}
-.lesson-panel{padding:25px}.lesson-panel h2{font-size:23px;margin:10px 0 18px;letter-spacing:-.03em}
-.classroom-player{width:100%;aspect-ratio:16/9;background:#171615;border-radius:8px;overflow:hidden}
-.classroom-player iframe{width:100%;height:100%;border:0}
-.lesson-navigation{display:flex;justify-content:space-between;gap:10px;margin:18px 0 24px}
-.lesson-navigation .button{font-size:11px;padding:12px 15px}.lesson-navigation button:disabled{opacity:.35;cursor:not-allowed}
-.lesson-information{border-top:1px solid #eee8e1;padding-top:19px}.lesson-information h3{font-size:15px;margin:0 0 8px}
-.lesson-information p{font-size:12px;line-height:1.75;color:#70675f}
-.lesson-information .lesson-disclaimer{font-size:10px;color:#968a7e;background:#faf7f3;padding:10px;border-radius:6px}
-.lesson-information>a{font-size:11px;font-weight:700;color:#982b2d}
-.course-unavailable{padding:20px;color:#746d66;font-size:12px}
-.classroom-footer{max-width:1360px;margin:auto;padding:22px 28px 32px;display:flex;justify-content:space-between;color:#887e73;font-size:10px}
-.classroom-footer a{color:#982b2d;font-weight:700}
-@media(max-width:850px){.classroom-layout{grid-template-columns:260px minmax(0,1fr);gap:14px}.classroom-shell{padding:24px 15px}.lesson-panel{padding:17px}.lesson-navigation{flex-wrap:wrap}.lesson-navigation button{flex:1}}
-@media(max-width:650px){.classroom-header{height:65px;padding:0 16px}.classroom-shell{padding:20px 12px 40px}.classroom-coursebar h1{font-size:23px}.classroom-layout{grid-template-columns:1fr}.curriculum-panel{position:static}.lesson-list{max-height:245px}.lesson-panel{padding:15px}.lesson-panel h2{font-size:20px}.lesson-navigation{display:grid;grid-template-columns:1fr 1fr}.lesson-navigation #markLesson{grid-column:1/-1;grid-row:1}.classroom-footer{padding:20px 15px;gap:10px;flex-wrap:wrap}}
-
-/* Lesson discussion below the video */
-.discussion-panel{margin-top:22px;padding:21px;background:#fcfaf7;border:1px solid #eee6dc;border-radius:9px}
-.discussion-heading{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.discussion-heading h3{font-size:19px;margin:6px 0 0}
-.comment-count{font-size:10px;font-weight:700;color:#8b292d;background:#f7eae6;padding:7px 10px;border-radius:20px}
-.discussion-intro{font-size:12px;color:#766e67;margin:10px 0 17px}
-.comment-form{display:grid;gap:8px}
-.comment-form label{font-size:11px;font-weight:700;color:#514940;margin-top:5px}
-.comment-form input,.comment-form textarea{width:100%;border:1px solid #e4dbd1;border-radius:6px;padding:11px 12px;font:12px "DM Sans",sans-serif;color:#332e29;background:#fff;resize:vertical}
-.comment-form input:focus,.comment-form textarea:focus{outline:2px solid #ead1cc;border-color:#a33b3d}
-.comment-form-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:5px}
-.comment-form-footer small,.comment-storage-note{font-size:10px;color:#93877c;line-height:1.6}
-.comment-form-footer .button{border:0;cursor:pointer;padding:11px 15px;font-size:10px}
-.comment-list{display:grid;gap:10px;margin-top:17px}
-.no-comments{font-size:11px;color:#94887d;background:#fff;padding:14px;border-radius:6px;margin:0}
-.student-comment{background:#fff;border:1px solid #eee7df;border-radius:7px;padding:13px}
-.student-comment-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.student-comment-top strong{font-size:11px;color:#4a4038}
-.student-comment-top time{font-size:9px;color:#9a8e82}
-.student-comment p{font-size:12px;line-height:1.65;color:#5f564e;margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
-.comment-storage-note{margin:13px 0 0}
-@media(max-width:650px){.discussion-panel{padding:15px}.comment-form-footer{align-items:flex-start;flex-direction:column}.comment-form-footer .button{width:100%}}
-
-/* Lesson quiz section */
-.lesson-quiz-panel{margin-top:22px;padding:21px;background:#fff;border:1px solid #e9e2da;border-radius:9px}
-.quiz-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.quiz-panel-heading h3{font-size:19px;margin:6px 0 0}
-.quiz-coming-label{font-size:9px;font-weight:800;letter-spacing:.1em;color:#8b292d;background:#f8eeeb;padding:7px 10px;border-radius:20px}
-.lesson-quiz-panel>p{font-size:12px;line-height:1.7;color:#766e67;margin:12px 0}
-.quiz-types-preview{display:flex;flex-wrap:wrap;gap:8px}
-.quiz-types-preview span{font-size:10px;font-weight:600;color:#65584d;background:#f7f3ee;border:1px solid #eee5da;border-radius:5px;padding:8px 10px}
-.comment-replies{margin:12px 0 0 14px;padding-left:12px;border-left:2px solid #eadbd2;display:grid;gap:8px}
-.comment-reply{background:#faf7f3;border-radius:6px;padding:10px}
-.comment-reply strong{font-size:10px;color:#8b292d}.comment-reply time{float:right;font-size:9px;color:#998d82}
-.comment-reply p{font-size:11px;color:#5f564e;line-height:1.6;margin:5px 0 0;white-space:pre-wrap}
-.reply-form{display:grid;grid-template-columns:minmax(90px,.35fr) minmax(130px,1fr) auto;gap:7px;margin-top:10px}
-.reply-form input{min-width:0;border:1px solid #e5ddd4;border-radius:5px;padding:9px;font:11px "DM Sans",sans-serif}
-.reply-form button{border:0;border-radius:5px;padding:0 12px;background:#eee5dc;color:#6b4d3f;font-size:10px;font-weight:700;cursor:pointer}
-@media(max-width:650px){.lesson-quiz-panel{padding:15px}.reply-form{grid-template-columns:1fr}.reply-form button{padding:10px}}
-
-/* Social media links */
-.social-section{background:#faf7f2;padding:65px max(8%,calc((100% - 1180px)/2));border-top:1px solid #eee6dc}
-.social-inner{max-width:1180px;margin:0 auto}.social-inner h2{font-size:clamp(27px,3vw,36px);letter-spacing:-.045em;margin:12px 0 8px}.social-inner>p{font-size:12px;line-height:1.7;color:#786f67;margin-bottom:24px}
-.social-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.social-card{display:flex;align-items:center;gap:12px;min-width:0;padding:15px;background:#fff;border:1px solid #e9e1d7;border-radius:9px;transition:.2s}
-.social-card:hover{transform:translateY(-3px);border-color:#d4bba4;box-shadow:0 8px 22px rgba(45,30,18,.07)}
-.social-icon{width:38px;height:38px;flex:0 0 38px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:21px;font-weight:800}
-.social-tiktok{background:#171717}.social-facebook{background:#1877f2}.social-x{background:#111}.social-instagram{background:linear-gradient(135deg,#6b39c8,#e1306c,#f9a23b)}.social-spotify{background:#1db954}.social-threads{background:#252525}.social-telegram{background:#229ed9}
-.social-card>span:nth-child(2){display:grid;gap:4px;min-width:0}.social-card strong{font-size:12px}.social-card small{font-size:10px;color:#82776d;overflow-wrap:anywhere}.social-card>b{margin-left:auto;color:#982b2d;font-size:15px}
-@media(max-width:700px){.social-section{padding:52px 6%}.social-grid{grid-template-columns:1fr 1fr}.social-card{padding:12px;gap:9px}.social-icon{width:34px;height:34px;flex-basis:34px}}
-@media(max-width:420px){.social-grid{grid-template-columns:1fr}}
+/* HSK course card photography */
+.course-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.course-photo{height:158px;position:relative;overflow:hidden;background:#eee4d8}
+.course-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.course-card:hover .course-photo img{transform:scale(1.045)}
+.course-photo:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(0deg,rgba(24,19,17,.58),transparent)}
+.course-photo-level{position:absolute;z-index:1;left:14px;bottom:13px;color:#fff;font-size:9px;font-weight:800;letter-spacing:.12em;text-shadow:0 1px 4px #222}
+.course-photo-character{position:absolute;z-index:1;right:14px;bottom:5px;color:rgba(255,255,255,.9);font:52px "Noto Sans SC",sans-serif;text-shadow:0 2px 8px #333}
+.course-card-content{padding:19px;display:flex;flex-direction:column;flex:1}
+.course-card-content .course-card-foot{margin-top:auto;padding-top:16px}
+@media(max-width:700px){.course-photo{height:180px}}
