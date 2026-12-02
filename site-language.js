@@ -9,7 +9,7 @@ function apply(lang){
  if(!labels[lang])lang='en';
  localStorage.setItem('xiaolinSiteLanguage',lang);
  document.documentElement.lang=lang==='my'?'my':lang==='zh'?'zh-CN':'en';
- document.querySelectorAll('#mainNav a').forEach(a=>{
+ document.querySelectorAll('#mainNav > a, #mainNav .nav-course-trigger').forEach(a=>{
   const href=a.getAttribute('href')||'';
   const key=href.includes('courses.html')?'courses':href.includes('vocabulary.html')?'vocabulary':href.includes('practice.html')?'practice':href.includes('story.html')?'story':href.includes('idiom.html')?'idiom':href.includes('membership')?'membership':'home';
   a.textContent=labels[lang][key];
