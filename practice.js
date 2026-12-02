@@ -11553,7 +11553,7 @@ function renderQuiz(retryCurrent=false){
  const pool=quizBank[quizMode].filter(item=>String(item.level)===selectedLevel);
  if(!pool.length){el.innerHTML='<div class="practice-level-empty"><p>Questions for this selection are being prepared.</p></div>';return;}
  if(!retryCurrent){currentQuestion=pick(pool);questionIndex=pool.indexOf(currentQuestion)+1;}quizState={};
- const q=currentQuestion,el=document.getElementById('quizContent');
+ const q=currentQuestion;
  document.getElementById('quizFeedback').textContent='';
  document.getElementById('checkQuiz').textContent='Check answer';
  document.getElementById('checkQuiz').dataset.retry='false';
