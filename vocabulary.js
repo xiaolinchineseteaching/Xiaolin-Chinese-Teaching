@@ -6905,34 +6905,22 @@ const vocabulary=[
     "english": "mutton; lamb",
     "burmese": "ဆိတ်သား; သိုးသား",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "晚",
-    "exampleEnglish": "上",
-    "exampleBurmese": "想",
+    "example": "我晚上想吃羊肉。",
+    "examplePinyin": "Wǒ wǎnshang xiǎng chī yángròu.",
+    "exampleEnglish": "I want to eat mutton tonight.",
+    "exampleBurmese": "ဒီည သိုးသားစားချင်တယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "晚",
-        "english": "上",
-        "burmese": "想"
+        "chinese": "我晚上想吃羊肉。",
+        "pinyin": "Wǒ wǎnshang xiǎng chī yángròu.",
+        "english": "I want to eat mutton tonight.",
+        "burmese": "ဒီည သိုးသားစားချင်တယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "w"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "w",
-        "burmese": "a"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ီ",
-        "english": "ည",
-        "burmese": " "
+        "chinese": "这家饭店的羊肉很好吃。",
+        "pinyin": "Zhè jiā fàndiàn de yángròu hěn hǎochī.",
+        "english": "The mutton at this restaurant is delicious.",
+        "burmese": "ဒီစားသောက်ဆိုင်က သိုးသားက အရမ်းစားကောင်းတယ်။"
       }
     ]
   },
@@ -6940,36 +6928,24 @@ const vocabulary=[
     "word": "药",
     "pinyin": "yào",
     "english": "medicine; drug; cure; chemical",
-    "burmese": "ဆေး; ဆေးဝါး; ဓာတုပစ္စည်း",
+    "burmese": "ဆေး; ဆေးဝါး; ကုသဆေး; ဓာတုပစ္စည်း",
     "level": 2,
-    "example": "医",
-    "examplePinyin": "生",
-    "exampleEnglish": "让",
-    "exampleBurmese": "我",
+    "example": "医生让我按时吃药。",
+    "examplePinyin": "Yīshēng ràng wǒ ànshí chī yào.",
+    "exampleEnglish": "The doctor told me to take my medicine on time.",
+    "exampleBurmese": "ဆရာဝန်က ဆေးကို အချိန်မှန်သောက်ဖို့ ပြောတယ်။",
     "examples": [
       {
-        "chinese": "医",
-        "pinyin": "生",
-        "english": "让",
-        "burmese": "我"
+        "chinese": "医生让我按时吃药。",
+        "pinyin": "Yīshēng ràng wǒ ànshí chī yào.",
+        "english": "The doctor told me to take my medicine on time.",
+        "burmese": "ဆရာဝန်က ဆေးကို အချိန်မှန်သောက်ဖို့ ပြောတယ်။"
       },
       {
-        "chinese": "Y",
-        "pinyin": "ī",
-        "english": "s",
-        "burmese": "h"
-      },
-      {
-        "chinese": "T",
-        "pinyin": "h",
-        "english": "e",
-        "burmese": " "
-      },
-      {
-        "chinese": "ဆ",
-        "pinyin": "ရ",
-        "english": "ာ",
-        "burmese": "ဝ"
+        "chinese": "这种药一天吃两次。",
+        "pinyin": "Zhè zhǒng yào yì tiān chī liǎng cì.",
+        "english": "Take this medicine twice a day.",
+        "burmese": "ဒီဆေးကို တစ်နေ့နှစ်ကြိမ် သောက်ပါ။"
       }
     ]
   },
@@ -6979,34 +6955,22 @@ const vocabulary=[
     "english": "to want; to need; will/shall; important",
     "burmese": "လိုချင်သည်; လိုအပ်သည်; မည်; အရေးကြီးသည်",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "想",
-    "exampleEnglish": "要",
-    "exampleBurmese": "一",
+    "example": "我想要一杯热茶。",
+    "examplePinyin": "Wǒ xiǎng yào yì bēi rè chá.",
+    "exampleEnglish": "I would like a cup of hot tea.",
+    "exampleBurmese": "လက်ဖက်ရည်ပူတစ်ခွက် လိုချင်တယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "想",
-        "english": "要",
-        "burmese": "一"
+        "chinese": "我想要一杯热茶。",
+        "pinyin": "Wǒ xiǎng yào yì bēi rè chá.",
+        "english": "I would like a cup of hot tea.",
+        "burmese": "လက်ဖက်ရည်ပူတစ်ခွက် လိုချင်တယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "x"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "w",
-        "burmese": "o"
-      },
-      {
-        "chinese": "လ",
-        "pinyin": "က",
-        "english": "်",
-        "burmese": "ဖ"
+        "chinese": "明天我们要早点出发。",
+        "pinyin": "Míngtiān wǒmen yào zǎodiǎn chūfā.",
+        "english": "We need to leave early tomorrow.",
+        "burmese": "မနက်ဖြန် ကျွန်တော်တို့ စောစောထွက်ရမယ်။"
       }
     ]
   },
@@ -7016,34 +6980,22 @@ const vocabulary=[
     "english": "also; too",
     "burmese": "လည်း; ထို့အပြင်",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "喜",
-    "exampleEnglish": "欢",
-    "exampleBurmese": "喝",
+    "example": "我喜欢喝咖啡，也喜欢喝茶。",
+    "examplePinyin": "Wǒ xǐhuan hē kāfēi, yě xǐhuan hē chá.",
+    "exampleEnglish": "I like coffee, and I also like tea.",
+    "exampleBurmese": "ကော်ဖီသောက်ရတာ ကြိုက်သလို လက်ဖက်ရည်လည်း ကြိုက်တယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "喜",
-        "english": "欢",
-        "burmese": "喝"
+        "chinese": "我喜欢喝咖啡，也喜欢喝茶。",
+        "pinyin": "Wǒ xǐhuan hē kāfēi, yě xǐhuan hē chá.",
+        "english": "I like coffee, and I also like tea.",
+        "burmese": "ကော်ဖီသောက်ရတာ ကြိုက်သလို လက်ဖက်ရည်လည်း ကြိုက်တယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "x"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "l",
-        "burmese": "i"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ေ",
-        "english": "ာ",
-        "burmese": "်"
+        "chinese": "她是老师，我也是老师。",
+        "pinyin": "Tā shì lǎoshī, wǒ yě shì lǎoshī.",
+        "english": "She is a teacher, and I am a teacher too.",
+        "burmese": "သူမက ဆရာမဖြစ်ပြီး ကျွန်မလည်း ဆရာမပါ။"
       }
     ]
   },
@@ -7053,34 +7005,22 @@ const vocabulary=[
     "english": "together; in the same place",
     "burmese": "အတူတူ; တစ်နေရာတည်းတွင်",
     "level": 2,
-    "example": "周",
-    "examplePinyin": "末",
-    "exampleEnglish": "我",
-    "exampleBurmese": "们",
+    "example": "周末我们一起去公园吧。",
+    "examplePinyin": "Zhōumò wǒmen yìqǐ qù gōngyuán ba.",
+    "exampleEnglish": "Let's go to the park together this weekend.",
+    "exampleBurmese": "ဒီအပတ်ကုန်မှာ ပန်းခြံကို အတူတူ သွားကြရအောင်။",
     "examples": [
       {
-        "chinese": "周",
-        "pinyin": "末",
-        "english": "我",
-        "burmese": "们"
+        "chinese": "周末我们一起去公园吧。",
+        "pinyin": "Zhōumò wǒmen yìqǐ qù gōngyuán ba.",
+        "english": "Let's go to the park together this weekend.",
+        "burmese": "ဒီအပတ်ကုန်မှာ ပန်းခြံကို အတူတူ သွားကြရအောင်။"
       },
       {
-        "chinese": "Z",
-        "pinyin": "h",
-        "english": "ō",
-        "burmese": "u"
-      },
-      {
-        "chinese": "L",
-        "pinyin": "e",
-        "english": "t",
-        "burmese": "'"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ီ",
-        "english": "အ",
-        "burmese": "ပ"
+        "chinese": "我们在一起学习中文。",
+        "pinyin": "Wǒmen zài yìqǐ xuéxí Zhōngwén.",
+        "english": "We study Chinese together.",
+        "burmese": "ကျွန်တော်တို့ တရုတ်စာကို အတူတူ လေ့လာကြတယ်။"
       }
     ]
   },
@@ -7090,34 +7030,22 @@ const vocabulary=[
     "english": "a little bit/while; one time; once",
     "burmese": "ခဏလောက်; တစ်ကြိမ်; အနည်းငယ်",
     "level": 2,
-    "example": "请",
-    "examplePinyin": "等",
-    "exampleEnglish": "我",
-    "exampleBurmese": "一",
+    "example": "请等我一下。",
+    "examplePinyin": "Qǐng děng wǒ yíxià.",
+    "exampleEnglish": "Please wait for me a moment.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်ကို ခဏစောင့်ပါ။",
     "examples": [
       {
-        "chinese": "请",
-        "pinyin": "等",
-        "english": "我",
-        "burmese": "一"
+        "chinese": "请等我一下。",
+        "pinyin": "Qǐng děng wǒ yíxià.",
+        "english": "Please wait for me a moment.",
+        "burmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်ကို ခဏစောင့်ပါ။"
       },
       {
-        "chinese": "Q",
-        "pinyin": "ǐ",
-        "english": "n",
-        "burmese": "g"
-      },
-      {
-        "chinese": "P",
-        "pinyin": "l",
-        "english": "e",
-        "burmese": "a"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ေ",
-        "burmese": "း"
+        "chinese": "你可以帮我看一下吗？",
+        "pinyin": "Nǐ kěyǐ bāng wǒ kàn yíxià ma?",
+        "english": "Could you help me take a look?",
+        "burmese": "ကျွန်တော့်ကို တစ်ချက်လောက် ကြည့်ပေးနိုင်မလား။"
       }
     ]
   },
@@ -7127,34 +7055,22 @@ const vocabulary=[
     "english": "already",
     "burmese": "ပြီးပြီ; ရှိနှင့်ပြီး",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "已",
-    "exampleEnglish": "经",
-    "exampleBurmese": "吃",
+    "example": "我已经吃过早饭了。",
+    "examplePinyin": "Wǒ yǐjing chī guo zǎofàn le.",
+    "exampleEnglish": "I have already eaten breakfast.",
+    "exampleBurmese": "ကျွန်တော် မနက်စာ စားပြီးပြီ။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "已",
-        "english": "经",
-        "burmese": "吃"
+        "chinese": "我已经吃过早饭了。",
+        "pinyin": "Wǒ yǐjing chī guo zǎofàn le.",
+        "english": "I have already eaten breakfast.",
+        "burmese": "ကျွန်တော် မနက်စာ စားပြီးပြီ။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "y"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "h",
-        "burmese": "a"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ွ",
-        "burmese": "န"
+        "chinese": "电影已经开始了。",
+        "pinyin": "Diànyǐng yǐjing kāishǐ le.",
+        "english": "The movie has already started.",
+        "burmese": "ရုပ်ရှင် စပြနေပြီ။"
       }
     ]
   },
@@ -7164,34 +7080,22 @@ const vocabulary=[
     "english": "meaning; idea; opinion",
     "burmese": "အဓိပ္ပာယ်; အယူအဆ; သဘောထား",
     "level": 2,
-    "example": "这",
-    "examplePinyin": "个",
-    "exampleEnglish": "词",
-    "exampleBurmese": "是",
+    "example": "这个词是什么意思？",
+    "examplePinyin": "Zhège cí shì shénme yìsi?",
+    "exampleEnglish": "What does this word mean?",
+    "exampleBurmese": "ဒီစကားလုံးက ဘာအဓိပ္ပာယ်လဲ။",
     "examples": [
       {
-        "chinese": "这",
-        "pinyin": "个",
-        "english": "词",
-        "burmese": "是"
+        "chinese": "这个词是什么意思？",
+        "pinyin": "Zhège cí shì shénme yìsi?",
+        "english": "What does this word mean?",
+        "burmese": "ဒီစကားလုံးက ဘာအဓိပ္ပာယ်လဲ။"
       },
       {
-        "chinese": "Z",
-        "pinyin": "h",
-        "english": "è",
-        "burmese": "g"
-      },
-      {
-        "chinese": "W",
-        "pinyin": "h",
-        "english": "a",
-        "burmese": "t"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ီ",
-        "english": "စ",
-        "burmese": "က"
+        "chinese": "你的意思我明白了。",
+        "pinyin": "Nǐ de yìsi wǒ míngbai le.",
+        "english": "I understand what you mean.",
+        "burmese": "မင်းဆိုလိုတာကို ငါ နားလည်ပြီ။"
       }
     ]
   },
@@ -7201,34 +7105,22 @@ const vocabulary=[
     "english": "because",
     "burmese": "အကြောင်းမှာ; ကြောင့်",
     "level": 2,
-    "example": "因",
-    "examplePinyin": "为",
-    "exampleEnglish": "下",
-    "exampleBurmese": "雨",
+    "example": "因为下雨，我们没有出去。",
+    "examplePinyin": "Yīnwèi xiàyǔ, wǒmen méiyǒu chūqu.",
+    "exampleEnglish": "Because it rained, we didn't go out.",
+    "exampleBurmese": "မိုးရွာတဲ့အတွက် ကျွန်တော်တို့ အပြင်မထွက်ခဲ့ဘူး။",
     "examples": [
       {
-        "chinese": "因",
-        "pinyin": "为",
-        "english": "下",
-        "burmese": "雨"
+        "chinese": "因为下雨，我们没有出去。",
+        "pinyin": "Yīnwèi xiàyǔ, wǒmen méiyǒu chūqu.",
+        "english": "Because it rained, we didn't go out.",
+        "burmese": "မိုးရွာတဲ့အတွက် ကျွန်တော်တို့ အပြင်မထွက်ခဲ့ဘူး။"
       },
       {
-        "chinese": "Y",
-        "pinyin": "ī",
-        "english": "n",
-        "burmese": "w"
-      },
-      {
-        "chinese": "B",
-        "pinyin": "e",
-        "english": "c",
-        "burmese": "a"
-      },
-      {
-        "chinese": "မ",
-        "pinyin": "ိ",
-        "english": "ု",
-        "burmese": "း"
+        "chinese": "我喜欢这本书，因为它很有意思。",
+        "pinyin": "Wǒ xǐhuan zhè běn shū, yīnwèi tā hěn yǒu yìsi.",
+        "english": "I like this book because it is interesting.",
+        "burmese": "ဒီစာအုပ်က စိတ်ဝင်စားဖို့ကောင်းလို့ ကျွန်တော် ကြိုက်တယ်။"
       }
     ]
   },
@@ -7238,34 +7130,22 @@ const vocabulary=[
     "english": "so; therefore; as a result",
     "burmese": "ဒါကြောင့်; ထို့ကြောင့်",
     "level": 2,
-    "example": "今",
-    "examplePinyin": "天",
-    "exampleEnglish": "很",
-    "exampleBurmese": "冷",
+    "example": "今天很冷，所以我穿了外套。",
+    "examplePinyin": "Jīntiān hěn lěng, suǒyǐ wǒ chuān le wàitào.",
+    "exampleEnglish": "It is very cold today, so I put on a coat.",
+    "exampleBurmese": "ဒီနေ့ အရမ်းအေးလို့ အင်္ကျီအပေါ်ထပ် ဝတ်လိုက်တယ်။",
     "examples": [
       {
-        "chinese": "今",
-        "pinyin": "天",
-        "english": "很",
-        "burmese": "冷"
+        "chinese": "今天很冷，所以我穿了外套。",
+        "pinyin": "Jīntiān hěn lěng, suǒyǐ wǒ chuān le wàitào.",
+        "english": "It is very cold today, so I put on a coat.",
+        "burmese": "ဒီနေ့ အရမ်းအေးလို့ အင်္ကျီအပေါ်ထပ် ဝတ်လိုက်တယ်။"
       },
       {
-        "chinese": "J",
-        "pinyin": "ī",
-        "english": "n",
-        "burmese": "t"
-      },
-      {
-        "chinese": "I",
-        "pinyin": "t",
-        "english": " ",
-        "burmese": "i"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ီ",
-        "english": "န",
-        "burmese": "ေ"
+        "chinese": "他生病了，所以没来上课。",
+        "pinyin": "Tā shēngbìng le, suǒyǐ méi lái shàngkè.",
+        "english": "He was ill, so he didn't come to class.",
+        "burmese": "သူ နေမကောင်းလို့ အတန်းမလာခဲ့ဘူး။"
       }
     ]
   },
@@ -7273,36 +7153,24 @@ const vocabulary=[
     "word": "阴",
     "pinyin": "yīn",
     "english": "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade",
-    "burmese": "မိုးအုံ့သော; ယင် (အ阴ယင်၏ အ陰); လျှို့ဝှက်သော; လ; အနုတ်; အရိပ်",
+    "burmese": "မိုးအုံ့သော; ယင် (yin); လျှို့ဝှက်သော; လ; အနုတ်; အရိပ်",
     "level": 2,
-    "example": "今",
-    "examplePinyin": "天",
-    "exampleEnglish": "是",
-    "exampleBurmese": "阴",
+    "example": "今天是阴天，可能会下雨。",
+    "examplePinyin": "Jīntiān shì yīntiān, kěnéng huì xiàyǔ.",
+    "exampleEnglish": "It is cloudy today; it may rain.",
+    "exampleBurmese": "ဒီနေ့ မိုးအုံ့နေပြီး မိုးရွာနိုင်တယ်။",
     "examples": [
       {
-        "chinese": "今",
-        "pinyin": "天",
-        "english": "是",
-        "burmese": "阴"
+        "chinese": "今天是阴天，可能会下雨。",
+        "pinyin": "Jīntiān shì yīntiān, kěnéng huì xiàyǔ.",
+        "english": "It is cloudy today; it may rain.",
+        "burmese": "ဒီနေ့ မိုးအုံ့နေပြီး မိုးရွာနိုင်တယ်။"
       },
       {
-        "chinese": "J",
-        "pinyin": "ī",
-        "english": "n",
-        "burmese": "t"
-      },
-      {
-        "chinese": "I",
-        "pinyin": "t",
-        "english": " ",
-        "burmese": "i"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ီ",
-        "english": "န",
-        "burmese": "ေ"
+        "chinese": "天气阴的时候，我喜欢在家看书。",
+        "pinyin": "Tiānqì yīn de shíhou, wǒ xǐhuan zài jiā kàn shū.",
+        "english": "When the weather is cloudy, I like reading at home.",
+        "burmese": "မိုးအုံ့တဲ့အခါ အိမ်မှာ စာဖတ်ရတာ ကြိုက်တယ်။"
       }
     ]
   },
@@ -7312,34 +7180,22 @@ const vocabulary=[
     "english": "to swim",
     "burmese": "ရေကူးသည်",
     "level": 2,
-    "example": "夏",
-    "examplePinyin": "天",
-    "exampleEnglish": "我",
-    "exampleBurmese": "常",
+    "example": "夏天我常常去游泳。",
+    "examplePinyin": "Xiàtiān wǒ chángcháng qù yóuyǒng.",
+    "exampleEnglish": "I often go swimming in summer.",
+    "exampleBurmese": "နွေရာသီမှာ ကျွန်တော် မကြာခဏ ရေကူးသွားတယ်။",
     "examples": [
       {
-        "chinese": "夏",
-        "pinyin": "天",
-        "english": "我",
-        "burmese": "常"
+        "chinese": "夏天我常常去游泳。",
+        "pinyin": "Xiàtiān wǒ chángcháng qù yóuyǒng.",
+        "english": "I often go swimming in summer.",
+        "burmese": "နွေရာသီမှာ ကျွန်တော် မကြာခဏ ရေကူးသွားတယ်။"
       },
       {
-        "chinese": "X",
-        "pinyin": "i",
-        "english": "à",
-        "burmese": "t"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "o",
-        "burmese": "f"
-      },
-      {
-        "chinese": "န",
-        "pinyin": "ွ",
-        "english": "ေ",
-        "burmese": "ရ"
+        "chinese": "她会游泳，但是游得不快。",
+        "pinyin": "Tā huì yóuyǒng, dànshì yóu de bú kuài.",
+        "english": "She can swim, but she doesn't swim fast.",
+        "burmese": "သူမ ရေကူးတတ်ပေမဲ့ မြန်မြန်မကူးတတ်ဘူး။"
       }
     ]
   },
@@ -7349,34 +7205,22 @@ const vocabulary=[
     "english": "the right (as opposed to left) side",
     "burmese": "ညာဘက်; ညာဖက်ခြမ်း",
     "level": 2,
-    "example": "银",
-    "examplePinyin": "行",
-    "exampleEnglish": "在",
-    "exampleBurmese": "学",
+    "example": "银行在学校的右边。",
+    "examplePinyin": "Yínháng zài xuéxiào de yòubian.",
+    "exampleEnglish": "The bank is to the right of the school.",
+    "exampleBurmese": "ဘဏ်က ကျောင်းရဲ့ ညာဘက်မှာ ရှိတယ်။",
     "examples": [
       {
-        "chinese": "银",
-        "pinyin": "行",
-        "english": "在",
-        "burmese": "学"
+        "chinese": "银行在学校的右边。",
+        "pinyin": "Yínháng zài xuéxiào de yòubian.",
+        "english": "The bank is to the right of the school.",
+        "burmese": "ဘဏ်က ကျောင်းရဲ့ ညာဘက်မှာ ရှိတယ်။"
       },
       {
-        "chinese": "Y",
-        "pinyin": "í",
-        "english": "n",
-        "burmese": "h"
-      },
-      {
-        "chinese": "T",
-        "pinyin": "h",
-        "english": "e",
-        "burmese": " "
-      },
-      {
-        "chinese": "ဘ",
-        "pinyin": "ဏ",
-        "english": "်",
-        "burmese": "က"
+        "chinese": "请在右边等我。",
+        "pinyin": "Qǐng zài yòubian děng wǒ.",
+        "english": "Please wait for me on the right.",
+        "burmese": "ကျေးဇူးပြုပြီး ညာဘက်မှာ ကျွန်တော့်ကို စောင့်ပါ။"
       }
     ]
   },
@@ -7386,34 +7230,22 @@ const vocabulary=[
     "english": "fish (Kangxi radical 195)",
     "burmese": "ငါး; တရုတ်အဘိဓာန် အစိတ်အပိုင်း ၁၉၅",
     "level": 2,
-    "example": "妈",
-    "examplePinyin": "妈",
-    "exampleEnglish": "今",
-    "exampleBurmese": "天",
+    "example": "妈妈今天买了新鲜的鱼。",
+    "examplePinyin": "Māma jīntiān mǎi le xīnxiān de yú.",
+    "exampleEnglish": "Mom bought fresh fish today.",
+    "exampleBurmese": "အမေ ဒီနေ့ ငါးလတ်လတ်ဆတ်ဆတ် ဝယ်လာတယ်။",
     "examples": [
       {
-        "chinese": "妈",
-        "pinyin": "妈",
-        "english": "今",
-        "burmese": "天"
+        "chinese": "妈妈今天买了新鲜的鱼。",
+        "pinyin": "Māma jīntiān mǎi le xīnxiān de yú.",
+        "english": "Mom bought fresh fish today.",
+        "burmese": "အမေ ဒီနေ့ ငါးလတ်လတ်ဆတ်ဆတ် ဝယ်လာတယ်။"
       },
       {
-        "chinese": "M",
-        "pinyin": "ā",
-        "english": "m",
-        "burmese": "a"
-      },
-      {
-        "chinese": "M",
-        "pinyin": "o",
-        "english": "m",
-        "burmese": " "
-      },
-      {
-        "chinese": "အ",
-        "pinyin": "မ",
-        "english": "ေ",
-        "burmese": " "
+        "chinese": "这条鱼很大，可以做晚饭。",
+        "pinyin": "Zhè tiáo yú hěn dà, kěyǐ zuò wǎnfàn.",
+        "english": "This fish is very big; we can cook it for dinner.",
+        "burmese": "ဒီငါးက အရမ်းကြီးတယ်၊ ညစာအတွက် ချက်လို့ရတယ်။"
       }
     ]
   },
@@ -7423,34 +7255,22 @@ const vocabulary=[
     "english": "far; distant; remote",
     "burmese": "ဝေးသော; အလှမ်းဝေးသော",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "家",
-    "exampleEnglish": "离",
-    "exampleBurmese": "学",
+    "example": "我家离学校很远。",
+    "examplePinyin": "Wǒ jiā lí xuéxiào hěn yuǎn.",
+    "exampleEnglish": "My home is far from the school.",
+    "exampleBurmese": "ကျွန်တော့်အိမ်က ကျောင်းနဲ့ အရမ်းဝေးတယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "家",
-        "english": "离",
-        "burmese": "学"
+        "chinese": "我家离学校很远。",
+        "pinyin": "Wǒ jiā lí xuéxiào hěn yuǎn.",
+        "english": "My home is far from the school.",
+        "burmese": "ကျွန်တော့်အိမ်က ကျောင်းနဲ့ အရမ်းဝေးတယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "j"
-      },
-      {
-        "chinese": "M",
-        "pinyin": "y",
-        "english": " ",
-        "burmese": "h"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ွ",
-        "burmese": "န"
+        "chinese": "这里不远，我们走路去吧。",
+        "pinyin": "Zhèlǐ bù yuǎn, wǒmen zǒulù qù ba.",
+        "english": "It isn't far from here; let's walk there.",
+        "burmese": "ဒီကနေ မဝေးဘူး၊ လမ်းလျှောက်သွားကြရအောင်။"
       }
     ]
   },
@@ -7460,34 +7280,22 @@ const vocabulary=[
     "english": "(physical) exercise; movement; sports; campaign",
     "burmese": "ကိုယ်လက်လှုပ်ရှားမှု; အားကစား; လှုပ်ရှားမှု; လှုံ့ဆော်ရေး",
     "level": 2,
-    "example": "每",
-    "examplePinyin": "天",
-    "exampleEnglish": "运",
-    "exampleBurmese": "动",
+    "example": "每天运动对身体很好。",
+    "examplePinyin": "Měitiān yùndòng duì shēntǐ hěn hǎo.",
+    "exampleEnglish": "Exercising every day is good for your health.",
+    "exampleBurmese": "နေ့တိုင်း ကိုယ်လက်လှုပ်ရှားတာ ကျန်းမာရေးအတွက် အလွန်ကောင်းတယ်။",
     "examples": [
       {
-        "chinese": "每",
-        "pinyin": "天",
-        "english": "运",
-        "burmese": "动"
+        "chinese": "每天运动对身体很好。",
+        "pinyin": "Měitiān yùndòng duì shēntǐ hěn hǎo.",
+        "english": "Exercising every day is good for your health.",
+        "burmese": "နေ့တိုင်း ကိုယ်လက်လှုပ်ရှားတာ ကျန်းမာရေးအတွက် အလွန်ကောင်းတယ်။"
       },
       {
-        "chinese": "M",
-        "pinyin": "ě",
-        "english": "i",
-        "burmese": "t"
-      },
-      {
-        "chinese": "E",
-        "pinyin": "x",
-        "english": "e",
-        "burmese": "r"
-      },
-      {
-        "chinese": "န",
-        "pinyin": "ေ",
-        "english": "့",
-        "burmese": "တ"
+        "chinese": "我最喜欢的运动是打篮球。",
+        "pinyin": "Wǒ zuì xǐhuan de yùndòng shì dǎ lánqiú.",
+        "english": "My favorite sport is basketball.",
+        "burmese": "ကျွန်တော် အကြိုက်ဆုံးအားကစားက ဘတ်စကက်ဘော ကစားတာပါ။"
       }
     ]
   },
@@ -7497,34 +7305,22 @@ const vocabulary=[
     "english": "again; once more",
     "burmese": "ထပ်မံ; နောက်တစ်ကြိမ်",
     "level": 2,
-    "example": "请",
-    "examplePinyin": "再",
-    "exampleEnglish": "说",
-    "exampleBurmese": "一",
+    "example": "请再说一遍。",
+    "examplePinyin": "Qǐng zài shuō yí biàn.",
+    "exampleEnglish": "Please say it one more time.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး နောက်တစ်ကြိမ် ပြောပါ။",
     "examples": [
       {
-        "chinese": "请",
-        "pinyin": "再",
-        "english": "说",
-        "burmese": "一"
+        "chinese": "请再说一遍。",
+        "pinyin": "Qǐng zài shuō yí biàn.",
+        "english": "Please say it one more time.",
+        "burmese": "ကျေးဇူးပြုပြီး နောက်တစ်ကြိမ် ပြောပါ။"
       },
       {
-        "chinese": "Q",
-        "pinyin": "ǐ",
-        "english": "n",
-        "burmese": "g"
-      },
-      {
-        "chinese": "P",
-        "pinyin": "l",
-        "english": "e",
-        "burmese": "a"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ေ",
-        "burmese": "း"
+        "chinese": "吃完饭再去买东西。",
+        "pinyin": "Chī wán fàn zài qù mǎi dōngxi.",
+        "english": "Go shopping after finishing the meal.",
+        "burmese": "ထမင်းစားပြီးမှ ဈေးဝယ်သွားပါ။"
       }
     ]
   },
@@ -7534,34 +7330,22 @@ const vocabulary=[
     "english": "(early) morning",
     "burmese": "မနက်ပိုင်း; နံနက်စောစော",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "每",
-    "exampleEnglish": "天",
-    "exampleBurmese": "早",
+    "example": "我每天早上六点起床。",
+    "examplePinyin": "Wǒ měitiān zǎoshang liù diǎn qǐchuáng.",
+    "exampleEnglish": "I get up at six every morning.",
+    "exampleBurmese": "ကျွန်တော် မနက်တိုင်း ခြောက်နာရီမှာ အိပ်ရာထတယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "每",
-        "english": "天",
-        "burmese": "早"
+        "chinese": "我每天早上六点起床。",
+        "pinyin": "Wǒ měitiān zǎoshang liù diǎn qǐchuáng.",
+        "english": "I get up at six every morning.",
+        "burmese": "ကျွန်တော် မနက်တိုင်း ခြောက်နာရီမှာ အိပ်ရာထတယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "m"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "g",
-        "burmese": "e"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ွ",
-        "burmese": "န"
+        "chinese": "早上空气很新鲜。",
+        "pinyin": "Zǎoshang kōngqì hěn xīnxiān.",
+        "english": "The air is very fresh in the morning.",
+        "burmese": "မနက်ခင်းမှာ လေထုက အရမ်းလတ်ဆတ်တယ်။"
       }
     ]
   },
@@ -7571,34 +7355,22 @@ const vocabulary=[
     "english": "husband; man",
     "burmese": "ခင်ပွန်း; ယောက်ျား",
     "level": 2,
-    "example": "她",
-    "examplePinyin": "丈",
-    "exampleEnglish": "夫",
-    "exampleBurmese": "是",
+    "example": "她丈夫是一名医生。",
+    "examplePinyin": "Tā zhàngfu shì yì míng yīshēng.",
+    "exampleEnglish": "Her husband is a doctor.",
+    "exampleBurmese": "သူမရဲ့ ခင်ပွန်းက ဆရာဝန်တစ်ယောက်ပါ။",
     "examples": [
       {
-        "chinese": "她",
-        "pinyin": "丈",
-        "english": "夫",
-        "burmese": "是"
+        "chinese": "她丈夫是一名医生。",
+        "pinyin": "Tā zhàngfu shì yì míng yīshēng.",
+        "english": "Her husband is a doctor.",
+        "burmese": "သူမရဲ့ ခင်ပွန်းက ဆရာဝန်တစ်ယောက်ပါ။"
       },
       {
-        "chinese": "T",
-        "pinyin": "ā",
-        "english": " ",
-        "burmese": "z"
-      },
-      {
-        "chinese": "H",
-        "pinyin": "e",
-        "english": "r",
-        "burmese": " "
-      },
-      {
-        "chinese": "သ",
-        "pinyin": "ူ",
-        "english": "မ",
-        "burmese": "ရ"
+        "chinese": "她和丈夫一起去旅行。",
+        "pinyin": "Tā hé zhàngfu yìqǐ qù lǚxíng.",
+        "english": "She went travelling with her husband.",
+        "burmese": "သူမက ခင်ပွန်းနဲ့အတူ ခရီးသွားတယ်။"
       }
     ]
   },
@@ -7608,71 +7380,47 @@ const vocabulary=[
     "english": "try to find; look for; seek; to give change",
     "burmese": "ရှာဖွေသည်; အမ်းငွေပြန်ပေးသည်",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "在",
-    "exampleEnglish": "找",
-    "exampleBurmese": "我",
+    "example": "我在找我的手机。",
+    "examplePinyin": "Wǒ zài zhǎo wǒ de shǒujī.",
+    "exampleEnglish": "I am looking for my phone.",
+    "exampleBurmese": "ကျွန်တော် ဖုန်းကို ရှာနေတယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "在",
-        "english": "找",
-        "burmese": "我"
+        "chinese": "我在找我的手机。",
+        "pinyin": "Wǒ zài zhǎo wǒ de shǒujī.",
+        "english": "I am looking for my phone.",
+        "burmese": "ကျွန်တော် ဖုန်းကို ရှာနေတယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "z"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "a",
-        "burmese": "m"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ွ",
-        "burmese": "န"
+        "chinese": "买东西以后，老板找了我十块钱。",
+        "pinyin": "Mǎi dōngxi yǐhòu, lǎobǎn zhǎo le wǒ shí kuài qián.",
+        "english": "After I bought something, the shopkeeper gave me ten yuan in change.",
+        "burmese": "ပစ္စည်းဝယ်ပြီးနောက် ဆိုင်ရှင်က ကျွန်တော့်ကို ယွမ်ဆယ် ပြန်အမ်းတယ်။"
       }
     ]
   },
   {
     "word": "着",
     "pinyin": "zhe",
-    "english": "#NAME?",
-    "burmese": "(မူရင်းစာရင်းတွင် အဓိပ္ပာယ်ကို #NAME? ဟု ဖော်ပြထားသည်)",
+    "english": "aspect particle indicating action in progress",
+    "burmese": "လုပ်ဆောင်မှု ဆက်လက်ဖြစ်ပွားနေကြောင်း ဖော်ပြသော အခြေအနေပြ အကူစကားလုံး",
     "level": 2,
-    "example": "门",
-    "examplePinyin": "开",
-    "exampleEnglish": "着",
-    "exampleBurmese": "，",
+    "example": "门开着，里面有人。",
+    "examplePinyin": "Mén kāi zhe, lǐmiàn yǒu rén.",
+    "exampleEnglish": "The door is open, and someone is inside.",
+    "exampleBurmese": "တံခါးဖွင့်ထားပြီး အထဲမှာ လူရှိတယ်။",
     "examples": [
       {
-        "chinese": "门",
-        "pinyin": "开",
-        "english": "着",
-        "burmese": "，"
+        "chinese": "门开着，里面有人。",
+        "pinyin": "Mén kāi zhe, lǐmiàn yǒu rén.",
+        "english": "The door is open, and someone is inside.",
+        "burmese": "တံခါးဖွင့်ထားပြီး အထဲမှာ လူရှိတယ်။"
       },
       {
-        "chinese": "M",
-        "pinyin": "é",
-        "english": "n",
-        "burmese": " "
-      },
-      {
-        "chinese": "T",
-        "pinyin": "h",
-        "english": "e",
-        "burmese": " "
-      },
-      {
-        "chinese": "တ",
-        "pinyin": "ံ",
-        "english": "ခ",
-        "burmese": "ါ"
+        "chinese": "他穿着一件蓝色的衣服。",
+        "pinyin": "Tā chuān zhe yí jiàn lánsè de yīfu.",
+        "english": "He is wearing blue clothing.",
+        "burmese": "သူက အပြာရောင်အဝတ်အစား ဝတ်ထားတယ်။"
       }
     ]
   },
@@ -7682,34 +7430,22 @@ const vocabulary=[
     "english": "real; true; genuine",
     "burmese": "အစစ်အမှန်; မှန်ကန်သော; စစ်မှန်သော",
     "level": 2,
-    "example": "这",
-    "examplePinyin": "是",
-    "exampleEnglish": "真",
-    "exampleBurmese": "的",
+    "example": "这是真的，不是玩笑。",
+    "examplePinyin": "Zhè shì zhēn de, bú shì wánxiào.",
+    "exampleEnglish": "This is true; it is not a joke.",
+    "exampleBurmese": "ဒါက တကယ်မှန်တာပါ၊ ဟာသမဟုတ်ဘူး။",
     "examples": [
       {
-        "chinese": "这",
-        "pinyin": "是",
-        "english": "真",
-        "burmese": "的"
+        "chinese": "这是真的，不是玩笑。",
+        "pinyin": "Zhè shì zhēn de, bú shì wánxiào.",
+        "english": "This is true; it is not a joke.",
+        "burmese": "ဒါက တကယ်မှန်တာပါ၊ ဟာသမဟုတ်ဘူး။"
       },
       {
-        "chinese": "Z",
-        "pinyin": "h",
-        "english": "è",
-        "burmese": " "
-      },
-      {
-        "chinese": "T",
-        "pinyin": "h",
-        "english": "i",
-        "burmese": "s"
-      },
-      {
-        "chinese": "ဒ",
-        "pinyin": "ါ",
-        "english": "က",
-        "burmese": " "
+        "chinese": "你的中文说得真好！",
+        "pinyin": "Nǐ de Zhōngwén shuō de zhēn hǎo!",
+        "english": "You speak Chinese really well!",
+        "burmese": "မင်း တရုတ်စကား ပြောတာ တကယ်ကောင်းတယ်။"
       }
     ]
   },
@@ -7719,34 +7455,22 @@ const vocabulary=[
     "english": "in the process of (doing something); currently",
     "burmese": "လုပ်ဆောင်နေဆဲ; လက်ရှိတွင်",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "正",
-    "exampleEnglish": "在",
-    "exampleBurmese": "做",
+    "example": "我正在做作业。",
+    "examplePinyin": "Wǒ zhèngzài zuò zuòyè.",
+    "exampleEnglish": "I am doing my homework right now.",
+    "exampleBurmese": "ကျွန်တော် အခု အိမ်စာလုပ်နေတယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "正",
-        "english": "在",
-        "burmese": "做"
+        "chinese": "我正在做作业。",
+        "pinyin": "Wǒ zhèngzài zuò zuòyè.",
+        "english": "I am doing my homework right now.",
+        "burmese": "ကျွန်တော် အခု အိမ်စာလုပ်နေတယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "z"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "a",
-        "burmese": "m"
-      },
-      {
-        "chinese": "က",
-        "pinyin": "ျ",
-        "english": "ွ",
-        "burmese": "န"
+        "chinese": "他们正在教室里上课。",
+        "pinyin": "Tāmen zhèngzài jiàoshì lǐ shàngkè.",
+        "english": "They are having a lesson in the classroom.",
+        "burmese": "သူတို့ စာသင်ခန်းထဲမှာ စာသင်နေကြတယ်။"
       }
     ]
   },
@@ -7756,34 +7480,22 @@ const vocabulary=[
     "english": "know; be aware of",
     "burmese": "သိသည်; သတိပြုမိသည်",
     "level": 2,
-    "example": "你",
-    "examplePinyin": "知",
-    "exampleEnglish": "道",
-    "exampleBurmese": "他",
+    "example": "你知道他住在哪里吗？",
+    "examplePinyin": "Nǐ zhīdao tā zhù zài nǎlǐ ma?",
+    "exampleEnglish": "Do you know where he lives?",
+    "exampleBurmese": "သူ ဘယ်မှာနေတယ်ဆိုတာ မင်းသိလား။",
     "examples": [
       {
-        "chinese": "你",
-        "pinyin": "知",
-        "english": "道",
-        "burmese": "他"
+        "chinese": "你知道他住在哪里吗？",
+        "pinyin": "Nǐ zhīdao tā zhù zài nǎlǐ ma?",
+        "english": "Do you know where he lives?",
+        "burmese": "သူ ဘယ်မှာနေတယ်ဆိုတာ မင်းသိလား။"
       },
       {
-        "chinese": "N",
-        "pinyin": "ǐ",
-        "english": " ",
-        "burmese": "z"
-      },
-      {
-        "chinese": "D",
-        "pinyin": "o",
-        "english": " ",
-        "burmese": "y"
-      },
-      {
-        "chinese": "သ",
-        "pinyin": "ူ",
-        "english": " ",
-        "burmese": "ဘ"
+        "chinese": "我不知道这个问题的答案。",
+        "pinyin": "Wǒ bù zhīdao zhège wèntí de dá'àn.",
+        "english": "I don't know the answer to this question.",
+        "burmese": "ဒီမေးခွန်းရဲ့ အဖြေကို ကျွန်တော် မသိဘူး။"
       }
     ]
   },
@@ -7793,34 +7505,22 @@ const vocabulary=[
     "english": "prepare; get ready",
     "burmese": "ပြင်ဆင်သည်; အဆင်သင့်လုပ်သည်",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "正",
-    "exampleEnglish": "在",
-    "exampleBurmese": "准",
+    "example": "我正在准备明天的考试。",
+    "examplePinyin": "Wǒ zhèngzài zhǔnbèi míngtiān de kǎoshì.",
+    "exampleEnglish": "I am preparing for tomorrow's exam.",
+    "exampleBurmese": "မနက်ဖြန် စာမေးပွဲအတွက် ကျွန်တော် ပြင်ဆင်နေတယ်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "正",
-        "english": "在",
-        "burmese": "准"
+        "chinese": "我正在准备明天的考试。",
+        "pinyin": "Wǒ zhèngzài zhǔnbèi míngtiān de kǎoshì.",
+        "english": "I am preparing for tomorrow's exam.",
+        "burmese": "မနက်ဖြန် စာမေးပွဲအတွက် ကျွန်တော် ပြင်ဆင်နေတယ်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": " ",
-        "burmese": "z"
-      },
-      {
-        "chinese": "I",
-        "pinyin": " ",
-        "english": "a",
-        "burmese": "m"
-      },
-      {
-        "chinese": "မ",
-        "pinyin": "န",
-        "english": "က",
-        "burmese": "်"
+        "chinese": "你准备好出发了吗？",
+        "pinyin": "Nǐ zhǔnbèi hǎo chūfā le ma?",
+        "english": "Are you ready to leave?",
+        "burmese": "မင်း ထွက်ခွာဖို့ အဆင်သင့်ဖြစ်ပြီလား။"
       }
     ]
   },
@@ -7830,34 +7530,22 @@ const vocabulary=[
     "english": "to walk; to go; to move (Kangxi radical 156)",
     "burmese": "လမ်းလျှောက်သည်; သွားသည်; ရွေ့လျားသည် (တရုတ်အဘိဓာန် အစိတ်အပိုင်း ၁၅၆)",
     "level": 2,
-    "example": "我",
-    "examplePinyin": "们",
-    "exampleEnglish": "走",
-    "exampleBurmese": "路",
+    "example": "我们走路去超市吧。",
+    "examplePinyin": "Wǒmen zǒulù qù chāoshì ba.",
+    "exampleEnglish": "Let's walk to the supermarket.",
+    "exampleBurmese": "စူပါမားကတ်ကို လမ်းလျှောက်သွားကြရအောင်။",
     "examples": [
       {
-        "chinese": "我",
-        "pinyin": "们",
-        "english": "走",
-        "burmese": "路"
+        "chinese": "我们走路去超市吧。",
+        "pinyin": "Wǒmen zǒulù qù chāoshì ba.",
+        "english": "Let's walk to the supermarket.",
+        "burmese": "စူပါမားကတ်ကို လမ်းလျှောက်သွားကြရအောင်။"
       },
       {
-        "chinese": "W",
-        "pinyin": "ǒ",
-        "english": "m",
-        "burmese": "e"
-      },
-      {
-        "chinese": "L",
-        "pinyin": "e",
-        "english": "t",
-        "burmese": "'"
-      },
-      {
-        "chinese": "စ",
-        "pinyin": "ူ",
-        "english": "ပ",
-        "burmese": "ါ"
+        "chinese": "时间不早了，我要走了。",
+        "pinyin": "Shíjiān bù zǎo le, wǒ yào zǒu le.",
+        "english": "It's getting late; I have to go.",
+        "burmese": "အချိန်မစောတော့ဘူး၊ ကျွန်တော် သွားတော့မယ်။"
       }
     ]
   },
@@ -7867,34 +7555,22 @@ const vocabulary=[
     "english": "the most; -est; (indicator for superlative)",
     "burmese": "အများဆုံး; အမြင့်ဆုံးအဆင့်ကို ဖော်ပြသော",
     "level": 2,
-    "example": "她",
-    "examplePinyin": "是",
-    "exampleEnglish": "我",
-    "exampleBurmese": "们",
+    "example": "她是我们班最高的学生。",
+    "examplePinyin": "Tā shì wǒmen bān zuì gāo de xuésheng.",
+    "exampleEnglish": "She is the tallest student in our class.",
+    "exampleBurmese": "သူမက ကျွန်တော်တို့အတန်းမှာ အရပ်အမြင့်ဆုံး ကျောင်းသူပါ။",
     "examples": [
       {
-        "chinese": "她",
-        "pinyin": "是",
-        "english": "我",
-        "burmese": "们"
+        "chinese": "她是我们班最高的学生。",
+        "pinyin": "Tā shì wǒmen bān zuì gāo de xuésheng.",
+        "english": "She is the tallest student in our class.",
+        "burmese": "သူမက ကျွန်တော်တို့အတန်းမှာ အရပ်အမြင့်ဆုံး ကျောင်းသူပါ။"
       },
       {
-        "chinese": "T",
-        "pinyin": "ā",
-        "english": " ",
-        "burmese": "s"
-      },
-      {
-        "chinese": "S",
-        "pinyin": "h",
-        "english": "e",
-        "burmese": " "
-      },
-      {
-        "chinese": "သ",
-        "pinyin": "ူ",
-        "english": "မ",
-        "burmese": "က"
+        "chinese": "我最喜欢春天。",
+        "pinyin": "Wǒ zuì xǐhuan chūntiān.",
+        "english": "I like spring the most.",
+        "burmese": "ကျွန်တော် နွေဦးရာသီကို အကြိုက်ဆုံးပါ။"
       }
     ]
   },
@@ -7904,34 +7580,22 @@ const vocabulary=[
     "english": "the left side; the left",
     "burmese": "ဘယ်ဘက်; ဘယ်ဖက်ခြမ်း",
     "level": 2,
-    "example": "邮",
-    "examplePinyin": "局",
-    "exampleEnglish": "在",
-    "exampleBurmese": "银",
+    "example": "邮局在银行的左边。",
+    "examplePinyin": "Yóujú zài yínháng de zuǒbian.",
+    "exampleEnglish": "The post office is to the left of the bank.",
+    "exampleBurmese": "စာတိုက်က ဘဏ်ရဲ့ ဘယ်ဘက်မှာ ရှိတယ်။",
     "examples": [
       {
-        "chinese": "邮",
-        "pinyin": "局",
-        "english": "在",
-        "burmese": "银"
+        "chinese": "邮局在银行的左边。",
+        "pinyin": "Yóujú zài yínháng de zuǒbian.",
+        "english": "The post office is to the left of the bank.",
+        "burmese": "စာတိုက်က ဘဏ်ရဲ့ ဘယ်ဘက်မှာ ရှိတယ်။"
       },
       {
-        "chinese": "Y",
-        "pinyin": "ó",
-        "english": "u",
-        "burmese": "j"
-      },
-      {
-        "chinese": "T",
-        "pinyin": "h",
-        "english": "e",
-        "burmese": " "
-      },
-      {
-        "chinese": "စ",
-        "pinyin": "ာ",
-        "english": "တ",
-        "burmese": "ိ"
+        "chinese": "请坐在我的左边。",
+        "pinyin": "Qǐng zuò zài wǒ de zuǒbian.",
+        "english": "Please sit on my left.",
+        "burmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်ဘယ်ဘက်မှာ ထိုင်ပါ။"
       }
     ]
   }
