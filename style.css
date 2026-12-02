@@ -205,3 +205,15 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 #courses .course-card-foot button:hover{text-decoration:underline}
 @media(max-width:900px){#courses .course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#courses.section{padding:48px 6%}#courses .section-heading{display:block}#courses .section-heading>p{margin-top:12px}#courses .course-intro-banner{align-items:flex-start;flex-direction:column}#courses .course-grid{grid-template-columns:1fr}#courses .course-card{min-height:205px}}
+
+/* HSK 1 Burmese vocabulary examples and Mandarin audio controls */
+.speak-button{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding:5px 9px;border:1px solid #ead8ca;border-radius:20px;background:#fff8f1;color:#982b2d;font:600 11px "DM Sans",sans-serif;cursor:pointer}
+.speak-button:hover{background:#982b2d;color:#fff}
+.vocab-word{font-size:16px;color:#282321}
+.vocab-example-row td{padding-top:0!important;padding-bottom:14px!important;background:#fcfaf7;white-space:normal}
+.vocab-example{padding:10px 14px;border-left:3px solid #b23a37;background:#fff;border-radius:0 8px 8px 0}
+.vocab-example strong{font-size:10px;letter-spacing:.04em;color:#98724f}
+.vocab-example p{margin:5px 0;font-size:11px;line-height:1.7}
+.example-chinese{font-family:"Noto Sans SC",sans-serif;font-size:15px!important;color:#282321}
+.example-pinyin{color:#9a7652;font-style:italic}.example-english{color:#756b63}.example-burmese{color:#4f6658}
+@media(max-width:650px){.vocab-table-wrap{overflow-x:auto}.vocab-table-wrap table{min-width:720px}}
