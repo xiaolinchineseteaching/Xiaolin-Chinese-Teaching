@@ -1,12 +1,12 @@
 const quizBank={
   "mcq": [
     {
-      "q": "What does 爱 mean?",
+      "q": "What does 爱 (ài) mean?",
       "options": [
         "love",
-        "wait",
-        "buy",
-        "walk"
+        "eight",
+        "Dad",
+        "cup; glass"
       ],
       "answer": 0,
       "why": "爱 (ài) means love.",
@@ -14,144 +14,5768 @@ const quizBank={
       "level": 1
     },
     {
-      "q": "What does 旁边 mean?",
+      "q": "What does 八 (bā) mean?",
       "options": [
-        "inside",
-        "beside; next to",
-        "behind",
-        "far away"
+        "dish (type of food); vegetables",
+        "tea",
+        "eat",
+        "eight"
+      ],
+      "answer": 3,
+      "why": "八 (bā) means eight.",
+      "example": "现在八点了。",
+      "level": 1
+    },
+    {
+      "q": "What does 爸爸 (bàba) mean?",
+      "options": [
+        "computer",
+        "television; TV",
+        "Dad",
+        "a dot; a little; o'clock"
+      ],
+      "answer": 2,
+      "why": "爸爸 (bàba) means Dad.",
+      "example": "我爸爸是老师。",
+      "level": 1
+    },
+    {
+      "q": "What does 杯子 (bēizi) mean?",
+      "options": [
+        "how much?; how many?",
+        "cup; glass",
+        "sorry",
+        "many"
       ],
       "answer": 1,
-      "why": "旁边 (pángbiān) means beside or next to.",
-      "example": "学校旁边有一家咖啡店。",
+      "why": "杯子 (bēizi) means cup; glass.",
+      "example": "请给我一个杯子。",
+      "level": 1
+    },
+    {
+      "q": "What does 北京 (Běijīng) mean?",
+      "options": [
+        "Beijing",
+        "minute; (measure word for time)",
+        "happy; glad",
+        "general measure word"
+      ],
+      "answer": 0,
+      "why": "北京 (Běijīng) means Beijing.",
+      "example": "我住在北京。",
+      "level": 1
+    },
+    {
+      "q": "What does 本 (běn) mean?",
+      "options": [
+        "number; day of a month",
+        "to drink",
+        "and; with",
+        "measure word for books"
+      ],
+      "answer": 3,
+      "why": "本 (běn) means measure word for books.",
+      "example": "这本书很好看。",
+      "level": 1
+    },
+    {
+      "q": "What does 不客气 (bú kèqi) mean?",
+      "options": [
+        "family; home",
+        "to be called",
+        "you're welcome; don't be polite",
+        "how many; several; a few"
+      ],
+      "answer": 2,
+      "why": "不客气 (bú kèqi) means you're welcome; don't be polite.",
+      "example": "谢谢你！——不客气！",
+      "level": 1
+    },
+    {
+      "q": "What does 不 (bù) mean?",
+      "options": [
+        "come; arrive; ever since; next",
+        "no; not",
+        "see; catch sight of",
+        "lump; piece; sum of money"
+      ],
+      "answer": 1,
+      "why": "不 (bù) means no; not.",
+      "example": "今天我不去学校。",
+      "level": 1
+    },
+    {
+      "q": "What does 菜 (cài) mean?",
+      "options": [
+        "dish (type of food); vegetables",
+        "six",
+        "mom; mum",
+        "indicates a yes/no question (added to a statement)"
+      ],
+      "answer": 0,
+      "why": "菜 (cài) means dish (type of food); vegetables.",
+      "example": "妈妈做了很多菜。",
+      "level": 1
+    },
+    {
+      "q": "What does 茶 (chá) mean?",
+      "options": [
+        "(cooked) rice",
+        "tomorrow",
+        "name",
+        "tea"
+      ],
+      "answer": 3,
+      "why": "茶 (chá) means tea.",
+      "example": "这杯茶很好喝。",
+      "level": 1
+    },
+    {
+      "q": "What does 吃 (chī) mean?",
+      "options": [
+        "you (singular)",
+        "year",
+        "eat",
+        "can; be able"
+      ],
+      "answer": 2,
+      "why": "吃 (chī) means eat.",
+      "example": "你想吃什么？",
+      "level": 1
+    },
+    {
+      "q": "What does 出租车 (chūzūchē) mean?",
+      "options": [
+        "in front",
+        "taxi; cab",
+        "seven",
+        "money; coin"
+      ],
+      "answer": 1,
+      "why": "出租车 (chūzūchē) means taxi; cab.",
+      "example": "那辆出租车很贵。",
+      "level": 1
+    },
+    {
+      "q": "What does 打电话 (dǎ diànhuà) mean?",
+      "options": [
+        "make a phone call",
+        "recognize; know (a person)",
+        "three",
+        "shop; store"
+      ],
+      "answer": 0,
+      "why": "打电话 (dǎ diànhuà) means make a phone call.",
+      "example": "我晚上给妈妈打电话。",
+      "level": 1
+    },
+    {
+      "q": "What does 大 (dà) mean?",
+      "options": [
+        "what? (replaces the noun to turn a statement into a question)",
+        "ten",
+        "time",
+        "big; large"
+      ],
+      "answer": 3,
+      "why": "大 (dà) means big; large.",
+      "example": "这个苹果很大。",
+      "level": 1
+    },
+    {
+      "q": "What does 的 (de) mean?",
+      "options": [
+        "speak",
+        "four",
+        "indicates possession, like adding 's to a noun",
+        "to sleep; go to bed"
+      ],
+      "answer": 2,
+      "why": "的 (de) means indicates possession, like adding 's to a noun.",
+      "example": "这是我的书。",
+      "level": 1
+    },
+    {
+      "q": "What does 点 (diǎn) mean?",
+      "options": [
+        "fellow student; schoolmate",
+        "a dot; a little; o'clock",
+        "weather",
+        "listen; hear"
+      ],
+      "answer": 1,
+      "why": "点 (diǎn) means a dot; a little; o'clock.",
+      "example": "请给我一点水。",
+      "level": 1
+    },
+    {
+      "q": "What does 电脑 (diànnǎo) mean?",
+      "options": [
+        "computer",
+        "to like",
+        "fall; below",
+        "afternoon"
+      ],
+      "answer": 0,
+      "why": "电脑 (diànnǎo) means computer.",
+      "example": "我的电脑在桌子上。",
+      "level": 1
+    },
+    {
+      "q": "What does 电视 (diànshì) mean?",
+      "options": [
+        "small; young",
+        "young lady; miss; Ms.",
+        "some; few; several",
+        "television; TV"
+      ],
+      "answer": 3,
+      "why": "电视 (diànshì) means television; TV.",
+      "example": "电视在客厅里。",
+      "level": 1
+    },
+    {
+      "q": "What does 电影 (diànyǐng) mean?",
+      "options": [
+        "school",
+        "one; once; a",
+        "movie; film",
+        "learn; to study"
+      ],
+      "answer": 2,
+      "why": "电影 (diànyǐng) means movie; film.",
+      "example": "我们晚上去看电影。",
+      "level": 1
+    },
+    {
+      "q": "What does 东西 (dōngxi) mean?",
+      "options": [
+        "moon; month",
+        "things; stuff",
+        "a bit; a few",
+        "have"
+      ],
+      "answer": 1,
+      "why": "东西 (dōngxi) means things; stuff.",
+      "example": "你买了什么东西？",
+      "level": 1
+    },
+    {
+      "q": "What does 都 (dōu) mean?",
+      "options": [
+        "all; both",
+        "this",
+        "China",
+        "noon; midday"
+      ],
+      "answer": 0,
+      "why": "都 (dōu) means all; both.",
+      "example": "我们都是学生。",
+      "level": 1
+    },
+    {
+      "q": "What does 读 (dú) mean?",
+      "options": [
+        "love",
+        "eight",
+        "Dad",
+        "to read; to study"
+      ],
+      "answer": 3,
+      "why": "读 (dú) means to read; to study.",
+      "example": "请读这个句子。",
+      "level": 1
+    },
+    {
+      "q": "What does 对不起 (duìbuqǐ) mean?",
+      "options": [
+        "dish (type of food); vegetables",
+        "tea",
+        "sorry",
+        "no; not"
+      ],
+      "answer": 2,
+      "why": "对不起 (duìbuqǐ) means sorry.",
+      "example": "对不起，我来晚了。",
+      "level": 1
+    },
+    {
+      "q": "What does 多 (duō) mean?",
+      "options": [
+        "computer",
+        "many",
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock"
+      ],
+      "answer": 1,
+      "why": "多 (duō) means many.",
+      "example": "你吃得多吗？",
+      "level": 1
+    },
+    {
+      "q": "What does 多少 (duōshao) mean?",
+      "options": [
+        "how much?; how many?",
+        "to read; to study",
+        "sorry",
+        "many"
+      ],
+      "answer": 0,
+      "why": "多少 (duōshao) means how much?; how many?.",
+      "example": "这个杯子多少钱？",
+      "level": 1
+    },
+    {
+      "q": "What does 儿子 (érzi) mean?",
+      "options": [
+        "minute; (measure word for time)",
+        "happy; glad",
+        "general measure word",
+        "son"
+      ],
+      "answer": 3,
+      "why": "儿子 (érzi) means son.",
+      "example": "我儿子喜欢看书。",
+      "level": 1
+    },
+    {
+      "q": "What does 二 (èr) mean?",
+      "options": [
+        "to drink",
+        "and; with",
+        "two",
+        "number; day of a month"
+      ],
+      "answer": 2,
+      "why": "二 (èr) means two.",
+      "example": "我有两个苹果。",
+      "level": 1
+    },
+    {
+      "q": "What does 饭店 (fàndiàn) mean?",
+      "options": [
+        "to be called",
+        "restaurant; hotel",
+        "how many; several; a few",
+        "family; home"
+      ],
+      "answer": 1,
+      "why": "饭店 (fàndiàn) means restaurant; hotel.",
+      "example": "这家饭店很好。",
+      "level": 1
+    },
+    {
+      "q": "What does 飞机 (fēijī) mean?",
+      "options": [
+        "airplane",
+        "see; catch sight of",
+        "lump; piece; sum of money",
+        "come; arrive; ever since; next"
+      ],
+      "answer": 0,
+      "why": "飞机 (fēijī) means airplane.",
+      "example": "我明天坐飞机去北京。",
+      "level": 1
+    },
+    {
+      "q": "What does 分钟 (fēnzhōng) mean?",
+      "options": [
+        "six",
+        "mom; mum",
+        "indicates a yes/no question (added to a statement)",
+        "minute; (measure word for time)"
+      ],
+      "answer": 3,
+      "why": "分钟 (fēnzhōng) means minute; (measure word for time).",
+      "example": "从家到学校要二十分钟。",
+      "level": 1
+    },
+    {
+      "q": "What does 高兴 (gāoxìng) mean?",
+      "options": [
+        "tomorrow",
+        "name",
+        "happy; glad",
+        "(cooked) rice"
+      ],
+      "answer": 2,
+      "why": "高兴 (gāoxìng) means happy; glad.",
+      "example": "今天见到你，我很高兴。",
+      "level": 1
+    },
+    {
+      "q": "What does 个 (ge) mean?",
+      "options": [
+        "year",
+        "general measure word",
+        "can; be able",
+        "you (singular)"
+      ],
+      "answer": 1,
+      "why": "个 (ge) means general measure word.",
+      "example": "请给我一个苹果。",
+      "level": 1
+    },
+    {
+      "q": "What does 工作 (gōngzuò) mean?",
+      "options": [
+        "work; a job",
+        "seven",
+        "money; coin",
+        "in front"
+      ],
+      "answer": 0,
+      "why": "工作 (gōngzuò) means work; a job.",
+      "example": "我爸爸在医院工作。",
+      "level": 1
+    },
+    {
+      "q": "What does 狗 (gǒu) mean?",
+      "options": [
+        "recognize; know (a person)",
+        "three",
+        "shop; store",
+        "dog"
+      ],
+      "answer": 3,
+      "why": "狗 (gǒu) means dog.",
+      "example": "那只狗很可爱。",
+      "level": 1
+    },
+    {
+      "q": "What does 汉语 (Hànyǔ) mean?",
+      "options": [
+        "ten",
+        "time",
+        "Chinese language",
+        "what? (replaces the noun to turn a statement into a question)"
+      ],
+      "answer": 2,
+      "why": "汉语 (Hànyǔ) means Chinese language.",
+      "example": "我每天学习汉语。",
+      "level": 1
+    },
+    {
+      "q": "What does 好 (hǎo) mean?",
+      "options": [
+        "four",
+        "good",
+        "to sleep; go to bed",
+        "speak"
+      ],
+      "answer": 1,
+      "why": "好 (hǎo) means good.",
+      "example": "今天天气很好。",
+      "level": 1
+    },
+    {
+      "q": "What does 号 (hào) mean?",
+      "options": [
+        "number; day of a month",
+        "weather",
+        "listen; hear",
+        "fellow student; schoolmate"
+      ],
+      "answer": 0,
+      "why": "号 (hào) means number; day of a month.",
+      "example": "今天是几月几号？",
+      "level": 1
+    },
+    {
+      "q": "What does 喝 (hē) mean?",
+      "options": [
+        "to like",
+        "fall; below",
+        "afternoon",
+        "to drink"
+      ],
+      "answer": 3,
+      "why": "喝 (hē) means to drink.",
+      "example": "你想喝茶还是水？",
+      "level": 1
+    },
+    {
+      "q": "What does 和 (hé) mean?",
+      "options": [
+        "young lady; miss; Ms.",
+        "some; few; several",
+        "and; with",
+        "small; young"
+      ],
+      "answer": 2,
+      "why": "和 (hé) means and; with.",
+      "example": "我和朋友去看电影。",
+      "level": 1
+    },
+    {
+      "q": "What does 很 (hěn) mean?",
+      "options": [
+        "one; once; a",
+        "very; quite",
+        "learn; to study",
+        "school"
+      ],
+      "answer": 1,
+      "why": "很 (hěn) means very; quite.",
+      "example": "这个电影很好看。",
+      "level": 1
+    },
+    {
+      "q": "What does 后面 (hòumian) mean?",
+      "options": [
+        "back; behind",
+        "a bit; a few",
+        "have",
+        "moon; month"
+      ],
+      "answer": 0,
+      "why": "后面 (hòumian) means back; behind.",
+      "example": "学校在我家后面。",
+      "level": 1
+    },
+    {
+      "q": "What does 回 (huí) mean?",
+      "options": [
+        "this",
+        "China",
+        "noon; midday",
+        "to return; to reply; to go back"
+      ],
+      "answer": 3,
+      "why": "回 (huí) means to return; to reply; to go back.",
+      "example": "他明天回来。",
+      "level": 1
+    },
+    {
+      "q": "What does 会 (huì) mean?",
+      "options": [
+        "eight",
+        "Dad",
+        "know how to",
+        "love"
+      ],
+      "answer": 2,
+      "why": "会 (huì) means know how to.",
+      "example": "我会说一点儿汉语。",
+      "level": 1
+    },
+    {
+      "q": "What does 几 (jǐ) mean?",
+      "options": [
+        "tea",
+        "how many; several; a few",
+        "no; not",
+        "dish (type of food); vegetables"
+      ],
+      "answer": 1,
+      "why": "几 (jǐ) means how many; several; a few.",
+      "example": "你买了几个苹果？",
+      "level": 1
+    },
+    {
+      "q": "What does 家 (jiā) mean?",
+      "options": [
+        "family; home",
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock",
+        "computer"
+      ],
+      "answer": 0,
+      "why": "家 (jiā) means family; home.",
+      "example": "我家在学校附近。",
+      "level": 1
+    },
+    {
+      "q": "What does 叫 (jiào) mean?",
+      "options": [
+        "to read; to study",
+        "sorry",
+        "many",
+        "to be called"
+      ],
+      "answer": 3,
+      "why": "叫 (jiào) means to be called.",
+      "example": "她叫什么名字？",
+      "level": 1
+    },
+    {
+      "q": "What does 今天 (jīntiān) mean?",
+      "options": [
+        "minute; (measure word for time)",
+        "happy; glad",
+        "today",
+        "airplane"
+      ],
+      "answer": 2,
+      "why": "今天 (jīntiān) means today.",
+      "example": "今天我不去学校。",
+      "level": 1
+    },
+    {
+      "q": "What does 九 (jiǔ) mean?",
+      "options": [
+        "to drink",
+        "nine",
+        "good",
+        "number; day of a month"
+      ],
+      "answer": 1,
+      "why": "九 (jiǔ) means nine.",
+      "example": "现在九点了。",
+      "level": 1
+    },
+    {
+      "q": "What does 开 (kāi) mean?",
+      "options": [
+        "to open; to start; to operate (a vehicle)",
+        "know how to",
+        "how many; several; a few",
+        "family; home"
+      ],
+      "answer": 0,
+      "why": "开 (kāi) means to open; to start; to operate (a vehicle).",
+      "example": "请开门。",
+      "level": 1
+    },
+    {
+      "q": "What does 看 (kàn) mean?",
+      "options": [
+        "see; catch sight of",
+        "lump; piece; sum of money",
+        "come; arrive; ever since; next",
+        "see; look at; to watch"
+      ],
+      "answer": 3,
+      "why": "看 (kàn) means see; look at; to watch.",
+      "example": "晚上我们一起看电视。",
+      "level": 1
+    },
+    {
+      "q": "What does 看见 (kànjiàn) mean?",
+      "options": [
+        "mom; mum",
+        "indicates a yes/no question (added to a statement)",
+        "see; catch sight of",
+        "six"
+      ],
+      "answer": 2,
+      "why": "看见 (kànjiàn) means see; catch sight of.",
+      "example": "我在学校看见老师了。",
+      "level": 1
+    },
+    {
+      "q": "What does 块 (kuài) mean?",
+      "options": [
+        "name",
+        "lump; piece; sum of money",
+        "(cooked) rice",
+        "tomorrow"
+      ],
+      "answer": 1,
+      "why": "块 (kuài) means lump; piece; sum of money.",
+      "example": "我买了两块蛋糕。",
+      "level": 1
+    },
+    {
+      "q": "What does 来 (lái) mean?",
+      "options": [
+        "come; arrive; ever since; next",
+        "can; be able",
+        "you (singular)",
+        "year"
+      ],
+      "answer": 0,
+      "why": "来 (lái) means come; arrive; ever since; next.",
+      "example": "你什么时候来我家？",
+      "level": 1
+    },
+    {
+      "q": "What does 老师 (lǎoshī) mean?",
+      "options": [
+        "seven",
+        "money; coin",
+        "in front",
+        "teacher"
+      ],
+      "answer": 3,
+      "why": "老师 (lǎoshī) means teacher.",
+      "example": "老师，我有一个问题。",
+      "level": 1
+    },
+    {
+      "q": "What does 了 (le) mean?",
+      "options": [
+        "three",
+        "shop; store",
+        "indicates a completed or finished action",
+        "recognize; know (a person)"
+      ],
+      "answer": 2,
+      "why": "了 (le) means indicates a completed or finished action.",
+      "example": "我吃了米饭。",
+      "level": 1
+    },
+    {
+      "q": "What does 冷 (lěng) mean?",
+      "options": [
+        "time",
+        "cold",
+        "what? (replaces the noun to turn a statement into a question)",
+        "ten"
+      ],
+      "answer": 1,
+      "why": "冷 (lěng) means cold.",
+      "example": "我不喜欢喝冷水。",
+      "level": 1
+    },
+    {
+      "q": "What does 里 (lǐ) mean?",
+      "options": [
+        "inside; Chinese mile (~.5 km)",
+        "to sleep; go to bed",
+        "speak",
+        "four"
+      ],
+      "answer": 0,
+      "why": "里 (lǐ) means inside; Chinese mile (~.5 km).",
+      "example": "我的手机在包里。",
+      "level": 1
+    },
+    {
+      "q": "What does 六 (liù) mean?",
+      "options": [
+        "weather",
+        "listen; hear",
+        "fellow student; schoolmate",
+        "six"
+      ],
+      "answer": 3,
+      "why": "六 (liù) means six.",
+      "example": "现在六点半。",
+      "level": 1
+    },
+    {
+      "q": "What does 妈妈 (māma) mean?",
+      "options": [
+        "fall; below",
+        "afternoon",
+        "mom; mum",
+        "to like"
+      ],
+      "answer": 2,
+      "why": "妈妈 (māma) means mom; mum.",
+      "example": "妈妈今天去商店。",
+      "level": 1
+    },
+    {
+      "q": "What does 吗 (ma) mean?",
+      "options": [
+        "some; few; several",
+        "indicates a yes/no question (added to a statement)",
+        "small; young",
+        "young lady; miss; Ms."
+      ],
+      "answer": 1,
+      "why": "吗 (ma) means indicates a yes/no question (added to a statement).",
+      "example": "你今天有时间吗？",
+      "level": 1
+    },
+    {
+      "q": "What does 买 (mǎi) mean?",
+      "options": [
+        "to buy",
+        "learn; to study",
+        "school",
+        "one; once; a"
+      ],
+      "answer": 0,
+      "why": "买 (mǎi) means to buy.",
+      "example": "我想买一本汉语书。",
+      "level": 1
+    },
+    {
+      "q": "What does 猫 (māo) mean?",
+      "options": [
+        "a bit; a few",
+        "have",
+        "moon; month",
+        "cat"
+      ],
+      "answer": 3,
+      "why": "猫 (māo) means cat.",
+      "example": "那只猫喜欢睡觉。",
+      "level": 1
+    },
+    {
+      "q": "What does 没关系 (méi guānxi) mean?",
+      "options": [
+        "China",
+        "noon; midday",
+        "it doesn't matter; never mind",
+        "this"
+      ],
+      "answer": 2,
+      "why": "没关系 (méi guānxi) means it doesn't matter; never mind.",
+      "example": "对不起，我来晚了。——没关系。",
+      "level": 1
+    },
+    {
+      "q": "What does 没有 (méiyǒu) mean?",
+      "options": [
+        "Dad",
+        "not have; there is not",
+        "love",
+        "eight"
+      ],
+      "answer": 1,
+      "why": "没有 (méiyǒu) means not have; there is not.",
+      "example": "桌子上没有水。",
+      "level": 1
+    },
+    {
+      "q": "What does 米饭 (mǐfàn) mean?",
+      "options": [
+        "(cooked) rice",
+        "no; not",
+        "dish (type of food); vegetables",
+        "tea"
+      ],
+      "answer": 0,
+      "why": "米饭 (mǐfàn) means (cooked) rice.",
+      "example": "我每天中午吃米饭。",
+      "level": 1
+    },
+    {
+      "q": "What does 明天 (míngtiān) mean?",
+      "options": [
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock",
+        "computer",
+        "tomorrow"
+      ],
+      "answer": 3,
+      "why": "明天 (míngtiān) means tomorrow.",
+      "example": "明天是星期六。",
+      "level": 1
+    },
+    {
+      "q": "What does 名字 (míngzi) mean?",
+      "options": [
+        "sorry",
+        "many",
+        "name",
+        "to read; to study"
+      ],
+      "answer": 2,
+      "why": "名字 (míngzi) means name.",
+      "example": "你的名字是什么？",
+      "level": 1
+    },
+    {
+      "q": "What does 哪 (nǎa) mean?",
+      "options": [
+        "happy; glad",
+        "which; how",
+        "airplane",
+        "minute; (measure word for time)"
+      ],
+      "answer": 1,
+      "why": "哪 (nǎa) means which; how.",
+      "example": "你要喝哪种茶？",
+      "level": 1
+    },
+    {
+      "q": "What does 哪儿 (nǎr) mean?",
+      "options": [
+        "where? (Beijing accent)",
+        "good",
+        "number; day of a month",
+        "to drink"
+      ],
+      "answer": 0,
+      "why": "哪儿 (nǎr) means where? (Beijing accent).",
+      "example": "你家在哪儿？",
+      "level": 1
+    },
+    {
+      "q": "What does 那 (nà) mean?",
+      "options": [
+        "know how to",
+        "how many; several; a few",
+        "family; home",
+        "that; then"
+      ],
+      "answer": 3,
+      "why": "那 (nà) means that; then.",
+      "example": "那本书是我的。",
+      "level": 1
+    },
+    {
+      "q": "What does 呢 (ne) mean?",
+      "options": [
+        "see; catch sight of",
+        "lump; piece; sum of money",
+        "indicates a question; how about...?",
+        "see; look at; to watch"
+      ],
+      "answer": 2,
+      "why": "呢 (ne) means indicates a question; how about...?.",
+      "example": "我喜欢喝茶，你呢？",
+      "level": 1
+    },
+    {
+      "q": "What does 能 (néng) mean?",
+      "options": [
+        "mom; mum",
+        "can; be able",
+        "inside; Chinese mile (~.5 km)",
+        "six"
+      ],
+      "answer": 1,
+      "why": "能 (néng) means can; be able.",
+      "example": "你能听懂汉语吗？",
+      "level": 1
+    },
+    {
+      "q": "What does 你 (nǐ) mean?",
+      "options": [
+        "you (singular)",
+        "not have; there is not",
+        "(cooked) rice",
+        "tomorrow"
+      ],
+      "answer": 0,
+      "why": "你 (nǐ) means you (singular).",
+      "example": "你是我的好朋友。",
+      "level": 1
+    },
+    {
+      "q": "What does 年 (nián) mean?",
+      "options": [
+        "indicates a question; how about...?",
+        "can; be able",
+        "you (singular)",
+        "year"
+      ],
+      "answer": 3,
+      "why": "年 (nián) means year.",
+      "example": "明年我想去北京。",
+      "level": 1
+    },
+    {
+      "q": "What does 女儿 (nǚ'ér) mean?",
+      "options": [
+        "money; coin",
+        "in front",
+        "daughter",
+        "seven"
+      ],
+      "answer": 2,
+      "why": "女儿 (nǚ'ér) means daughter.",
+      "example": "我女儿今年六岁。",
+      "level": 1
+    },
+    {
+      "q": "What does 朋友 (péngyou) mean?",
+      "options": [
+        "shop; store",
+        "friend",
+        "recognize; know (a person)",
+        "three"
+      ],
+      "answer": 1,
+      "why": "朋友 (péngyou) means friend.",
+      "example": "他是我的好朋友。",
+      "level": 1
+    },
+    {
+      "q": "What does 漂亮 (piàoliang) mean?",
+      "options": [
+        "pretty; beautiful",
+        "what? (replaces the noun to turn a statement into a question)",
+        "ten",
+        "time"
+      ],
+      "answer": 0,
+      "why": "漂亮 (piàoliang) means pretty; beautiful.",
+      "example": "这件衣服很漂亮。",
+      "level": 1
+    },
+    {
+      "q": "What does 苹果 (píngguǒ) mean?",
+      "options": [
+        "to sleep; go to bed",
+        "speak",
+        "four",
+        "apple"
+      ],
+      "answer": 3,
+      "why": "苹果 (píngguǒ) means apple.",
+      "example": "这个苹果很甜。",
+      "level": 1
+    },
+    {
+      "q": "What does 七 (qī) mean?",
+      "options": [
+        "listen; hear",
+        "fellow student; schoolmate",
+        "seven",
+        "weather"
+      ],
+      "answer": 2,
+      "why": "七 (qī) means seven.",
+      "example": "我妹妹今年七岁。",
+      "level": 1
+    },
+    {
+      "q": "What does 钱 (qián) mean?",
+      "options": [
+        "afternoon",
+        "money; coin",
+        "to like",
+        "fall; below"
+      ],
+      "answer": 1,
+      "why": "钱 (qián) means money; coin.",
+      "example": "我没有很多钱。",
+      "level": 1
+    },
+    {
+      "q": "What does 前面 (qiánmiàn) mean?",
+      "options": [
+        "in front",
+        "small; young",
+        "young lady; miss; Ms.",
+        "some; few; several"
+      ],
+      "answer": 0,
+      "why": "前面 (qiánmiàn) means in front.",
+      "example": "学校在商店前面。",
+      "level": 1
+    },
+    {
+      "q": "What does 请 (qǐng) mean?",
+      "options": [
+        "learn; to study",
+        "school",
+        "one; once; a",
+        "please; invite; to treat someone to something"
+      ],
+      "answer": 3,
+      "why": "请 (qǐng) means please; invite; to treat someone to something.",
+      "example": "我请朋友吃饭。",
+      "level": 1
+    },
+    {
+      "q": "What does 去 (qù) mean?",
+      "options": [
+        "have",
+        "moon; month",
+        "go; to leave",
+        "a bit; a few"
+      ],
+      "answer": 2,
+      "why": "去 (qù) means go; to leave.",
+      "example": "我们周末去北京。",
+      "level": 1
+    },
+    {
+      "q": "What does 热 (rè) mean?",
+      "options": [
+        "noon; midday",
+        "heat; hot",
+        "this",
+        "China"
+      ],
+      "answer": 1,
+      "why": "热 (rè) means heat; hot.",
+      "example": "我不想喝热水。",
+      "level": 1
+    },
+    {
+      "q": "What does 人 (rén) mean?",
+      "options": [
+        "person; man; people",
+        "love",
+        "eight",
+        "Dad"
+      ],
+      "answer": 0,
+      "why": "人 (rén) means person; man; people.",
+      "example": "教室里有很多人。",
+      "level": 1
+    },
+    {
+      "q": "What does 认识 (rènshi) mean?",
+      "options": [
+        "no; not",
+        "dish (type of food); vegetables",
+        "tea",
+        "recognize; know (a person)"
+      ],
+      "answer": 3,
+      "why": "认识 (rènshi) means recognize; know (a person).",
+      "example": "我认识那个学生。",
+      "level": 1
+    },
+    {
+      "q": "What does 三 (sān) mean?",
+      "options": [
+        "a dot; a little; o'clock",
+        "computer",
+        "three",
+        "indicates possession, like adding 's to a noun"
+      ],
+      "answer": 2,
+      "why": "三 (sān) means three.",
+      "example": "我有三个姐姐。",
+      "level": 1
+    },
+    {
+      "q": "What does 商店 (shāngdiàn) mean?",
+      "options": [
+        "many",
+        "shop; store",
+        "to read; to study",
+        "sorry"
+      ],
+      "answer": 1,
+      "why": "商店 (shāngdiàn) means shop; store.",
+      "example": "这家商店很大。",
+      "level": 1
+    },
+    {
+      "q": "What does 上 (shàng) mean?",
+      "options": [
+        "above; up",
+        "airplane",
+        "minute; (measure word for time)",
+        "happy; glad"
+      ],
+      "answer": 0,
+      "why": "上 (shàng) means above; up.",
+      "example": "书在桌子上。",
+      "level": 1
+    },
+    {
+      "q": "What does 上午 (shàngwǔ) mean?",
+      "options": [
+        "good",
+        "number; day of a month",
+        "to drink",
+        "late morning (before noon)"
+      ],
+      "answer": 3,
+      "why": "上午 (shàngwǔ) means late morning (before noon).",
+      "example": "上午我在家看书。",
+      "level": 1
+    },
+    {
+      "q": "What does 少 (shǎo) mean?",
+      "options": [
+        "how many; several; a few",
+        "family; home",
+        "few; little",
+        "know how to"
+      ],
+      "answer": 2,
+      "why": "少 (shǎo) means few; little.",
+      "example": "今天来的人很少。",
+      "level": 1
+    },
+    {
+      "q": "What does 谁 (shéi) mean?",
+      "options": [
+        "lump; piece; sum of money",
+        "who",
+        "see; look at; to watch",
+        "see; catch sight of"
+      ],
+      "answer": 1,
+      "why": "谁 (shéi) means who.",
+      "example": "谁想喝茶？",
+      "level": 1
+    },
+    {
+      "q": "What does 什么 (shénme) mean?",
+      "options": [
+        "what? (replaces the noun to turn a statement into a question)",
+        "inside; Chinese mile (~.5 km)",
+        "six",
+        "mom; mum"
+      ],
+      "answer": 0,
+      "why": "什么 (shénme) means what? (replaces the noun to turn a statement into a question).",
+      "example": "你想吃什么？",
+      "level": 1
+    },
+    {
+      "q": "What does 十 (shí) mean?",
+      "options": [
+        "not have; there is not",
+        "(cooked) rice",
+        "tomorrow",
+        "ten"
+      ],
+      "answer": 3,
+      "why": "十 (shí) means ten.",
+      "example": "现在十点了。",
+      "level": 1
+    },
+    {
+      "q": "What does 时候 (shíhou) mean?",
+      "options": [
+        "can; be able",
+        "you (singular)",
+        "time",
+        "indicates a question; how about...?"
+      ],
+      "answer": 2,
+      "why": "时候 (shíhou) means time.",
+      "example": "你什么时候回家？",
+      "level": 1
+    },
+    {
+      "q": "What does 是 (shì) mean?",
+      "options": [
+        "money; coin",
+        "be; is; are; am",
+        "apple",
+        "seven"
+      ],
+      "answer": 1,
+      "why": "是 (shì) means be; is; are; am.",
+      "example": "今天是星期一。",
+      "level": 1
+    },
+    {
+      "q": "What does 书 (shū) mean?",
+      "options": [
+        "book; letter",
+        "person; man; people",
+        "recognize; know (a person)",
+        "three"
+      ],
+      "answer": 0,
+      "why": "书 (shū) means book; letter.",
+      "example": "我喜欢看中文书。",
+      "level": 1
+    },
+    {
+      "q": "What does 水 (shuǐ) mean?",
+      "options": [
+        "who",
+        "what? (replaces the noun to turn a statement into a question)",
+        "ten",
+        "water"
+      ],
+      "answer": 3,
+      "why": "水 (shuǐ) means water.",
+      "example": "多喝水对身体好。",
+      "level": 1
+    },
+    {
+      "q": "What does 水果 (shuǐguǒ) mean?",
+      "options": [
+        "speak",
+        "four",
+        "fruit",
+        "to sleep; go to bed"
+      ],
+      "answer": 2,
+      "why": "水果 (shuǐguǒ) means fruit.",
+      "example": "我喜欢吃水果。",
+      "level": 1
+    },
+    {
+      "q": "What does 睡觉 (shuì jiào) mean?",
+      "options": [
+        "fellow student; schoolmate",
+        "to sleep; go to bed",
+        "weather",
+        "listen; hear"
+      ],
+      "answer": 1,
+      "why": "睡觉 (shuì jiào) means to sleep; go to bed.",
+      "example": "我想睡觉了。",
+      "level": 1
+    },
+    {
+      "q": "What does 说 (shuō) mean?",
+      "options": [
+        "speak",
+        "to like",
+        "fall; below",
+        "afternoon"
+      ],
+      "answer": 0,
+      "why": "说 (shuō) means speak.",
+      "example": "请你慢一点儿说。",
+      "level": 1
+    },
+    {
+      "q": "What does 四 (sì) mean?",
+      "options": [
+        "small; young",
+        "young lady; miss; Ms.",
+        "some; few; several",
+        "four"
+      ],
+      "answer": 3,
+      "why": "四 (sì) means four.",
+      "example": "现在是四点。",
+      "level": 1
+    },
+    {
+      "q": "What does 岁 (suì) mean?",
+      "options": [
+        "school",
+        "one; once; a",
+        "years old; age",
+        "learn; to study"
+      ],
+      "answer": 2,
+      "why": "岁 (suì) means years old; age.",
+      "example": "我妹妹今年六岁。",
+      "level": 1
+    },
+    {
+      "q": "What does 他 (tā) mean?",
+      "options": [
+        "moon; month",
+        "he; him",
+        "a bit; a few",
+        "have"
+      ],
+      "answer": 1,
+      "why": "他 (tā) means he; him.",
+      "example": "他今天不在家。",
+      "level": 1
+    },
+    {
+      "q": "What does 她 (tā) mean?",
+      "options": [
+        "she",
+        "this",
+        "China",
+        "noon; midday"
+      ],
+      "answer": 0,
+      "why": "她 (tā) means she.",
+      "example": "她喜欢喝茶。",
+      "level": 1
+    },
+    {
+      "q": "What does 太 (tài) mean?",
+      "options": [
+        "love",
+        "eight",
+        "Dad",
+        "too (much)"
+      ],
+      "answer": 3,
+      "why": "太 (tài) means too (much).",
+      "example": "这本书太贵了。",
+      "level": 1
+    },
+    {
+      "q": "What does 天气 (tiānqì) mean?",
+      "options": [
+        "dish (type of food); vegetables",
+        "tea",
+        "weather",
+        "no; not"
+      ],
+      "answer": 2,
+      "why": "天气 (tiānqì) means weather.",
+      "example": "今天天气很好。",
+      "level": 1
+    },
+    {
+      "q": "What does 听 (tīng) mean?",
+      "options": [
+        "computer",
+        "listen; hear",
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock"
+      ],
+      "answer": 1,
+      "why": "听 (tīng) means listen; hear.",
+      "example": "请认真听老师说。",
+      "level": 1
+    },
+    {
+      "q": "What does 同学 (tóngxué) mean?",
+      "options": [
+        "fellow student; schoolmate",
+        "to read; to study",
+        "sorry",
+        "many"
+      ],
+      "answer": 0,
+      "why": "同学 (tóngxué) means fellow student; schoolmate.",
+      "example": "他是我的大学同学。",
+      "level": 1
+    },
+    {
+      "q": "What does 喂 (wèi) mean?",
+      "options": [
+        "airplane",
+        "minute; (measure word for time)",
+        "happy; glad",
+        "hello (on the phone)"
+      ],
+      "answer": 3,
+      "why": "喂 (wèi) means hello (on the phone).",
+      "example": "喂，请问是王先生吗？",
+      "level": 1
+    },
+    {
+      "q": "What does 我 (wǒ) mean?",
+      "options": [
+        "number; day of a month",
+        "to drink",
+        "I; me",
+        "good"
+      ],
+      "answer": 2,
+      "why": "我 (wǒ) means I; me.",
+      "example": "我是新加坡人。",
+      "level": 1
+    },
+    {
+      "q": "What does 我们 (wǒmen) mean?",
+      "options": [
+        "family; home",
+        "we; us",
+        "know how to",
+        "how many; several; a few"
+      ],
+      "answer": 1,
+      "why": "我们 (wǒmen) means we; us.",
+      "example": "我们一起做作业吧。",
+      "level": 1
+    },
+    {
+      "q": "What does 五 (wǔ) mean?",
+      "options": [
+        "five",
+        "see; look at; to watch",
+        "see; catch sight of",
+        "lump; piece; sum of money"
+      ],
+      "answer": 0,
+      "why": "五 (wǔ) means five.",
+      "example": "我有五本中文书。",
+      "level": 1
+    },
+    {
+      "q": "What does 喜欢 (xǐhuan) mean?",
+      "options": [
+        "inside; Chinese mile (~.5 km)",
+        "six",
+        "mom; mum",
+        "to like"
+      ],
+      "answer": 3,
+      "why": "喜欢 (xǐhuan) means to like.",
+      "example": "你喜欢什么颜色？",
+      "level": 1
+    },
+    {
+      "q": "What does 下 (xià) mean?",
+      "options": [
+        "(cooked) rice",
+        "tomorrow",
+        "fall; below",
+        "not have; there is not"
+      ],
+      "answer": 2,
+      "why": "下 (xià) means fall; below.",
+      "example": "猫在桌子下。",
+      "level": 1
+    },
+    {
+      "q": "What does 下午 (xiàwǔ) mean?",
+      "options": [
+        "you (singular)",
+        "afternoon",
+        "indicates a question; how about...?",
+        "can; be able"
+      ],
+      "answer": 1,
+      "why": "下午 (xiàwǔ) means afternoon.",
+      "example": "下午我们去商店买东西。",
+      "level": 1
+    },
+    {
+      "q": "What does 下雨 (xiàyǔ) mean?",
+      "options": [
+        "to rain",
+        "apple",
+        "seven",
+        "money; coin"
+      ],
+      "answer": 0,
+      "why": "下雨 (xiàyǔ) means to rain.",
+      "example": "外面正在下雨。",
+      "level": 1
+    },
+    {
+      "q": "What does 先生 (xiānsheng) mean?",
+      "options": [
+        "person; man; people",
+        "recognize; know (a person)",
+        "three",
+        "Mr.; Sir"
+      ],
+      "answer": 3,
+      "why": "先生 (xiānsheng) means Mr.; Sir.",
+      "example": "先生，请问洗手间在哪儿？",
+      "level": 1
+    },
+    {
+      "q": "What does 现在 (xiànzài) mean?",
+      "options": [
+        "what? (replaces the noun to turn a statement into a question)",
+        "ten",
+        "now",
+        "who"
+      ],
+      "answer": 2,
+      "why": "现在 (xiànzài) means now.",
+      "example": "现在几点了？",
+      "level": 1
+    },
+    {
+      "q": "What does 想 (xiǎng) mean?",
+      "options": [
+        "speak",
+        "think; believe; suppose; would like to",
+        "fruit",
+        "to sleep; go to bed"
+      ],
+      "answer": 1,
+      "why": "想 (xiǎng) means think; believe; suppose; would like to.",
+      "example": "我想明天去看电影。",
+      "level": 1
+    },
+    {
+      "q": "What does 小 (xiǎo) mean?",
+      "options": [
+        "small; young",
+        "too (much)",
+        "weather",
+        "listen; hear"
+      ],
+      "answer": 0,
+      "why": "小 (xiǎo) means small; young.",
+      "example": "这只小猫很可爱。",
+      "level": 1
+    },
+    {
+      "q": "What does 小姐 (xiǎojie) mean?",
+      "options": [
+        "five",
+        "to like",
+        "fall; below",
+        "young lady; miss; Ms."
+      ],
+      "answer": 3,
+      "why": "小姐 (xiǎojie) means young lady; miss; Ms..",
+      "example": "那位小姐是新来的老师。",
+      "level": 1
+    },
+    {
+      "q": "What does 些 (xiē) mean?",
+      "options": [
+        "small; young",
+        "young lady; miss; Ms.",
+        "some; few; several",
+        "think; believe; suppose; would like to"
+      ],
+      "answer": 2,
+      "why": "些 (xiē) means some; few; several.",
+      "example": "桌子上有一些水果。",
+      "level": 1
+    },
+    {
+      "q": "What does 写 (xiě) mean?",
+      "options": [
+        "one; once; a",
+        "to write; to compose",
+        "learn; to study",
+        "school"
+      ],
+      "answer": 1,
+      "why": "写 (xiě) means to write; to compose.",
+      "example": "她每天写汉字。",
+      "level": 1
+    },
+    {
+      "q": "What does 谢谢 (xièxie) mean?",
+      "options": [
+        "thank you",
+        "a bit; a few",
+        "have",
+        "moon; month"
+      ],
+      "answer": 0,
+      "why": "谢谢 (xièxie) means thank you.",
+      "example": "谢谢你的帮助。",
+      "level": 1
+    },
+    {
+      "q": "What does 星期 (xīngqī) mean?",
+      "options": [
+        "this",
+        "China",
+        "noon; midday",
+        "week"
+      ],
+      "answer": 3,
+      "why": "星期 (xīngqī) means week.",
+      "example": "你星期几有中文课？",
+      "level": 1
+    },
+    {
+      "q": "What does 学生 (xuésheng) mean?",
+      "options": [
+        "eight",
+        "Dad",
+        "student",
+        "love"
+      ],
+      "answer": 2,
+      "why": "学生 (xuésheng) means student.",
+      "example": "我是一个学生。",
+      "level": 1
+    },
+    {
+      "q": "What does 学习 (xuéxí) mean?",
+      "options": [
+        "tea",
+        "learn; to study",
+        "no; not",
+        "dish (type of food); vegetables"
+      ],
+      "answer": 1,
+      "why": "学习 (xuéxí) means learn; to study.",
+      "example": "她在家学习新词。",
+      "level": 1
+    },
+    {
+      "q": "What does 学校 (xuéxiào) mean?",
+      "options": [
+        "school",
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock",
+        "computer"
+      ],
+      "answer": 0,
+      "why": "学校 (xuéxiào) means school.",
+      "example": "我的学校很大。",
+      "level": 1
+    },
+    {
+      "q": "What does 一 (yī) mean?",
+      "options": [
+        "to read; to study",
+        "sorry",
+        "many",
+        "one; once; a"
+      ],
+      "answer": 3,
+      "why": "一 (yī) means one; once; a.",
+      "example": "请给我一杯水。",
+      "level": 1
+    },
+    {
+      "q": "What does 衣服 (yīfu) mean?",
+      "options": [
+        "minute; (measure word for time)",
+        "happy; glad",
+        "clothes",
+        "airplane"
+      ],
+      "answer": 2,
+      "why": "衣服 (yīfu) means clothes.",
+      "example": "这件衣服很好看。",
+      "level": 1
+    },
+    {
+      "q": "What does 医生 (yīshēng) mean?",
+      "options": [
+        "to drink",
+        "doctor",
+        "good",
+        "number; day of a month"
+      ],
+      "answer": 1,
+      "why": "医生 (yīshēng) means doctor.",
+      "example": "医生说我需要休息。",
+      "level": 1
+    },
+    {
+      "q": "What does 医院 (yīyuàn) mean?",
+      "options": [
+        "hospital",
+        "know how to",
+        "how many; several; a few",
+        "family; home"
+      ],
+      "answer": 0,
+      "why": "医院 (yīyuàn) means hospital.",
+      "example": "医院离我家很近。",
+      "level": 1
+    },
+    {
+      "q": "What does 椅子 (yǐzi) mean?",
+      "options": [
+        "see; look at; to watch",
+        "see; catch sight of",
+        "lump; piece; sum of money",
+        "chair"
+      ],
+      "answer": 3,
+      "why": "椅子 (yǐzi) means chair.",
+      "example": "房间里有四把椅子。",
+      "level": 1
+    },
+    {
+      "q": "What does 一点儿 (yìdiǎnr) mean?",
+      "options": [
+        "six",
+        "mom; mum",
+        "a bit; a few",
+        "inside; Chinese mile (~.5 km)"
+      ],
+      "answer": 2,
+      "why": "一点儿 (yìdiǎnr) means a bit; a few.",
+      "example": "请说慢一点儿。",
+      "level": 1
+    },
+    {
+      "q": "What does 有 (yǒu) mean?",
+      "options": [
+        "tomorrow",
+        "have",
+        "not have; there is not",
+        "(cooked) rice"
+      ],
+      "answer": 1,
+      "why": "有 (yǒu) means have.",
+      "example": "桌子上有一本书。",
+      "level": 1
+    },
+    {
+      "q": "What does 月 (yuè) mean?",
+      "options": [
+        "moon; month",
+        "indicates a question; how about...?",
+        "can; be able",
+        "you (singular)"
+      ],
+      "answer": 0,
+      "why": "月 (yuè) means moon; month.",
+      "example": "我的生日在五月。",
+      "level": 1
+    },
+    {
+      "q": "What does 在 (zài) mean?",
+      "options": [
+        "apple",
+        "seven",
+        "money; coin",
+        "at; on; in; indicates an action in progress"
+      ],
+      "answer": 3,
+      "why": "在 (zài) means at; on; in; indicates an action in progress.",
+      "example": "妈妈在做饭。",
+      "level": 1
+    },
+    {
+      "q": "What does 再见 (zàijiàn) mean?",
+      "options": [
+        "recognize; know (a person)",
+        "three",
+        "goodbye; see you later",
+        "person; man; people"
+      ],
+      "answer": 2,
+      "why": "再见 (zàijiàn) means goodbye; see you later.",
+      "example": "老师，再见！",
+      "level": 1
+    },
+    {
+      "q": "What does 怎么 (zěnme) mean?",
+      "options": [
+        "ten",
+        "how?",
+        "who",
+        "what? (replaces the noun to turn a statement into a question)"
+      ],
+      "answer": 1,
+      "why": "怎么 (zěnme) means how?.",
+      "example": "你怎么去学校？",
+      "level": 1
+    },
+    {
+      "q": "What does 怎么样 (zěnmeyàng) mean?",
+      "options": [
+        "how about?; how is/was it?",
+        "fruit",
+        "to sleep; go to bed",
+        "speak"
+      ],
+      "answer": 0,
+      "why": "怎么样 (zěnmeyàng) means how about?; how is/was it?.",
+      "example": "你的新老师怎么样？",
+      "level": 1
+    },
+    {
+      "q": "What does 这 (zhè) mean?",
+      "options": [
+        "too (much)",
+        "weather",
+        "listen; hear",
+        "this"
+      ],
+      "answer": 3,
+      "why": "这 (zhè) means this.",
+      "example": "这个苹果很甜。",
+      "level": 1
+    },
+    {
+      "q": "What does 中国 (Zhōngguó) mean?",
+      "options": [
+        "to like",
+        "fall; below",
+        "China",
+        "five"
+      ],
+      "answer": 2,
+      "why": "中国 (Zhōngguó) means China.",
+      "example": "我想去中国旅行。",
+      "level": 1
+    },
+    {
+      "q": "What does 中午 (zhōngwǔ) mean?",
+      "options": [
+        "young lady; miss; Ms.",
+        "noon; midday",
+        "think; believe; suppose; would like to",
+        "small; young"
+      ],
+      "answer": 1,
+      "why": "中午 (zhōngwǔ) means noon; midday.",
+      "example": "中午我通常在学校。",
+      "level": 1
+    },
+    {
+      "q": "What does 住 (zhù) mean?",
+      "options": [
+        "to live; reside; to stop",
+        "student",
+        "learn; to study",
+        "school"
+      ],
+      "answer": 0,
+      "why": "住 (zhù) means to live; reside; to stop.",
+      "example": "我住在新加坡。",
+      "level": 1
+    },
+    {
+      "q": "What does 桌子 (zhuōzi) mean?",
+      "options": [
+        "chair",
+        "a bit; a few",
+        "have",
+        "table; desk"
+      ],
+      "answer": 3,
+      "why": "桌子 (zhuōzi) means table; desk.",
+      "example": "请把杯子放在桌子上。",
+      "level": 1
+    },
+    {
+      "q": "What does 字 (zì) mean?",
+      "options": [
+        "this",
+        "China",
+        "letter; character",
+        "how about?; how is/was it?"
+      ],
+      "answer": 2,
+      "why": "字 (zì) means letter; character.",
+      "example": "这个字很难写。",
+      "level": 1
+    },
+    {
+      "q": "What does 昨天 (zuótiān) mean?",
+      "options": [
+        "Dad",
+        "yesterday",
+        "love",
+        "eight"
+      ],
+      "answer": 1,
+      "why": "昨天 (zuótiān) means yesterday.",
+      "example": "昨天晚上我看了电影。",
+      "level": 1
+    },
+    {
+      "q": "What does 做 (zuò) mean?",
+      "options": [
+        "do; make",
+        "no; not",
+        "dish (type of food); vegetables",
+        "tea"
+      ],
+      "answer": 0,
+      "why": "做 (zuò) means do; make.",
+      "example": "我妈妈会做中国菜。",
+      "level": 1
+    },
+    {
+      "q": "What does 坐 (zuò) mean?",
+      "options": [
+        "indicates possession, like adding 's to a noun",
+        "a dot; a little; o'clock",
+        "computer",
+        "sit"
+      ],
+      "answer": 3,
+      "why": "坐 (zuò) means sit.",
+      "example": "请坐在这里。",
+      "level": 1
+    },
+    {
+      "q": "What does 吧 (ba) mean?",
+      "options": [
+        "particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.)",
+        "white; snowy; pure; bright; empty (Kangxi radical 106)",
+        "hundred",
+        "help; assist; aid"
+      ],
+      "answer": 0,
+      "why": "吧 (ba) means particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.).",
+      "example": "我们走吧。",
       "level": 2
     },
     {
-      "q": "Choose the meaning of 觉得.",
+      "q": "What does 白 (bái) mean?",
       "options": [
-        "to understand",
-        "to feel; to think",
-        "to prepare",
-        "to remember"
+        "long; length; grow; chief (Kangxi radical 168)",
+        "sing (a song)",
+        "go out; occur",
+        "white; snowy; pure; bright; empty (Kangxi radical 106)"
+      ],
+      "answer": 3,
+      "why": "白 (bái) means white; snowy; pure; bright; empty (Kangxi radical 106).",
+      "example": "冬天的山顶有白雪。",
+      "level": 2
+    },
+    {
+      "q": "What does 百 (bǎi) mean?",
+      "options": [
+        "everyone",
+        "arrive (at a place); until (a time)",
+        "hundred",
+        "play basketball"
+      ],
+      "answer": 2,
+      "why": "百 (bǎi) means hundred.",
+      "example": "这个学校有一百个学生。",
+      "level": 2
+    },
+    {
+      "q": "What does 帮助 (bāngzhù) mean?",
+      "options": [
+        "room",
+        "help; assist; aid",
+        "understand; know",
+        "correct; a pair; to face; be opposite; to; towards"
       ],
       "answer": 1,
-      "why": "觉得 (juéde) means to feel or think.",
+      "why": "帮助 (bāngzhù) means help; assist; aid.",
+      "example": "我常常帮助妈妈做饭。",
+      "level": 2
+    },
+    {
+      "q": "What does 报纸 (bàozhǐ) mean?",
+      "options": [
+        "newspaper",
+        "older brother",
+        "to give; to grant; (passive particle)",
+        "(public) bus"
+      ],
+      "answer": 0,
+      "why": "报纸 (bàozhǐ) means newspaper.",
+      "example": "爷爷每天早上看报纸。",
+      "level": 2
+    },
+    {
+      "q": "What does 比 (bǐ) mean?",
+      "options": [
+        "child; children; son or daughter",
+        "tasty",
+        "black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)",
+        "compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks"
+      ],
+      "answer": 3,
+      "why": "比 (bǐ) means compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks.",
+      "example": "姐姐比我高。",
+      "level": 2
+    },
+    {
+      "q": "What does 别 (bié) mean?",
+      "options": [
+        "classroom",
+        "older sister",
+        "don't do something; don't; depart; other; difference; distinguish",
+        "(mw for things, clothes, and items)"
+      ],
+      "answer": 2,
+      "why": "别 (bié) means don't do something; don't; depart; other; difference; distinguish.",
+      "example": "别忘了带钥匙。",
+      "level": 2
+    },
+    {
+      "q": "What does 宾馆 (bīnguǎn) mean?",
+      "options": [
+        "begin; to start; beginning",
+        "guesthouse; hotel",
+        "feel; think",
+        "coffee"
+      ],
+      "answer": 1,
+      "why": "宾馆 (bīnguǎn) means guesthouse; hotel.",
+      "example": "宾馆离火车站很近。",
+      "level": 2
+    },
+    {
+      "q": "What does 长 (cháng, zhǎng) mean?",
+      "options": [
+        "long; length; grow; chief (Kangxi radical 168)",
+        "fast; quick; swift",
+        "happy",
+        "tired"
+      ],
+      "answer": 0,
+      "why": "长 (cháng, zhǎng) means long; length; grow; chief (Kangxi radical 168).",
+      "example": "这条路很长。",
+      "level": 2
+    },
+    {
+      "q": "What does 唱歌 (chànggē) mean?",
+      "options": [
+        "trip; journey; tour",
+        "to sell",
+        "slow",
+        "sing (a song)"
+      ],
+      "answer": 3,
+      "why": "唱歌 (chànggē) means sing (a song).",
+      "example": "我们一起唱生日歌吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 出 (chū) mean?",
+      "options": [
+        "male",
+        "you (polite)",
+        "go out; occur",
+        "noodles"
+      ],
+      "answer": 2,
+      "why": "出 (chū) means go out; occur.",
+      "example": "我每天早上七点出门。",
+      "level": 2
+    },
+    {
+      "q": "What does 穿 (chuān) mean?",
+      "options": [
+        "wife",
+        "to wear; put on; penetrate",
+        "cheap",
+        "ticket"
+      ],
+      "answer": 1,
+      "why": "穿 (chuān) means to wear; put on; penetrate.",
+      "example": "这条河穿过整个城市。",
+      "level": 2
+    },
+    {
+      "q": "What does 次 (cì) mean?",
+      "options": [
+        "(mw for number of times of occurrence); nth; order",
+        "last year",
+        "ask",
+        "sun"
+      ],
+      "answer": 0,
+      "why": "次 (cì) means (mw for number of times of occurrence); nth; order.",
+      "example": "这是我第一次来北京。",
+      "level": 2
+    },
+    {
+      "q": "What does 从 (cóng) mean?",
+      "options": [
+        "time",
+        "matter",
+        "wristwatch",
+        "from; obey; observe"
+      ],
+      "answer": 3,
+      "why": "从 (cóng) means from; obey; observe.",
+      "example": "请从第一页开始读。",
+      "level": 2
+    },
+    {
+      "q": "What does 错 (cuò) mean?",
+      "options": [
+        "it",
+        "to play football/soccer",
+        "mistake; error; blunder; miss an opportunity",
+        "but"
+      ],
+      "answer": 2,
+      "why": "错 (cuò) means mistake; error; blunder; miss an opportunity.",
+      "example": "对不起，我写错了你的名字。",
+      "level": 2
+    },
+    {
+      "q": "What does 打篮球 (dǎ lánqiú) mean?",
+      "options": [
+        "toward; in the direction of",
+        "play basketball",
+        "to play; have fun",
+        "evening; night"
+      ],
+      "answer": 1,
+      "why": "打篮球 (dǎ lánqiú) means play basketball.",
+      "example": "周末我们去公园打篮球。",
+      "level": 2
+    },
+    {
+      "q": "What does 大家 (dàjiā) mean?",
+      "options": [
+        "everyone",
+        "to wash",
+        "hour",
+        "to laugh; smile"
+      ],
+      "answer": 0,
+      "why": "大家 (dàjiā) means everyone.",
+      "example": "大家好，欢迎来到我们的学校。",
+      "level": 2
+    },
+    {
+      "q": "What does 到 (dào) mean?",
+      "options": [
+        "student",
+        "to study; learn",
+        "school",
+        "arrive (at a place); until (a time)"
+      ],
+      "answer": 3,
+      "why": "到 (dào) means arrive (at a place); until (a time).",
+      "example": "今天我工作到晚上九点。",
+      "level": 2
+    },
+    {
+      "q": "What does 得 (de) mean?",
+      "options": [
+        "to want; to need; will/shall; important",
+        "also; too",
+        "(complement particle)",
+        "medicine; drug; cure; chemical"
+      ],
+      "answer": 2,
+      "why": "得 (de) means (complement particle).",
+      "example": "他跑得很快。",
+      "level": 2
+    },
+    {
+      "q": "What does 等 (děng) mean?",
+      "options": [
+        "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade",
+        "to wait; rank; equal; etc.",
+        "because",
+        "so; therefore; as a result"
+      ],
+      "answer": 1,
+      "why": "等 (děng) means to wait; rank; equal; etc..",
+      "example": "我等了公共汽车二十分钟。",
+      "level": 2
+    },
+    {
+      "q": "What does 弟弟 (dìdi) mean?",
+      "options": [
+        "younger brother",
+        "(physical) exercise; movement; sports; campaign",
+        "again; once more",
+        "(early) morning"
+      ],
+      "answer": 0,
+      "why": "弟弟 (dìdi) means younger brother.",
+      "example": "我弟弟今年十岁。",
+      "level": 2
+    },
+    {
+      "q": "What does 第一 (dìyī) mean?",
+      "options": [
+        "in the process of (doing something); currently",
+        "know; be aware of",
+        "prepare; get ready",
+        "first; number 1"
+      ],
+      "answer": 3,
+      "why": "第一 (dìyī) means first; number 1.",
+      "example": "这是我第一次坐飞机。",
+      "level": 2
+    },
+    {
+      "q": "What does 懂 (dǒng) mean?",
+      "options": [
+        "newspaper",
+        "compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks",
+        "understand; know",
+        "help; assist; aid"
+      ],
+      "answer": 2,
+      "why": "懂 (dǒng) means understand; know.",
+      "example": "我听懂了老师的话。",
+      "level": 2
+    },
+    {
+      "q": "What does 对 (duì) mean?",
+      "options": [
+        "(mw for number of times of occurrence); nth; order",
+        "correct; a pair; to face; be opposite; to; towards",
+        "go out; occur",
+        "to wear; put on; penetrate"
+      ],
+      "answer": 1,
+      "why": "对 (duì) means correct; a pair; to face; be opposite; to; towards.",
+      "example": "学校对面有一家咖啡店。",
+      "level": 2
+    },
+    {
+      "q": "What does 房间 (fángjiān) mean?",
+      "options": [
+        "room",
+        "arrive (at a place); until (a time)",
+        "(complement particle)",
+        "to wait; rank; equal; etc."
+      ],
+      "answer": 0,
+      "why": "房间 (fángjiān) means room.",
+      "example": "我的房间很干净。",
+      "level": 2
+    },
+    {
+      "q": "What does 非常 (fēicháng) mean?",
+      "options": [
+        "room",
+        "waiter/waitress; server; attendant",
+        "high; tall (Kangxi radical 189)",
+        "extremely; extraordinary; very"
+      ],
+      "answer": 3,
+      "why": "非常 (fēicháng) means extremely; extraordinary; very.",
+      "example": "我非常喜欢这本书。",
+      "level": 2
+    },
+    {
+      "q": "What does 服务员 (fúwùyuán) mean?",
+      "options": [
+        "expensive; noble; honorable; Guizhou province (abbreviation)",
+        "to pass; to cross; go over; (indicates a past experience)",
+        "waiter/waitress; server; attendant",
+        "company; corporation"
+      ],
+      "answer": 2,
+      "why": "服务员 (fúwùyuán) means waiter/waitress; server; attendant.",
+      "example": "服务员，请给我们两杯水。",
+      "level": 2
+    },
+    {
+      "q": "What does 高 (gāo) mean?",
+      "options": [
+        "airport; airfield",
+        "high; tall (Kangxi radical 189)",
+        "red; symbol of success; bonus; popular",
+        "train station"
+      ],
+      "answer": 1,
+      "why": "高 (gāo) means high; tall (Kangxi radical 189).",
+      "example": "这座楼有二十层，很高。",
+      "level": 2
+    },
+    {
+      "q": "What does 告诉 (gàosu) mean?",
+      "options": [
+        "to tell; inform",
+        "to introduce; recommend; introduction",
+        "enter; come in",
+        "near; close (to)"
+      ],
+      "answer": 0,
+      "why": "告诉 (gàosu) means to tell; inform.",
+      "example": "请告诉我你的电话号码。",
+      "level": 2
+    },
+    {
+      "q": "What does 哥哥 (gēge) mean?",
+      "options": [
+        "test; exam; to give or take a test",
+        "possible; maybe",
+        "can; may; possible; okay",
+        "older brother"
+      ],
+      "answer": 3,
+      "why": "哥哥 (gēge) means older brother.",
+      "example": "哥哥每天骑自行车去上班。",
+      "level": 2
+    },
+    {
+      "q": "What does 给 (gěi) mean?",
+      "options": [
+        "two; 2; both; (unit of weight equal to 50 grams)",
+        "zero; remnant",
+        "to give; to grant; (passive particle)",
+        "leave; depart; go away; apart from"
+      ],
+      "answer": 2,
+      "why": "给 (gěi) means to give; to grant; (passive particle).",
+      "example": "我给朋友买了一本书。",
+      "level": 2
+    },
+    {
+      "q": "What does 公共汽车 (gōnggòng qìchē) mean?",
+      "options": [
+        "younger sister",
+        "(public) bus",
+        "busy",
+        "each; every"
+      ],
+      "answer": 1,
+      "why": "公共汽车 (gōnggòng qìchē) means (public) bus.",
+      "example": "公共汽车站就在学校旁边。",
+      "level": 2
+    },
+    {
+      "q": "What does 公司 (gōngsī) mean?",
+      "options": [
+        "company; corporation",
+        "cow's milk",
+        "woman",
+        "side, beside"
+      ],
+      "answer": 0,
+      "why": "公司 (gōngsī) means company; corporation.",
+      "example": "我爸爸在一家大公司工作。",
+      "level": 2
+    },
+    {
+      "q": "What does 贵 (guì) mean?",
+      "options": [
+        "get out of bed",
+        "one thousand",
+        "pencil",
+        "expensive; noble; honorable; Guizhou province (abbreviation)"
+      ],
+      "answer": 3,
+      "why": "贵 (guì) means expensive; noble; honorable; Guizhou province (abbreviation).",
+      "example": "这本词典不贵，我买了两本。",
+      "level": 2
+    },
+    {
+      "q": "What does 过 (guò) mean?",
+      "options": [
+        "health",
+        "get sick",
+        "to pass; to cross; go over; (indicates a past experience)",
+        "go to work"
+      ],
+      "answer": 2,
+      "why": "过 (guò) means to pass; to cross; go over; (indicates a past experience).",
+      "example": "我们走过那座桥吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 还 (hái) mean?",
+      "options": [
+        "deliver",
+        "still; yet; in addition; even",
+        "mobile phone",
+        "to talk"
+      ],
+      "answer": 1,
+      "why": "还 (hái) means still; yet; in addition; even.",
+      "example": "除了中文，我还学习英文。",
+      "level": 2
+    },
+    {
+      "q": "What does 孩子 (háizi) mean?",
+      "options": [
+        "child; children; son or daughter",
+        "topic; question; problem",
+        "to dance",
+        "outside; outer"
+      ],
+      "answer": 0,
+      "why": "孩子 (háizi) means child; children; son or daughter.",
+      "example": "那个孩子正在公园里玩。",
+      "level": 2
+    },
+    {
+      "q": "What does 好吃 (hǎochī) mean?",
+      "options": [
+        "why",
+        "to ask; inquire",
+        "question; problem",
+        "tasty"
+      ],
+      "answer": 3,
+      "why": "好吃 (hǎochī) means tasty.",
+      "example": "妈妈做的鸡蛋特别好吃。",
+      "level": 2
+    },
+    {
+      "q": "What does 黑 (hēi) mean?",
+      "options": [
+        "surname; family name",
+        "to rest; take a break",
+        "black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)",
+        "new"
+      ],
+      "answer": 2,
+      "why": "黑 (hēi) means black; dark (Kangxi radical 203); Heilongjiang province (abbreviation).",
+      "example": "他有一只黑色的猫。",
+      "level": 2
+    },
+    {
+      "q": "What does 红 (hóng) mean?",
+      "options": [
+        "eye",
+        "red; symbol of success; bonus; popular",
+        "snow",
+        "colour"
+      ],
+      "answer": 1,
+      "why": "红 (hóng) means red; symbol of success; bonus; popular.",
+      "example": "这首歌最近很红。",
+      "level": 2
+    },
+    {
+      "q": "What does 火车站 (huǒchēzhàn) mean?",
+      "options": [
+        "train station",
+        "together; in the same place",
+        "a little bit/while; one time; once",
+        "already"
+      ],
+      "answer": 0,
+      "why": "火车站 (huǒchēzhàn) means train station.",
+      "example": "我们在火车站见面吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 机场 (jīchǎng) mean?",
+      "options": [
+        "to swim",
+        "the right (as opposed to left) side",
+        "fish (Kangxi radical 195)",
+        "airport; airfield"
+      ],
+      "answer": 3,
+      "why": "机场 (jīchǎng) means airport; airfield.",
+      "example": "机场离市中心很远。",
+      "level": 2
+    },
+    {
+      "q": "What does 鸡蛋 (jīdàn) mean?",
+      "options": [
+        "try to find; look for; seek; to give change",
+        "aspect particle indicating action in progress",
+        "(chicken) egg",
+        "husband; man"
+      ],
+      "answer": 2,
+      "why": "鸡蛋 (jīdàn) means (chicken) egg.",
+      "example": "我早餐吃了两个鸡蛋。",
+      "level": 2
+    },
+    {
+      "q": "What does 件 (jiàn) mean?",
+      "options": [
+        "the left side; the left",
+        "(mw for things, clothes, and items)",
+        "to walk; to go; to move (Kangxi radical 156)",
+        "the most; -est; (indicator for superlative)"
+      ],
+      "answer": 1,
+      "why": "件 (jiàn) means (mw for things, clothes, and items).",
+      "example": "这件事情很重要。",
+      "level": 2
+    },
+    {
+      "q": "What does 教室 (jiàoshì) mean?",
+      "options": [
+        "classroom",
+        "don't do something; don't; depart; other; difference; distinguish",
+        "guesthouse; hotel",
+        "long; length; grow; chief (Kangxi radical 168)"
+      ],
+      "answer": 0,
+      "why": "教室 (jiàoshì) means classroom.",
+      "example": "学生们已经在教室里了。",
+      "level": 2
+    },
+    {
+      "q": "What does 姐姐 (jiějie) mean?",
+      "options": [
+        "from; obey; observe",
+        "mistake; error; blunder; miss an opportunity",
+        "play basketball",
+        "older sister"
+      ],
+      "answer": 3,
+      "why": "姐姐 (jiějie) means older sister.",
+      "example": "姐姐常常陪我去买东西。",
+      "level": 2
+    },
+    {
+      "q": "What does 介绍 (jièshào) mean?",
+      "options": [
+        "first; number 1",
+        "understand; know",
+        "to introduce; recommend; introduction",
+        "younger brother"
+      ],
+      "answer": 2,
+      "why": "介绍 (jièshào) means to introduce; recommend; introduction.",
+      "example": "我想给你介绍一位新老师。",
+      "level": 2
+    },
+    {
+      "q": "What does 进 (jìn) mean?",
+      "options": [
+        "older brother",
+        "enter; come in",
+        "high; tall (Kangxi radical 189)",
+        "to tell; inform"
+      ],
+      "answer": 1,
+      "why": "进 (jìn) means enter; come in.",
+      "example": "他每天九点进办公室。",
+      "level": 2
+    },
+    {
+      "q": "What does 近 (jìn) mean?",
+      "options": [
+        "near; close (to)",
+        "to pass; to cross; go over; (indicates a past experience)",
+        "still; yet; in addition; even",
+        "child; children; son or daughter"
+      ],
+      "answer": 0,
+      "why": "近 (jìn) means near; close (to).",
+      "example": "我家离学校很近。",
+      "level": 2
+    },
+    {
+      "q": "What does 就 (jiù) mean?",
+      "options": [
+        "airport; airfield",
+        "(chicken) egg",
+        "(mw for things, clothes, and items)",
+        "then; at once; just; only; with regard to"
+      ],
+      "answer": 3,
+      "why": "就 (jiù) means then; at once; just; only; with regard to.",
+      "example": "他每天六点就起床了。",
+      "level": 2
+    },
+    {
+      "q": "What does 觉得 (juéde) mean?",
+      "options": [
+        "then; at once; just; only; with regard to",
+        "coffee",
+        "feel; think",
+        "near; close (to)"
+      ],
+      "answer": 2,
+      "why": "觉得 (juéde) means feel; think.",
       "example": "我觉得这本书很有意思。",
       "level": 2
     },
     {
-      "q": "What does 游泳 mean?",
+      "q": "What does 咖啡 (kāfēi) mean?",
       "options": [
-        "to run",
-        "to dance",
-        "to swim",
-        "to play football"
-      ],
-      "answer": 2,
-      "why": "游泳 (yóuyǒng) means to swim.",
-      "example": "夏天我常常去游泳。",
-      "level": 2
-    },
-    {
-      "q": "What does 左边 mean?",
-      "options": [
-        "right side",
-        "left side",
-        "middle",
-        "outside"
+        "happy",
+        "coffee",
+        "class; subject; lesson; course",
+        "fast; quick; swift"
       ],
       "answer": 1,
-      "why": "左边 (zuǒbian) means the left side.",
-      "example": "邮局在银行的左边。",
+      "why": "咖啡 (kāfēi) means coffee.",
+      "example": "这家咖啡店很安静。",
       "level": 2
     },
     {
-      "q": "What does 准备 mean?",
+      "q": "What does 开始 (kāishǐ) mean?",
       "options": [
-        "to prepare; get ready",
-        "to borrow",
-        "to return",
-        "to choose"
+        "begin; to start; beginning",
+        "road; path; journey; route",
+        "trip; journey; tour",
+        "to sell"
       ],
       "answer": 0,
-      "why": "准备 (zhǔnbèi) means to prepare or get ready.",
+      "why": "开始 (kāishǐ) means begin; to start; beginning.",
+      "example": "电影八点开始。",
+      "level": 2
+    },
+    {
+      "q": "What does 考试 (kǎoshì) mean?",
+      "options": [
+        "door; opening",
+        "noodles",
+        "male",
+        "test; exam; to give or take a test"
+      ],
+      "answer": 3,
+      "why": "考试 (kǎoshì) means test; exam; to give or take a test.",
+      "example": "她正在房间里准备考试。",
+      "level": 2
+    },
+    {
+      "q": "What does 可能 (kěnéng) mean?",
+      "options": [
+        "cheap",
+        "ticket",
+        "possible; maybe",
+        "to run"
+      ],
+      "answer": 2,
+      "why": "可能 (kěnéng) means possible; maybe.",
+      "example": "他今天可能不来。",
+      "level": 2
+    },
+    {
+      "q": "What does 可以 (kěyǐ) mean?",
+      "options": [
+        "ask",
+        "can; may; possible; okay",
+        "clear",
+        "last year"
+      ],
+      "answer": 1,
+      "why": "可以 (kěyǐ) means can; may; possible; okay.",
+      "example": "你今天可以早点回家。",
+      "level": 2
+    },
+    {
+      "q": "What does 课 (kè) mean?",
+      "options": [
+        "class; subject; lesson; course",
+        "birthday",
+        "time",
+        "matter"
+      ],
+      "answer": 0,
+      "why": "课 (kè) means class; subject; lesson; course.",
+      "example": "我们的中文课九点开始。",
+      "level": 2
+    },
+    {
+      "q": "What does 快 (kuài) mean?",
+      "options": [
+        "although",
+        "but",
+        "it",
+        "fast; quick; swift"
+      ],
+      "answer": 3,
+      "why": "快 (kuài) means fast; quick; swift.",
+      "example": "快一点儿，我们要迟到了。",
+      "level": 2
+    },
+    {
+      "q": "What does 快乐 (kuàilè) mean?",
+      "options": [
+        "to play; have fun",
+        "evening; night",
+        "happy",
+        "to finish; complete"
+      ],
+      "answer": 2,
+      "why": "快乐 (kuàilè) means happy.",
+      "example": "祝你生日快乐！",
+      "level": 2
+    },
+    {
+      "q": "What does 累 (lèi) mean?",
+      "options": [
+        "hour",
+        "tired",
+        "to hope; hope; wish",
+        "to wash"
+      ],
+      "answer": 1,
+      "why": "累 (lèi) means tired.",
+      "example": "你累了就休息一下吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 离 (lí) mean?",
+      "options": [
+        "leave; depart; go away; apart from",
+        "to learn; study",
+        "student",
+        "to study; learn"
+      ],
+      "answer": 0,
+      "why": "离 (lí) means leave; depart; go away; apart from.",
+      "example": "我家离学校不远。",
+      "level": 2
+    },
+    {
+      "q": "What does 两 (liǎng) mean?",
+      "options": [
+        "mutton; lamb",
+        "medicine; drug; cure; chemical",
+        "to want; to need; will/shall; important",
+        "two; 2; both; (unit of weight equal to 50 grams)"
+      ],
+      "answer": 3,
+      "why": "两 (liǎng) means two; 2; both; (unit of weight equal to 50 grams).",
+      "example": "我们两个人一起去机场。",
+      "level": 2
+    },
+    {
+      "q": "What does 零 (líng) mean?",
+      "options": [
+        "because",
+        "so; therefore; as a result",
+        "zero; remnant",
+        "meaning; idea; opinion"
+      ],
+      "answer": 2,
+      "why": "零 (líng) means zero; remnant.",
+      "example": "今天的气温是零度。",
+      "level": 2
+    },
+    {
+      "q": "What does 路 (lù) mean?",
+      "options": [
+        "again; once more",
+        "road; path; journey; route",
+        "far; distant; remote",
+        "(physical) exercise; movement; sports; campaign"
+      ],
+      "answer": 1,
+      "why": "路 (lù) means road; path; journey; route.",
+      "example": "去火车站的路怎么走？",
+      "level": 2
+    },
+    {
+      "q": "What does 旅游 (lǚyóu) mean?",
+      "options": [
+        "trip; journey; tour",
+        "real; true; genuine",
+        "in the process of (doing something); currently",
+        "know; be aware of"
+      ],
+      "answer": 0,
+      "why": "旅游 (lǚyóu) means trip; journey; tour.",
+      "example": "暑假我们想去中国旅游。",
+      "level": 2
+    },
+    {
+      "q": "What does 卖 (mài) mean?",
+      "options": [
+        "hundred",
+        "help; assist; aid",
+        "newspaper",
+        "to sell"
+      ],
+      "answer": 3,
+      "why": "卖 (mài) means to sell.",
+      "example": "他想把旧自行车卖掉。",
+      "level": 2
+    },
+    {
+      "q": "What does 慢 (màn) mean?",
+      "options": [
+        "go out; occur",
+        "to wear; put on; penetrate",
+        "slow",
+        "sing (a song)"
+      ],
+      "answer": 2,
+      "why": "慢 (màn) means slow.",
+      "example": "请说慢一点儿。",
+      "level": 2
+    },
+    {
+      "q": "What does 忙 (máng) mean?",
+      "options": [
+        "(complement particle)",
+        "busy",
+        "everyone",
+        "arrive (at a place); until (a time)"
+      ],
+      "answer": 1,
+      "why": "忙 (máng) means busy.",
+      "example": "你忙完以后给我打电话。",
+      "level": 2
+    },
+    {
+      "q": "What does 每 (měi) mean?",
+      "options": [
+        "each; every",
+        "correct; a pair; to face; be opposite; to; towards",
+        "room",
+        "extremely; extraordinary; very"
+      ],
+      "answer": 0,
+      "why": "每 (měi) means each; every.",
+      "example": "我每天早上跑步。",
+      "level": 2
+    },
+    {
+      "q": "What does 妹妹 (mèimei) mean?",
+      "options": [
+        "to give; to grant; (passive particle)",
+        "(public) bus",
+        "company; corporation",
+        "younger sister"
+      ],
+      "answer": 3,
+      "why": "妹妹 (mèimei) means younger sister.",
+      "example": "妹妹喜欢在晚上看书。",
+      "level": 2
+    },
+    {
+      "q": "What does 门 (mén) mean?",
+      "options": [
+        "black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)",
+        "red; symbol of success; bonus; popular",
+        "door; opening",
+        "tasty"
+      ],
+      "answer": 2,
+      "why": "门 (mén) means door; opening.",
+      "example": "请把门关上。",
+      "level": 2
+    },
+    {
+      "q": "What does 面条 (miàntiáo) mean?",
+      "options": [
+        "to introduce; recommend; introduction",
+        "noodles",
+        "classroom",
+        "older sister"
+      ],
+      "answer": 1,
+      "why": "面条 (miàntiáo) means noodles.",
+      "example": "这家店的牛肉面条很好吃。",
+      "level": 2
+    },
+    {
+      "q": "What does 男 (nán) mean?",
+      "options": [
+        "male",
+        "coffee",
+        "begin; to start; beginning",
+        "test; exam; to give or take a test"
+      ],
+      "answer": 0,
+      "why": "男 (nán) means male.",
+      "example": "那个男孩子是我的弟弟。",
+      "level": 2
+    },
+    {
+      "q": "What does 您 (nín) mean?",
+      "options": [
+        "happy",
+        "tired",
+        "leave; depart; go away; apart from",
+        "you (polite)"
+      ],
+      "answer": 3,
+      "why": "您 (nín) means you (polite).",
+      "example": "老师，您今天有时间吗？",
+      "level": 2
+    },
+    {
+      "q": "What does 牛奶 (niúnǎi) mean?",
+      "options": [
+        "slow",
+        "busy",
+        "cow's milk",
+        "to sell"
+      ],
+      "answer": 2,
+      "why": "牛奶 (niúnǎi) means cow's milk.",
+      "example": "我每天早上喝牛奶。",
+      "level": 2
+    },
+    {
+      "q": "What does 女 (nǚ) mean?",
+      "options": [
+        "cow's milk",
+        "woman",
+        "male",
+        "you (polite)"
+      ],
+      "answer": 1,
+      "why": "女 (nǚ) means woman.",
+      "example": "这家公司的女员工很多。",
+      "level": 2
+    },
+    {
+      "q": "What does 旁边 (pángbiān) mean?",
+      "options": [
+        "side, beside",
+        "wife",
+        "get out of bed",
+        "one thousand"
+      ],
+      "answer": 0,
+      "why": "旁边 (pángbiān) means side, beside.",
+      "example": "学校旁边有一家咖啡店。",
+      "level": 2
+    },
+    {
+      "q": "What does 跑步 (pǎobù) mean?",
+      "options": [
+        "sun",
+        "go to work",
+        "health",
+        "to run"
+      ],
+      "answer": 3,
+      "why": "跑步 (pǎobù) means to run.",
+      "example": "下雨了，我们别出去跑步了。",
+      "level": 2
+    },
+    {
+      "q": "What does 便宜 (piányi) mean?",
+      "options": [
+        "mobile phone",
+        "to talk",
+        "cheap",
+        "wristwatch"
+      ],
+      "answer": 2,
+      "why": "便宜 (piányi) means cheap.",
+      "example": "这家商店的水果很便宜。",
+      "level": 2
+    },
+    {
+      "q": "What does 票 (piào) mean?",
+      "options": [
+        "to dance",
+        "ticket",
+        "to play football/soccer",
+        "topic; question; problem"
+      ],
+      "answer": 1,
+      "why": "票 (piào) means ticket.",
+      "example": "请把票给工作人员看一下。",
+      "level": 2
+    },
+    {
+      "q": "What does 妻子 (qīzi) mean?",
+      "options": [
+        "wife",
+        "toward; in the direction of",
+        "why",
+        "to ask; inquire"
+      ],
+      "answer": 0,
+      "why": "妻子 (qīzi) means wife.",
+      "example": "他的妻子是一位医生。",
+      "level": 2
+    },
+    {
+      "q": "What does 起床 (qǐ chuáng) mean?",
+      "options": [
+        "to laugh; smile",
+        "new",
+        "surname; family name",
+        "get out of bed"
+      ],
+      "answer": 3,
+      "why": "起床 (qǐ chuáng) means get out of bed.",
+      "example": "天气冷的时候，我不想起床。",
+      "level": 2
+    },
+    {
+      "q": "What does 千 (qiān) mean?",
+      "options": [
+        "snow",
+        "colour",
+        "one thousand",
+        "school"
+      ],
+      "answer": 2,
+      "why": "千 (qiān) means one thousand.",
+      "example": "这个学校有一千多名学生。",
+      "level": 2
+    },
+    {
+      "q": "What does 铅笔 (qiānbǐ) mean?",
+      "options": [
+        "a little bit/while; one time; once",
+        "pencil",
+        "also; too",
+        "together; in the same place"
+      ],
+      "answer": 1,
+      "why": "铅笔 (qiānbǐ) means pencil.",
+      "example": "考试的时候请用铅笔写名字。",
+      "level": 2
+    },
+    {
+      "q": "What does 晴 (qíng) mean?",
+      "options": [
+        "clear",
+        "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade",
+        "to swim",
+        "the right (as opposed to left) side"
+      ],
+      "answer": 0,
+      "why": "晴 (qíng) means clear.",
+      "example": "今天天气很晴朗。",
+      "level": 2
+    },
+    {
+      "q": "What does 去年 (qùnián) mean?",
+      "options": [
+        "(early) morning",
+        "husband; man",
+        "try to find; look for; seek; to give change",
+        "last year"
+      ],
+      "answer": 3,
+      "why": "去年 (qùnián) means last year.",
+      "example": "去年我们学校有很多新学生。",
+      "level": 2
+    },
+    {
+      "q": "What does 让 (ràng) mean?",
+      "options": [
+        "to walk; to go; to move (Kangxi radical 156)",
+        "the most; -est; (indicator for superlative)",
+        "ask",
+        "prepare; get ready"
+      ],
+      "answer": 2,
+      "why": "让 (ràng) means ask.",
+      "example": "老师让我明天早点来。",
+      "level": 2
+    },
+    {
+      "q": "What does 日 (rì) mean?",
+      "options": [
+        "guesthouse; hotel",
+        "sun",
+        "compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks",
+        "don't do something; don't; depart; other; difference; distinguish"
+      ],
+      "answer": 1,
+      "why": "日 (rì) means sun.",
+      "example": "日本的“日”也可以表示太阳。",
+      "level": 2
+    },
+    {
+      "q": "What does 上班 (shàngbān) mean?",
+      "options": [
+        "go to work",
+        "(mw for number of times of occurrence); nth; order",
+        "from; obey; observe",
+        "mistake; error; blunder; miss an opportunity"
+      ],
+      "answer": 0,
+      "why": "上班 (shàngbān) means go to work.",
+      "example": "我爸爸每天八点上班。",
+      "level": 2
+    },
+    {
+      "q": "What does 身体 (shēntǐ) mean?",
+      "options": [
+        "to wait; rank; equal; etc.",
+        "younger brother",
+        "first; number 1",
+        "health"
+      ],
+      "answer": 3,
+      "why": "身体 (shēntǐ) means health.",
+      "example": "运动对身体有好处。",
+      "level": 2
+    },
+    {
+      "q": "What does 生病 (shēngbìng) mean?",
+      "options": [
+        "high; tall (Kangxi radical 189)",
+        "to tell; inform",
+        "get sick",
+        "waiter/waitress; server; attendant"
+      ],
+      "answer": 2,
+      "why": "生病 (shēngbìng) means get sick.",
+      "example": "妹妹生病了，今天不去学校。",
+      "level": 2
+    },
+    {
+      "q": "What does 生日 (shēngrì) mean?",
+      "options": [
+        "still; yet; in addition; even",
+        "birthday",
+        "expensive; noble; honorable; Guizhou province (abbreviation)",
+        "to pass; to cross; go over; (indicates a past experience)"
+      ],
+      "answer": 1,
+      "why": "生日 (shēngrì) means birthday.",
+      "example": "我们给妈妈买了生日蛋糕。",
+      "level": 2
+    },
+    {
+      "q": "What does 时间 (shíjiān) mean?",
+      "options": [
+        "time",
+        "train station",
+        "airport; airfield",
+        "(chicken) egg"
+      ],
+      "answer": 0,
+      "why": "时间 (shíjiān) means time.",
+      "example": "你今天有时间吗？",
+      "level": 2
+    },
+    {
+      "q": "What does 事情 (shìqing) mean?",
+      "options": [
+        "enter; come in",
+        "near; close (to)",
+        "then; at once; just; only; with regard to",
+        "matter"
+      ],
+      "answer": 3,
+      "why": "事情 (shìqing) means matter.",
+      "example": "这件事情没有你想的那么难。",
+      "level": 2
+    },
+    {
+      "q": "What does 手表 (shǒubiǎo) mean?",
+      "options": [
+        "can; may; possible; okay",
+        "class; subject; lesson; course",
+        "wristwatch",
+        "possible; maybe"
+      ],
+      "answer": 2,
+      "why": "手表 (shǒubiǎo) means wristwatch.",
+      "example": "爸爸送给我一块手表。",
+      "level": 2
+    },
+    {
+      "q": "What does 手机 (shǒujī) mean?",
+      "options": [
+        "road; path; journey; route",
+        "mobile phone",
+        "two; 2; both; (unit of weight equal to 50 grams)",
+        "zero; remnant"
+      ],
+      "answer": 1,
+      "why": "手机 (shǒujī) means mobile phone.",
+      "example": "上课的时候不要玩手机。",
+      "level": 2
+    },
+    {
+      "q": "What does 说话 (shuōhuà) mean?",
+      "options": [
+        "to talk",
+        "each; every",
+        "younger sister",
+        "door; opening"
+      ],
+      "answer": 0,
+      "why": "说话 (shuōhuà) means to talk.",
+      "example": "请小声说话，孩子在睡觉。",
+      "level": 2
+    },
+    {
+      "q": "What does 送 (sòng) mean?",
+      "options": [
+        "woman",
+        "side, beside",
+        "to run",
+        "deliver"
+      ],
+      "answer": 3,
+      "why": "送 (sòng) means deliver.",
+      "example": "姐姐送给我一本中文书。",
+      "level": 2
+    },
+    {
+      "q": "What does 虽然 (suīrán) mean?",
+      "options": [
+        "pencil",
+        "clear",
+        "although",
+        "one thousand"
+      ],
+      "answer": 2,
+      "why": "虽然 (suīrán) means although.",
+      "example": "虽然下雨了，我们还是去上课。",
+      "level": 2
+    },
+    {
+      "q": "What does 但是 (dànshì) mean?",
+      "options": [
+        "birthday",
+        "but",
+        "health",
+        "get sick"
+      ],
+      "answer": 1,
+      "why": "但是 (dànshì) means but.",
+      "example": "这件衣服很漂亮，但是太贵了。",
+      "level": 2
+    },
+    {
+      "q": "What does 它 (tā) mean?",
+      "options": [
+        "it",
+        "to talk",
+        "deliver",
+        "although"
+      ],
+      "answer": 0,
+      "why": "它 (tā) means it.",
+      "example": "这只猫很可爱，我很喜欢它。",
+      "level": 2
+    },
+    {
+      "q": "What does 踢足球 (tī zúqiú) mean?",
+      "options": [
+        "outside; outer",
+        "to finish; complete",
+        "to play; have fun",
+        "to play football/soccer"
+      ],
+      "answer": 3,
+      "why": "踢足球 (tī zúqiú) means to play football/soccer.",
+      "example": "星期天我们在公园踢足球吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 题 (tí) mean?",
+      "options": [
+        "to hope; hope; wish",
+        "to wash",
+        "topic; question; problem",
+        "question; problem"
+      ],
+      "answer": 2,
+      "why": "题 (tí) means topic; question; problem.",
+      "example": "这道题不难，我会做。",
+      "level": 2
+    },
+    {
+      "q": "What does 跳舞 (tiào wǔ) mean?",
+      "options": [
+        "student",
+        "to dance",
+        "to rest; take a break",
+        "to learn; study"
+      ],
+      "answer": 1,
+      "why": "跳舞 (tiào wǔ) means to dance.",
+      "example": "他们正在教室里学跳舞。",
+      "level": 2
+    },
+    {
+      "q": "What does 外 (wài) mean?",
+      "options": [
+        "outside; outer",
+        "eye",
+        "mutton; lamb",
+        "medicine; drug; cure; chemical"
+      ],
+      "answer": 0,
+      "why": "外 (wài) means outside; outer.",
+      "example": "外面下雨了，别出去。",
+      "level": 2
+    },
+    {
+      "q": "What does 完 (wán) mean?",
+      "options": [
+        "already",
+        "meaning; idea; opinion",
+        "because",
+        "to finish; complete"
+      ],
+      "answer": 3,
+      "why": "完 (wán) means to finish; complete.",
+      "example": "这本书我已经看完了。",
+      "level": 2
+    },
+    {
+      "q": "What does 玩 (wán) mean?",
+      "options": [
+        "far; distant; remote",
+        "(physical) exercise; movement; sports; campaign",
+        "to play; have fun",
+        "fish (Kangxi radical 195)"
+      ],
+      "answer": 2,
+      "why": "玩 (wán) means to play; have fun.",
+      "example": "孩子们在公园里玩。",
+      "level": 2
+    },
+    {
+      "q": "What does 晚上 (wǎnshang) mean?",
+      "options": [
+        "in the process of (doing something); currently",
+        "evening; night",
+        "aspect particle indicating action in progress",
+        "real; true; genuine"
+      ],
+      "answer": 1,
+      "why": "晚上 (wǎnshang) means evening; night.",
+      "example": "今天晚上我们一起吃饭吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 往 (wǎng) mean?",
+      "options": [
+        "toward; in the direction of",
+        "white; snowy; pure; bright; empty (Kangxi radical 106)",
+        "hundred",
+        "help; assist; aid"
+      ],
+      "answer": 0,
+      "why": "往 (wǎng) means toward; in the direction of.",
+      "example": "请一直往前走。",
+      "level": 2
+    },
+    {
+      "q": "What does 为什么 (wèishénme) mean?",
+      "options": [
+        "long; length; grow; chief (Kangxi radical 168)",
+        "sing (a song)",
+        "go out; occur",
+        "why"
+      ],
+      "answer": 3,
+      "why": "为什么 (wèishénme) means why.",
+      "example": "你为什么喜欢学中文？",
+      "level": 2
+    },
+    {
+      "q": "What does 问 (wèn) mean?",
+      "options": [
+        "everyone",
+        "arrive (at a place); until (a time)",
+        "to ask; inquire",
+        "play basketball"
+      ],
+      "answer": 2,
+      "why": "问 (wèn) means to ask; inquire.",
+      "example": "我想问老师一个问题。",
+      "level": 2
+    },
+    {
+      "q": "What does 问题 (wèntí) mean?",
+      "options": [
+        "room",
+        "question; problem",
+        "understand; know",
+        "correct; a pair; to face; be opposite; to; towards"
+      ],
+      "answer": 1,
+      "why": "问题 (wèntí) means question; problem.",
+      "example": "这个问题我们明天再讨论。",
+      "level": 2
+    },
+    {
+      "q": "What does 希望 (xīwàng) mean?",
+      "options": [
+        "to hope; hope; wish",
+        "older brother",
+        "to give; to grant; (passive particle)",
+        "(public) bus"
+      ],
+      "answer": 0,
+      "why": "希望 (xīwàng) means to hope; hope; wish.",
+      "example": "我希望明年能去中国。",
+      "level": 2
+    },
+    {
+      "q": "What does 洗 (xǐ) mean?",
+      "options": [
+        "child; children; son or daughter",
+        "tasty",
+        "black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)",
+        "to wash"
+      ],
+      "answer": 3,
+      "why": "洗 (xǐ) means to wash.",
+      "example": "妈妈正在洗衣服。",
+      "level": 2
+    },
+    {
+      "q": "What does 小时 (xiǎoshí) mean?",
+      "options": [
+        "classroom",
+        "older sister",
+        "hour",
+        "(mw for things, clothes, and items)"
+      ],
+      "answer": 2,
+      "why": "小时 (xiǎoshí) means hour.",
+      "example": "从我家到学校要一个小时。",
+      "level": 2
+    },
+    {
+      "q": "What does 笑 (xiào) mean?",
+      "options": [
+        "begin; to start; beginning",
+        "to laugh; smile",
+        "feel; think",
+        "coffee"
+      ],
+      "answer": 1,
+      "why": "笑 (xiào) means to laugh; smile.",
+      "example": "她一看见孩子就笑。",
+      "level": 2
+    },
+    {
+      "q": "What does 新 (xīn) mean?",
+      "options": [
+        "new",
+        "fast; quick; swift",
+        "happy",
+        "tired"
+      ],
+      "answer": 0,
+      "why": "新 (xīn) means new.",
+      "example": "我买了一部新手机。",
+      "level": 2
+    },
+    {
+      "q": "What does 姓 (xìng) mean?",
+      "options": [
+        "trip; journey; tour",
+        "to sell",
+        "slow",
+        "surname; family name"
+      ],
+      "answer": 3,
+      "why": "姓 (xìng) means surname; family name.",
+      "example": "我姓林，叫林小明。",
+      "level": 2
+    },
+    {
+      "q": "What does 休息 (xiūxi) mean?",
+      "options": [
+        "male",
+        "you (polite)",
+        "to rest; take a break",
+        "noodles"
+      ],
+      "answer": 2,
+      "why": "休息 (xiūxi) means to rest; take a break.",
+      "example": "你工作累了就休息一下。",
+      "level": 2
+    },
+    {
+      "q": "What does 学 (xué) mean?",
+      "options": [
+        "wife",
+        "to learn; study",
+        "cheap",
+        "ticket"
+      ],
+      "answer": 1,
+      "why": "学 (xué) means to learn; study.",
+      "example": "我想跟老师学中文。",
+      "level": 2
+    },
+    {
+      "q": "What does 学生 (xuésheng) mean?",
+      "options": [
+        "student",
+        "last year",
+        "ask",
+        "sun"
+      ],
+      "answer": 0,
+      "why": "学生 (xuésheng) means student.",
+      "example": "我们班有二十个学生。",
+      "level": 2
+    },
+    {
+      "q": "What does 学习 (xuéxí) mean?",
+      "options": [
+        "time",
+        "matter",
+        "wristwatch",
+        "to study; learn"
+      ],
+      "answer": 3,
+      "why": "学习 (xuéxí) means to study; learn.",
+      "example": "和朋友一起学习很有意思。",
+      "level": 2
+    },
+    {
+      "q": "What does 学校 (xuéxiào) mean?",
+      "options": [
+        "it",
+        "to play football/soccer",
+        "school",
+        "but"
+      ],
+      "answer": 2,
+      "why": "学校 (xuéxiào) means school.",
+      "example": "我家离学校只有五分钟的路。",
+      "level": 2
+    },
+    {
+      "q": "What does 雪 (xuě) mean?",
+      "options": [
+        "toward; in the direction of",
+        "snow",
+        "to play; have fun",
+        "evening; night"
+      ],
+      "answer": 1,
+      "why": "雪 (xuě) means snow.",
+      "example": "孩子们喜欢在雪地里玩。",
+      "level": 2
+    },
+    {
+      "q": "What does 颜色 (yánsè) mean?",
+      "options": [
+        "colour",
+        "to wash",
+        "hour",
+        "to laugh; smile"
+      ],
+      "answer": 0,
+      "why": "颜色 (yánsè) means colour.",
+      "example": "你最喜欢什么颜色？",
+      "level": 2
+    },
+    {
+      "q": "What does 眼睛 (yǎnjing) mean?",
+      "options": [
+        "student",
+        "to study; learn",
+        "school",
+        "eye"
+      ],
+      "answer": 3,
+      "why": "眼睛 (yǎnjing) means eye.",
+      "example": "看书太久了，眼睛会累。",
+      "level": 2
+    },
+    {
+      "q": "What does 羊肉 (yángròu) mean?",
+      "options": [
+        "also; too",
+        "together; in the same place",
+        "mutton; lamb",
+        "to want; to need; will/shall; important"
+      ],
+      "answer": 2,
+      "why": "羊肉 (yángròu) means mutton; lamb.",
+      "example": "我晚上想吃羊肉。",
+      "level": 2
+    },
+    {
+      "q": "What does 药 (yào) mean?",
+      "options": [
+        "to swim",
+        "medicine; drug; cure; chemical",
+        "so; therefore; as a result",
+        "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade"
+      ],
+      "answer": 1,
+      "why": "药 (yào) means medicine; drug; cure; chemical.",
+      "example": "这种药一天吃两次。",
+      "level": 2
+    },
+    {
+      "q": "What does 要 (yào) mean?",
+      "options": [
+        "to want; to need; will/shall; important",
+        "again; once more",
+        "(early) morning",
+        "husband; man"
+      ],
+      "answer": 0,
+      "why": "要 (yào) means to want; to need; will/shall; important.",
+      "example": "我想要一杯热茶。",
+      "level": 2
+    },
+    {
+      "q": "What does 也 (yě) mean?",
+      "options": [
+        "know; be aware of",
+        "prepare; get ready",
+        "to walk; to go; to move (Kangxi radical 156)",
+        "also; too"
+      ],
+      "answer": 3,
+      "why": "也 (yě) means also; too.",
+      "example": "她是老师，我也是老师。",
+      "level": 2
+    },
+    {
+      "q": "What does 一起 (yìqǐ) mean?",
+      "options": [
+        "compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks",
+        "don't do something; don't; depart; other; difference; distinguish",
+        "together; in the same place",
+        "newspaper"
+      ],
+      "answer": 2,
+      "why": "一起 (yìqǐ) means together; in the same place.",
+      "example": "周末我们一起去公园吧。",
+      "level": 2
+    },
+    {
+      "q": "What does 一下 (yíxià) mean?",
+      "options": [
+        "from; obey; observe",
+        "a little bit/while; one time; once",
+        "to wear; put on; penetrate",
+        "(mw for number of times of occurrence); nth; order"
+      ],
+      "answer": 1,
+      "why": "一下 (yíxià) means a little bit/while; one time; once.",
+      "example": "你可以帮我看一下吗？",
+      "level": 2
+    },
+    {
+      "q": "What does 已经 (yǐjing) mean?",
+      "options": [
+        "already",
+        "(complement particle)",
+        "to wait; rank; equal; etc.",
+        "younger brother"
+      ],
+      "answer": 0,
+      "why": "已经 (yǐjing) means already.",
+      "example": "我已经吃过早饭了。",
+      "level": 2
+    },
+    {
+      "q": "What does 意思 (yìsi) mean?",
+      "options": [
+        "extremely; extraordinary; very",
+        "waiter/waitress; server; attendant",
+        "high; tall (Kangxi radical 189)",
+        "meaning; idea; opinion"
+      ],
+      "answer": 3,
+      "why": "意思 (yìsi) means meaning; idea; opinion.",
+      "example": "你的意思我明白了。",
+      "level": 2
+    },
+    {
+      "q": "What does 因为 (yīnwèi) mean?",
+      "options": [
+        "expensive; noble; honorable; Guizhou province (abbreviation)",
+        "to pass; to cross; go over; (indicates a past experience)",
+        "because",
+        "company; corporation"
+      ],
+      "answer": 2,
+      "why": "因为 (yīnwèi) means because.",
+      "example": "因为下雨，我们没有出去。",
+      "level": 2
+    },
+    {
+      "q": "What does 所以 (suǒyǐ) mean?",
+      "options": [
+        "airport; airfield",
+        "so; therefore; as a result",
+        "red; symbol of success; bonus; popular",
+        "train station"
+      ],
+      "answer": 1,
+      "why": "所以 (suǒyǐ) means so; therefore; as a result.",
+      "example": "他生病了，所以没来上课。",
+      "level": 2
+    },
+    {
+      "q": "What does 阴 (yīn) mean?",
+      "options": [
+        "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade",
+        "to introduce; recommend; introduction",
+        "enter; come in",
+        "near; close (to)"
+      ],
+      "answer": 0,
+      "why": "阴 (yīn) means cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade.",
+      "example": "今天是阴天，可能会下雨。",
+      "level": 2
+    },
+    {
+      "q": "What does 游泳 (yóuyǒng) mean?",
+      "options": [
+        "test; exam; to give or take a test",
+        "possible; maybe",
+        "can; may; possible; okay",
+        "to swim"
+      ],
+      "answer": 3,
+      "why": "游泳 (yóuyǒng) means to swim.",
+      "example": "她会游泳，但是游得不快。",
+      "level": 2
+    },
+    {
+      "q": "What does 右边 (yòubian) mean?",
+      "options": [
+        "two; 2; both; (unit of weight equal to 50 grams)",
+        "zero; remnant",
+        "the right (as opposed to left) side",
+        "leave; depart; go away; apart from"
+      ],
+      "answer": 2,
+      "why": "右边 (yòubian) means the right (as opposed to left) side.",
+      "example": "银行在学校的右边。",
+      "level": 2
+    },
+    {
+      "q": "What does 鱼 (yú) mean?",
+      "options": [
+        "younger sister",
+        "fish (Kangxi radical 195)",
+        "busy",
+        "each; every"
+      ],
+      "answer": 1,
+      "why": "鱼 (yú) means fish (Kangxi radical 195).",
+      "example": "这条鱼很大，可以做晚饭。",
+      "level": 2
+    },
+    {
+      "q": "What does 远 (yuǎn) mean?",
+      "options": [
+        "far; distant; remote",
+        "cow's milk",
+        "woman",
+        "side, beside"
+      ],
+      "answer": 0,
+      "why": "远 (yuǎn) means far; distant; remote.",
+      "example": "我家离学校很远。",
+      "level": 2
+    },
+    {
+      "q": "What does 运动 (yùndòng) mean?",
+      "options": [
+        "get out of bed",
+        "one thousand",
+        "pencil",
+        "(physical) exercise; movement; sports; campaign"
+      ],
+      "answer": 3,
+      "why": "运动 (yùndòng) means (physical) exercise; movement; sports; campaign.",
+      "example": "我最喜欢的运动是打篮球。",
+      "level": 2
+    },
+    {
+      "q": "What does 再 (zài) mean?",
+      "options": [
+        "health",
+        "get sick",
+        "again; once more",
+        "go to work"
+      ],
+      "answer": 2,
+      "why": "再 (zài) means again; once more.",
+      "example": "请再说一遍。",
+      "level": 2
+    },
+    {
+      "q": "What does 早上 (zǎoshang) mean?",
+      "options": [
+        "deliver",
+        "(early) morning",
+        "mobile phone",
+        "to talk"
+      ],
+      "answer": 1,
+      "why": "早上 (zǎoshang) means (early) morning.",
+      "example": "早上空气很新鲜。",
+      "level": 2
+    },
+    {
+      "q": "What does 丈夫 (zhàngfu) mean?",
+      "options": [
+        "husband; man",
+        "topic; question; problem",
+        "to dance",
+        "outside; outer"
+      ],
+      "answer": 0,
+      "why": "丈夫 (zhàngfu) means husband; man.",
+      "example": "她丈夫是一名医生。",
+      "level": 2
+    },
+    {
+      "q": "What does 找 (zhǎo) mean?",
+      "options": [
+        "why",
+        "to ask; inquire",
+        "question; problem",
+        "try to find; look for; seek; to give change"
+      ],
+      "answer": 3,
+      "why": "找 (zhǎo) means try to find; look for; seek; to give change.",
+      "example": "买东西以后，老板找了我十块钱。",
+      "level": 2
+    },
+    {
+      "q": "What does 着 (zhe) mean?",
+      "options": [
+        "surname; family name",
+        "to rest; take a break",
+        "aspect particle indicating action in progress",
+        "new"
+      ],
+      "answer": 2,
+      "why": "着 (zhe) means aspect particle indicating action in progress.",
+      "example": "门开着，里面有人。",
+      "level": 2
+    },
+    {
+      "q": "What does 真 (zhēn) mean?",
+      "options": [
+        "eye",
+        "real; true; genuine",
+        "snow",
+        "colour"
+      ],
+      "answer": 1,
+      "why": "真 (zhēn) means real; true; genuine.",
+      "example": "你的中文说得真好！",
+      "level": 2
+    },
+    {
+      "q": "What does 正在 (zhèngzài) mean?",
+      "options": [
+        "in the process of (doing something); currently",
+        "together; in the same place",
+        "a little bit/while; one time; once",
+        "already"
+      ],
+      "answer": 0,
+      "why": "正在 (zhèngzài) means in the process of (doing something); currently.",
+      "example": "我正在做作业。",
+      "level": 2
+    },
+    {
+      "q": "What does 知道 (zhīdao) mean?",
+      "options": [
+        "to swim",
+        "the right (as opposed to left) side",
+        "fish (Kangxi radical 195)",
+        "know; be aware of"
+      ],
+      "answer": 3,
+      "why": "知道 (zhīdao) means know; be aware of.",
+      "example": "我不知道这个问题的答案。",
+      "level": 2
+    },
+    {
+      "q": "What does 准备 (zhǔnbèi) mean?",
+      "options": [
+        "try to find; look for; seek; to give change",
+        "aspect particle indicating action in progress",
+        "prepare; get ready",
+        "husband; man"
+      ],
+      "answer": 2,
+      "why": "准备 (zhǔnbèi) means prepare; get ready.",
       "example": "我正在准备明天的考试。",
       "level": 2
     },
     {
-      "q": "What does 眼睛 mean?",
+      "q": "What does 走 (zǒu) mean?",
       "options": [
-        "ears",
-        "eyes",
-        "hands",
-        "feet"
+        "hundred",
+        "to walk; to go; to move (Kangxi radical 156)",
+        "particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.)",
+        "white; snowy; pure; bright; empty (Kangxi radical 106)"
       ],
       "answer": 1,
-      "why": "眼睛 (yǎnjing) means eyes.",
-      "example": "妹妹有一双大眼睛。",
+      "why": "走 (zǒu) means to walk; to go; to move (Kangxi radical 156).",
+      "example": "时间不早了，我要走了。",
       "level": 2
     },
     {
-      "q": "What does 一起 mean?",
+      "q": "What does 最 (zuì) mean?",
       "options": [
-        "separately",
-        "together",
-        "quickly",
-        "quietly"
+        "the most; -est; (indicator for superlative)",
+        "guesthouse; hotel",
+        "long; length; grow; chief (Kangxi radical 168)",
+        "sing (a song)"
       ],
-      "answer": 1,
-      "why": "一起 (yìqǐ) means together.",
-      "example": "周末我们一起去公园吧。",
+      "answer": 0,
+      "why": "最 (zuì) means the most; -est; (indicator for superlative).",
+      "example": "她是我们班最高的学生。",
+      "level": 2
+    },
+    {
+      "q": "What does 左边 (zuǒbian) mean?",
+      "options": [
+        "mistake; error; blunder; miss an opportunity",
+        "play basketball",
+        "everyone",
+        "the left side; the left"
+      ],
+      "answer": 3,
+      "why": "左边 (zuǒbian) means the left side; the left.",
+      "example": "请坐在我的左边。",
       "level": 2
     }
   ],
   "tf": [
     {
-      "q": "“已经” means “already”.",
+      "q": "“爱” (ài) means “love”.",
       "answer": 0,
-      "why": "已经 (yǐjing) means already.",
-      "level": 2
+      "why": "爱 means love.",
+      "level": 1
     },
     {
-      "q": "“远” means “near”.",
+      "q": "“八” (bā) means “pretty; beautiful”.",
       "answer": 1,
-      "why": "远 (yuǎn) means far or distant, not near.",
-      "level": 2
+      "why": "八 means eight, not pretty; beautiful.",
+      "level": 1
     },
     {
-      "q": "“药” means “medicine”.",
+      "q": "“爸爸” (bàba) means “Dad”.",
       "answer": 0,
-      "why": "药 (yào) means medicine or drug.",
-      "level": 2
+      "why": "爸爸 means Dad.",
+      "level": 1
     },
     {
-      "q": "“丈夫” means “husband”.",
-      "answer": 0,
-      "why": "丈夫 (zhàngfu) means husband.",
-      "level": 2
-    },
-    {
-      "q": "“阴” means “sunny”.",
+      "q": "“杯子” (bēizi) means “seven”.",
       "answer": 1,
-      "why": "阴 (yīn) can mean cloudy; 晴 means sunny/clear.",
-      "level": 2
+      "why": "杯子 means cup; glass, not seven.",
+      "level": 1
     },
     {
-      "q": "“再” can mean “again”.",
+      "q": "“北京” (Běijīng) means “Beijing”.",
       "answer": 0,
-      "why": "再 (zài) means again or once more.",
-      "level": 2
+      "why": "北京 means Beijing.",
+      "level": 1
     },
     {
-      "q": "“鱼” means “meat”.",
+      "q": "“本” (běn) means “in front”.",
       "answer": 1,
-      "why": "鱼 (yú) means fish.",
+      "why": "本 means measure word for books, not in front.",
+      "level": 1
+    },
+    {
+      "q": "“不客气” (bú kèqi) means “you're welcome; don't be polite”.",
+      "answer": 0,
+      "why": "不客气 means you're welcome; don't be polite.",
+      "level": 1
+    },
+    {
+      "q": "“不” (bù) means “go; to leave”.",
+      "answer": 1,
+      "why": "不 means no; not, not go; to leave.",
+      "level": 1
+    },
+    {
+      "q": "“菜” (cài) means “dish (type of food); vegetables”.",
+      "answer": 0,
+      "why": "菜 means dish (type of food); vegetables.",
+      "level": 1
+    },
+    {
+      "q": "“茶” (chá) means “person; man; people”.",
+      "answer": 1,
+      "why": "茶 means tea, not person; man; people.",
+      "level": 1
+    },
+    {
+      "q": "“吃” (chī) means “eat”.",
+      "answer": 0,
+      "why": "吃 means eat.",
+      "level": 1
+    },
+    {
+      "q": "“出租车” (chūzūchē) means “three”.",
+      "answer": 1,
+      "why": "出租车 means taxi; cab, not three.",
+      "level": 1
+    },
+    {
+      "q": "“打电话” (dǎ diànhuà) means “make a phone call”.",
+      "answer": 0,
+      "why": "打电话 means make a phone call.",
+      "level": 1
+    },
+    {
+      "q": "“大” (dà) means “above; up”.",
+      "answer": 1,
+      "why": "大 means big; large, not above; up.",
+      "level": 1
+    },
+    {
+      "q": "“的” (de) means “indicates possession, like adding 's to a noun”.",
+      "answer": 0,
+      "why": "的 means indicates possession, like adding 's to a noun.",
+      "level": 1
+    },
+    {
+      "q": "“点” (diǎn) means “few; little”.",
+      "answer": 1,
+      "why": "点 means a dot; a little; o'clock, not few; little.",
+      "level": 1
+    },
+    {
+      "q": "“电脑” (diànnǎo) means “computer”.",
+      "answer": 0,
+      "why": "电脑 means computer.",
+      "level": 1
+    },
+    {
+      "q": "“电视” (diànshì) means “what? (replaces the noun to turn a statement into a question)”.",
+      "answer": 1,
+      "why": "电视 means television; TV, not what? (replaces the noun to turn a statement into a question).",
+      "level": 1
+    },
+    {
+      "q": "“电影” (diànyǐng) means “movie; film”.",
+      "answer": 0,
+      "why": "电影 means movie; film.",
+      "level": 1
+    },
+    {
+      "q": "“东西” (dōngxi) means “time”.",
+      "answer": 1,
+      "why": "东西 means things; stuff, not time.",
+      "level": 1
+    },
+    {
+      "q": "“都” (dōu) means “all; both”.",
+      "answer": 0,
+      "why": "都 means all; both.",
+      "level": 1
+    },
+    {
+      "q": "“读” (dú) means “book; letter”.",
+      "answer": 1,
+      "why": "读 means to read; to study, not book; letter.",
+      "level": 1
+    },
+    {
+      "q": "“对不起” (duìbuqǐ) means “sorry”.",
+      "answer": 0,
+      "why": "对不起 means sorry.",
+      "level": 1
+    },
+    {
+      "q": "“多” (duō) means “fruit”.",
+      "answer": 1,
+      "why": "多 means many, not fruit.",
+      "level": 1
+    },
+    {
+      "q": "“多少” (duōshao) means “how much?; how many?”.",
+      "answer": 0,
+      "why": "多少 means how much?; how many?.",
+      "level": 1
+    },
+    {
+      "q": "“儿子” (érzi) means “speak”.",
+      "answer": 1,
+      "why": "儿子 means son, not speak.",
+      "level": 1
+    },
+    {
+      "q": "“二” (èr) means “two”.",
+      "answer": 0,
+      "why": "二 means two.",
+      "level": 1
+    },
+    {
+      "q": "“饭店” (fàndiàn) means “years old; age”.",
+      "answer": 1,
+      "why": "饭店 means restaurant; hotel, not years old; age.",
+      "level": 1
+    },
+    {
+      "q": "“飞机” (fēijī) means “airplane”.",
+      "answer": 0,
+      "why": "飞机 means airplane.",
+      "level": 1
+    },
+    {
+      "q": "“分钟” (fēnzhōng) means “she”.",
+      "answer": 1,
+      "why": "分钟 means minute; (measure word for time), not she.",
+      "level": 1
+    },
+    {
+      "q": "“高兴” (gāoxìng) means “happy; glad”.",
+      "answer": 0,
+      "why": "高兴 means happy; glad.",
+      "level": 1
+    },
+    {
+      "q": "“个” (ge) means “weather”.",
+      "answer": 1,
+      "why": "个 means general measure word, not weather.",
+      "level": 1
+    },
+    {
+      "q": "“工作” (gōngzuò) means “work; a job”.",
+      "answer": 0,
+      "why": "工作 means work; a job.",
+      "level": 1
+    },
+    {
+      "q": "“狗” (gǒu) means “fellow student; schoolmate”.",
+      "answer": 1,
+      "why": "狗 means dog, not fellow student; schoolmate.",
+      "level": 1
+    },
+    {
+      "q": "“汉语” (Hànyǔ) means “Chinese language”.",
+      "answer": 0,
+      "why": "汉语 means Chinese language.",
+      "level": 1
+    },
+    {
+      "q": "“好” (hǎo) means “I; me”.",
+      "answer": 1,
+      "why": "好 means good, not I; me.",
+      "level": 1
+    },
+    {
+      "q": "“号” (hào) means “number; day of a month”.",
+      "answer": 0,
+      "why": "号 means number; day of a month.",
+      "level": 1
+    },
+    {
+      "q": "“喝” (hē) means “five”.",
+      "answer": 1,
+      "why": "喝 means to drink, not five.",
+      "level": 1
+    },
+    {
+      "q": "“和” (hé) means “and; with”.",
+      "answer": 0,
+      "why": "和 means and; with.",
+      "level": 1
+    },
+    {
+      "q": "“很” (hěn) means “fall; below”.",
+      "answer": 1,
+      "why": "很 means very; quite, not fall; below.",
+      "level": 1
+    },
+    {
+      "q": "“后面” (hòumian) means “back; behind”.",
+      "answer": 0,
+      "why": "后面 means back; behind.",
+      "level": 1
+    },
+    {
+      "q": "“回” (huí) means “to rain”.",
+      "answer": 1,
+      "why": "回 means to return; to reply; to go back, not to rain.",
+      "level": 1
+    },
+    {
+      "q": "“会” (huì) means “know how to”.",
+      "answer": 0,
+      "why": "会 means know how to.",
+      "level": 1
+    },
+    {
+      "q": "“几” (jǐ) means “now”.",
+      "answer": 1,
+      "why": "几 means how many; several; a few, not now.",
+      "level": 1
+    },
+    {
+      "q": "“家” (jiā) means “family; home”.",
+      "answer": 0,
+      "why": "家 means family; home.",
+      "level": 1
+    },
+    {
+      "q": "“叫” (jiào) means “small; young”.",
+      "answer": 1,
+      "why": "叫 means to be called, not small; young.",
+      "level": 1
+    },
+    {
+      "q": "“今天” (jīntiān) means “today”.",
+      "answer": 0,
+      "why": "今天 means today.",
+      "level": 1
+    },
+    {
+      "q": "“九” (jiǔ) means “some; few; several”.",
+      "answer": 1,
+      "why": "九 means nine, not some; few; several.",
+      "level": 1
+    },
+    {
+      "q": "“开” (kāi) means “to open; to start; to operate (a vehicle)”.",
+      "answer": 0,
+      "why": "开 means to open; to start; to operate (a vehicle).",
+      "level": 1
+    },
+    {
+      "q": "“看” (kàn) means “thank you”.",
+      "answer": 1,
+      "why": "看 means see; look at; to watch, not thank you.",
+      "level": 1
+    },
+    {
+      "q": "“看见” (kànjiàn) means “see; catch sight of”.",
+      "answer": 0,
+      "why": "看见 means see; catch sight of.",
+      "level": 1
+    },
+    {
+      "q": "“块” (kuài) means “student”.",
+      "answer": 1,
+      "why": "块 means lump; piece; sum of money, not student.",
+      "level": 1
+    },
+    {
+      "q": "“来” (lái) means “come; arrive; ever since; next”.",
+      "answer": 0,
+      "why": "来 means come; arrive; ever since; next.",
+      "level": 1
+    },
+    {
+      "q": "“老师” (lǎoshī) means “school”.",
+      "answer": 1,
+      "why": "老师 means teacher, not school.",
+      "level": 1
+    },
+    {
+      "q": "“了” (le) means “indicates a completed or finished action”.",
+      "answer": 0,
+      "why": "了 means indicates a completed or finished action.",
+      "level": 1
+    },
+    {
+      "q": "“冷” (lěng) means “clothes”.",
+      "answer": 1,
+      "why": "冷 means cold, not clothes.",
+      "level": 1
+    },
+    {
+      "q": "“里” (lǐ) means “inside; Chinese mile (~.5 km)”.",
+      "answer": 0,
+      "why": "里 means inside; Chinese mile (~.5 km).",
+      "level": 1
+    },
+    {
+      "q": "“六” (liù) means “hospital”.",
+      "answer": 1,
+      "why": "六 means six, not hospital.",
+      "level": 1
+    },
+    {
+      "q": "“妈妈” (māma) means “mom; mum”.",
+      "answer": 0,
+      "why": "妈妈 means mom; mum.",
+      "level": 1
+    },
+    {
+      "q": "“吗” (ma) means “a bit; a few”.",
+      "answer": 1,
+      "why": "吗 means indicates a yes/no question (added to a statement), not a bit; a few.",
+      "level": 1
+    },
+    {
+      "q": "“买” (mǎi) means “to buy”.",
+      "answer": 0,
+      "why": "买 means to buy.",
+      "level": 1
+    },
+    {
+      "q": "“猫” (māo) means “moon; month”.",
+      "answer": 1,
+      "why": "猫 means cat, not moon; month.",
+      "level": 1
+    },
+    {
+      "q": "“没关系” (méi guānxi) means “it doesn't matter; never mind”.",
+      "answer": 0,
+      "why": "没关系 means it doesn't matter; never mind.",
+      "level": 1
+    },
+    {
+      "q": "“没有” (méiyǒu) means “goodbye; see you later”.",
+      "answer": 1,
+      "why": "没有 means not have; there is not, not goodbye; see you later.",
+      "level": 1
+    },
+    {
+      "q": "“米饭” (mǐfàn) means “(cooked) rice”.",
+      "answer": 0,
+      "why": "米饭 means (cooked) rice.",
+      "level": 1
+    },
+    {
+      "q": "“明天” (míngtiān) means “how about?; how is/was it?”.",
+      "answer": 1,
+      "why": "明天 means tomorrow, not how about?; how is/was it?.",
+      "level": 1
+    },
+    {
+      "q": "“名字” (míngzi) means “name”.",
+      "answer": 0,
+      "why": "名字 means name.",
+      "level": 1
+    },
+    {
+      "q": "“哪” (nǎa) means “China”.",
+      "answer": 1,
+      "why": "哪 means which; how, not China.",
+      "level": 1
+    },
+    {
+      "q": "“哪儿” (nǎr) means “where? (Beijing accent)”.",
+      "answer": 0,
+      "why": "哪儿 means where? (Beijing accent).",
+      "level": 1
+    },
+    {
+      "q": "“那” (nà) means “to live; reside; to stop”.",
+      "answer": 1,
+      "why": "那 means that; then, not to live; reside; to stop.",
+      "level": 1
+    },
+    {
+      "q": "“呢” (ne) means “indicates a question; how about...?”.",
+      "answer": 0,
+      "why": "呢 means indicates a question; how about...?.",
+      "level": 1
+    },
+    {
+      "q": "“能” (néng) means “letter; character”.",
+      "answer": 1,
+      "why": "能 means can; be able, not letter; character.",
+      "level": 1
+    },
+    {
+      "q": "“你” (nǐ) means “you (singular)”.",
+      "answer": 0,
+      "why": "你 means you (singular).",
+      "level": 1
+    },
+    {
+      "q": "“年” (nián) means “do; make”.",
+      "answer": 1,
+      "why": "年 means year, not do; make.",
+      "level": 1
+    },
+    {
+      "q": "“女儿” (nǚ'ér) means “daughter”.",
+      "answer": 0,
+      "why": "女儿 means daughter.",
+      "level": 1
+    },
+    {
+      "q": "“朋友” (péngyou) means “love”.",
+      "answer": 1,
+      "why": "朋友 means friend, not love.",
+      "level": 1
+    },
+    {
+      "q": "“漂亮” (piàoliang) means “pretty; beautiful”.",
+      "answer": 0,
+      "why": "漂亮 means pretty; beautiful.",
+      "level": 1
+    },
+    {
+      "q": "“苹果” (píngguǒ) means “Dad”.",
+      "answer": 1,
+      "why": "苹果 means apple, not Dad.",
+      "level": 1
+    },
+    {
+      "q": "“七” (qī) means “seven”.",
+      "answer": 0,
+      "why": "七 means seven.",
+      "level": 1
+    },
+    {
+      "q": "“钱” (qián) means “Beijing”.",
+      "answer": 1,
+      "why": "钱 means money; coin, not Beijing.",
+      "level": 1
+    },
+    {
+      "q": "“前面” (qiánmiàn) means “in front”.",
+      "answer": 0,
+      "why": "前面 means in front.",
+      "level": 1
+    },
+    {
+      "q": "“请” (qǐng) means “you're welcome; don't be polite”.",
+      "answer": 1,
+      "why": "请 means please; invite; to treat someone to something, not you're welcome; don't be polite.",
+      "level": 1
+    },
+    {
+      "q": "“去” (qù) means “go; to leave”.",
+      "answer": 0,
+      "why": "去 means go; to leave.",
+      "level": 1
+    },
+    {
+      "q": "“热” (rè) means “dish (type of food); vegetables”.",
+      "answer": 1,
+      "why": "热 means heat; hot, not dish (type of food); vegetables.",
+      "level": 1
+    },
+    {
+      "q": "“人” (rén) means “person; man; people”.",
+      "answer": 0,
+      "why": "人 means person; man; people.",
+      "level": 1
+    },
+    {
+      "q": "“认识” (rènshi) means “eat”.",
+      "answer": 1,
+      "why": "认识 means recognize; know (a person), not eat.",
+      "level": 1
+    },
+    {
+      "q": "“三” (sān) means “three”.",
+      "answer": 0,
+      "why": "三 means three.",
+      "level": 1
+    },
+    {
+      "q": "“商店” (shāngdiàn) means “make a phone call”.",
+      "answer": 1,
+      "why": "商店 means shop; store, not make a phone call.",
+      "level": 1
+    },
+    {
+      "q": "“上” (shàng) means “above; up”.",
+      "answer": 0,
+      "why": "上 means above; up.",
+      "level": 1
+    },
+    {
+      "q": "“上午” (shàngwǔ) means “indicates possession, like adding 's to a noun”.",
+      "answer": 1,
+      "why": "上午 means late morning (before noon), not indicates possession, like adding 's to a noun.",
+      "level": 1
+    },
+    {
+      "q": "“少” (shǎo) means “few; little”.",
+      "answer": 0,
+      "why": "少 means few; little.",
+      "level": 1
+    },
+    {
+      "q": "“谁” (shéi) means “computer”.",
+      "answer": 1,
+      "why": "谁 means who, not computer.",
+      "level": 1
+    },
+    {
+      "q": "“什么” (shénme) means “what? (replaces the noun to turn a statement into a question)”.",
+      "answer": 0,
+      "why": "什么 means what? (replaces the noun to turn a statement into a question).",
+      "level": 1
+    },
+    {
+      "q": "“十” (shí) means “movie; film”.",
+      "answer": 1,
+      "why": "十 means ten, not movie; film.",
+      "level": 1
+    },
+    {
+      "q": "“时候” (shíhou) means “time”.",
+      "answer": 0,
+      "why": "时候 means time.",
+      "level": 1
+    },
+    {
+      "q": "“是” (shì) means “all; both”.",
+      "answer": 1,
+      "why": "是 means be; is; are; am, not all; both.",
+      "level": 1
+    },
+    {
+      "q": "“书” (shū) means “book; letter”.",
+      "answer": 0,
+      "why": "书 means book; letter.",
+      "level": 1
+    },
+    {
+      "q": "“水” (shuǐ) means “sorry”.",
+      "answer": 1,
+      "why": "水 means water, not sorry.",
+      "level": 1
+    },
+    {
+      "q": "“水果” (shuǐguǒ) means “fruit”.",
+      "answer": 0,
+      "why": "水果 means fruit.",
+      "level": 1
+    },
+    {
+      "q": "“睡觉” (shuì jiào) means “how much?; how many?”.",
+      "answer": 1,
+      "why": "睡觉 means to sleep; go to bed, not how much?; how many?.",
+      "level": 1
+    },
+    {
+      "q": "“说” (shuō) means “speak”.",
+      "answer": 0,
+      "why": "说 means speak.",
+      "level": 1
+    },
+    {
+      "q": "“四” (sì) means “two”.",
+      "answer": 1,
+      "why": "四 means four, not two.",
+      "level": 1
+    },
+    {
+      "q": "“岁” (suì) means “years old; age”.",
+      "answer": 0,
+      "why": "岁 means years old; age.",
+      "level": 1
+    },
+    {
+      "q": "“他” (tā) means “airplane”.",
+      "answer": 1,
+      "why": "他 means he; him, not airplane.",
+      "level": 1
+    },
+    {
+      "q": "“她” (tā) means “she”.",
+      "answer": 0,
+      "why": "她 means she.",
+      "level": 1
+    },
+    {
+      "q": "“太” (tài) means “happy; glad”.",
+      "answer": 1,
+      "why": "太 means too (much), not happy; glad.",
+      "level": 1
+    },
+    {
+      "q": "“天气” (tiānqì) means “weather”.",
+      "answer": 0,
+      "why": "天气 means weather.",
+      "level": 1
+    },
+    {
+      "q": "“听” (tīng) means “work; a job”.",
+      "answer": 1,
+      "why": "听 means listen; hear, not work; a job.",
+      "level": 1
+    },
+    {
+      "q": "“同学” (tóngxué) means “fellow student; schoolmate”.",
+      "answer": 0,
+      "why": "同学 means fellow student; schoolmate.",
+      "level": 1
+    },
+    {
+      "q": "“喂” (wèi) means “Chinese language”.",
+      "answer": 1,
+      "why": "喂 means hello (on the phone), not Chinese language.",
+      "level": 1
+    },
+    {
+      "q": "“我” (wǒ) means “I; me”.",
+      "answer": 0,
+      "why": "我 means I; me.",
+      "level": 1
+    },
+    {
+      "q": "“我们” (wǒmen) means “number; day of a month”.",
+      "answer": 1,
+      "why": "我们 means we; us, not number; day of a month.",
+      "level": 1
+    },
+    {
+      "q": "“五” (wǔ) means “five”.",
+      "answer": 0,
+      "why": "五 means five.",
+      "level": 1
+    },
+    {
+      "q": "“喜欢” (xǐhuan) means “and; with”.",
+      "answer": 1,
+      "why": "喜欢 means to like, not and; with.",
+      "level": 1
+    },
+    {
+      "q": "“下” (xià) means “fall; below”.",
+      "answer": 0,
+      "why": "下 means fall; below.",
+      "level": 1
+    },
+    {
+      "q": "“下午” (xiàwǔ) means “back; behind”.",
+      "answer": 1,
+      "why": "下午 means afternoon, not back; behind.",
+      "level": 1
+    },
+    {
+      "q": "“下雨” (xiàyǔ) means “to rain”.",
+      "answer": 0,
+      "why": "下雨 means to rain.",
+      "level": 1
+    },
+    {
+      "q": "“先生” (xiānsheng) means “know how to”.",
+      "answer": 1,
+      "why": "先生 means Mr.; Sir, not know how to.",
+      "level": 1
+    },
+    {
+      "q": "“现在” (xiànzài) means “now”.",
+      "answer": 0,
+      "why": "现在 means now.",
+      "level": 1
+    },
+    {
+      "q": "“想” (xiǎng) means “family; home”.",
+      "answer": 1,
+      "why": "想 means think; believe; suppose; would like to, not family; home.",
+      "level": 1
+    },
+    {
+      "q": "“小” (xiǎo) means “small; young”.",
+      "answer": 0,
+      "why": "小 means small; young.",
+      "level": 1
+    },
+    {
+      "q": "“小姐” (xiǎojie) means “today”.",
+      "answer": 1,
+      "why": "小姐 means young lady; miss; Ms., not today.",
+      "level": 1
+    },
+    {
+      "q": "“些” (xiē) means “some; few; several”.",
+      "answer": 0,
+      "why": "些 means some; few; several.",
+      "level": 1
+    },
+    {
+      "q": "“写” (xiě) means “to open; to start; to operate (a vehicle)”.",
+      "answer": 1,
+      "why": "写 means to write; to compose, not to open; to start; to operate (a vehicle).",
+      "level": 1
+    },
+    {
+      "q": "“谢谢” (xièxie) means “thank you”.",
+      "answer": 0,
+      "why": "谢谢 means thank you.",
+      "level": 1
+    },
+    {
+      "q": "“星期” (xīngqī) means “see; catch sight of”.",
+      "answer": 1,
+      "why": "星期 means week, not see; catch sight of.",
+      "level": 1
+    },
+    {
+      "q": "“学生” (xuésheng) means “student”.",
+      "answer": 0,
+      "why": "学生 means student.",
+      "level": 1
+    },
+    {
+      "q": "“学习” (xuéxí) means “come; arrive; ever since; next”.",
+      "answer": 1,
+      "why": "学习 means learn; to study, not come; arrive; ever since; next.",
+      "level": 1
+    },
+    {
+      "q": "“学校” (xuéxiào) means “school”.",
+      "answer": 0,
+      "why": "学校 means school.",
+      "level": 1
+    },
+    {
+      "q": "“一” (yī) means “indicates a completed or finished action”.",
+      "answer": 1,
+      "why": "一 means one; once; a, not indicates a completed or finished action.",
+      "level": 1
+    },
+    {
+      "q": "“衣服” (yīfu) means “clothes”.",
+      "answer": 0,
+      "why": "衣服 means clothes.",
+      "level": 1
+    },
+    {
+      "q": "“医生” (yīshēng) means “inside; Chinese mile (~.5 km)”.",
+      "answer": 1,
+      "why": "医生 means doctor, not inside; Chinese mile (~.5 km).",
+      "level": 1
+    },
+    {
+      "q": "“医院” (yīyuàn) means “hospital”.",
+      "answer": 0,
+      "why": "医院 means hospital.",
+      "level": 1
+    },
+    {
+      "q": "“椅子” (yǐzi) means “mom; mum”.",
+      "answer": 1,
+      "why": "椅子 means chair, not mom; mum.",
+      "level": 1
+    },
+    {
+      "q": "“一点儿” (yìdiǎnr) means “a bit; a few”.",
+      "answer": 0,
+      "why": "一点儿 means a bit; a few.",
+      "level": 1
+    },
+    {
+      "q": "“有” (yǒu) means “to buy”.",
+      "answer": 1,
+      "why": "有 means have, not to buy.",
+      "level": 1
+    },
+    {
+      "q": "“月” (yuè) means “moon; month”.",
+      "answer": 0,
+      "why": "月 means moon; month.",
+      "level": 1
+    },
+    {
+      "q": "“在” (zài) means “it doesn't matter; never mind”.",
+      "answer": 1,
+      "why": "在 means at; on; in; indicates an action in progress, not it doesn't matter; never mind.",
+      "level": 1
+    },
+    {
+      "q": "“再见” (zàijiàn) means “goodbye; see you later”.",
+      "answer": 0,
+      "why": "再见 means goodbye; see you later.",
+      "level": 1
+    },
+    {
+      "q": "“怎么” (zěnme) means “(cooked) rice”.",
+      "answer": 1,
+      "why": "怎么 means how?, not (cooked) rice.",
+      "level": 1
+    },
+    {
+      "q": "“怎么样” (zěnmeyàng) means “how about?; how is/was it?”.",
+      "answer": 0,
+      "why": "怎么样 means how about?; how is/was it?.",
+      "level": 1
+    },
+    {
+      "q": "“这” (zhè) means “name”.",
+      "answer": 1,
+      "why": "这 means this, not name.",
+      "level": 1
+    },
+    {
+      "q": "“中国” (Zhōngguó) means “China”.",
+      "answer": 0,
+      "why": "中国 means China.",
+      "level": 1
+    },
+    {
+      "q": "“中午” (zhōngwǔ) means “where? (Beijing accent)”.",
+      "answer": 1,
+      "why": "中午 means noon; midday, not where? (Beijing accent).",
+      "level": 1
+    },
+    {
+      "q": "“住” (zhù) means “to live; reside; to stop”.",
+      "answer": 0,
+      "why": "住 means to live; reside; to stop.",
+      "level": 1
+    },
+    {
+      "q": "“桌子” (zhuōzi) means “indicates a question; how about...?”.",
+      "answer": 1,
+      "why": "桌子 means table; desk, not indicates a question; how about...?.",
+      "level": 1
+    },
+    {
+      "q": "“字” (zì) means “letter; character”.",
+      "answer": 0,
+      "why": "字 means letter; character.",
+      "level": 1
+    },
+    {
+      "q": "“昨天” (zuótiān) means “you (singular)”.",
+      "answer": 1,
+      "why": "昨天 means yesterday, not you (singular).",
+      "level": 1
+    },
+    {
+      "q": "“做” (zuò) means “do; make”.",
+      "answer": 0,
+      "why": "做 means do; make.",
+      "level": 1
+    },
+    {
+      "q": "“坐” (zuò) means “daughter”.",
+      "answer": 1,
+      "why": "坐 means sit, not daughter.",
+      "level": 1
+    },
+    {
+      "q": "“吧” (ba) means “particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.)”.",
+      "answer": 0,
+      "why": "吧 means particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.).",
       "level": 2
     },
     {
-      "q": "“正在” indicates an action is in progress.",
+      "q": "“白” (bái) means “cheap”.",
+      "answer": 1,
+      "why": "白 means white; snowy; pure; bright; empty (Kangxi radical 106), not cheap.",
+      "level": 2
+    },
+    {
+      "q": "“百” (bǎi) means “hundred”.",
       "answer": 0,
-      "why": "正在 (zhèngzài) indicates that something is currently in progress.",
+      "why": "百 means hundred.",
+      "level": 2
+    },
+    {
+      "q": "“帮助” (bāngzhù) means “wife”.",
+      "answer": 1,
+      "why": "帮助 means help; assist; aid, not wife.",
+      "level": 2
+    },
+    {
+      "q": "“报纸” (bàozhǐ) means “newspaper”.",
+      "answer": 0,
+      "why": "报纸 means newspaper.",
+      "level": 2
+    },
+    {
+      "q": "“比” (bǐ) means “one thousand”.",
+      "answer": 1,
+      "why": "比 means compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks, not one thousand.",
+      "level": 2
+    },
+    {
+      "q": "“别” (bié) means “don't do something; don't; depart; other; difference; distinguish”.",
+      "answer": 0,
+      "why": "别 means don't do something; don't; depart; other; difference; distinguish.",
+      "level": 2
+    },
+    {
+      "q": "“宾馆” (bīnguǎn) means “clear”.",
+      "answer": 1,
+      "why": "宾馆 means guesthouse; hotel, not clear.",
+      "level": 2
+    },
+    {
+      "q": "“长” (cháng, zhǎng) means “long; length; grow; chief (Kangxi radical 168)”.",
+      "answer": 0,
+      "why": "长 means long; length; grow; chief (Kangxi radical 168).",
+      "level": 2
+    },
+    {
+      "q": "“唱歌” (chànggē) means “ask”.",
+      "answer": 1,
+      "why": "唱歌 means sing (a song), not ask.",
+      "level": 2
+    },
+    {
+      "q": "“出” (chū) means “go out; occur”.",
+      "answer": 0,
+      "why": "出 means go out; occur.",
+      "level": 2
+    },
+    {
+      "q": "“穿” (chuān) means “go to work”.",
+      "answer": 1,
+      "why": "穿 means to wear; put on; penetrate, not go to work.",
+      "level": 2
+    },
+    {
+      "q": "“次” (cì) means “(mw for number of times of occurrence); nth; order”.",
+      "answer": 0,
+      "why": "次 means (mw for number of times of occurrence); nth; order.",
+      "level": 2
+    },
+    {
+      "q": "“从” (cóng) means “get sick”.",
+      "answer": 1,
+      "why": "从 means from; obey; observe, not get sick.",
+      "level": 2
+    },
+    {
+      "q": "“错” (cuò) means “mistake; error; blunder; miss an opportunity”.",
+      "answer": 0,
+      "why": "错 means mistake; error; blunder; miss an opportunity.",
+      "level": 2
+    },
+    {
+      "q": "“打篮球” (dǎ lánqiú) means “time”.",
+      "answer": 1,
+      "why": "打篮球 means play basketball, not time.",
+      "level": 2
+    },
+    {
+      "q": "“大家” (dàjiā) means “everyone”.",
+      "answer": 0,
+      "why": "大家 means everyone.",
+      "level": 2
+    },
+    {
+      "q": "“到” (dào) means “wristwatch”.",
+      "answer": 1,
+      "why": "到 means arrive (at a place); until (a time), not wristwatch.",
+      "level": 2
+    },
+    {
+      "q": "“得” (de) means “(complement particle)”.",
+      "answer": 0,
+      "why": "得 means (complement particle).",
+      "level": 2
+    },
+    {
+      "q": "“等” (děng) means “to talk”.",
+      "answer": 1,
+      "why": "等 means to wait; rank; equal; etc., not to talk.",
+      "level": 2
+    },
+    {
+      "q": "“弟弟” (dìdi) means “younger brother”.",
+      "answer": 0,
+      "why": "弟弟 means younger brother.",
+      "level": 2
+    },
+    {
+      "q": "“第一” (dìyī) means “although”.",
+      "answer": 1,
+      "why": "第一 means first; number 1, not although.",
+      "level": 2
+    },
+    {
+      "q": "“懂” (dǒng) means “understand; know”.",
+      "answer": 0,
+      "why": "懂 means understand; know.",
+      "level": 2
+    },
+    {
+      "q": "“对” (duì) means “it”.",
+      "answer": 1,
+      "why": "对 means correct; a pair; to face; be opposite; to; towards, not it.",
+      "level": 2
+    },
+    {
+      "q": "“房间” (fángjiān) means “room”.",
+      "answer": 0,
+      "why": "房间 means room.",
+      "level": 2
+    },
+    {
+      "q": "“非常” (fēicháng) means “topic; question; problem”.",
+      "answer": 1,
+      "why": "非常 means extremely; extraordinary; very, not topic; question; problem.",
+      "level": 2
+    },
+    {
+      "q": "“服务员” (fúwùyuán) means “waiter/waitress; server; attendant”.",
+      "answer": 0,
+      "why": "服务员 means waiter/waitress; server; attendant.",
+      "level": 2
+    },
+    {
+      "q": "“高” (gāo) means “outside; outer”.",
+      "answer": 1,
+      "why": "高 means high; tall (Kangxi radical 189), not outside; outer.",
+      "level": 2
+    },
+    {
+      "q": "“告诉” (gàosu) means “to tell; inform”.",
+      "answer": 0,
+      "why": "告诉 means to tell; inform.",
+      "level": 2
+    },
+    {
+      "q": "“哥哥” (gēge) means “to play; have fun”.",
+      "answer": 1,
+      "why": "哥哥 means older brother, not to play; have fun.",
+      "level": 2
+    },
+    {
+      "q": "“给” (gěi) means “to give; to grant; (passive particle)”.",
+      "answer": 0,
+      "why": "给 means to give; to grant; (passive particle).",
+      "level": 2
+    },
+    {
+      "q": "“公共汽车” (gōnggòng qìchē) means “toward; in the direction of”.",
+      "answer": 1,
+      "why": "公共汽车 means (public) bus, not toward; in the direction of.",
+      "level": 2
+    },
+    {
+      "q": "“公司” (gōngsī) means “company; corporation”.",
+      "answer": 0,
+      "why": "公司 means company; corporation.",
+      "level": 2
+    },
+    {
+      "q": "“贵” (guì) means “to ask; inquire”.",
+      "answer": 1,
+      "why": "贵 means expensive; noble; honorable; Guizhou province (abbreviation), not to ask; inquire.",
+      "level": 2
+    },
+    {
+      "q": "“过” (guò) means “to pass; to cross; go over; (indicates a past experience)”.",
+      "answer": 0,
+      "why": "过 means to pass; to cross; go over; (indicates a past experience).",
+      "level": 2
+    },
+    {
+      "q": "“还” (hái) means “to hope; hope; wish”.",
+      "answer": 1,
+      "why": "还 means still; yet; in addition; even, not to hope; hope; wish.",
+      "level": 2
+    },
+    {
+      "q": "“孩子” (háizi) means “child; children; son or daughter”.",
+      "answer": 0,
+      "why": "孩子 means child; children; son or daughter.",
+      "level": 2
+    },
+    {
+      "q": "“好吃” (hǎochī) means “hour”.",
+      "answer": 1,
+      "why": "好吃 means tasty, not hour.",
+      "level": 2
+    },
+    {
+      "q": "“黑” (hēi) means “black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)”.",
+      "answer": 0,
+      "why": "黑 means black; dark (Kangxi radical 203); Heilongjiang province (abbreviation).",
+      "level": 2
+    },
+    {
+      "q": "“红” (hóng) means “new”.",
+      "answer": 1,
+      "why": "红 means red; symbol of success; bonus; popular, not new.",
+      "level": 2
+    },
+    {
+      "q": "“火车站” (huǒchēzhàn) means “train station”.",
+      "answer": 0,
+      "why": "火车站 means train station.",
+      "level": 2
+    },
+    {
+      "q": "“机场” (jīchǎng) means “to rest; take a break”.",
+      "answer": 1,
+      "why": "机场 means airport; airfield, not to rest; take a break.",
+      "level": 2
+    },
+    {
+      "q": "“鸡蛋” (jīdàn) means “(chicken) egg”.",
+      "answer": 0,
+      "why": "鸡蛋 means (chicken) egg.",
+      "level": 2
+    },
+    {
+      "q": "“件” (jiàn) means “student”.",
+      "answer": 1,
+      "why": "件 means (mw for things, clothes, and items), not student.",
+      "level": 2
+    },
+    {
+      "q": "“教室” (jiàoshì) means “classroom”.",
+      "answer": 0,
+      "why": "教室 means classroom.",
+      "level": 2
+    },
+    {
+      "q": "“姐姐” (jiějie) means “school”.",
+      "answer": 1,
+      "why": "姐姐 means older sister, not school.",
+      "level": 2
+    },
+    {
+      "q": "“介绍” (jièshào) means “to introduce; recommend; introduction”.",
+      "answer": 0,
+      "why": "介绍 means to introduce; recommend; introduction.",
+      "level": 2
+    },
+    {
+      "q": "“进” (jìn) means “colour”.",
+      "answer": 1,
+      "why": "进 means enter; come in, not colour.",
+      "level": 2
+    },
+    {
+      "q": "“近” (jìn) means “near; close (to)”.",
+      "answer": 0,
+      "why": "近 means near; close (to).",
+      "level": 2
+    },
+    {
+      "q": "“就” (jiù) means “mutton; lamb”.",
+      "answer": 1,
+      "why": "就 means then; at once; just; only; with regard to, not mutton; lamb.",
+      "level": 2
+    },
+    {
+      "q": "“觉得” (juéde) means “feel; think”.",
+      "answer": 0,
+      "why": "觉得 means feel; think.",
+      "level": 2
+    },
+    {
+      "q": "“咖啡” (kāfēi) means “to want; to need; will/shall; important”.",
+      "answer": 1,
+      "why": "咖啡 means coffee, not to want; to need; will/shall; important.",
+      "level": 2
+    },
+    {
+      "q": "“开始” (kāishǐ) means “begin; to start; beginning”.",
+      "answer": 0,
+      "why": "开始 means begin; to start; beginning.",
+      "level": 2
+    },
+    {
+      "q": "“考试” (kǎoshì) means “together; in the same place”.",
+      "answer": 1,
+      "why": "考试 means test; exam; to give or take a test, not together; in the same place.",
+      "level": 2
+    },
+    {
+      "q": "“可能” (kěnéng) means “possible; maybe”.",
+      "answer": 0,
+      "why": "可能 means possible; maybe.",
+      "level": 2
+    },
+    {
+      "q": "“可以” (kěyǐ) means “already”.",
+      "answer": 1,
+      "why": "可以 means can; may; possible; okay, not already.",
+      "level": 2
+    },
+    {
+      "q": "“课” (kè) means “class; subject; lesson; course”.",
+      "answer": 0,
+      "why": "课 means class; subject; lesson; course.",
+      "level": 2
+    },
+    {
+      "q": "“快” (kuài) means “because”.",
+      "answer": 1,
+      "why": "快 means fast; quick; swift, not because.",
+      "level": 2
+    },
+    {
+      "q": "“快乐” (kuàilè) means “happy”.",
+      "answer": 0,
+      "why": "快乐 means happy.",
+      "level": 2
+    },
+    {
+      "q": "“累” (lèi) means “cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade”.",
+      "answer": 1,
+      "why": "累 means tired, not cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade.",
+      "level": 2
+    },
+    {
+      "q": "“离” (lí) means “leave; depart; go away; apart from”.",
+      "answer": 0,
+      "why": "离 means leave; depart; go away; apart from.",
+      "level": 2
+    },
+    {
+      "q": "“两” (liǎng) means “the right (as opposed to left) side”.",
+      "answer": 1,
+      "why": "两 means two; 2; both; (unit of weight equal to 50 grams), not the right (as opposed to left) side.",
+      "level": 2
+    },
+    {
+      "q": "“零” (líng) means “zero; remnant”.",
+      "answer": 0,
+      "why": "零 means zero; remnant.",
+      "level": 2
+    },
+    {
+      "q": "“路” (lù) means “far; distant; remote”.",
+      "answer": 1,
+      "why": "路 means road; path; journey; route, not far; distant; remote.",
+      "level": 2
+    },
+    {
+      "q": "“旅游” (lǚyóu) means “trip; journey; tour”.",
+      "answer": 0,
+      "why": "旅游 means trip; journey; tour.",
+      "level": 2
+    },
+    {
+      "q": "“卖” (mài) means “again; once more”.",
+      "answer": 1,
+      "why": "卖 means to sell, not again; once more.",
+      "level": 2
+    },
+    {
+      "q": "“慢” (màn) means “slow”.",
+      "answer": 0,
+      "why": "慢 means slow.",
+      "level": 2
+    },
+    {
+      "q": "“忙” (máng) means “husband; man”.",
+      "answer": 1,
+      "why": "忙 means busy, not husband; man.",
+      "level": 2
+    },
+    {
+      "q": "“每” (měi) means “each; every”.",
+      "answer": 0,
+      "why": "每 means each; every.",
+      "level": 2
+    },
+    {
+      "q": "“妹妹” (mèimei) means “aspect particle indicating action in progress”.",
+      "answer": 1,
+      "why": "妹妹 means younger sister, not aspect particle indicating action in progress.",
+      "level": 2
+    },
+    {
+      "q": "“门” (mén) means “door; opening”.",
+      "answer": 0,
+      "why": "门 means door; opening.",
+      "level": 2
+    },
+    {
+      "q": "“面条” (miàntiáo) means “in the process of (doing something); currently”.",
+      "answer": 1,
+      "why": "面条 means noodles, not in the process of (doing something); currently.",
+      "level": 2
+    },
+    {
+      "q": "“男” (nán) means “male”.",
+      "answer": 0,
+      "why": "男 means male.",
+      "level": 2
+    },
+    {
+      "q": "“您” (nín) means “prepare; get ready”.",
+      "answer": 1,
+      "why": "您 means you (polite), not prepare; get ready.",
+      "level": 2
+    },
+    {
+      "q": "“牛奶” (niúnǎi) means “cow's milk”.",
+      "answer": 0,
+      "why": "牛奶 means cow's milk.",
+      "level": 2
+    },
+    {
+      "q": "“女” (nǚ) means “the most; -est; (indicator for superlative)”.",
+      "answer": 1,
+      "why": "女 means woman, not the most; -est; (indicator for superlative).",
+      "level": 2
+    },
+    {
+      "q": "“旁边” (pángbiān) means “side, beside”.",
+      "answer": 0,
+      "why": "旁边 means side, beside.",
+      "level": 2
+    },
+    {
+      "q": "“跑步” (pǎobù) means “particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.)”.",
+      "answer": 1,
+      "why": "跑步 means to run, not particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.).",
+      "level": 2
+    },
+    {
+      "q": "“便宜” (piányi) means “cheap”.",
+      "answer": 0,
+      "why": "便宜 means cheap.",
+      "level": 2
+    },
+    {
+      "q": "“票” (piào) means “hundred”.",
+      "answer": 1,
+      "why": "票 means ticket, not hundred.",
+      "level": 2
+    },
+    {
+      "q": "“妻子” (qīzi) means “wife”.",
+      "answer": 0,
+      "why": "妻子 means wife.",
+      "level": 2
+    },
+    {
+      "q": "“起床” (qǐ chuáng) means “newspaper”.",
+      "answer": 1,
+      "why": "起床 means get out of bed, not newspaper.",
+      "level": 2
+    },
+    {
+      "q": "“千” (qiān) means “one thousand”.",
+      "answer": 0,
+      "why": "千 means one thousand.",
+      "level": 2
+    },
+    {
+      "q": "“铅笔” (qiānbǐ) means “don't do something; don't; depart; other; difference; distinguish”.",
+      "answer": 1,
+      "why": "铅笔 means pencil, not don't do something; don't; depart; other; difference; distinguish.",
+      "level": 2
+    },
+    {
+      "q": "“晴” (qíng) means “clear”.",
+      "answer": 0,
+      "why": "晴 means clear.",
+      "level": 2
+    },
+    {
+      "q": "“去年” (qùnián) means “long; length; grow; chief (Kangxi radical 168)”.",
+      "answer": 1,
+      "why": "去年 means last year, not long; length; grow; chief (Kangxi radical 168).",
+      "level": 2
+    },
+    {
+      "q": "“让” (ràng) means “ask”.",
+      "answer": 0,
+      "why": "让 means ask.",
+      "level": 2
+    },
+    {
+      "q": "“日” (rì) means “go out; occur”.",
+      "answer": 1,
+      "why": "日 means sun, not go out; occur.",
+      "level": 2
+    },
+    {
+      "q": "“上班” (shàngbān) means “go to work”.",
+      "answer": 0,
+      "why": "上班 means go to work.",
+      "level": 2
+    },
+    {
+      "q": "“身体” (shēntǐ) means “(mw for number of times of occurrence); nth; order”.",
+      "answer": 1,
+      "why": "身体 means health, not (mw for number of times of occurrence); nth; order.",
+      "level": 2
+    },
+    {
+      "q": "“生病” (shēngbìng) means “get sick”.",
+      "answer": 0,
+      "why": "生病 means get sick.",
+      "level": 2
+    },
+    {
+      "q": "“生日” (shēngrì) means “mistake; error; blunder; miss an opportunity”.",
+      "answer": 1,
+      "why": "生日 means birthday, not mistake; error; blunder; miss an opportunity.",
+      "level": 2
+    },
+    {
+      "q": "“时间” (shíjiān) means “time”.",
+      "answer": 0,
+      "why": "时间 means time.",
+      "level": 2
+    },
+    {
+      "q": "“事情” (shìqing) means “everyone”.",
+      "answer": 1,
+      "why": "事情 means matter, not everyone.",
+      "level": 2
+    },
+    {
+      "q": "“手表” (shǒubiǎo) means “wristwatch”.",
+      "answer": 0,
+      "why": "手表 means wristwatch.",
+      "level": 2
+    },
+    {
+      "q": "“手机” (shǒujī) means “(complement particle)”.",
+      "answer": 1,
+      "why": "手机 means mobile phone, not (complement particle).",
+      "level": 2
+    },
+    {
+      "q": "“说话” (shuōhuà) means “to talk”.",
+      "answer": 0,
+      "why": "说话 means to talk.",
+      "level": 2
+    },
+    {
+      "q": "“送” (sòng) means “younger brother”.",
+      "answer": 1,
+      "why": "送 means deliver, not younger brother.",
+      "level": 2
+    },
+    {
+      "q": "“虽然” (suīrán) means “although”.",
+      "answer": 0,
+      "why": "虽然 means although.",
+      "level": 2
+    },
+    {
+      "q": "“但是” (dànshì) means “understand; know”.",
+      "answer": 1,
+      "why": "但是 means but, not understand; know.",
+      "level": 2
+    },
+    {
+      "q": "“它” (tā) means “it”.",
+      "answer": 0,
+      "why": "它 means it.",
+      "level": 2
+    },
+    {
+      "q": "“踢足球” (tī zúqiú) means “room”.",
+      "answer": 1,
+      "why": "踢足球 means to play football/soccer, not room.",
+      "level": 2
+    },
+    {
+      "q": "“题” (tí) means “topic; question; problem”.",
+      "answer": 0,
+      "why": "题 means topic; question; problem.",
+      "level": 2
+    },
+    {
+      "q": "“跳舞” (tiào wǔ) means “waiter/waitress; server; attendant”.",
+      "answer": 1,
+      "why": "跳舞 means to dance, not waiter/waitress; server; attendant.",
+      "level": 2
+    },
+    {
+      "q": "“外” (wài) means “outside; outer”.",
+      "answer": 0,
+      "why": "外 means outside; outer.",
+      "level": 2
+    },
+    {
+      "q": "“完” (wán) means “to tell; inform”.",
+      "answer": 1,
+      "why": "完 means to finish; complete, not to tell; inform.",
+      "level": 2
+    },
+    {
+      "q": "“玩” (wán) means “to play; have fun”.",
+      "answer": 0,
+      "why": "玩 means to play; have fun.",
+      "level": 2
+    },
+    {
+      "q": "“晚上” (wǎnshang) means “to give; to grant; (passive particle)”.",
+      "answer": 1,
+      "why": "晚上 means evening; night, not to give; to grant; (passive particle).",
+      "level": 2
+    },
+    {
+      "q": "“往” (wǎng) means “toward; in the direction of”.",
+      "answer": 0,
+      "why": "往 means toward; in the direction of.",
+      "level": 2
+    },
+    {
+      "q": "“为什么” (wèishénme) means “company; corporation”.",
+      "answer": 1,
+      "why": "为什么 means why, not company; corporation.",
+      "level": 2
+    },
+    {
+      "q": "“问” (wèn) means “to ask; inquire”.",
+      "answer": 0,
+      "why": "问 means to ask; inquire.",
+      "level": 2
+    },
+    {
+      "q": "“问题” (wèntí) means “to pass; to cross; go over; (indicates a past experience)”.",
+      "answer": 1,
+      "why": "问题 means question; problem, not to pass; to cross; go over; (indicates a past experience).",
+      "level": 2
+    },
+    {
+      "q": "“希望” (xīwàng) means “to hope; hope; wish”.",
+      "answer": 0,
+      "why": "希望 means to hope; hope; wish.",
+      "level": 2
+    },
+    {
+      "q": "“洗” (xǐ) means “child; children; son or daughter”.",
+      "answer": 1,
+      "why": "洗 means to wash, not child; children; son or daughter.",
+      "level": 2
+    },
+    {
+      "q": "“小时” (xiǎoshí) means “hour”.",
+      "answer": 0,
+      "why": "小时 means hour.",
+      "level": 2
+    },
+    {
+      "q": "“笑” (xiào) means “black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)”.",
+      "answer": 1,
+      "why": "笑 means to laugh; smile, not black; dark (Kangxi radical 203); Heilongjiang province (abbreviation).",
+      "level": 2
+    },
+    {
+      "q": "“新” (xīn) means “new”.",
+      "answer": 0,
+      "why": "新 means new.",
+      "level": 2
+    },
+    {
+      "q": "“姓” (xìng) means “train station”.",
+      "answer": 1,
+      "why": "姓 means surname; family name, not train station.",
+      "level": 2
+    },
+    {
+      "q": "“休息” (xiūxi) means “to rest; take a break”.",
+      "answer": 0,
+      "why": "休息 means to rest; take a break.",
+      "level": 2
+    },
+    {
+      "q": "“学” (xué) means “(chicken) egg”.",
+      "answer": 1,
+      "why": "学 means to learn; study, not (chicken) egg.",
+      "level": 2
+    },
+    {
+      "q": "“学生” (xuésheng) means “student”.",
+      "answer": 0,
+      "why": "学生 means student.",
+      "level": 2
+    },
+    {
+      "q": "“学习” (xuéxí) means “classroom”.",
+      "answer": 1,
+      "why": "学习 means to study; learn, not classroom.",
+      "level": 2
+    },
+    {
+      "q": "“学校” (xuéxiào) means “school”.",
+      "answer": 0,
+      "why": "学校 means school.",
+      "level": 2
+    },
+    {
+      "q": "“雪” (xuě) means “to introduce; recommend; introduction”.",
+      "answer": 1,
+      "why": "雪 means snow, not to introduce; recommend; introduction.",
+      "level": 2
+    },
+    {
+      "q": "“颜色” (yánsè) means “colour”.",
+      "answer": 0,
+      "why": "颜色 means colour.",
+      "level": 2
+    },
+    {
+      "q": "“眼睛” (yǎnjing) means “near; close (to)”.",
+      "answer": 1,
+      "why": "眼睛 means eye, not near; close (to).",
+      "level": 2
+    },
+    {
+      "q": "“羊肉” (yángròu) means “mutton; lamb”.",
+      "answer": 0,
+      "why": "羊肉 means mutton; lamb.",
+      "level": 2
+    },
+    {
+      "q": "“药” (yào) means “feel; think”.",
+      "answer": 1,
+      "why": "药 means medicine; drug; cure; chemical, not feel; think.",
+      "level": 2
+    },
+    {
+      "q": "“要” (yào) means “to want; to need; will/shall; important”.",
+      "answer": 0,
+      "why": "要 means to want; to need; will/shall; important.",
+      "level": 2
+    },
+    {
+      "q": "“也” (yě) means “begin; to start; beginning”.",
+      "answer": 1,
+      "why": "也 means also; too, not begin; to start; beginning.",
+      "level": 2
+    },
+    {
+      "q": "“一起” (yìqǐ) means “together; in the same place”.",
+      "answer": 0,
+      "why": "一起 means together; in the same place.",
+      "level": 2
+    },
+    {
+      "q": "“一下” (yíxià) means “possible; maybe”.",
+      "answer": 1,
+      "why": "一下 means a little bit/while; one time; once, not possible; maybe.",
+      "level": 2
+    },
+    {
+      "q": "“已经” (yǐjing) means “already”.",
+      "answer": 0,
+      "why": "已经 means already.",
+      "level": 2
+    },
+    {
+      "q": "“意思” (yìsi) means “class; subject; lesson; course”.",
+      "answer": 1,
+      "why": "意思 means meaning; idea; opinion, not class; subject; lesson; course.",
+      "level": 2
+    },
+    {
+      "q": "“因为” (yīnwèi) means “because”.",
+      "answer": 0,
+      "why": "因为 means because.",
+      "level": 2
+    },
+    {
+      "q": "“所以” (suǒyǐ) means “happy”.",
+      "answer": 1,
+      "why": "所以 means so; therefore; as a result, not happy.",
+      "level": 2
+    },
+    {
+      "q": "“阴” (yīn) means “cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade”.",
+      "answer": 0,
+      "why": "阴 means cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade.",
+      "level": 2
+    },
+    {
+      "q": "“游泳” (yóuyǒng) means “leave; depart; go away; apart from”.",
+      "answer": 1,
+      "why": "游泳 means to swim, not leave; depart; go away; apart from.",
+      "level": 2
+    },
+    {
+      "q": "“右边” (yòubian) means “the right (as opposed to left) side”.",
+      "answer": 0,
+      "why": "右边 means the right (as opposed to left) side.",
+      "level": 2
+    },
+    {
+      "q": "“鱼” (yú) means “zero; remnant”.",
+      "answer": 1,
+      "why": "鱼 means fish (Kangxi radical 195), not zero; remnant.",
+      "level": 2
+    },
+    {
+      "q": "“远” (yuǎn) means “far; distant; remote”.",
+      "answer": 0,
+      "why": "远 means far; distant; remote.",
+      "level": 2
+    },
+    {
+      "q": "“运动” (yùndòng) means “trip; journey; tour”.",
+      "answer": 1,
+      "why": "运动 means (physical) exercise; movement; sports; campaign, not trip; journey; tour.",
+      "level": 2
+    },
+    {
+      "q": "“再” (zài) means “again; once more”.",
+      "answer": 0,
+      "why": "再 means again; once more.",
+      "level": 2
+    },
+    {
+      "q": "“早上” (zǎoshang) means “slow”.",
+      "answer": 1,
+      "why": "早上 means (early) morning, not slow.",
+      "level": 2
+    },
+    {
+      "q": "“丈夫” (zhàngfu) means “husband; man”.",
+      "answer": 0,
+      "why": "丈夫 means husband; man.",
+      "level": 2
+    },
+    {
+      "q": "“找” (zhǎo) means “each; every”.",
+      "answer": 1,
+      "why": "找 means try to find; look for; seek; to give change, not each; every.",
+      "level": 2
+    },
+    {
+      "q": "“着” (zhe) means “aspect particle indicating action in progress”.",
+      "answer": 0,
+      "why": "着 means aspect particle indicating action in progress.",
+      "level": 2
+    },
+    {
+      "q": "“真” (zhēn) means “door; opening”.",
+      "answer": 1,
+      "why": "真 means real; true; genuine, not door; opening.",
+      "level": 2
+    },
+    {
+      "q": "“正在” (zhèngzài) means “in the process of (doing something); currently”.",
+      "answer": 0,
+      "why": "正在 means in the process of (doing something); currently.",
+      "level": 2
+    },
+    {
+      "q": "“知道” (zhīdao) means “male”.",
+      "answer": 1,
+      "why": "知道 means know; be aware of, not male.",
+      "level": 2
+    },
+    {
+      "q": "“准备” (zhǔnbèi) means “prepare; get ready”.",
+      "answer": 0,
+      "why": "准备 means prepare; get ready.",
+      "level": 2
+    },
+    {
+      "q": "“走” (zǒu) means “cow's milk”.",
+      "answer": 1,
+      "why": "走 means to walk; to go; to move (Kangxi radical 156), not cow's milk.",
+      "level": 2
+    },
+    {
+      "q": "“最” (zuì) means “the most; -est; (indicator for superlative)”.",
+      "answer": 0,
+      "why": "最 means the most; -est; (indicator for superlative).",
+      "level": 2
+    },
+    {
+      "q": "“左边” (zuǒbian) means “side, beside”.",
+      "answer": 1,
+      "why": "左边 means the left side; the left, not side, beside.",
       "level": 2
     }
   ],
@@ -159,91 +5783,1819 @@ const quizBank={
     {
       "pairs": [
         [
-          "羊肉",
-          "mutton; lamb"
+          "爱",
+          "love"
         ],
         [
-          "牛奶",
-          "milk"
+          "八",
+          "eight"
         ],
         [
-          "鱼",
-          "fish"
+          "爸爸",
+          "Dad"
         ]
       ],
-      "why": "羊肉 = mutton/lamb; 牛奶 = milk; 鱼 = fish.",
-      "level": 2
-    },
-    {
-      "pairs": [
-        [
-          "早上",
-          "morning"
-        ],
-        [
-          "昨天",
-          "yesterday"
-        ],
-        [
-          "现在",
-          "now"
-        ]
-      ],
-      "why": "早上 = morning; 昨天 = yesterday; 现在 = now.",
+      "why": "爱 = love; 八 = eight; 爸爸 = Dad.",
       "level": 1
     },
     {
       "pairs": [
         [
-          "眼睛",
-          "eyes"
+          "杯子",
+          "cup; glass"
         ],
+        [
+          "北京",
+          "Beijing"
+        ],
+        [
+          "本",
+          "measure word for books"
+        ]
+      ],
+      "why": "杯子 = cup; glass; 北京 = Beijing; 本 = measure word for books.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "不客气",
+          "you're welcome; don't be polite"
+        ],
+        [
+          "不",
+          "no; not"
+        ],
+        [
+          "菜",
+          "dish (type of food); vegetables"
+        ]
+      ],
+      "why": "不客气 = you're welcome; don't be polite; 不 = no; not; 菜 = dish (type of food); vegetables.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "茶",
+          "tea"
+        ],
+        [
+          "吃",
+          "eat"
+        ],
+        [
+          "出租车",
+          "taxi; cab"
+        ]
+      ],
+      "why": "茶 = tea; 吃 = eat; 出租车 = taxi; cab.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "打电话",
+          "make a phone call"
+        ],
+        [
+          "大",
+          "big; large"
+        ],
+        [
+          "的",
+          "indicates possession, like adding 's to a noun"
+        ]
+      ],
+      "why": "打电话 = make a phone call; 大 = big; large; 的 = indicates possession, like adding 's to a noun.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "点",
+          "a dot; a little; o'clock"
+        ],
+        [
+          "电脑",
+          "computer"
+        ],
+        [
+          "电视",
+          "television; TV"
+        ]
+      ],
+      "why": "点 = a dot; a little; o'clock; 电脑 = computer; 电视 = television; TV.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "电影",
+          "movie; film"
+        ],
+        [
+          "东西",
+          "things; stuff"
+        ],
+        [
+          "都",
+          "all; both"
+        ]
+      ],
+      "why": "电影 = movie; film; 东西 = things; stuff; 都 = all; both.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "读",
+          "to read; to study"
+        ],
+        [
+          "对不起",
+          "sorry"
+        ],
+        [
+          "多",
+          "many"
+        ]
+      ],
+      "why": "读 = to read; to study; 对不起 = sorry; 多 = many.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "多少",
+          "how much?; how many?"
+        ],
+        [
+          "儿子",
+          "son"
+        ],
+        [
+          "二",
+          "two"
+        ]
+      ],
+      "why": "多少 = how much?; how many?; 儿子 = son; 二 = two.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "饭店",
+          "restaurant; hotel"
+        ],
+        [
+          "飞机",
+          "airplane"
+        ],
+        [
+          "分钟",
+          "minute; (measure word for time)"
+        ]
+      ],
+      "why": "饭店 = restaurant; hotel; 飞机 = airplane; 分钟 = minute; (measure word for time).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "高兴",
+          "happy; glad"
+        ],
+        [
+          "个",
+          "general measure word"
+        ],
+        [
+          "工作",
+          "work; a job"
+        ]
+      ],
+      "why": "高兴 = happy; glad; 个 = general measure word; 工作 = work; a job.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "狗",
+          "dog"
+        ],
+        [
+          "汉语",
+          "Chinese language"
+        ],
+        [
+          "好",
+          "good"
+        ]
+      ],
+      "why": "狗 = dog; 汉语 = Chinese language; 好 = good.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "号",
+          "number; day of a month"
+        ],
+        [
+          "喝",
+          "to drink"
+        ],
+        [
+          "和",
+          "and; with"
+        ]
+      ],
+      "why": "号 = number; day of a month; 喝 = to drink; 和 = and; with.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "很",
+          "very; quite"
+        ],
+        [
+          "后面",
+          "back; behind"
+        ],
+        [
+          "回",
+          "to return; to reply; to go back"
+        ]
+      ],
+      "why": "很 = very; quite; 后面 = back; behind; 回 = to return; to reply; to go back.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "会",
+          "know how to"
+        ],
+        [
+          "几",
+          "how many; several; a few"
+        ],
+        [
+          "家",
+          "family; home"
+        ]
+      ],
+      "why": "会 = know how to; 几 = how many; several; a few; 家 = family; home.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "叫",
+          "to be called"
+        ],
+        [
+          "今天",
+          "today"
+        ],
+        [
+          "九",
+          "nine"
+        ]
+      ],
+      "why": "叫 = to be called; 今天 = today; 九 = nine.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "开",
+          "to open; to start; to operate (a vehicle)"
+        ],
+        [
+          "看",
+          "see; look at; to watch"
+        ],
+        [
+          "看见",
+          "see; catch sight of"
+        ]
+      ],
+      "why": "开 = to open; to start; to operate (a vehicle); 看 = see; look at; to watch; 看见 = see; catch sight of.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "块",
+          "lump; piece; sum of money"
+        ],
+        [
+          "来",
+          "come; arrive; ever since; next"
+        ],
+        [
+          "老师",
+          "teacher"
+        ]
+      ],
+      "why": "块 = lump; piece; sum of money; 来 = come; arrive; ever since; next; 老师 = teacher.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "了",
+          "indicates a completed or finished action"
+        ],
+        [
+          "冷",
+          "cold"
+        ],
+        [
+          "里",
+          "inside; Chinese mile (~.5 km)"
+        ]
+      ],
+      "why": "了 = indicates a completed or finished action; 冷 = cold; 里 = inside; Chinese mile (~.5 km).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "六",
+          "six"
+        ],
+        [
+          "妈妈",
+          "mom; mum"
+        ],
+        [
+          "吗",
+          "indicates a yes/no question (added to a statement)"
+        ]
+      ],
+      "why": "六 = six; 妈妈 = mom; mum; 吗 = indicates a yes/no question (added to a statement).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "买",
+          "to buy"
+        ],
+        [
+          "猫",
+          "cat"
+        ],
+        [
+          "没关系",
+          "it doesn't matter; never mind"
+        ]
+      ],
+      "why": "买 = to buy; 猫 = cat; 没关系 = it doesn't matter; never mind.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "没有",
+          "not have; there is not"
+        ],
+        [
+          "米饭",
+          "(cooked) rice"
+        ],
+        [
+          "明天",
+          "tomorrow"
+        ]
+      ],
+      "why": "没有 = not have; there is not; 米饭 = (cooked) rice; 明天 = tomorrow.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "名字",
+          "name"
+        ],
+        [
+          "哪",
+          "which; how"
+        ],
+        [
+          "哪儿",
+          "where? (Beijing accent)"
+        ]
+      ],
+      "why": "名字 = name; 哪 = which; how; 哪儿 = where? (Beijing accent).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "那",
+          "that; then"
+        ],
+        [
+          "呢",
+          "indicates a question; how about...?"
+        ],
+        [
+          "能",
+          "can; be able"
+        ]
+      ],
+      "why": "那 = that; then; 呢 = indicates a question; how about...?; 能 = can; be able.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "你",
+          "you (singular)"
+        ],
+        [
+          "年",
+          "year"
+        ],
+        [
+          "女儿",
+          "daughter"
+        ]
+      ],
+      "why": "你 = you (singular); 年 = year; 女儿 = daughter.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "朋友",
+          "friend"
+        ],
+        [
+          "漂亮",
+          "pretty; beautiful"
+        ],
+        [
+          "苹果",
+          "apple"
+        ]
+      ],
+      "why": "朋友 = friend; 漂亮 = pretty; beautiful; 苹果 = apple.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "七",
+          "seven"
+        ],
+        [
+          "钱",
+          "money; coin"
+        ],
+        [
+          "前面",
+          "in front"
+        ]
+      ],
+      "why": "七 = seven; 钱 = money; coin; 前面 = in front.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "请",
+          "please; invite; to treat someone to something"
+        ],
+        [
+          "去",
+          "go; to leave"
+        ],
+        [
+          "热",
+          "heat; hot"
+        ]
+      ],
+      "why": "请 = please; invite; to treat someone to something; 去 = go; to leave; 热 = heat; hot.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "人",
+          "person; man; people"
+        ],
+        [
+          "认识",
+          "recognize; know (a person)"
+        ],
+        [
+          "三",
+          "three"
+        ]
+      ],
+      "why": "人 = person; man; people; 认识 = recognize; know (a person); 三 = three.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "商店",
+          "shop; store"
+        ],
+        [
+          "上",
+          "above; up"
+        ],
+        [
+          "上午",
+          "late morning (before noon)"
+        ]
+      ],
+      "why": "商店 = shop; store; 上 = above; up; 上午 = late morning (before noon).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "少",
+          "few; little"
+        ],
+        [
+          "谁",
+          "who"
+        ],
+        [
+          "什么",
+          "what? (replaces the noun to turn a statement into a question)"
+        ]
+      ],
+      "why": "少 = few; little; 谁 = who; 什么 = what? (replaces the noun to turn a statement into a question).",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "十",
+          "ten"
+        ],
+        [
+          "时候",
+          "time"
+        ],
+        [
+          "是",
+          "be; is; are; am"
+        ]
+      ],
+      "why": "十 = ten; 时候 = time; 是 = be; is; are; am.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "书",
+          "book; letter"
+        ],
+        [
+          "水",
+          "water"
+        ],
+        [
+          "水果",
+          "fruit"
+        ]
+      ],
+      "why": "书 = book; letter; 水 = water; 水果 = fruit.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "睡觉",
+          "to sleep; go to bed"
+        ],
+        [
+          "说",
+          "speak"
+        ],
+        [
+          "四",
+          "four"
+        ]
+      ],
+      "why": "睡觉 = to sleep; go to bed; 说 = speak; 四 = four.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "岁",
+          "years old; age"
+        ],
+        [
+          "他",
+          "he; him"
+        ],
+        [
+          "她",
+          "she"
+        ]
+      ],
+      "why": "岁 = years old; age; 他 = he; him; 她 = she.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "太",
+          "too (much)"
+        ],
+        [
+          "天气",
+          "weather"
+        ],
+        [
+          "听",
+          "listen; hear"
+        ]
+      ],
+      "why": "太 = too (much); 天气 = weather; 听 = listen; hear.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "同学",
+          "fellow student; schoolmate"
+        ],
+        [
+          "喂",
+          "hello (on the phone)"
+        ],
+        [
+          "我",
+          "I; me"
+        ]
+      ],
+      "why": "同学 = fellow student; schoolmate; 喂 = hello (on the phone); 我 = I; me.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "我们",
+          "we; us"
+        ],
+        [
+          "五",
+          "five"
+        ],
+        [
+          "喜欢",
+          "to like"
+        ]
+      ],
+      "why": "我们 = we; us; 五 = five; 喜欢 = to like.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "下",
+          "fall; below"
+        ],
+        [
+          "下午",
+          "afternoon"
+        ],
+        [
+          "下雨",
+          "to rain"
+        ]
+      ],
+      "why": "下 = fall; below; 下午 = afternoon; 下雨 = to rain.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "先生",
+          "Mr.; Sir"
+        ],
+        [
+          "现在",
+          "now"
+        ],
+        [
+          "想",
+          "think; believe; suppose; would like to"
+        ]
+      ],
+      "why": "先生 = Mr.; Sir; 现在 = now; 想 = think; believe; suppose; would like to.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "小",
+          "small; young"
+        ],
+        [
+          "小姐",
+          "young lady; miss; Ms."
+        ],
+        [
+          "些",
+          "some; few; several"
+        ]
+      ],
+      "why": "小 = small; young; 小姐 = young lady; miss; Ms.; 些 = some; few; several.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "写",
+          "to write; to compose"
+        ],
+        [
+          "谢谢",
+          "thank you"
+        ],
+        [
+          "星期",
+          "week"
+        ]
+      ],
+      "why": "写 = to write; to compose; 谢谢 = thank you; 星期 = week.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "学生",
+          "student"
+        ],
+        [
+          "学习",
+          "learn; to study"
+        ],
+        [
+          "学校",
+          "school"
+        ]
+      ],
+      "why": "学生 = student; 学习 = learn; to study; 学校 = school.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "一",
+          "one; once; a"
+        ],
+        [
+          "衣服",
+          "clothes"
+        ],
+        [
+          "医生",
+          "doctor"
+        ]
+      ],
+      "why": "一 = one; once; a; 衣服 = clothes; 医生 = doctor.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "医院",
+          "hospital"
+        ],
+        [
+          "椅子",
+          "chair"
+        ],
+        [
+          "一点儿",
+          "a bit; a few"
+        ]
+      ],
+      "why": "医院 = hospital; 椅子 = chair; 一点儿 = a bit; a few.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "有",
+          "have"
+        ],
+        [
+          "月",
+          "moon; month"
+        ],
+        [
+          "在",
+          "at; on; in; indicates an action in progress"
+        ]
+      ],
+      "why": "有 = have; 月 = moon; month; 在 = at; on; in; indicates an action in progress.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "再见",
+          "goodbye; see you later"
+        ],
+        [
+          "怎么",
+          "how?"
+        ],
+        [
+          "怎么样",
+          "how about?; how is/was it?"
+        ]
+      ],
+      "why": "再见 = goodbye; see you later; 怎么 = how?; 怎么样 = how about?; how is/was it?.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "这",
+          "this"
+        ],
+        [
+          "中国",
+          "China"
+        ],
+        [
+          "中午",
+          "noon; midday"
+        ]
+      ],
+      "why": "这 = this; 中国 = China; 中午 = noon; midday.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "住",
+          "to live; reside; to stop"
+        ],
+        [
+          "桌子",
+          "table; desk"
+        ],
+        [
+          "字",
+          "letter; character"
+        ]
+      ],
+      "why": "住 = to live; reside; to stop; 桌子 = table; desk; 字 = letter; character.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "昨天",
+          "yesterday"
+        ],
+        [
+          "做",
+          "do; make"
+        ],
+        [
+          "坐",
+          "sit"
+        ]
+      ],
+      "why": "昨天 = yesterday; 做 = do; make; 坐 = sit.",
+      "level": 1
+    },
+    {
+      "pairs": [
+        [
+          "吧",
+          "particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.)"
+        ],
+        [
+          "白",
+          "white; snowy; pure; bright; empty (Kangxi radical 106)"
+        ],
+        [
+          "百",
+          "hundred"
+        ]
+      ],
+      "why": "吧 = particle indicating polite suggestion; onomatopoeia; bar (serving drinks, providing internet access, etc.); 白 = white; snowy; pure; bright; empty (Kangxi radical 106); 百 = hundred.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "帮助",
+          "help; assist; aid"
+        ],
+        [
+          "报纸",
+          "newspaper"
+        ],
+        [
+          "比",
+          "compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks"
+        ]
+      ],
+      "why": "帮助 = help; assist; aid; 报纸 = newspaper; 比 = compare; (indicates comparison) (Kangxi radical 81); to gesticulate as one talks.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "别",
+          "don't do something; don't; depart; other; difference; distinguish"
+        ],
+        [
+          "宾馆",
+          "guesthouse; hotel"
+        ],
+        [
+          "长",
+          "long; length; grow; chief (Kangxi radical 168)"
+        ]
+      ],
+      "why": "别 = don't do something; don't; depart; other; difference; distinguish; 宾馆 = guesthouse; hotel; 长 = long; length; grow; chief (Kangxi radical 168).",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "唱歌",
+          "sing (a song)"
+        ],
+        [
+          "出",
+          "go out; occur"
+        ],
+        [
+          "穿",
+          "to wear; put on; penetrate"
+        ]
+      ],
+      "why": "唱歌 = sing (a song); 出 = go out; occur; 穿 = to wear; put on; penetrate.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "次",
+          "(mw for number of times of occurrence); nth; order"
+        ],
+        [
+          "从",
+          "from; obey; observe"
+        ],
+        [
+          "错",
+          "mistake; error; blunder; miss an opportunity"
+        ]
+      ],
+      "why": "次 = (mw for number of times of occurrence); nth; order; 从 = from; obey; observe; 错 = mistake; error; blunder; miss an opportunity.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "打篮球",
+          "play basketball"
+        ],
+        [
+          "大家",
+          "everyone"
+        ],
+        [
+          "到",
+          "arrive (at a place); until (a time)"
+        ]
+      ],
+      "why": "打篮球 = play basketball; 大家 = everyone; 到 = arrive (at a place); until (a time).",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "得",
+          "(complement particle)"
+        ],
+        [
+          "等",
+          "to wait; rank; equal; etc."
+        ],
+        [
+          "弟弟",
+          "younger brother"
+        ]
+      ],
+      "why": "得 = (complement particle); 等 = to wait; rank; equal; etc.; 弟弟 = younger brother.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "第一",
+          "first; number 1"
+        ],
+        [
+          "懂",
+          "understand; know"
+        ],
+        [
+          "对",
+          "correct; a pair; to face; be opposite; to; towards"
+        ]
+      ],
+      "why": "第一 = first; number 1; 懂 = understand; know; 对 = correct; a pair; to face; be opposite; to; towards.",
+      "level": 2
+    },
+    {
+      "pairs": [
         [
           "房间",
           "room"
         ],
         [
-          "桌子",
-          "table; desk"
+          "非常",
+          "extremely; extraordinary; very"
+        ],
+        [
+          "服务员",
+          "waiter/waitress; server; attendant"
         ]
       ],
-      "why": "眼睛 = eyes; 房间 = room; 桌子 = table/desk.",
+      "why": "房间 = room; 非常 = extremely; extraordinary; very; 服务员 = waiter/waitress; server; attendant.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "高",
+          "high; tall (Kangxi radical 189)"
+        ],
+        [
+          "告诉",
+          "to tell; inform"
+        ],
+        [
+          "哥哥",
+          "older brother"
+        ]
+      ],
+      "why": "高 = high; tall (Kangxi radical 189); 告诉 = to tell; inform; 哥哥 = older brother.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "给",
+          "to give; to grant; (passive particle)"
+        ],
+        [
+          "公共汽车",
+          "(public) bus"
+        ],
+        [
+          "公司",
+          "company; corporation"
+        ]
+      ],
+      "why": "给 = to give; to grant; (passive particle); 公共汽车 = (public) bus; 公司 = company; corporation.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "贵",
+          "expensive; noble; honorable; Guizhou province (abbreviation)"
+        ],
+        [
+          "过",
+          "to pass; to cross; go over; (indicates a past experience)"
+        ],
+        [
+          "还",
+          "still; yet; in addition; even"
+        ]
+      ],
+      "why": "贵 = expensive; noble; honorable; Guizhou province (abbreviation); 过 = to pass; to cross; go over; (indicates a past experience); 还 = still; yet; in addition; even.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "孩子",
+          "child; children; son or daughter"
+        ],
+        [
+          "好吃",
+          "tasty"
+        ],
+        [
+          "黑",
+          "black; dark (Kangxi radical 203); Heilongjiang province (abbreviation)"
+        ]
+      ],
+      "why": "孩子 = child; children; son or daughter; 好吃 = tasty; 黑 = black; dark (Kangxi radical 203); Heilongjiang province (abbreviation).",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "红",
+          "red; symbol of success; bonus; popular"
+        ],
+        [
+          "火车站",
+          "train station"
+        ],
+        [
+          "机场",
+          "airport; airfield"
+        ]
+      ],
+      "why": "红 = red; symbol of success; bonus; popular; 火车站 = train station; 机场 = airport; airfield.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "鸡蛋",
+          "(chicken) egg"
+        ],
+        [
+          "件",
+          "(mw for things, clothes, and items)"
+        ],
+        [
+          "教室",
+          "classroom"
+        ]
+      ],
+      "why": "鸡蛋 = (chicken) egg; 件 = (mw for things, clothes, and items); 教室 = classroom.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "姐姐",
+          "older sister"
+        ],
+        [
+          "介绍",
+          "to introduce; recommend; introduction"
+        ],
+        [
+          "进",
+          "enter; come in"
+        ]
+      ],
+      "why": "姐姐 = older sister; 介绍 = to introduce; recommend; introduction; 进 = enter; come in.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "近",
+          "near; close (to)"
+        ],
+        [
+          "就",
+          "then; at once; just; only; with regard to"
+        ],
+        [
+          "觉得",
+          "feel; think"
+        ]
+      ],
+      "why": "近 = near; close (to); 就 = then; at once; just; only; with regard to; 觉得 = feel; think.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "咖啡",
+          "coffee"
+        ],
+        [
+          "开始",
+          "begin; to start; beginning"
+        ],
+        [
+          "考试",
+          "test; exam; to give or take a test"
+        ]
+      ],
+      "why": "咖啡 = coffee; 开始 = begin; to start; beginning; 考试 = test; exam; to give or take a test.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "可能",
+          "possible; maybe"
+        ],
+        [
+          "可以",
+          "can; may; possible; okay"
+        ],
+        [
+          "课",
+          "class; subject; lesson; course"
+        ]
+      ],
+      "why": "可能 = possible; maybe; 可以 = can; may; possible; okay; 课 = class; subject; lesson; course.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "快",
+          "fast; quick; swift"
+        ],
+        [
+          "快乐",
+          "happy"
+        ],
+        [
+          "累",
+          "tired"
+        ]
+      ],
+      "why": "快 = fast; quick; swift; 快乐 = happy; 累 = tired.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "离",
+          "leave; depart; go away; apart from"
+        ],
+        [
+          "两",
+          "two; 2; both; (unit of weight equal to 50 grams)"
+        ],
+        [
+          "零",
+          "zero; remnant"
+        ]
+      ],
+      "why": "离 = leave; depart; go away; apart from; 两 = two; 2; both; (unit of weight equal to 50 grams); 零 = zero; remnant.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "路",
+          "road; path; journey; route"
+        ],
+        [
+          "旅游",
+          "trip; journey; tour"
+        ],
+        [
+          "卖",
+          "to sell"
+        ]
+      ],
+      "why": "路 = road; path; journey; route; 旅游 = trip; journey; tour; 卖 = to sell.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "慢",
+          "slow"
+        ],
+        [
+          "忙",
+          "busy"
+        ],
+        [
+          "每",
+          "each; every"
+        ]
+      ],
+      "why": "慢 = slow; 忙 = busy; 每 = each; every.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "妹妹",
+          "younger sister"
+        ],
+        [
+          "门",
+          "door; opening"
+        ],
+        [
+          "面条",
+          "noodles"
+        ]
+      ],
+      "why": "妹妹 = younger sister; 门 = door; opening; 面条 = noodles.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "男",
+          "male"
+        ],
+        [
+          "您",
+          "you (polite)"
+        ],
+        [
+          "牛奶",
+          "cow's milk"
+        ]
+      ],
+      "why": "男 = male; 您 = you (polite); 牛奶 = cow's milk.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "女",
+          "woman"
+        ],
+        [
+          "旁边",
+          "side, beside"
+        ],
+        [
+          "跑步",
+          "to run"
+        ]
+      ],
+      "why": "女 = woman; 旁边 = side, beside; 跑步 = to run.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "便宜",
+          "cheap"
+        ],
+        [
+          "票",
+          "ticket"
+        ],
+        [
+          "妻子",
+          "wife"
+        ]
+      ],
+      "why": "便宜 = cheap; 票 = ticket; 妻子 = wife.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "起床",
+          "get out of bed"
+        ],
+        [
+          "千",
+          "one thousand"
+        ],
+        [
+          "铅笔",
+          "pencil"
+        ]
+      ],
+      "why": "起床 = get out of bed; 千 = one thousand; 铅笔 = pencil.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "晴",
+          "clear"
+        ],
+        [
+          "去年",
+          "last year"
+        ],
+        [
+          "让",
+          "ask"
+        ]
+      ],
+      "why": "晴 = clear; 去年 = last year; 让 = ask.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "日",
+          "sun"
+        ],
+        [
+          "上班",
+          "go to work"
+        ],
+        [
+          "身体",
+          "health"
+        ]
+      ],
+      "why": "日 = sun; 上班 = go to work; 身体 = health.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "生病",
+          "get sick"
+        ],
+        [
+          "生日",
+          "birthday"
+        ],
+        [
+          "时间",
+          "time"
+        ]
+      ],
+      "why": "生病 = get sick; 生日 = birthday; 时间 = time.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "事情",
+          "matter"
+        ],
+        [
+          "手表",
+          "wristwatch"
+        ],
+        [
+          "手机",
+          "mobile phone"
+        ]
+      ],
+      "why": "事情 = matter; 手表 = wristwatch; 手机 = mobile phone.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "说话",
+          "to talk"
+        ],
+        [
+          "送",
+          "deliver"
+        ],
+        [
+          "虽然",
+          "although"
+        ]
+      ],
+      "why": "说话 = to talk; 送 = deliver; 虽然 = although.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "但是",
+          "but"
+        ],
+        [
+          "它",
+          "it"
+        ],
+        [
+          "踢足球",
+          "to play football/soccer"
+        ]
+      ],
+      "why": "但是 = but; 它 = it; 踢足球 = to play football/soccer.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "题",
+          "topic; question; problem"
+        ],
+        [
+          "跳舞",
+          "to dance"
+        ],
+        [
+          "外",
+          "outside; outer"
+        ]
+      ],
+      "why": "题 = topic; question; problem; 跳舞 = to dance; 外 = outside; outer.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "完",
+          "to finish; complete"
+        ],
+        [
+          "玩",
+          "to play; have fun"
+        ],
+        [
+          "晚上",
+          "evening; night"
+        ]
+      ],
+      "why": "完 = to finish; complete; 玩 = to play; have fun; 晚上 = evening; night.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "往",
+          "toward; in the direction of"
+        ],
+        [
+          "为什么",
+          "why"
+        ],
+        [
+          "问",
+          "to ask; inquire"
+        ]
+      ],
+      "why": "往 = toward; in the direction of; 为什么 = why; 问 = to ask; inquire.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "问题",
+          "question; problem"
+        ],
+        [
+          "希望",
+          "to hope; hope; wish"
+        ],
+        [
+          "洗",
+          "to wash"
+        ]
+      ],
+      "why": "问题 = question; problem; 希望 = to hope; hope; wish; 洗 = to wash.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "小时",
+          "hour"
+        ],
+        [
+          "笑",
+          "to laugh; smile"
+        ],
+        [
+          "新",
+          "new"
+        ]
+      ],
+      "why": "小时 = hour; 笑 = to laugh; smile; 新 = new.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "姓",
+          "surname; family name"
+        ],
+        [
+          "休息",
+          "to rest; take a break"
+        ],
+        [
+          "学",
+          "to learn; study"
+        ]
+      ],
+      "why": "姓 = surname; family name; 休息 = to rest; take a break; 学 = to learn; study.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "学生",
+          "student"
+        ],
+        [
+          "学习",
+          "to study; learn"
+        ],
+        [
+          "学校",
+          "school"
+        ]
+      ],
+      "why": "学生 = student; 学习 = to study; learn; 学校 = school.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "雪",
+          "snow"
+        ],
+        [
+          "颜色",
+          "colour"
+        ],
+        [
+          "眼睛",
+          "eye"
+        ]
+      ],
+      "why": "雪 = snow; 颜色 = colour; 眼睛 = eye.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "羊肉",
+          "mutton; lamb"
+        ],
+        [
+          "药",
+          "medicine; drug; cure; chemical"
+        ],
+        [
+          "要",
+          "to want; to need; will/shall; important"
+        ]
+      ],
+      "why": "羊肉 = mutton; lamb; 药 = medicine; drug; cure; chemical; 要 = to want; to need; will/shall; important.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "也",
+          "also; too"
+        ],
+        [
+          "一起",
+          "together; in the same place"
+        ],
+        [
+          "一下",
+          "a little bit/while; one time; once"
+        ]
+      ],
+      "why": "也 = also; too; 一起 = together; in the same place; 一下 = a little bit/while; one time; once.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "已经",
+          "already"
+        ],
+        [
+          "意思",
+          "meaning; idea; opinion"
+        ],
+        [
+          "因为",
+          "because"
+        ]
+      ],
+      "why": "已经 = already; 意思 = meaning; idea; opinion; 因为 = because.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "所以",
+          "so; therefore; as a result"
+        ],
+        [
+          "阴",
+          "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade"
+        ],
+        [
+          "游泳",
+          "to swim"
+        ]
+      ],
+      "why": "所以 = so; therefore; as a result; 阴 = cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade; 游泳 = to swim.",
       "level": 2
     },
     {
       "pairs": [
         [
           "右边",
-          "right side"
+          "the right (as opposed to left) side"
         ],
         [
-          "左边",
-          "left side"
+          "鱼",
+          "fish (Kangxi radical 195)"
         ],
         [
-          "旁边",
-          "beside; next to"
+          "远",
+          "far; distant; remote"
         ]
       ],
-      "why": "右边 = right side; 左边 = left side; 旁边 = beside.",
+      "why": "右边 = the right (as opposed to left) side; 鱼 = fish (Kangxi radical 195); 远 = far; distant; remote.",
       "level": 2
     },
     {
       "pairs": [
         [
-          "游泳",
-          "to swim"
-        ],
-        [
           "运动",
-          "exercise; sports"
+          "(physical) exercise; movement; sports; campaign"
         ],
         [
-          "踢足球",
-          "to play football"
+          "再",
+          "again; once more"
+        ],
+        [
+          "早上",
+          "(early) morning"
         ]
       ],
-      "why": "游泳 = swim; 运动 = exercise/sports; 踢足球 = play football.",
+      "why": "运动 = (physical) exercise; movement; sports; campaign; 再 = again; once more; 早上 = (early) morning.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "丈夫",
+          "husband; man"
+        ],
+        [
+          "找",
+          "try to find; look for; seek; to give change"
+        ],
+        [
+          "着",
+          "aspect particle indicating action in progress"
+        ]
+      ],
+      "why": "丈夫 = husband; man; 找 = try to find; look for; seek; to give change; 着 = aspect particle indicating action in progress.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "真",
+          "real; true; genuine"
+        ],
+        [
+          "正在",
+          "in the process of (doing something); currently"
+        ],
+        [
+          "知道",
+          "know; be aware of"
+        ]
+      ],
+      "why": "真 = real; true; genuine; 正在 = in the process of (doing something); currently; 知道 = know; be aware of.",
+      "level": 2
+    },
+    {
+      "pairs": [
+        [
+          "准备",
+          "prepare; get ready"
+        ],
+        [
+          "走",
+          "to walk; to go; to move (Kangxi radical 156)"
+        ],
+        [
+          "最",
+          "the most; -est; (indicator for superlative)"
+        ]
+      ],
+      "why": "准备 = prepare; get ready; 走 = to walk; to go; to move (Kangxi radical 156); 最 = the most; -est; (indicator for superlative).",
       "level": 2
     }
   ],
@@ -253,33 +7605,1781 @@ const quizBank={
         "我",
         "爱",
         "我的",
-        "妈妈。"
+        "妈妈",
+        "。"
       ],
       "answer": "我爱我的妈妈。",
-      "why": "我爱我的妈妈。 (Wǒ ài wǒ de māma.) — I love my mother.",
+      "why": "我爱我的妈妈。 — I love my mother.",
       "level": 1
     },
     {
       "words": [
-        "她",
-        "爱",
-        "喝",
-        "茶。"
+        "我家",
+        "有",
+        "八",
+        "个人",
+        "。"
       ],
-      "answer": "她爱喝茶。",
-      "why": "她爱喝茶。 (Tā ài hē chá.) — She loves drinking tea.",
+      "answer": "我家有八个人。",
+      "why": "我家有八个人。 — There are eight people in my family.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "爸爸",
+        "是",
+        "老师",
+        "。"
+      ],
+      "answer": "我爸爸是老师。",
+      "why": "我爸爸是老师。 — My dad is a teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这个",
+        "杯子",
+        "很",
+        "漂亮",
+        "。"
+      ],
+      "answer": "这个杯子很漂亮。",
+      "why": "这个杯子很漂亮。 — This cup is very beautiful.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "住在",
+        "北京",
+        "。"
+      ],
+      "answer": "我住在北京。",
+      "why": "我住在北京。 — I live in Beijing.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "三本",
+        "书",
+        "。"
+      ],
+      "answer": "我有三本书。",
+      "why": "我有三本书。 — I have three books.",
+      "level": 1
+    },
+    {
+      "words": [
+        "谢谢",
+        "你",
+        "！",
+        "不客气",
+        "！"
+      ],
+      "answer": "谢谢你！不客气！",
+      "why": "谢谢你！——不客气！ — Thank you! — You're welcome!",
+      "level": 1
+    },
+    {
+      "words": [
+        "我不",
+        "喝",
+        "咖啡",
+        "。"
+      ],
+      "answer": "我不喝咖啡。",
+      "why": "我不喝咖啡。 — I don't drink coffee.",
+      "level": 1
+    },
+    {
+      "words": [
+        "妈妈",
+        "做了",
+        "很多",
+        "菜",
+        "。"
+      ],
+      "answer": "妈妈做了很多菜。",
+      "why": "妈妈做了很多菜。 — Mom cooked many dishes.",
       "level": 1
     },
     {
       "words": [
         "我",
         "每天",
-        "坐",
-        "公共汽车",
-        "上学。"
+        "早上",
+        "喝茶",
+        "。"
       ],
-      "answer": "我每天坐公共汽车上学。",
-      "why": "我每天坐公共汽车上学。 — I take the bus to school every day.",
+      "answer": "我每天早上喝茶。",
+      "why": "我每天早上喝茶。 — I drink tea every morning.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你想",
+        "吃",
+        "什么",
+        "？"
+      ],
+      "answer": "你想吃什么？",
+      "why": "你想吃什么？ — What would you like to eat?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "坐",
+        "出租",
+        "车",
+        "去",
+        "机场",
+        "。"
+      ],
+      "answer": "我坐出租车去机场。",
+      "why": "我坐出租车去机场。 — I take a taxi to the airport.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "晚上",
+        "给",
+        "妈妈",
+        "打电话",
+        "。"
+      ],
+      "answer": "我晚上给妈妈打电话。",
+      "why": "我晚上给妈妈打电话。 — I call my mother in the evening.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "房间",
+        "很大",
+        "。"
+      ],
+      "answer": "我的房间很大。",
+      "why": "我的房间很大。 — My room is very big.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "是",
+        "我的",
+        "书",
+        "。"
+      ],
+      "answer": "这是我的书。",
+      "why": "这是我的书。 — This is my book.",
+      "level": 1
+    },
+    {
+      "words": [
+        "现在",
+        "三",
+        "点",
+        "半",
+        "。"
+      ],
+      "answer": "现在三点半。",
+      "why": "现在三点半。 — It is half past three.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "电脑",
+        "在",
+        "桌子",
+        "上",
+        "。"
+      ],
+      "answer": "我的电脑在桌子上。",
+      "why": "我的电脑在桌子上。 — My computer is on the desk.",
+      "level": 1
+    },
+    {
+      "words": [
+        "爸爸",
+        "喜欢",
+        "看",
+        "电视",
+        "。"
+      ],
+      "answer": "爸爸喜欢看电视。",
+      "why": "爸爸喜欢看电视。 — Dad likes watching TV.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "晚上",
+        "去",
+        "看",
+        "电影",
+        "。"
+      ],
+      "answer": "我们晚上去看电影。",
+      "why": "我们晚上去看电影。 — We are going to watch a movie tonight.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "东西",
+        "在",
+        "这里",
+        "。"
+      ],
+      "answer": "我的东西在这里。",
+      "why": "我的东西在这里。 — My things are here.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "都是",
+        "学生",
+        "。"
+      ],
+      "answer": "我们都是学生。",
+      "why": "我们都是学生。 — We are all students.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "读",
+        "中文",
+        "书",
+        "。"
+      ],
+      "answer": "我每天读中文书。",
+      "why": "我每天读中文书。 — I read Chinese books every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "对不起",
+        "，",
+        "我来",
+        "晚",
+        "了",
+        "。"
+      ],
+      "answer": "对不起，我来晚了。",
+      "why": "对不起，我来晚了。 — Sorry, I came late.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "学校",
+        "有",
+        "很多",
+        "学生",
+        "。"
+      ],
+      "answer": "今天学校有很多学生。",
+      "why": "今天学校有很多学生。 — There are many students at school today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这个",
+        "杯子",
+        "多少钱",
+        "？"
+      ],
+      "answer": "这个杯子多少钱？",
+      "why": "这个杯子多少钱？ — How much is this cup?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "儿子",
+        "今年",
+        "五岁",
+        "。"
+      ],
+      "answer": "我儿子今年五岁。",
+      "why": "我儿子今年五岁。 — My son is five years old this year.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "两",
+        "个",
+        "苹果",
+        "。"
+      ],
+      "answer": "我有两个苹果。",
+      "why": "我有两个苹果。 — I have two apples.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "晚上",
+        "去",
+        "饭店",
+        "吃饭",
+        "。"
+      ],
+      "answer": "我们晚上去饭店吃饭。",
+      "why": "我们晚上去饭店吃饭。 — We are going to a restaurant for dinner tonight.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "明天",
+        "坐",
+        "飞机",
+        "去",
+        "北京",
+        "。"
+      ],
+      "answer": "我明天坐飞机去北京。",
+      "why": "我明天坐飞机去北京。 — I am taking a plane to Beijing tomorrow.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "等",
+        "你",
+        "十分钟",
+        "。"
+      ],
+      "answer": "我等你十分钟。",
+      "why": "我等你十分钟。 — I'll wait for you for ten minutes.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "见到",
+        "你",
+        "，",
+        "我",
+        "很",
+        "高兴",
+        "。"
+      ],
+      "answer": "今天见到你，我很高兴。",
+      "why": "今天见到你，我很高兴。 — I'm very happy to see you today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "一个",
+        "哥哥",
+        "。"
+      ],
+      "answer": "我有一个哥哥。",
+      "why": "我有一个哥哥。 — I have an older brother.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "爸爸",
+        "在",
+        "医院",
+        "工作",
+        "。"
+      ],
+      "answer": "我爸爸在医院工作。",
+      "why": "我爸爸在医院工作。 — My father works at a hospital.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我家",
+        "有",
+        "一只",
+        "小狗",
+        "。"
+      ],
+      "answer": "我家有一只小狗。",
+      "why": "我家有一只小狗。 — My family has a little dog.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "学习",
+        "汉语",
+        "。"
+      ],
+      "answer": "我每天学习汉语。",
+      "why": "我每天学习汉语。 — I study Chinese every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这个",
+        "苹果",
+        "很好",
+        "吃",
+        "。"
+      ],
+      "answer": "这个苹果很好吃。",
+      "why": "这个苹果很好吃。 — This apple is very tasty.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天是",
+        "几",
+        "月",
+        "几",
+        "号",
+        "？"
+      ],
+      "answer": "今天是几月几号？",
+      "why": "今天是几月几号？ — What is today's date?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "早上",
+        "喝",
+        "牛奶",
+        "。"
+      ],
+      "answer": "我早上喝牛奶。",
+      "why": "我早上喝牛奶。 — I drink milk in the morning.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "和",
+        "朋友",
+        "去",
+        "看",
+        "电影",
+        "。"
+      ],
+      "answer": "我和朋友去看电影。",
+      "why": "我和朋友去看电影。 — I am going to watch a movie with a friend.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "很",
+        "热",
+        "。"
+      ],
+      "answer": "今天很热。",
+      "why": "今天很热。 — It is very hot today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "学校",
+        "在",
+        "我家",
+        "后面",
+        "。"
+      ],
+      "answer": "学校在我家后面。",
+      "why": "学校在我家后面。 — The school is behind my home.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "下午",
+        "回家",
+        "。"
+      ],
+      "answer": "我下午回家。",
+      "why": "我下午回家。 — I return home in the afternoon.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "会说",
+        "一点",
+        "儿",
+        "汉语",
+        "。"
+      ],
+      "answer": "我会说一点儿汉语。",
+      "why": "我会说一点儿汉语。 — I can speak a little Chinese.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你",
+        "家有",
+        "几个",
+        "人",
+        "？"
+      ],
+      "answer": "你家有几个人？",
+      "why": "你家有几个人？ — How many people are there in your family?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我家",
+        "在",
+        "学校",
+        "附近",
+        "。"
+      ],
+      "answer": "我家在学校附近。",
+      "why": "我家在学校附近。 — My home is near the school.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "叫",
+        "小林",
+        "。"
+      ],
+      "answer": "我叫小林。",
+      "why": "我叫小林。 — My name is Xiaolin.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "我",
+        "不去",
+        "学校",
+        "。"
+      ],
+      "answer": "今天我不去学校。",
+      "why": "今天我不去学校。 — I am not going to school today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "九",
+        "本",
+        "书",
+        "。"
+      ],
+      "answer": "我有九本书。",
+      "why": "我有九本书。 — I have nine books.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "开门",
+        "。"
+      ],
+      "answer": "请开门。",
+      "why": "请开门。 — Please open the door.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "看书",
+        "。"
+      ],
+      "answer": "我喜欢看书。",
+      "why": "我喜欢看书。 — I like reading books.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我在",
+        "学校",
+        "看见",
+        "老师",
+        "了",
+        "。"
+      ],
+      "answer": "我在学校看见老师了。",
+      "why": "我在学校看见老师了。 — I saw the teacher at school.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这个",
+        "苹果",
+        "三块钱",
+        "。"
+      ],
+      "answer": "这个苹果三块钱。",
+      "why": "这个苹果三块钱。 — This apple costs three yuan.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你",
+        "什么时候",
+        "来",
+        "我家",
+        "？"
+      ],
+      "answer": "你什么时候来我家？",
+      "why": "你什么时候来我家？ — When will you come to my home?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "的",
+        "汉语",
+        "老师",
+        "很好",
+        "。"
+      ],
+      "answer": "我们的汉语老师很好。",
+      "why": "我们的汉语老师很好。 — Our Chinese teacher is very good.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "吃了",
+        "米饭",
+        "。"
+      ],
+      "answer": "我吃了米饭。",
+      "why": "我吃了米饭。 — I ate rice.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "很",
+        "冷",
+        "，",
+        "你",
+        "多",
+        "穿",
+        "一点",
+        "儿",
+        "。"
+      ],
+      "answer": "今天很冷，你多穿一点儿。",
+      "why": "今天很冷，你多穿一点儿。 — It is very cold today; wear a little more.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "手机",
+        "在",
+        "包里",
+        "。"
+      ],
+      "answer": "我的手机在包里。",
+      "why": "我的手机在包里。 — My phone is inside the bag.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我家",
+        "有",
+        "六",
+        "个人",
+        "。"
+      ],
+      "answer": "我家有六个人。",
+      "why": "我家有六个人。 — There are six people in my family.",
+      "level": 1
+    },
+    {
+      "words": [
+        "妈妈",
+        "今天",
+        "去",
+        "商店",
+        "。"
+      ],
+      "answer": "妈妈今天去商店。",
+      "why": "妈妈今天去商店。 — Mom is going to the shop today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你是",
+        "学生",
+        "吗",
+        "？"
+      ],
+      "answer": "你是学生吗？",
+      "why": "你是学生吗？ — Are you a student?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我想",
+        "买",
+        "一本",
+        "汉语",
+        "书",
+        "。"
+      ],
+      "answer": "我想买一本汉语书。",
+      "why": "我想买一本汉语书。 — I want to buy a Chinese textbook.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我家",
+        "有",
+        "一只",
+        "猫",
+        "。"
+      ],
+      "answer": "我家有一只猫。",
+      "why": "我家有一只猫。 — My family has a cat.",
+      "level": 1
+    },
+    {
+      "words": [
+        "对不起",
+        "，",
+        "我来",
+        "晚",
+        "了",
+        "。",
+        "没关系",
+        "。"
+      ],
+      "answer": "对不起，我来晚了。没关系。",
+      "why": "对不起，我来晚了。——没关系。 — Sorry, I'm late. — That's all right.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "没有",
+        "哥哥",
+        "。"
+      ],
+      "answer": "我没有哥哥。",
+      "why": "我没有哥哥。 — I don't have an older brother.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "中午",
+        "吃",
+        "米饭",
+        "。"
+      ],
+      "answer": "我每天中午吃米饭。",
+      "why": "我每天中午吃米饭。 — I eat rice every day at noon.",
+      "level": 1
+    },
+    {
+      "words": [
+        "明天",
+        "我们",
+        "一起去",
+        "学校",
+        "。"
+      ],
+      "answer": "明天我们一起去学校。",
+      "why": "明天我们一起去学校。 — Tomorrow we'll go to school together.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你的",
+        "名字",
+        "是",
+        "什么",
+        "？"
+      ],
+      "answer": "你的名字是什么？",
+      "why": "你的名字是什么？ — What is your name?",
+      "level": 1
+    },
+    {
+      "words": [
+        "你",
+        "喜欢",
+        "哪",
+        "本",
+        "书",
+        "？"
+      ],
+      "answer": "你喜欢哪本书？",
+      "why": "你喜欢哪本书？ — Which book do you like?",
+      "level": 1
+    },
+    {
+      "words": [
+        "你",
+        "家",
+        "在",
+        "哪儿",
+        "？"
+      ],
+      "answer": "你家在哪儿？",
+      "why": "你家在哪儿？ — Where is your home?",
+      "level": 1
+    },
+    {
+      "words": [
+        "那个",
+        "人",
+        "是",
+        "我的",
+        "老师",
+        "。"
+      ],
+      "answer": "那个人是我的老师。",
+      "why": "那个人是我的老师。 — That person is my teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "喝茶",
+        "，",
+        "你",
+        "呢",
+        "？"
+      ],
+      "answer": "我喜欢喝茶，你呢？",
+      "why": "我喜欢喝茶，你呢？ — I like drinking tea. How about you?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "今天",
+        "能去",
+        "你",
+        "家",
+        "吗",
+        "？"
+      ],
+      "answer": "我今天能去你家吗？",
+      "why": "我今天能去你家吗？ — Can I come to your home today?",
+      "level": 1
+    },
+    {
+      "words": [
+        "你是",
+        "我的",
+        "好朋友",
+        "。"
+      ],
+      "answer": "你是我的好朋友。",
+      "why": "你是我的好朋友。 — You are my good friend.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我在",
+        "中国",
+        "住",
+        "了",
+        "三年",
+        "。"
+      ],
+      "answer": "我在中国住了三年。",
+      "why": "我在中国住了三年。 — I lived in China for three years.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "女儿",
+        "今年",
+        "六岁",
+        "。"
+      ],
+      "answer": "我女儿今年六岁。",
+      "why": "我女儿今年六岁。 — My daughter is six years old this year.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "很多",
+        "朋友",
+        "。"
+      ],
+      "answer": "我有很多朋友。",
+      "why": "我有很多朋友。 — I have many friends.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "件",
+        "衣服",
+        "很",
+        "漂亮",
+        "。"
+      ],
+      "answer": "这件衣服很漂亮。",
+      "why": "这件衣服很漂亮。 — These clothes are very pretty.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "吃",
+        "一个",
+        "苹果",
+        "。"
+      ],
+      "answer": "我每天吃一个苹果。",
+      "why": "我每天吃一个苹果。 — I eat an apple every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "妹妹",
+        "今年",
+        "七",
+        "岁",
+        "。"
+      ],
+      "answer": "我妹妹今年七岁。",
+      "why": "我妹妹今年七岁。 — My younger sister is seven this year.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "本",
+        "书",
+        "多少钱",
+        "？"
+      ],
+      "answer": "这本书多少钱？",
+      "why": "这本书多少钱？ — How much is this book?",
+      "level": 1
+    },
+    {
+      "words": [
+        "学校",
+        "在",
+        "商店",
+        "前面",
+        "。"
+      ],
+      "answer": "学校在商店前面。",
+      "why": "学校在商店前面。 — The school is in front of the shop.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "坐在",
+        "这里",
+        "。"
+      ],
+      "answer": "请坐在这里。",
+      "why": "请坐在这里。 — Please sit here.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "周末",
+        "去",
+        "北京",
+        "。"
+      ],
+      "answer": "我们周末去北京。",
+      "why": "我们周末去北京。 — We are going to Beijing this weekend.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "的",
+        "天气",
+        "很",
+        "热",
+        "。"
+      ],
+      "answer": "今天的天气很热。",
+      "why": "今天的天气很热。 — The weather is very hot today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "教室",
+        "里",
+        "有",
+        "很多",
+        "人",
+        "。"
+      ],
+      "answer": "教室里有很多人。",
+      "why": "教室里有很多人。 — There are many people in the classroom.",
+      "level": 1
+    },
+    {
+      "words": [
+        "很",
+        "高兴",
+        "认识",
+        "你",
+        "。"
+      ],
+      "answer": "很高兴认识你。",
+      "why": "很高兴认识你。 — Nice to meet you.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "三",
+        "个",
+        "姐姐",
+        "。"
+      ],
+      "answer": "我有三个姐姐。",
+      "why": "我有三个姐姐。 — I have three older sisters.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我去",
+        "商店",
+        "买",
+        "水",
+        "。"
+      ],
+      "answer": "我去商店买水。",
+      "why": "我去商店买水。 — I am going to the shop to buy water.",
+      "level": 1
+    },
+    {
+      "words": [
+        "书",
+        "在",
+        "桌子",
+        "上",
+        "。"
+      ],
+      "answer": "书在桌子上。",
+      "why": "书在桌子上。 — The book is on the table.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "上午",
+        "有",
+        "汉语",
+        "课",
+        "。"
+      ],
+      "answer": "我上午有汉语课。",
+      "why": "我上午有汉语课。 — I have Chinese class in the morning.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "来",
+        "的",
+        "人",
+        "很少",
+        "。"
+      ],
+      "answer": "今天来的人很少。",
+      "why": "今天来的人很少。 — Very few people came today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "那个",
+        "人",
+        "是",
+        "谁",
+        "？"
+      ],
+      "answer": "那个人是谁？",
+      "why": "那个人是谁？ — Who is that person?",
+      "level": 1
+    },
+    {
+      "words": [
+        "你想",
+        "吃",
+        "什么",
+        "？"
+      ],
+      "answer": "你想吃什么？",
+      "why": "你想吃什么？ — What do you want to eat?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "十",
+        "点",
+        "睡觉",
+        "。"
+      ],
+      "answer": "我每天十点睡觉。",
+      "why": "我每天十点睡觉。 — I go to bed at ten every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "你",
+        "什么时候",
+        "回家",
+        "？"
+      ],
+      "answer": "你什么时候回家？",
+      "why": "你什么时候回家？ — When will you return home?",
+      "level": 1
+    },
+    {
+      "words": [
+        "他是",
+        "我的",
+        "汉语",
+        "老师",
+        "。"
+      ],
+      "answer": "他是我的汉语老师。",
+      "why": "他是我的汉语老师。 — He is my Chinese teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "看中",
+        "文书",
+        "。"
+      ],
+      "answer": "我喜欢看中文书。",
+      "why": "我喜欢看中文书。 — I like reading Chinese books.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "给",
+        "我",
+        "一杯",
+        "水",
+        "。"
+      ],
+      "answer": "请给我一杯水。",
+      "why": "请给我一杯水。 — Please give me a glass of water.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "吃",
+        "水果",
+        "。"
+      ],
+      "answer": "我喜欢吃水果。",
+      "why": "我喜欢吃水果。 — I like eating fruit.",
+      "level": 1
+    },
+    {
+      "words": [
+        "孩子",
+        "晚上",
+        "九",
+        "点",
+        "睡觉",
+        "。"
+      ],
+      "answer": "孩子晚上九点睡觉。",
+      "why": "孩子晚上九点睡觉。 — The child goes to bed at nine in the evening.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "你",
+        "慢",
+        "一点",
+        "儿",
+        "说",
+        "。"
+      ],
+      "answer": "请你慢一点儿说。",
+      "why": "请你慢一点儿说。 — Please speak a little more slowly.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "班",
+        "有",
+        "四",
+        "个",
+        "学生",
+        "。"
+      ],
+      "answer": "我们班有四个学生。",
+      "why": "我们班有四个学生。 — There are four students in our class.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "妹妹",
+        "今年",
+        "六岁",
+        "。"
+      ],
+      "answer": "我妹妹今年六岁。",
+      "why": "我妹妹今年六岁。 — My younger sister is six years old this year.",
+      "level": 1
+    },
+    {
+      "words": [
+        "他是",
+        "我的",
+        "老师",
+        "。"
+      ],
+      "answer": "他是我的老师。",
+      "why": "他是我的老师。 — He is my teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "她",
+        "喜欢",
+        "喝茶",
+        "。"
+      ],
+      "answer": "她喜欢喝茶。",
+      "why": "她喜欢喝茶。 — She likes drinking tea.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "太",
+        "热",
+        "了",
+        "。"
+      ],
+      "answer": "今天太热了。",
+      "why": "今天太热了。 — It is too hot today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天",
+        "天气",
+        "很好",
+        "。"
+      ],
+      "answer": "今天天气很好。",
+      "why": "今天天气很好。 — The weather is very nice today.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "听",
+        "中文",
+        "歌",
+        "。"
+      ],
+      "answer": "我喜欢听中文歌。",
+      "why": "我喜欢听中文歌。 — I like listening to Chinese songs.",
+      "level": 1
+    },
+    {
+      "words": [
+        "他是",
+        "我的",
+        "大学",
+        "同学",
+        "。"
+      ],
+      "answer": "他是我的大学同学。",
+      "why": "他是我的大学同学。 — He is my university classmate.",
+      "level": 1
+    },
+    {
+      "words": [
+        "喂",
+        "，",
+        "你",
+        "现在",
+        "在",
+        "哪儿",
+        "？"
+      ],
+      "answer": "喂，你现在在哪儿？",
+      "why": "喂，你现在在哪儿？ — Hello, where are you now?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我是",
+        "新加坡",
+        "人",
+        "。"
+      ],
+      "answer": "我是新加坡人。",
+      "why": "我是新加坡人。 — I am Singaporean.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "明天",
+        "去",
+        "北京",
+        "。"
+      ],
+      "answer": "我们明天去北京。",
+      "why": "我们明天去北京。 — We are going to Beijing tomorrow.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "五",
+        "本",
+        "中文",
+        "书",
+        "。"
+      ],
+      "answer": "我有五本中文书。",
+      "why": "我有五本中文书。 — I have five Chinese books.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "吃",
+        "苹果",
+        "。"
+      ],
+      "answer": "我喜欢吃苹果。",
+      "why": "我喜欢吃苹果。 — I like eating apples.",
+      "level": 1
+    },
+    {
+      "words": [
+        "猫",
+        "在",
+        "桌子",
+        "下",
+        "。"
+      ],
+      "answer": "猫在桌子下。",
+      "why": "猫在桌子下。 — The cat is under the table.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "下午",
+        "三",
+        "点",
+        "有",
+        "课",
+        "。"
+      ],
+      "answer": "我下午三点有课。",
+      "why": "我下午三点有课。 — I have class at three in the afternoon.",
+      "level": 1
+    },
+    {
+      "words": [
+        "外面",
+        "正在",
+        "下雨",
+        "。"
+      ],
+      "answer": "外面正在下雨。",
+      "why": "外面正在下雨。 — It is raining outside.",
+      "level": 1
+    },
+    {
+      "words": [
+        "王",
+        "先生",
+        "是",
+        "我的",
+        "老师",
+        "。"
+      ],
+      "answer": "王先生是我的老师。",
+      "why": "王先生是我的老师。 — Mr. Wang is my teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "现在",
+        "几点",
+        "了",
+        "？"
+      ],
+      "answer": "现在几点了？",
+      "why": "现在几点了？ — What time is it now?",
+      "level": 1
+    },
+    {
+      "words": [
+        "我想",
+        "喝",
+        "一杯",
+        "水",
+        "。"
+      ],
+      "answer": "我想喝一杯水。",
+      "why": "我想喝一杯水。 — I would like to drink a glass of water.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "只",
+        "小猫",
+        "很",
+        "可爱",
+        "。"
+      ],
+      "answer": "这只小猫很可爱。",
+      "why": "这只小猫很可爱。 — This little cat is very cute.",
+      "level": 1
+    },
+    {
+      "words": [
+        "小姐",
+        "，",
+        "请",
+        "给",
+        "我",
+        "一杯",
+        "茶",
+        "。"
+      ],
+      "answer": "小姐，请给我一杯茶。",
+      "why": "小姐，请给我一杯茶。 — Miss, please give me a cup of tea.",
+      "level": 1
+    },
+    {
+      "words": [
+        "桌子",
+        "上有",
+        "一些",
+        "水果",
+        "。"
+      ],
+      "answer": "桌子上有一些水果。",
+      "why": "桌子上有一些水果。 — There is some fruit on the table.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请在",
+        "这里",
+        "写",
+        "你的",
+        "名字",
+        "。"
+      ],
+      "answer": "请在这里写你的名字。",
+      "why": "请在这里写你的名字。 — Please write your name here.",
+      "level": 1
+    },
+    {
+      "words": [
+        "谢谢",
+        "你的",
+        "帮助",
+        "。"
+      ],
+      "answer": "谢谢你的帮助。",
+      "why": "谢谢你的帮助。 — Thank you for your help.",
+      "level": 1
+    },
+    {
+      "words": [
+        "今天是",
+        "星期一",
+        "。"
+      ],
+      "answer": "今天是星期一。",
+      "why": "今天是星期一。 — Today is Monday.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我是",
+        "一个",
+        "学生",
+        "。"
+      ],
+      "answer": "我是一个学生。",
+      "why": "我是一个学生。 — I am a student.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "学习",
+        "汉语",
+        "。"
+      ],
+      "answer": "我每天学习汉语。",
+      "why": "我每天学习汉语。 — I study Chinese every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "学校",
+        "很大",
+        "。"
+      ],
+      "answer": "我的学校很大。",
+      "why": "我的学校很大。 — My school is very big.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "一个",
+        "弟弟",
+        "。"
+      ],
+      "answer": "我有一个弟弟。",
+      "why": "我有一个弟弟。 — I have one younger brother.",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "件",
+        "衣服",
+        "很好",
+        "看",
+        "。"
+      ],
+      "answer": "这件衣服很好看。",
+      "why": "这件衣服很好看。 — This piece of clothing looks very nice.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "爸爸",
+        "是",
+        "医生",
+        "。"
+      ],
+      "answer": "我爸爸是医生。",
+      "why": "我爸爸是医生。 — My father is a doctor.",
+      "level": 1
+    },
+    {
+      "words": [
+        "医院",
+        "离",
+        "我家",
+        "很",
+        "近",
+        "。"
+      ],
+      "answer": "医院离我家很近。",
+      "why": "医院离我家很近。 — The hospital is very close to my home.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "坐",
+        "这",
+        "把",
+        "椅子",
+        "。"
+      ],
+      "answer": "请坐这把椅子。",
+      "why": "请坐这把椅子。 — Please sit on this chair.",
+      "level": 1
+    },
+    {
+      "words": [
+        "请",
+        "说",
+        "慢",
+        "一点",
+        "儿",
+        "。"
+      ],
+      "answer": "请说慢一点儿。",
+      "why": "请说慢一点儿。 — Please speak a little more slowly.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我有",
+        "一个",
+        "中文",
+        "老师",
+        "。"
+      ],
+      "answer": "我有一个中文老师。",
+      "why": "我有一个中文老师。 — I have a Chinese teacher.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我的",
+        "生日",
+        "在",
+        "五月",
+        "。"
+      ],
+      "answer": "我的生日在五月。",
+      "why": "我的生日在五月。 — My birthday is in May.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我在",
+        "学校",
+        "学习",
+        "。"
+      ],
+      "answer": "我在学校学习。",
+      "why": "我在学校学习。 — I study at school.",
+      "level": 1
+    },
+    {
+      "words": [
+        "老师",
+        "，",
+        "再见",
+        "！"
+      ],
+      "answer": "老师，再见！",
+      "why": "老师，再见！ — Goodbye, teacher!",
+      "level": 1
+    },
+    {
+      "words": [
+        "这个",
+        "字",
+        "怎么",
+        "读",
+        "？"
+      ],
+      "answer": "这个字怎么读？",
+      "why": "这个字怎么读？ — How do you read this character?",
+      "level": 1
+    },
+    {
+      "words": [
+        "你的",
+        "新",
+        "老师",
+        "怎么",
+        "样",
+        "？"
+      ],
+      "answer": "你的新老师怎么样？",
+      "why": "你的新老师怎么样？ — How is your new teacher?",
+      "level": 1
+    },
+    {
+      "words": [
+        "这",
+        "是",
+        "我的",
+        "书",
+        "。"
+      ],
+      "answer": "这是我的书。",
+      "why": "这是我的书。 — This is my book.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我想去",
+        "中国",
+        "旅行",
+        "。"
+      ],
+      "answer": "我想去中国旅行。",
+      "why": "我想去中国旅行。 — I want to travel to China.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "中午",
+        "一起",
+        "吃饭",
+        "。"
+      ],
+      "answer": "我们中午一起吃饭。",
+      "why": "我们中午一起吃饭。 — We eat together at noon.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "住在",
+        "新加坡",
+        "。"
+      ],
+      "answer": "我住在新加坡。",
+      "why": "我住在新加坡。 — I live in Singapore.",
+      "level": 1
+    },
+    {
+      "words": [
+        "书",
+        "在",
+        "桌子",
+        "上",
+        "。"
+      ],
+      "answer": "书在桌子上。",
+      "why": "书在桌子上。 — The book is on the table.",
       "level": 1
     },
     {
@@ -288,7 +9388,8 @@ const quizBank={
         "字",
         "很",
         "难",
-        "写。"
+        "写",
+        "。"
       ],
       "answer": "这个字很难写。",
       "why": "这个字很难写。 — This character is difficult to write.",
@@ -296,27 +9397,2131 @@ const quizBank={
     },
     {
       "words": [
-        "请",
-        "把",
-        "杯子",
-        "放在",
-        "桌子上。"
+        "昨天",
+        "我",
+        "去了",
+        "商店",
+        "。"
       ],
-      "answer": "请把杯子放在桌子上。",
-      "why": "请把杯子放在桌子上。 — Please put the cup on the table.",
+      "answer": "昨天我去了商店。",
+      "why": "昨天我去了商店。 — I went to the shop yesterday.",
       "level": 1
     },
     {
       "words": [
-        "昨天",
-        "晚上",
         "我",
-        "看了",
-        "电影。"
+        "妈妈",
+        "会",
+        "做",
+        "中国",
+        "菜",
+        "。"
       ],
-      "answer": "昨天晚上我看了电影。",
-      "why": "昨天晚上我看了电影。 — I watched a movie last night.",
+      "answer": "我妈妈会做中国菜。",
+      "why": "我妈妈会做中国菜。 — My mother can cook Chinese food.",
       "level": 1
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "坐",
+        "公共",
+        "汽车",
+        "上学",
+        "。"
+      ],
+      "answer": "我每天坐公共汽车上学。",
+      "why": "我每天坐公共汽车上学。 — I take the bus to school every day.",
+      "level": 1
+    },
+    {
+      "words": [
+        "我们",
+        "走",
+        "吧",
+        "。"
+      ],
+      "answer": "我们走吧。",
+      "why": "我们走吧。 — Let’s go.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "件",
+        "衣服",
+        "是",
+        "白色",
+        "的",
+        "。"
+      ],
+      "answer": "这件衣服是白色的。",
+      "why": "这件衣服是白色的。 — This piece of clothing is white.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这个",
+        "学校",
+        "有",
+        "一百个",
+        "学生",
+        "。"
+      ],
+      "answer": "这个学校有一百个学生。",
+      "why": "这个学校有一百个学生。 — This school has one hundred students.",
+      "level": 2
+    },
+    {
+      "words": [
+        "谢谢",
+        "你",
+        "帮助",
+        "我",
+        "学习",
+        "中文",
+        "。"
+      ],
+      "answer": "谢谢你帮助我学习中文。",
+      "why": "谢谢你帮助我学习中文。 — Thank you for helping me study Chinese.",
+      "level": 2
+    },
+    {
+      "words": [
+        "爷爷",
+        "每天",
+        "早上",
+        "看",
+        "报纸",
+        "。"
+      ],
+      "answer": "爷爷每天早上看报纸。",
+      "why": "爷爷每天早上看报纸。 — Grandpa reads the newspaper every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "比",
+        "昨天",
+        "暖和",
+        "。"
+      ],
+      "answer": "今天比昨天暖和。",
+      "why": "今天比昨天暖和。 — Today is warmer than yesterday.",
+      "level": 2
+    },
+    {
+      "words": [
+        "别",
+        "忘了",
+        "带",
+        "钥匙",
+        "。"
+      ],
+      "answer": "别忘了带钥匙。",
+      "why": "别忘了带钥匙。 — Don’t forget to bring the keys.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "在",
+        "这",
+        "家",
+        "宾馆",
+        "住",
+        "三天",
+        "。"
+      ],
+      "answer": "我们在这家宾馆住三天。",
+      "why": "我们在这家宾馆住三天。 — We are staying at this hotel for three days.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "条",
+        "路",
+        "很",
+        "长",
+        "。"
+      ],
+      "answer": "这条路很长。",
+      "why": "这条路很长。 — This road is very long.",
+      "level": 2
+    },
+    {
+      "words": [
+        "她",
+        "喜欢",
+        "在家",
+        "唱歌",
+        "。"
+      ],
+      "answer": "她喜欢在家唱歌。",
+      "why": "她喜欢在家唱歌。 — She likes singing at home.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "七",
+        "点",
+        "出门",
+        "。"
+      ],
+      "answer": "我每天早上七点出门。",
+      "why": "我每天早上七点出门。 — I leave home at seven every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "很",
+        "冷",
+        "，",
+        "记得",
+        "穿",
+        "外套",
+        "。"
+      ],
+      "answer": "今天很冷，记得穿外套。",
+      "why": "今天很冷，记得穿外套。 — It’s cold today; remember to wear a coat.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "是",
+        "我",
+        "第一次",
+        "来",
+        "北京",
+        "。"
+      ],
+      "answer": "这是我第一次来北京。",
+      "why": "这是我第一次来北京。 — This is my first time coming to Beijing.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "从",
+        "新加坡",
+        "来",
+        "。"
+      ],
+      "answer": "我从新加坡来。",
+      "why": "我从新加坡来。 — I come from Singapore.",
+      "level": 2
+    },
+    {
+      "words": [
+        "对不起",
+        "，",
+        "我",
+        "写错",
+        "了",
+        "你的",
+        "名字",
+        "。"
+      ],
+      "answer": "对不起，我写错了你的名字。",
+      "why": "对不起，我写错了你的名字。 — Sorry, I wrote your name incorrectly.",
+      "level": 2
+    },
+    {
+      "words": [
+        "弟弟",
+        "每天",
+        "下午",
+        "打",
+        "篮球",
+        "。"
+      ],
+      "answer": "弟弟每天下午打篮球。",
+      "why": "弟弟每天下午打篮球。 — My younger brother plays basketball every afternoon.",
+      "level": 2
+    },
+    {
+      "words": [
+        "大家",
+        "好",
+        "，",
+        "欢迎",
+        "来到",
+        "我们",
+        "的",
+        "学校",
+        "。"
+      ],
+      "answer": "大家好，欢迎来到我们的学校。",
+      "why": "大家好，欢迎来到我们的学校。 — Hello everyone, welcome to our school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "八",
+        "点到",
+        "学校",
+        "。"
+      ],
+      "answer": "我八点到学校。",
+      "why": "我八点到学校。 — I arrive at school at eight.",
+      "level": 2
+    },
+    {
+      "words": [
+        "他",
+        "跑得",
+        "很快",
+        "。"
+      ],
+      "answer": "他跑得很快。",
+      "why": "他跑得很快。 — He runs very fast.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请在",
+        "门口",
+        "等",
+        "我",
+        "。"
+      ],
+      "answer": "请在门口等我。",
+      "why": "请在门口等我。 — Please wait for me at the entrance.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "弟弟",
+        "今年",
+        "十岁",
+        "。"
+      ],
+      "answer": "我弟弟今年十岁。",
+      "why": "我弟弟今年十岁。 — My younger brother is ten years old this year.",
+      "level": 2
+    },
+    {
+      "words": [
+        "她是",
+        "我们",
+        "班",
+        "第一",
+        "名",
+        "。"
+      ],
+      "answer": "她是我们班第一名。",
+      "why": "她是我们班第一名。 — She is first in our class.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "听",
+        "懂了",
+        "老师",
+        "的话",
+        "。"
+      ],
+      "answer": "我听懂了老师的话。",
+      "why": "我听懂了老师的话。 — I understood what the teacher said.",
+      "level": 2
+    },
+    {
+      "words": [
+        "你的",
+        "答案",
+        "是",
+        "对",
+        "的",
+        "。"
+      ],
+      "answer": "你的答案是对的。",
+      "why": "你的答案是对的。 — Your answer is correct.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我的",
+        "房间",
+        "很",
+        "干净",
+        "。"
+      ],
+      "answer": "我的房间很干净。",
+      "why": "我的房间很干净。 — My room is very clean.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "的",
+        "天气",
+        "非常",
+        "好",
+        "。"
+      ],
+      "answer": "今天的天气非常好。",
+      "why": "今天的天气非常好。 — The weather is very good today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "服务",
+        "员",
+        "，",
+        "请",
+        "给",
+        "我们",
+        "两杯",
+        "水",
+        "。"
+      ],
+      "answer": "服务员，请给我们两杯水。",
+      "why": "服务员，请给我们两杯水。 — Waiter, please give us two glasses of water.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "哥哥",
+        "比",
+        "我",
+        "高",
+        "。"
+      ],
+      "answer": "我哥哥比我高。",
+      "why": "我哥哥比我高。 — My older brother is taller than me.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "告诉",
+        "我",
+        "你的",
+        "电话",
+        "号码",
+        "。"
+      ],
+      "answer": "请告诉我你的电话号码。",
+      "why": "请告诉我你的电话号码。 — Please tell me your phone number.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "哥哥",
+        "在",
+        "医院",
+        "工作",
+        "。"
+      ],
+      "answer": "我哥哥在医院工作。",
+      "why": "我哥哥在医院工作。 — My older brother works at a hospital.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "给",
+        "朋友",
+        "买",
+        "了",
+        "一本书",
+        "。"
+      ],
+      "answer": "我给朋友买了一本书。",
+      "why": "我给朋友买了一本书。 — I bought a book for my friend.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "坐",
+        "公共",
+        "汽车",
+        "去",
+        "公司",
+        "。"
+      ],
+      "answer": "我每天坐公共汽车去公司。",
+      "why": "我每天坐公共汽车去公司。 — I take the bus to the company every day.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "爸爸",
+        "在",
+        "一家",
+        "大",
+        "公司",
+        "工作",
+        "。"
+      ],
+      "answer": "我爸爸在一家大公司工作。",
+      "why": "我爸爸在一家大公司工作。 — My father works at a large company.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "家",
+        "商店",
+        "的",
+        "衣服",
+        "太",
+        "贵了",
+        "。"
+      ],
+      "answer": "这家商店的衣服太贵了。",
+      "why": "这家商店的衣服太贵了。 — The clothes in this shop are too expensive.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "走过",
+        "那",
+        "座",
+        "桥",
+        "吧",
+        "。"
+      ],
+      "answer": "我们走过那座桥吧。",
+      "why": "我们走过那座桥吧。 — Let’s cross that bridge.",
+      "level": 2
+    },
+    {
+      "words": [
+        "他",
+        "还",
+        "在",
+        "房间",
+        "里",
+        "睡觉",
+        "。"
+      ],
+      "answer": "他还在房间里睡觉。",
+      "why": "他还在房间里睡觉。 — He is still sleeping in the room.",
+      "level": 2
+    },
+    {
+      "words": [
+        "那个",
+        "孩子",
+        "正在",
+        "公园",
+        "里",
+        "玩",
+        "。"
+      ],
+      "answer": "那个孩子正在公园里玩。",
+      "why": "那个孩子正在公园里玩。 — That child is playing in the park.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "家",
+        "饭店",
+        "的",
+        "面条",
+        "很好",
+        "吃",
+        "。"
+      ],
+      "answer": "这家饭店的面条很好吃。",
+      "why": "这家饭店的面条很好吃。 — The noodles at this restaurant are delicious.",
+      "level": 2
+    },
+    {
+      "words": [
+        "他有",
+        "一只",
+        "黑色",
+        "的",
+        "猫",
+        "。"
+      ],
+      "answer": "他有一只黑色的猫。",
+      "why": "他有一只黑色的猫。 — He has a black cat.",
+      "level": 2
+    },
+    {
+      "words": [
+        "她",
+        "今天",
+        "穿",
+        "了",
+        "一件",
+        "红",
+        "衣服",
+        "。"
+      ],
+      "answer": "她今天穿了一件红衣服。",
+      "why": "她今天穿了一件红衣服。 — She is wearing a red outfit today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "在",
+        "火车",
+        "站",
+        "见面",
+        "吧",
+        "。"
+      ],
+      "answer": "我们在火车站见面吧。",
+      "why": "我们在火车站见面吧。 — Let’s meet at the train station.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "明天",
+        "早上",
+        "去",
+        "机场",
+        "接",
+        "朋友",
+        "。"
+      ],
+      "answer": "我明天早上去机场接朋友。",
+      "why": "我明天早上去机场接朋友。 — I’m going to the airport tomorrow morning to pick up a friend.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "早餐",
+        "吃了",
+        "两",
+        "个",
+        "鸡蛋",
+        "。"
+      ],
+      "answer": "我早餐吃了两个鸡蛋。",
+      "why": "我早餐吃了两个鸡蛋。 — I ate two eggs for breakfast.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "买",
+        "了",
+        "一件",
+        "新",
+        "衣服",
+        "。"
+      ],
+      "answer": "我买了一件新衣服。",
+      "why": "我买了一件新衣服。 — I bought a new piece of clothing.",
+      "level": 2
+    },
+    {
+      "words": [
+        "学生",
+        "们",
+        "已经",
+        "在",
+        "教室",
+        "里",
+        "了",
+        "。"
+      ],
+      "answer": "学生们已经在教室里了。",
+      "why": "学生们已经在教室里了。 — The students are already in the classroom.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "姐姐",
+        "是",
+        "一名",
+        "老师",
+        "。"
+      ],
+      "answer": "我姐姐是一名老师。",
+      "why": "我姐姐是一名老师。 — My older sister is a teacher.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我想",
+        "给",
+        "你",
+        "介绍",
+        "一位",
+        "新",
+        "老师",
+        "。"
+      ],
+      "answer": "我想给你介绍一位新老师。",
+      "why": "我想给你介绍一位新老师。 — I want to introduce a new teacher to you.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请进来",
+        "坐",
+        "一",
+        "会",
+        "儿",
+        "。"
+      ],
+      "answer": "请进来坐一会儿。",
+      "why": "请进来坐一会儿。 — Please come in and sit for a while.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我家",
+        "离",
+        "学校",
+        "很",
+        "近",
+        "。"
+      ],
+      "answer": "我家离学校很近。",
+      "why": "我家离学校很近。 — My home is very close to the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "下课",
+        "以后",
+        "我",
+        "就",
+        "回家",
+        "。"
+      ],
+      "answer": "下课以后我就回家。",
+      "why": "下课以后我就回家。 — I’ll go home as soon as class ends.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "觉得",
+        "这",
+        "本",
+        "书",
+        "很",
+        "有意思",
+        "。"
+      ],
+      "answer": "我觉得这本书很有意思。",
+      "why": "我觉得这本书很有意思。 — I think this book is very interesting.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "喝",
+        "一杯",
+        "咖啡",
+        "。"
+      ],
+      "answer": "我每天早上喝一杯咖啡。",
+      "why": "我每天早上喝一杯咖啡。 — I drink a cup of coffee every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "电影",
+        "八",
+        "点",
+        "开始",
+        "。"
+      ],
+      "answer": "电影八点开始。",
+      "why": "电影八点开始。 — The movie starts at eight.",
+      "level": 2
+    },
+    {
+      "words": [
+        "明天",
+        "我们",
+        "有",
+        "汉语",
+        "考试",
+        "。"
+      ],
+      "answer": "明天我们有汉语考试。",
+      "why": "明天我们有汉语考试。 — We have a Chinese exam tomorrow.",
+      "level": 2
+    },
+    {
+      "words": [
+        "他",
+        "今天",
+        "可能",
+        "不",
+        "来",
+        "。"
+      ],
+      "answer": "他今天可能不来。",
+      "why": "他今天可能不来。 — He might not come today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "可以",
+        "坐",
+        "这里",
+        "吗",
+        "？"
+      ],
+      "answer": "我可以坐这里吗？",
+      "why": "我可以坐这里吗？ — May I sit here?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "的",
+        "中文",
+        "课",
+        "九",
+        "点",
+        "开始",
+        "。"
+      ],
+      "answer": "我们的中文课九点开始。",
+      "why": "我们的中文课九点开始。 — Our Chinese class starts at nine.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "辆",
+        "公共",
+        "汽车",
+        "开得",
+        "很快",
+        "。"
+      ],
+      "answer": "这辆公共汽车开得很快。",
+      "why": "这辆公共汽车开得很快。 — This bus is moving very fast.",
+      "level": 2
+    },
+    {
+      "words": [
+        "祝你",
+        "生日",
+        "快乐",
+        "！"
+      ],
+      "answer": "祝你生日快乐！",
+      "why": "祝你生日快乐！ — Happy birthday!",
+      "level": 2
+    },
+    {
+      "words": [
+        "工作",
+        "了一",
+        "整天",
+        "，",
+        "我",
+        "很",
+        "累",
+        "。"
+      ],
+      "answer": "工作了一整天，我很累。",
+      "why": "工作了一整天，我很累。 — I’m tired after working all day.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我家",
+        "离",
+        "学校",
+        "不",
+        "远",
+        "。"
+      ],
+      "answer": "我家离学校不远。",
+      "why": "我家离学校不远。 — My home is not far from the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "买",
+        "了",
+        "两",
+        "本",
+        "中文",
+        "书",
+        "。"
+      ],
+      "answer": "我买了两本中文书。",
+      "why": "我买了两本中文书。 — I bought two Chinese books.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "的",
+        "气温",
+        "是",
+        "零度",
+        "。"
+      ],
+      "answer": "今天的气温是零度。",
+      "why": "今天的气温是零度。 — Today’s temperature is zero degrees.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "条",
+        "路",
+        "很",
+        "宽",
+        "。"
+      ],
+      "answer": "这条路很宽。",
+      "why": "这条路很宽。 — This road is very wide.",
+      "level": 2
+    },
+    {
+      "words": [
+        "暑假",
+        "我们",
+        "想去",
+        "中国",
+        "旅游",
+        "。"
+      ],
+      "answer": "暑假我们想去中国旅游。",
+      "why": "暑假我们想去中国旅游。 — We want to travel to China during the summer holiday.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "家",
+        "商店",
+        "卖",
+        "水果",
+        "和",
+        "牛奶",
+        "。"
+      ],
+      "answer": "这家商店卖水果和牛奶。",
+      "why": "这家商店卖水果和牛奶。 — This shop sells fruit and milk.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "说",
+        "慢",
+        "一点",
+        "儿",
+        "。"
+      ],
+      "answer": "请说慢一点儿。",
+      "why": "请说慢一点儿。 — Please speak a little more slowly.",
+      "level": 2
+    },
+    {
+      "words": [
+        "妈妈",
+        "今天",
+        "很",
+        "忙",
+        "。"
+      ],
+      "answer": "妈妈今天很忙。",
+      "why": "妈妈今天很忙。 — Mom is very busy today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "跑步",
+        "。"
+      ],
+      "answer": "我每天早上跑步。",
+      "why": "我每天早上跑步。 — I run every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "妹妹",
+        "今年",
+        "十岁",
+        "。"
+      ],
+      "answer": "我妹妹今年十岁。",
+      "why": "我妹妹今年十岁。 — My younger sister is ten years old this year.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "把",
+        "门",
+        "关",
+        "上",
+        "。"
+      ],
+      "answer": "请把门关上。",
+      "why": "请把门关上。 — Please close the door.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "午饭",
+        "想",
+        "吃",
+        "一碗",
+        "面条",
+        "。"
+      ],
+      "answer": "我午饭想吃一碗面条。",
+      "why": "我午饭想吃一碗面条。 — I’d like a bowl of noodles for lunch.",
+      "level": 2
+    },
+    {
+      "words": [
+        "那个",
+        "男孩子",
+        "是",
+        "我的",
+        "弟弟",
+        "。"
+      ],
+      "answer": "那个男孩子是我的弟弟。",
+      "why": "那个男孩子是我的弟弟。 — That boy is my younger brother.",
+      "level": 2
+    },
+    {
+      "words": [
+        "您好",
+        "，",
+        "请问",
+        "您",
+        "贵姓",
+        "？"
+      ],
+      "answer": "您好，请问您贵姓？",
+      "why": "您好，请问您贵姓？ — Hello, may I ask your surname?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "喝",
+        "牛奶",
+        "。"
+      ],
+      "answer": "我每天早上喝牛奶。",
+      "why": "我每天早上喝牛奶。 — I drink milk every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "那位",
+        "女",
+        "老师",
+        "教",
+        "我们",
+        "中文",
+        "。"
+      ],
+      "answer": "那位女老师教我们中文。",
+      "why": "那位女老师教我们中文。 — That female teacher teaches us Chinese.",
+      "level": 2
+    },
+    {
+      "words": [
+        "学校",
+        "旁边",
+        "有",
+        "一家",
+        "咖啡店",
+        "。"
+      ],
+      "answer": "学校旁边有一家咖啡店。",
+      "why": "学校旁边有一家咖啡店。 — There is a coffee shop beside the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "在",
+        "公园",
+        "跑步",
+        "。"
+      ],
+      "answer": "我每天早上在公园跑步。",
+      "why": "我每天早上在公园跑步。 — I run in the park every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "家",
+        "商店",
+        "的",
+        "水果",
+        "很",
+        "便宜",
+        "。"
+      ],
+      "answer": "这家商店的水果很便宜。",
+      "why": "这家商店的水果很便宜。 — The fruit in this shop is very cheap.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "已经",
+        "买",
+        "了",
+        "火",
+        "车票",
+        "。"
+      ],
+      "answer": "我已经买了火车票。",
+      "why": "我已经买了火车票。 — I have already bought the train ticket.",
+      "level": 2
+    },
+    {
+      "words": [
+        "他的",
+        "妻子",
+        "是",
+        "一位",
+        "医生",
+        "。"
+      ],
+      "answer": "他的妻子是一位医生。",
+      "why": "他的妻子是一位医生。 — His wife is a doctor.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "今天",
+        "六点半",
+        "起床",
+        "。"
+      ],
+      "answer": "我今天六点半起床。",
+      "why": "我今天六点半起床。 — I got up at half past six today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这个",
+        "学校",
+        "有",
+        "一千",
+        "多",
+        "名",
+        "学生",
+        "。"
+      ],
+      "answer": "这个学校有一千多名学生。",
+      "why": "这个学校有一千多名学生。 — This school has more than one thousand students.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我的",
+        "铅笔",
+        "在",
+        "桌子",
+        "上",
+        "。"
+      ],
+      "answer": "我的铅笔在桌子上。",
+      "why": "我的铅笔在桌子上。 — My pencil is on the desk.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "天气",
+        "很",
+        "晴朗",
+        "。"
+      ],
+      "answer": "今天天气很晴朗。",
+      "why": "今天天气很晴朗。 — The weather is very clear today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "去年",
+        "去了",
+        "北京",
+        "旅游",
+        "。"
+      ],
+      "answer": "我去年去了北京旅游。",
+      "why": "我去年去了北京旅游。 — I travelled to Beijing last year.",
+      "level": 2
+    },
+    {
+      "words": [
+        "老师",
+        "让",
+        "我",
+        "明天",
+        "早点",
+        "来",
+        "。"
+      ],
+      "answer": "老师让我明天早点来。",
+      "why": "老师让我明天早点来。 — The teacher asked me to come earlier tomorrow.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天是",
+        "几",
+        "月",
+        "几日",
+        "？"
+      ],
+      "answer": "今天是几月几日？",
+      "why": "今天是几月几日？ — What is today’s date?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "爸爸",
+        "每天",
+        "八",
+        "点",
+        "上班",
+        "。"
+      ],
+      "answer": "我爸爸每天八点上班。",
+      "why": "我爸爸每天八点上班。 — My father goes to work at eight every day.",
+      "level": 2
+    },
+    {
+      "words": [
+        "爷爷",
+        "的",
+        "身体",
+        "很好",
+        "。"
+      ],
+      "answer": "爷爷的身体很好。",
+      "why": "爷爷的身体很好。 — Grandpa is in good health.",
+      "level": 2
+    },
+    {
+      "words": [
+        "妹妹",
+        "生病",
+        "了",
+        "，",
+        "今天",
+        "不去",
+        "学校",
+        "。"
+      ],
+      "answer": "妹妹生病了，今天不去学校。",
+      "why": "妹妹生病了，今天不去学校。 — My younger sister is sick and isn’t going to school today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我的",
+        "生日",
+        "是",
+        "五月",
+        "十",
+        "号",
+        "。"
+      ],
+      "answer": "我的生日是五月十号。",
+      "why": "我的生日是五月十号。 — My birthday is May tenth.",
+      "level": 2
+    },
+    {
+      "words": [
+        "你",
+        "今天",
+        "有",
+        "时间",
+        "吗",
+        "？"
+      ],
+      "answer": "你今天有时间吗？",
+      "why": "你今天有时间吗？ — Do you have time today?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我有",
+        "一件",
+        "重要",
+        "的",
+        "事情",
+        "要",
+        "告诉",
+        "你",
+        "。"
+      ],
+      "answer": "我有一件重要的事情要告诉你。",
+      "why": "我有一件重要的事情要告诉你。 — I have something important to tell you.",
+      "level": 2
+    },
+    {
+      "words": [
+        "爸爸",
+        "送给",
+        "我",
+        "一块",
+        "手表",
+        "。"
+      ],
+      "answer": "爸爸送给我一块手表。",
+      "why": "爸爸送给我一块手表。 — Dad gave me a wristwatch.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我的",
+        "手机",
+        "没",
+        "电",
+        "了",
+        "。"
+      ],
+      "answer": "我的手机没电了。",
+      "why": "我的手机没电了。 — My phone has run out of battery.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "小声",
+        "说话",
+        "，",
+        "孩子",
+        "在",
+        "睡觉",
+        "。"
+      ],
+      "answer": "请小声说话，孩子在睡觉。",
+      "why": "请小声说话，孩子在睡觉。 — Please speak quietly; the child is sleeping.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "今天",
+        "要",
+        "去",
+        "机场",
+        "送",
+        "朋友",
+        "。"
+      ],
+      "answer": "我今天要去机场送朋友。",
+      "why": "我今天要去机场送朋友。 — I’m going to the airport today to see my friend off.",
+      "level": 2
+    },
+    {
+      "words": [
+        "虽然",
+        "下雨",
+        "了",
+        "，",
+        "我们",
+        "还是",
+        "去",
+        "上课",
+        "。"
+      ],
+      "answer": "虽然下雨了，我们还是去上课。",
+      "why": "虽然下雨了，我们还是去上课。 — Although it’s raining, we are still going to class.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我想去",
+        "旅游",
+        "，",
+        "但是",
+        "没有",
+        "时间",
+        "。"
+      ],
+      "answer": "我想去旅游，但是没有时间。",
+      "why": "我想去旅游，但是没有时间。 — I want to travel, but I don’t have time.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "只",
+        "猫",
+        "很",
+        "可爱",
+        "，",
+        "我",
+        "很喜欢",
+        "它",
+        "。"
+      ],
+      "answer": "这只猫很可爱，我很喜欢它。",
+      "why": "这只猫很可爱，我很喜欢它。 — This cat is very cute, and I like it a lot.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "弟弟",
+        "每天",
+        "放学",
+        "后",
+        "都去",
+        "踢",
+        "足球",
+        "。"
+      ],
+      "answer": "我弟弟每天放学后都去踢足球。",
+      "why": "我弟弟每天放学后都去踢足球。 — My younger brother plays football every day after school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "道",
+        "题",
+        "不",
+        "难",
+        "，",
+        "我",
+        "会",
+        "做",
+        "。"
+      ],
+      "answer": "这道题不难，我会做。",
+      "why": "这道题不难，我会做。 — This question isn’t difficult; I can do it.",
+      "level": 2
+    },
+    {
+      "words": [
+        "姐姐",
+        "喜欢",
+        "跟",
+        "朋友",
+        "一起",
+        "跳舞",
+        "。"
+      ],
+      "answer": "姐姐喜欢跟朋友一起跳舞。",
+      "why": "姐姐喜欢跟朋友一起跳舞。 — My older sister likes dancing with her friends.",
+      "level": 2
+    },
+    {
+      "words": [
+        "外面",
+        "下雨",
+        "了",
+        "，",
+        "别",
+        "出去",
+        "。"
+      ],
+      "answer": "外面下雨了，别出去。",
+      "why": "外面下雨了，别出去。 — It’s raining outside; don’t go out.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "做完",
+        "作业",
+        "就去",
+        "睡觉",
+        "。"
+      ],
+      "answer": "我做完作业就去睡觉。",
+      "why": "我做完作业就去睡觉。 — I’ll go to bed after finishing my homework.",
+      "level": 2
+    },
+    {
+      "words": [
+        "孩子",
+        "们",
+        "在",
+        "公园",
+        "里",
+        "玩",
+        "。"
+      ],
+      "answer": "孩子们在公园里玩。",
+      "why": "孩子们在公园里玩。 — The children are playing in the park.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "晚上",
+        "常常",
+        "在家",
+        "看书",
+        "。"
+      ],
+      "answer": "我晚上常常在家看书。",
+      "why": "我晚上常常在家看书。 — I often read at home in the evening.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "一直",
+        "往前走",
+        "。"
+      ],
+      "answer": "请一直往前走。",
+      "why": "请一直往前走。 — Please keep walking straight ahead.",
+      "level": 2
+    },
+    {
+      "words": [
+        "你",
+        "为什么",
+        "今天",
+        "不去",
+        "上班",
+        "？"
+      ],
+      "answer": "你为什么今天不去上班？",
+      "why": "你为什么今天不去上班？ — Why aren’t you going to work today?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我想",
+        "问",
+        "老师",
+        "一个",
+        "问题",
+        "。"
+      ],
+      "answer": "我想问老师一个问题。",
+      "why": "我想问老师一个问题。 — I want to ask the teacher a question.",
+      "level": 2
+    },
+    {
+      "words": [
+        "有",
+        "问题",
+        "请举手",
+        "。"
+      ],
+      "answer": "有问题请举手。",
+      "why": "有问题请举手。 — If you have a question, please raise your hand.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "希望",
+        "明年",
+        "能去",
+        "中国",
+        "。"
+      ],
+      "answer": "我希望明年能去中国。",
+      "why": "我希望明年能去中国。 — I hope I can go to China next year.",
+      "level": 2
+    },
+    {
+      "words": [
+        "吃饭",
+        "以前",
+        "要",
+        "洗手",
+        "。"
+      ],
+      "answer": "吃饭以前要洗手。",
+      "why": "吃饭以前要洗手。 — You should wash your hands before eating.",
+      "level": 2
+    },
+    {
+      "words": [
+        "从",
+        "我家",
+        "到",
+        "学校",
+        "要",
+        "一个",
+        "小时",
+        "。"
+      ],
+      "answer": "从我家到学校要一个小时。",
+      "why": "从我家到学校要一个小时。 — It takes one hour to get from my home to school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "听到",
+        "这个",
+        "故事",
+        "，",
+        "大家",
+        "都",
+        "笑了",
+        "。"
+      ],
+      "answer": "听到这个故事，大家都笑了。",
+      "why": "听到这个故事，大家都笑了。 — Everyone laughed when they heard this story.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "买",
+        "了",
+        "一部",
+        "新",
+        "手机",
+        "。"
+      ],
+      "answer": "我买了一部新手机。",
+      "why": "我买了一部新手机。 — I bought a new mobile phone.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请问",
+        "，",
+        "您",
+        "姓",
+        "什么",
+        "？"
+      ],
+      "answer": "请问，您姓什么？",
+      "why": "请问，您姓什么？ — May I ask your surname?",
+      "level": 2
+    },
+    {
+      "words": [
+        "你",
+        "工作",
+        "累了",
+        "就",
+        "休息",
+        "一下",
+        "。"
+      ],
+      "answer": "你工作累了就休息一下。",
+      "why": "你工作累了就休息一下。 — If you’re tired from work, take a break.",
+      "level": 2
+    },
+    {
+      "words": [
+        "妹妹",
+        "正在",
+        "学",
+        "画",
+        "画",
+        "。"
+      ],
+      "answer": "妹妹正在学画画。",
+      "why": "妹妹正在学画画。 — My younger sister is learning to paint.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "班",
+        "有",
+        "二十",
+        "个",
+        "学生",
+        "。"
+      ],
+      "answer": "我们班有二十个学生。",
+      "why": "我们班有二十个学生。 — There are twenty students in our class.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "晚上",
+        "学习",
+        "一个",
+        "小时",
+        "。"
+      ],
+      "answer": "我每天晚上学习一个小时。",
+      "why": "我每天晚上学习一个小时。 — I study for an hour every evening.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我家",
+        "离",
+        "学校",
+        "只有",
+        "五分钟",
+        "的",
+        "路",
+        "。"
+      ],
+      "answer": "我家离学校只有五分钟的路。",
+      "why": "我家离学校只有五分钟的路。 — My home is only five minutes from the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "冬天",
+        "这里",
+        "会",
+        "下雪",
+        "。"
+      ],
+      "answer": "冬天这里会下雪。",
+      "why": "冬天这里会下雪。 — It snows here in winter.",
+      "level": 2
+    },
+    {
+      "words": [
+        "你",
+        "最",
+        "喜欢",
+        "什么",
+        "颜色",
+        "？"
+      ],
+      "answer": "你最喜欢什么颜色？",
+      "why": "你最喜欢什么颜色？ — What colour do you like most?",
+      "level": 2
+    },
+    {
+      "words": [
+        "妹妹",
+        "有",
+        "一双",
+        "大",
+        "眼睛",
+        "。"
+      ],
+      "answer": "妹妹有一双大眼睛。",
+      "why": "妹妹有一双大眼睛。 — My younger sister has big eyes.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "晚上",
+        "想",
+        "吃",
+        "羊肉",
+        "。"
+      ],
+      "answer": "我晚上想吃羊肉。",
+      "why": "我晚上想吃羊肉。 — I want to eat mutton tonight.",
+      "level": 2
+    },
+    {
+      "words": [
+        "医生",
+        "让",
+        "我",
+        "按时",
+        "吃",
+        "药",
+        "。"
+      ],
+      "answer": "医生让我按时吃药。",
+      "why": "医生让我按时吃药。 — The doctor told me to take my medicine on time.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "想要",
+        "一杯",
+        "热",
+        "茶",
+        "。"
+      ],
+      "answer": "我想要一杯热茶。",
+      "why": "我想要一杯热茶。 — I would like a cup of hot tea.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "喜欢",
+        "喝",
+        "咖啡",
+        "，",
+        "也",
+        "喜欢",
+        "喝茶",
+        "。"
+      ],
+      "answer": "我喜欢喝咖啡，也喜欢喝茶。",
+      "why": "我喜欢喝咖啡，也喜欢喝茶。 — I like coffee, and I also like tea.",
+      "level": 2
+    },
+    {
+      "words": [
+        "周末",
+        "我们",
+        "一起去",
+        "公园",
+        "吧",
+        "。"
+      ],
+      "answer": "周末我们一起去公园吧。",
+      "why": "周末我们一起去公园吧。 — Let's go to the park together this weekend.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "等",
+        "我",
+        "一下",
+        "。"
+      ],
+      "answer": "请等我一下。",
+      "why": "请等我一下。 — Please wait for me a moment.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "已经",
+        "吃",
+        "过",
+        "早饭",
+        "了",
+        "。"
+      ],
+      "answer": "我已经吃过早饭了。",
+      "why": "我已经吃过早饭了。 — I have already eaten breakfast.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这个",
+        "词",
+        "是",
+        "什么",
+        "意思",
+        "？"
+      ],
+      "answer": "这个词是什么意思？",
+      "why": "这个词是什么意思？ — What does this word mean?",
+      "level": 2
+    },
+    {
+      "words": [
+        "因为",
+        "下雨",
+        "，",
+        "我们",
+        "没有",
+        "出去",
+        "。"
+      ],
+      "answer": "因为下雨，我们没有出去。",
+      "why": "因为下雨，我们没有出去。 — Because it rained, we didn't go out.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天",
+        "很",
+        "冷",
+        "，",
+        "所以",
+        "我",
+        "穿",
+        "了",
+        "外套",
+        "。"
+      ],
+      "answer": "今天很冷，所以我穿了外套。",
+      "why": "今天很冷，所以我穿了外套。 — It is very cold today, so I put on a coat.",
+      "level": 2
+    },
+    {
+      "words": [
+        "今天是",
+        "阴天",
+        "，",
+        "可能",
+        "会",
+        "下雨",
+        "。"
+      ],
+      "answer": "今天是阴天，可能会下雨。",
+      "why": "今天是阴天，可能会下雨。 — It is cloudy today; it may rain.",
+      "level": 2
+    },
+    {
+      "words": [
+        "夏天",
+        "我",
+        "常常",
+        "去",
+        "游泳",
+        "。"
+      ],
+      "answer": "夏天我常常去游泳。",
+      "why": "夏天我常常去游泳。 — I often go swimming in summer.",
+      "level": 2
+    },
+    {
+      "words": [
+        "银行",
+        "在",
+        "学校",
+        "的",
+        "右边",
+        "。"
+      ],
+      "answer": "银行在学校的右边。",
+      "why": "银行在学校的右边。 — The bank is to the right of the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "妈妈",
+        "今天",
+        "买",
+        "了",
+        "新鲜",
+        "的",
+        "鱼",
+        "。"
+      ],
+      "answer": "妈妈今天买了新鲜的鱼。",
+      "why": "妈妈今天买了新鲜的鱼。 — Mom bought fresh fish today.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我家",
+        "离",
+        "学校",
+        "很",
+        "远",
+        "。"
+      ],
+      "answer": "我家离学校很远。",
+      "why": "我家离学校很远。 — My home is far from the school.",
+      "level": 2
+    },
+    {
+      "words": [
+        "每天",
+        "运动",
+        "对",
+        "身体",
+        "很好",
+        "。"
+      ],
+      "answer": "每天运动对身体很好。",
+      "why": "每天运动对身体很好。 — Exercising every day is good for your health.",
+      "level": 2
+    },
+    {
+      "words": [
+        "请",
+        "再说",
+        "一遍",
+        "。"
+      ],
+      "answer": "请再说一遍。",
+      "why": "请再说一遍。 — Please say it one more time.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "每天",
+        "早上",
+        "六",
+        "点",
+        "起床",
+        "。"
+      ],
+      "answer": "我每天早上六点起床。",
+      "why": "我每天早上六点起床。 — I get up at six every morning.",
+      "level": 2
+    },
+    {
+      "words": [
+        "她",
+        "丈夫",
+        "是",
+        "一名",
+        "医生",
+        "。"
+      ],
+      "answer": "她丈夫是一名医生。",
+      "why": "她丈夫是一名医生。 — Her husband is a doctor.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我在",
+        "找",
+        "我的",
+        "手机",
+        "。"
+      ],
+      "answer": "我在找我的手机。",
+      "why": "我在找我的手机。 — I am looking for my phone.",
+      "level": 2
+    },
+    {
+      "words": [
+        "门",
+        "开",
+        "着",
+        "，",
+        "里面",
+        "有人",
+        "。"
+      ],
+      "answer": "门开着，里面有人。",
+      "why": "门开着，里面有人。 — The door is open, and someone is inside.",
+      "level": 2
+    },
+    {
+      "words": [
+        "这",
+        "是",
+        "真的",
+        "，",
+        "不是",
+        "玩笑",
+        "。"
+      ],
+      "answer": "这是真的，不是玩笑。",
+      "why": "这是真的，不是玩笑。 — This is true; it is not a joke.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "正在",
+        "做",
+        "作业",
+        "。"
+      ],
+      "answer": "我正在做作业。",
+      "why": "我正在做作业。 — I am doing my homework right now.",
+      "level": 2
+    },
+    {
+      "words": [
+        "你",
+        "知道",
+        "他",
+        "住在",
+        "哪里",
+        "吗",
+        "？"
+      ],
+      "answer": "你知道他住在哪里吗？",
+      "why": "你知道他住在哪里吗？ — Do you know where he lives?",
+      "level": 2
+    },
+    {
+      "words": [
+        "我",
+        "正在",
+        "准备",
+        "明天",
+        "的",
+        "考试",
+        "。"
+      ],
+      "answer": "我正在准备明天的考试。",
+      "why": "我正在准备明天的考试。 — I am preparing for tomorrow's exam.",
+      "level": 2
+    },
+    {
+      "words": [
+        "我们",
+        "走路",
+        "去",
+        "超市",
+        "吧",
+        "。"
+      ],
+      "answer": "我们走路去超市吧。",
+      "why": "我们走路去超市吧。 — Let's walk to the supermarket.",
+      "level": 2
+    },
+    {
+      "words": [
+        "她是",
+        "我们",
+        "班",
+        "最高",
+        "的",
+        "学生",
+        "。"
+      ],
+      "answer": "她是我们班最高的学生。",
+      "why": "她是我们班最高的学生。 — She is the tallest student in our class.",
+      "level": 2
+    },
+    {
+      "words": [
+        "邮局",
+        "在",
+        "银行",
+        "的",
+        "左边",
+        "。"
+      ],
+      "answer": "邮局在银行的左边。",
+      "why": "邮局在银行的左边。 — The post office is to the left of the bank.",
+      "level": 2
     }
   ]
 }
