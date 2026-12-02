@@ -295,7 +295,7 @@ const quizBank={
 };
 let quizMode='mcq',quizState={},currentQuestion=null,questionIndex=0;
 const pick=arr=>arr[Math.floor(Math.random()*arr.length)];
-function renderQuiz(){
+function renderQuiz(retryCurrent=false){
  const selectedLevel=document.getElementById('hskLevel').value;
  const badge=document.getElementById('levelBadge');
  badge.textContent=selectedLevel==='12'?'HSK 1–2':'HSK '+selectedLevel;
@@ -312,10 +312,11 @@ function renderQuiz(){
  document.getElementById('checkQuiz').disabled=false;
  document.getElementById('nextQuiz').disabled=false;
  quizMode=document.getElementById('quizType').value;
- const pool=quizBank[quizMode];currentQuestion=pick(pool);quizState={};
+ const pool=quizBank[quizMode];if(!retryCurrent)currentQuestion=pick(pool);quizState={};
  const q=currentQuestion,el=document.getElementById('quizContent');
  document.getElementById('quizFeedback').textContent='';
- document.getElementById('retryQuiz').hidden=true;
+ document.getElementById('checkQuiz').textContent='Check answer';
+ document.getElementById('checkQuiz').dataset.retry='false';
  let html=`<p class="question-label">${({mcq:'VOCABULARY',tf:'TRUE OR FALSE',matching:'MATCHING',reorder:'REARRANGE THE SENTENCE'})[quizMode]}</p><h3>${q.q||'Match each Chinese word with its English meaning.'}</h3>`;
  if(quizMode==='mcq'){
   html+=q.example?`<p class="practice-example">${q.example}</p>`:'';
@@ -338,14 +339,16 @@ function renderQuiz(){
 document.getElementById('quizType').addEventListener('change',renderQuiz);
 document.getElementById('hskLevel').addEventListener('change',renderQuiz);
 document.getElementById('checkQuiz').addEventListener('click',()=>{
+ const checkButton=document.getElementById('checkQuiz');
+ if(checkButton.dataset.retry==='true'){renderQuiz(true);return;}
  const q=currentQuestion;if(!q)return;let ok=false;
  if(quizMode==='mcq'||quizMode==='tf')ok=quizState.answer===q.answer;
  else if(quizMode==='matching')ok=JSON.stringify(quizState.matches||[])===JSON.stringify(q.pairs.map(x=>x[1]));
  else ok=(quizState.words||[]).join('')===q.answer;
- const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');document.getElementById('retryQuiz').hidden=ok;
+ const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');
+ if(!ok){checkButton.textContent='Try again';checkButton.dataset.retry='true';}
 });
 document.getElementById('nextQuiz').addEventListener('click',()=>renderQuiz());
-document.getElementById('retryQuiz').addEventListener('click',()=>renderQuiz());
 renderQuiz();
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
