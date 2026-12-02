@@ -315,6 +315,7 @@ function renderQuiz(){
  const pool=quizBank[quizMode];currentQuestion=pick(pool);quizState={};
  const q=currentQuestion,el=document.getElementById('quizContent');
  document.getElementById('quizFeedback').textContent='';
+ document.getElementById('retryQuiz').hidden=true;
  let html=`<p class="question-label">${({mcq:'VOCABULARY',tf:'TRUE OR FALSE',matching:'MATCHING',reorder:'REARRANGE THE SENTENCE'})[quizMode]}</p><h3>${q.q||'Match each Chinese word with its English meaning.'}</h3>`;
  if(quizMode==='mcq'){
   html+=q.example?`<p class="practice-example">${q.example}</p>`:'';
@@ -341,9 +342,10 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
  if(quizMode==='mcq'||quizMode==='tf')ok=quizState.answer===q.answer;
  else if(quizMode==='matching')ok=JSON.stringify(quizState.matches||[])===JSON.stringify(q.pairs.map(x=>x[1]));
  else ok=(quizState.words||[]).join('')===q.answer;
- const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');
+ const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');document.getElementById('retryQuiz').hidden=ok;
 });
 document.getElementById('nextQuiz').addEventListener('click',()=>renderQuiz());
+document.getElementById('retryQuiz').addEventListener('click',()=>renderQuiz());
 renderQuiz();
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
