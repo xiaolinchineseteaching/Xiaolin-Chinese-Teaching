@@ -16,12 +16,16 @@ let completed=JSON.parse(localStorage.getItem(progressKey)||'[]');
 const courseGrid=document.getElementById('courseGrid');
 let currentCourse=null;
 function isComplete(id){return completed.includes(id);}
+const categoryParam=new URLSearchParams(location.search).get('category')||'all';
+const visibleCourses=categoryParam==='hsk'?courses.filter(c=>/^hsk[1-6]/.test(c.id)):categoryParam==='all'?courses:[];
 function renderCourses(){
- courseGrid.innerHTML=courses.map((c,i)=>{const done=isComplete(c.id),pct=done?100:0;return '<article class="course-card '+(i<3?'beginner':i<6?'intermediate':'advanced')+' '+(currentCourse&&currentCourse.id===c.id?'selected-course':'')+'"><div class="course-top"><span class="course-icon">'+['初','二','三','四','五','六','口','听','文','听','文'][i]+'</span><span class="level-tag">'+c.level+'</span></div><h3>'+c.title+'</h3><p>'+c.desc+'</p><div class="course-card-progress"><div><span>Course progress</span><strong>'+pct+'%</strong></div><div class="course-mini-track"><span style="width:'+pct+'%"></span></div></div><div class="course-card-foot"><span>'+(done?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos'))+'</span><button type="button" data-course="'+c.id+'">'+(currentCourse&&currentCourse.id===c.id?'Selected · Open':'Open classroom →')+'</button></div></article>';}).join('');
+ const heading=document.querySelector('#courses h2');if(heading)heading.textContent=categoryParam==='hsk'?'HSK Courses':categoryParam==='all'?'Explore our courses':categoryParam.toUpperCase()+' Courses';
+ const intro=document.querySelector('#courses .section-heading p');if(intro&&categoryParam==='hsk')intro.textContent='Choose your HSK level to view its lessons and enter the online classroom.';
+ courseGrid.innerHTML=visibleCourses.map((c,i)=>{const done=isComplete(c.id),pct=done?100:0;return '<article class="course-card '+(i<3?'beginner':i<6?'intermediate':'advanced')+' '+(currentCourse&&currentCourse.id===c.id?'selected-course':'')+'"><div class="course-top"><span class="course-icon">'+['初','二','三','四','五','六','口','听','文','听','文'][i]+'</span><span class="level-tag">'+c.level+'</span></div><h3>'+c.title+'</h3><p>'+c.desc+'</p><div class="course-card-progress"><div><span>Course progress</span><strong>'+pct+'%</strong></div><div class="course-mini-track"><span style="width:'+pct+'%"></span></div></div><div class="course-card-foot"><span>'+(done?'✓ Completed':(c.videoCount?c.videoCount+' videos':'Explore videos'))+'</span><button type="button" data-course="'+c.id+'">'+(currentCourse&&currentCourse.id===c.id?'Selected · Open':'Open classroom →')+'</button></div></article>';}).join('');
 
 }
 function openCourse(id){
- currentCourse=courses.find(c=>c.id===id)||courses[0];
+ currentCourse=courses.find(c=>c.id===id)||visibleCourses[0]||courses[0];
  location.href='classroom.html?course='+encodeURIComponent(currentCourse.id);
  return;let url,title;
  if(currentCourse.type==='playlist'){url='https://www.youtube-nocookie.com/embed/videoseries?list='+currentCourse.playlist;title=currentCourse.title+' playlist';document.getElementById('openPlaylist').href='https://www.youtube.com/playlist?list='+currentCourse.playlist;}
@@ -35,7 +39,7 @@ function openCourse(id){
 }
 courseGrid.addEventListener('click',event=>{const button=event.target.closest('[data-course]');if(button){openCourse(button.dataset.course);}});
 document.getElementById('completeLesson').addEventListener('click',()=>{if(isComplete(currentCourse.id))completed=completed.filter(x=>x!==currentCourse.id);else completed.push(currentCourse.id);localStorage.setItem(progressKey,JSON.stringify(completed));openCourse(currentCourse.id);});
-const params=new URLSearchParams(location.search);const requestedCourse=params.get('course')||'hsk1';openCourse(courses.some(c=>c.id===requestedCourse)?requestedCourse:'hsk1');
+const params=new URLSearchParams(location.search);const requestedCourse=params.get('course');if(requestedCourse&&courses.some(c=>c.id===requestedCourse))openCourse(requestedCourse);else renderCourses();
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mainNav').classList.remove('open')));
 document.getElementById('year').textContent=new Date().getFullYear();
