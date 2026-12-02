@@ -11595,7 +11595,22 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
  if(quizMode==='mcq'||quizMode==='tf')ok=quizState.answer===q.answer;
  else if(quizMode==='matching')ok=JSON.stringify(quizState.matches||[])===JSON.stringify(q.pairs.map(x=>x[1]));
  else ok=(quizState.words||[]).join('')===q.answer;
- const f=document.getElementById('quizFeedback');f.textContent=ok?'Correct! '+q.why:'Not quite. '+q.why;f.className='quiz-feedback '+(ok?'good':'try-again');
+ const f=document.getElementById('quizFeedback');
+ if(ok){
+  const praise=['Well done!','Great job!','Amazing!','Perfect!','Excellent!','Fantastic!','Brilliant!','You got it!'];
+  const message=praise[Math.floor(Math.random()*praise.length)];
+  f.textContent=message+' '+q.why;
+  f.className='quiz-feedback good';
+  if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
+   window.speechSynthesis.cancel();
+   const cheer=new SpeechSynthesisUtterance(message);
+   cheer.lang='en-US';cheer.rate=0.95;cheer.pitch=1.12;cheer.volume=1;
+   window.speechSynthesis.speak(cheer);
+  }
+ }else{
+  f.textContent='Not quite. '+q.why;
+  f.className='quiz-feedback try-again';
+ }
  if(!ok){checkButton.textContent='Try again';checkButton.dataset.retry='true';}
 });
 document.getElementById('nextQuiz').addEventListener('click',()=>renderQuiz());
