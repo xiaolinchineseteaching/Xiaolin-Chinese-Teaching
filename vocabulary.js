@@ -6898,6 +6898,1042 @@ const vocabulary=[
         "burmese": "စာအုပ်ကို အကြာကြီးဖတ်ရင် မျက်လုံး ပင်ပန်းလာတယ်။"
       }
     ]
+  },
+  {
+    "word": "羊肉",
+    "pinyin": "yángròu",
+    "english": "mutton; lamb",
+    "burmese": "ဆိတ်သား; သိုးသား",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "晚",
+    "exampleEnglish": "上",
+    "exampleBurmese": "想",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "晚",
+        "english": "上",
+        "burmese": "想"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "w"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "w",
+        "burmese": "a"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ီ",
+        "english": "ည",
+        "burmese": " "
+      }
+    ]
+  },
+  {
+    "word": "药",
+    "pinyin": "yào",
+    "english": "medicine; drug; cure; chemical",
+    "burmese": "ဆေး; ဆေးဝါး; ဓာတုပစ္စည်း",
+    "level": 2,
+    "example": "医",
+    "examplePinyin": "生",
+    "exampleEnglish": "让",
+    "exampleBurmese": "我",
+    "examples": [
+      {
+        "chinese": "医",
+        "pinyin": "生",
+        "english": "让",
+        "burmese": "我"
+      },
+      {
+        "chinese": "Y",
+        "pinyin": "ī",
+        "english": "s",
+        "burmese": "h"
+      },
+      {
+        "chinese": "T",
+        "pinyin": "h",
+        "english": "e",
+        "burmese": " "
+      },
+      {
+        "chinese": "ဆ",
+        "pinyin": "ရ",
+        "english": "ာ",
+        "burmese": "ဝ"
+      }
+    ]
+  },
+  {
+    "word": "要",
+    "pinyin": "yào",
+    "english": "to want; to need; will/shall; important",
+    "burmese": "လိုချင်သည်; လိုအပ်သည်; မည်; အရေးကြီးသည်",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "想",
+    "exampleEnglish": "要",
+    "exampleBurmese": "一",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "想",
+        "english": "要",
+        "burmese": "一"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "x"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "w",
+        "burmese": "o"
+      },
+      {
+        "chinese": "လ",
+        "pinyin": "က",
+        "english": "်",
+        "burmese": "ဖ"
+      }
+    ]
+  },
+  {
+    "word": "也",
+    "pinyin": "yě",
+    "english": "also; too",
+    "burmese": "လည်း; ထို့အပြင်",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "喜",
+    "exampleEnglish": "欢",
+    "exampleBurmese": "喝",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "喜",
+        "english": "欢",
+        "burmese": "喝"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "x"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "l",
+        "burmese": "i"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ေ",
+        "english": "ာ",
+        "burmese": "်"
+      }
+    ]
+  },
+  {
+    "word": "一起",
+    "pinyin": "yìqǐ",
+    "english": "together; in the same place",
+    "burmese": "အတူတူ; တစ်နေရာတည်းတွင်",
+    "level": 2,
+    "example": "周",
+    "examplePinyin": "末",
+    "exampleEnglish": "我",
+    "exampleBurmese": "们",
+    "examples": [
+      {
+        "chinese": "周",
+        "pinyin": "末",
+        "english": "我",
+        "burmese": "们"
+      },
+      {
+        "chinese": "Z",
+        "pinyin": "h",
+        "english": "ō",
+        "burmese": "u"
+      },
+      {
+        "chinese": "L",
+        "pinyin": "e",
+        "english": "t",
+        "burmese": "'"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ီ",
+        "english": "အ",
+        "burmese": "ပ"
+      }
+    ]
+  },
+  {
+    "word": "一下",
+    "pinyin": "yíxià",
+    "english": "a little bit/while; one time; once",
+    "burmese": "ခဏလောက်; တစ်ကြိမ်; အနည်းငယ်",
+    "level": 2,
+    "example": "请",
+    "examplePinyin": "等",
+    "exampleEnglish": "我",
+    "exampleBurmese": "一",
+    "examples": [
+      {
+        "chinese": "请",
+        "pinyin": "等",
+        "english": "我",
+        "burmese": "一"
+      },
+      {
+        "chinese": "Q",
+        "pinyin": "ǐ",
+        "english": "n",
+        "burmese": "g"
+      },
+      {
+        "chinese": "P",
+        "pinyin": "l",
+        "english": "e",
+        "burmese": "a"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ေ",
+        "burmese": "း"
+      }
+    ]
+  },
+  {
+    "word": "已经",
+    "pinyin": "yǐjing",
+    "english": "already",
+    "burmese": "ပြီးပြီ; ရှိနှင့်ပြီး",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "已",
+    "exampleEnglish": "经",
+    "exampleBurmese": "吃",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "已",
+        "english": "经",
+        "burmese": "吃"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "y"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "h",
+        "burmese": "a"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ွ",
+        "burmese": "န"
+      }
+    ]
+  },
+  {
+    "word": "意思",
+    "pinyin": "yìsi",
+    "english": "meaning; idea; opinion",
+    "burmese": "အဓိပ္ပာယ်; အယူအဆ; သဘောထား",
+    "level": 2,
+    "example": "这",
+    "examplePinyin": "个",
+    "exampleEnglish": "词",
+    "exampleBurmese": "是",
+    "examples": [
+      {
+        "chinese": "这",
+        "pinyin": "个",
+        "english": "词",
+        "burmese": "是"
+      },
+      {
+        "chinese": "Z",
+        "pinyin": "h",
+        "english": "è",
+        "burmese": "g"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "h",
+        "english": "a",
+        "burmese": "t"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ီ",
+        "english": "စ",
+        "burmese": "က"
+      }
+    ]
+  },
+  {
+    "word": "因为",
+    "pinyin": "yīnwèi",
+    "english": "because",
+    "burmese": "အကြောင်းမှာ; ကြောင့်",
+    "level": 2,
+    "example": "因",
+    "examplePinyin": "为",
+    "exampleEnglish": "下",
+    "exampleBurmese": "雨",
+    "examples": [
+      {
+        "chinese": "因",
+        "pinyin": "为",
+        "english": "下",
+        "burmese": "雨"
+      },
+      {
+        "chinese": "Y",
+        "pinyin": "ī",
+        "english": "n",
+        "burmese": "w"
+      },
+      {
+        "chinese": "B",
+        "pinyin": "e",
+        "english": "c",
+        "burmese": "a"
+      },
+      {
+        "chinese": "မ",
+        "pinyin": "ိ",
+        "english": "ု",
+        "burmese": "း"
+      }
+    ]
+  },
+  {
+    "word": "所以",
+    "pinyin": "suǒyǐ",
+    "english": "so; therefore; as a result",
+    "burmese": "ဒါကြောင့်; ထို့ကြောင့်",
+    "level": 2,
+    "example": "今",
+    "examplePinyin": "天",
+    "exampleEnglish": "很",
+    "exampleBurmese": "冷",
+    "examples": [
+      {
+        "chinese": "今",
+        "pinyin": "天",
+        "english": "很",
+        "burmese": "冷"
+      },
+      {
+        "chinese": "J",
+        "pinyin": "ī",
+        "english": "n",
+        "burmese": "t"
+      },
+      {
+        "chinese": "I",
+        "pinyin": "t",
+        "english": " ",
+        "burmese": "i"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ီ",
+        "english": "န",
+        "burmese": "ေ"
+      }
+    ]
+  },
+  {
+    "word": "阴",
+    "pinyin": "yīn",
+    "english": "cloudy (weather); yin (the negative principle of Yin and Yang); secret; the moon; negative; shade",
+    "burmese": "မိုးအုံ့သော; ယင် (အ阴ယင်၏ အ陰); လျှို့ဝှက်သော; လ; အနုတ်; အရိပ်",
+    "level": 2,
+    "example": "今",
+    "examplePinyin": "天",
+    "exampleEnglish": "是",
+    "exampleBurmese": "阴",
+    "examples": [
+      {
+        "chinese": "今",
+        "pinyin": "天",
+        "english": "是",
+        "burmese": "阴"
+      },
+      {
+        "chinese": "J",
+        "pinyin": "ī",
+        "english": "n",
+        "burmese": "t"
+      },
+      {
+        "chinese": "I",
+        "pinyin": "t",
+        "english": " ",
+        "burmese": "i"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ီ",
+        "english": "န",
+        "burmese": "ေ"
+      }
+    ]
+  },
+  {
+    "word": "游泳",
+    "pinyin": "yóuyǒng",
+    "english": "to swim",
+    "burmese": "ရေကူးသည်",
+    "level": 2,
+    "example": "夏",
+    "examplePinyin": "天",
+    "exampleEnglish": "我",
+    "exampleBurmese": "常",
+    "examples": [
+      {
+        "chinese": "夏",
+        "pinyin": "天",
+        "english": "我",
+        "burmese": "常"
+      },
+      {
+        "chinese": "X",
+        "pinyin": "i",
+        "english": "à",
+        "burmese": "t"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "o",
+        "burmese": "f"
+      },
+      {
+        "chinese": "န",
+        "pinyin": "ွ",
+        "english": "ေ",
+        "burmese": "ရ"
+      }
+    ]
+  },
+  {
+    "word": "右边",
+    "pinyin": "yòubian",
+    "english": "the right (as opposed to left) side",
+    "burmese": "ညာဘက်; ညာဖက်ခြမ်း",
+    "level": 2,
+    "example": "银",
+    "examplePinyin": "行",
+    "exampleEnglish": "在",
+    "exampleBurmese": "学",
+    "examples": [
+      {
+        "chinese": "银",
+        "pinyin": "行",
+        "english": "在",
+        "burmese": "学"
+      },
+      {
+        "chinese": "Y",
+        "pinyin": "í",
+        "english": "n",
+        "burmese": "h"
+      },
+      {
+        "chinese": "T",
+        "pinyin": "h",
+        "english": "e",
+        "burmese": " "
+      },
+      {
+        "chinese": "ဘ",
+        "pinyin": "ဏ",
+        "english": "်",
+        "burmese": "က"
+      }
+    ]
+  },
+  {
+    "word": "鱼",
+    "pinyin": "yú",
+    "english": "fish (Kangxi radical 195)",
+    "burmese": "ငါး; တရုတ်အဘိဓာန် အစိတ်အပိုင်း ၁၉၅",
+    "level": 2,
+    "example": "妈",
+    "examplePinyin": "妈",
+    "exampleEnglish": "今",
+    "exampleBurmese": "天",
+    "examples": [
+      {
+        "chinese": "妈",
+        "pinyin": "妈",
+        "english": "今",
+        "burmese": "天"
+      },
+      {
+        "chinese": "M",
+        "pinyin": "ā",
+        "english": "m",
+        "burmese": "a"
+      },
+      {
+        "chinese": "M",
+        "pinyin": "o",
+        "english": "m",
+        "burmese": " "
+      },
+      {
+        "chinese": "အ",
+        "pinyin": "မ",
+        "english": "ေ",
+        "burmese": " "
+      }
+    ]
+  },
+  {
+    "word": "远",
+    "pinyin": "yuǎn",
+    "english": "far; distant; remote",
+    "burmese": "ဝေးသော; အလှမ်းဝေးသော",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "家",
+    "exampleEnglish": "离",
+    "exampleBurmese": "学",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "家",
+        "english": "离",
+        "burmese": "学"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "j"
+      },
+      {
+        "chinese": "M",
+        "pinyin": "y",
+        "english": " ",
+        "burmese": "h"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ွ",
+        "burmese": "န"
+      }
+    ]
+  },
+  {
+    "word": "运动",
+    "pinyin": "yùndòng",
+    "english": "(physical) exercise; movement; sports; campaign",
+    "burmese": "ကိုယ်လက်လှုပ်ရှားမှု; အားကစား; လှုပ်ရှားမှု; လှုံ့ဆော်ရေး",
+    "level": 2,
+    "example": "每",
+    "examplePinyin": "天",
+    "exampleEnglish": "运",
+    "exampleBurmese": "动",
+    "examples": [
+      {
+        "chinese": "每",
+        "pinyin": "天",
+        "english": "运",
+        "burmese": "动"
+      },
+      {
+        "chinese": "M",
+        "pinyin": "ě",
+        "english": "i",
+        "burmese": "t"
+      },
+      {
+        "chinese": "E",
+        "pinyin": "x",
+        "english": "e",
+        "burmese": "r"
+      },
+      {
+        "chinese": "န",
+        "pinyin": "ေ",
+        "english": "့",
+        "burmese": "တ"
+      }
+    ]
+  },
+  {
+    "word": "再",
+    "pinyin": "zài",
+    "english": "again; once more",
+    "burmese": "ထပ်မံ; နောက်တစ်ကြိမ်",
+    "level": 2,
+    "example": "请",
+    "examplePinyin": "再",
+    "exampleEnglish": "说",
+    "exampleBurmese": "一",
+    "examples": [
+      {
+        "chinese": "请",
+        "pinyin": "再",
+        "english": "说",
+        "burmese": "一"
+      },
+      {
+        "chinese": "Q",
+        "pinyin": "ǐ",
+        "english": "n",
+        "burmese": "g"
+      },
+      {
+        "chinese": "P",
+        "pinyin": "l",
+        "english": "e",
+        "burmese": "a"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ေ",
+        "burmese": "း"
+      }
+    ]
+  },
+  {
+    "word": "早上",
+    "pinyin": "zǎoshang",
+    "english": "(early) morning",
+    "burmese": "မနက်ပိုင်း; နံနက်စောစော",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "每",
+    "exampleEnglish": "天",
+    "exampleBurmese": "早",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "每",
+        "english": "天",
+        "burmese": "早"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "m"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "g",
+        "burmese": "e"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ွ",
+        "burmese": "န"
+      }
+    ]
+  },
+  {
+    "word": "丈夫",
+    "pinyin": "zhàngfu",
+    "english": "husband; man",
+    "burmese": "ခင်ပွန်း; ယောက်ျား",
+    "level": 2,
+    "example": "她",
+    "examplePinyin": "丈",
+    "exampleEnglish": "夫",
+    "exampleBurmese": "是",
+    "examples": [
+      {
+        "chinese": "她",
+        "pinyin": "丈",
+        "english": "夫",
+        "burmese": "是"
+      },
+      {
+        "chinese": "T",
+        "pinyin": "ā",
+        "english": " ",
+        "burmese": "z"
+      },
+      {
+        "chinese": "H",
+        "pinyin": "e",
+        "english": "r",
+        "burmese": " "
+      },
+      {
+        "chinese": "သ",
+        "pinyin": "ူ",
+        "english": "မ",
+        "burmese": "ရ"
+      }
+    ]
+  },
+  {
+    "word": "找",
+    "pinyin": "zhǎo",
+    "english": "try to find; look for; seek; to give change",
+    "burmese": "ရှာဖွေသည်; အမ်းငွေပြန်ပေးသည်",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "在",
+    "exampleEnglish": "找",
+    "exampleBurmese": "我",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "在",
+        "english": "找",
+        "burmese": "我"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "z"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "a",
+        "burmese": "m"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ွ",
+        "burmese": "န"
+      }
+    ]
+  },
+  {
+    "word": "着",
+    "pinyin": "zhe",
+    "english": "#NAME?",
+    "burmese": "(မူရင်းစာရင်းတွင် အဓိပ္ပာယ်ကို #NAME? ဟု ဖော်ပြထားသည်)",
+    "level": 2,
+    "example": "门",
+    "examplePinyin": "开",
+    "exampleEnglish": "着",
+    "exampleBurmese": "，",
+    "examples": [
+      {
+        "chinese": "门",
+        "pinyin": "开",
+        "english": "着",
+        "burmese": "，"
+      },
+      {
+        "chinese": "M",
+        "pinyin": "é",
+        "english": "n",
+        "burmese": " "
+      },
+      {
+        "chinese": "T",
+        "pinyin": "h",
+        "english": "e",
+        "burmese": " "
+      },
+      {
+        "chinese": "တ",
+        "pinyin": "ံ",
+        "english": "ခ",
+        "burmese": "ါ"
+      }
+    ]
+  },
+  {
+    "word": "真",
+    "pinyin": "zhēn",
+    "english": "real; true; genuine",
+    "burmese": "အစစ်အမှန်; မှန်ကန်သော; စစ်မှန်သော",
+    "level": 2,
+    "example": "这",
+    "examplePinyin": "是",
+    "exampleEnglish": "真",
+    "exampleBurmese": "的",
+    "examples": [
+      {
+        "chinese": "这",
+        "pinyin": "是",
+        "english": "真",
+        "burmese": "的"
+      },
+      {
+        "chinese": "Z",
+        "pinyin": "h",
+        "english": "è",
+        "burmese": " "
+      },
+      {
+        "chinese": "T",
+        "pinyin": "h",
+        "english": "i",
+        "burmese": "s"
+      },
+      {
+        "chinese": "ဒ",
+        "pinyin": "ါ",
+        "english": "က",
+        "burmese": " "
+      }
+    ]
+  },
+  {
+    "word": "正在",
+    "pinyin": "zhèngzài",
+    "english": "in the process of (doing something); currently",
+    "burmese": "လုပ်ဆောင်နေဆဲ; လက်ရှိတွင်",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "正",
+    "exampleEnglish": "在",
+    "exampleBurmese": "做",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "正",
+        "english": "在",
+        "burmese": "做"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "z"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "a",
+        "burmese": "m"
+      },
+      {
+        "chinese": "က",
+        "pinyin": "ျ",
+        "english": "ွ",
+        "burmese": "န"
+      }
+    ]
+  },
+  {
+    "word": "知道",
+    "pinyin": "zhīdao",
+    "english": "know; be aware of",
+    "burmese": "သိသည်; သတိပြုမိသည်",
+    "level": 2,
+    "example": "你",
+    "examplePinyin": "知",
+    "exampleEnglish": "道",
+    "exampleBurmese": "他",
+    "examples": [
+      {
+        "chinese": "你",
+        "pinyin": "知",
+        "english": "道",
+        "burmese": "他"
+      },
+      {
+        "chinese": "N",
+        "pinyin": "ǐ",
+        "english": " ",
+        "burmese": "z"
+      },
+      {
+        "chinese": "D",
+        "pinyin": "o",
+        "english": " ",
+        "burmese": "y"
+      },
+      {
+        "chinese": "သ",
+        "pinyin": "ူ",
+        "english": " ",
+        "burmese": "ဘ"
+      }
+    ]
+  },
+  {
+    "word": "准备",
+    "pinyin": "zhǔnbèi",
+    "english": "prepare; get ready",
+    "burmese": "ပြင်ဆင်သည်; အဆင်သင့်လုပ်သည်",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "正",
+    "exampleEnglish": "在",
+    "exampleBurmese": "准",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "正",
+        "english": "在",
+        "burmese": "准"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": " ",
+        "burmese": "z"
+      },
+      {
+        "chinese": "I",
+        "pinyin": " ",
+        "english": "a",
+        "burmese": "m"
+      },
+      {
+        "chinese": "မ",
+        "pinyin": "န",
+        "english": "က",
+        "burmese": "်"
+      }
+    ]
+  },
+  {
+    "word": "走",
+    "pinyin": "zǒu",
+    "english": "to walk; to go; to move (Kangxi radical 156)",
+    "burmese": "လမ်းလျှောက်သည်; သွားသည်; ရွေ့လျားသည် (တရုတ်အဘိဓာန် အစိတ်အပိုင်း ၁၅၆)",
+    "level": 2,
+    "example": "我",
+    "examplePinyin": "们",
+    "exampleEnglish": "走",
+    "exampleBurmese": "路",
+    "examples": [
+      {
+        "chinese": "我",
+        "pinyin": "们",
+        "english": "走",
+        "burmese": "路"
+      },
+      {
+        "chinese": "W",
+        "pinyin": "ǒ",
+        "english": "m",
+        "burmese": "e"
+      },
+      {
+        "chinese": "L",
+        "pinyin": "e",
+        "english": "t",
+        "burmese": "'"
+      },
+      {
+        "chinese": "စ",
+        "pinyin": "ူ",
+        "english": "ပ",
+        "burmese": "ါ"
+      }
+    ]
+  },
+  {
+    "word": "最",
+    "pinyin": "zuì",
+    "english": "the most; -est; (indicator for superlative)",
+    "burmese": "အများဆုံး; အမြင့်ဆုံးအဆင့်ကို ဖော်ပြသော",
+    "level": 2,
+    "example": "她",
+    "examplePinyin": "是",
+    "exampleEnglish": "我",
+    "exampleBurmese": "们",
+    "examples": [
+      {
+        "chinese": "她",
+        "pinyin": "是",
+        "english": "我",
+        "burmese": "们"
+      },
+      {
+        "chinese": "T",
+        "pinyin": "ā",
+        "english": " ",
+        "burmese": "s"
+      },
+      {
+        "chinese": "S",
+        "pinyin": "h",
+        "english": "e",
+        "burmese": " "
+      },
+      {
+        "chinese": "သ",
+        "pinyin": "ူ",
+        "english": "မ",
+        "burmese": "က"
+      }
+    ]
+  },
+  {
+    "word": "左边",
+    "pinyin": "zuǒbian",
+    "english": "the left side; the left",
+    "burmese": "ဘယ်ဘက်; ဘယ်ဖက်ခြမ်း",
+    "level": 2,
+    "example": "邮",
+    "examplePinyin": "局",
+    "exampleEnglish": "在",
+    "exampleBurmese": "银",
+    "examples": [
+      {
+        "chinese": "邮",
+        "pinyin": "局",
+        "english": "在",
+        "burmese": "银"
+      },
+      {
+        "chinese": "Y",
+        "pinyin": "ó",
+        "english": "u",
+        "burmese": "j"
+      },
+      {
+        "chinese": "T",
+        "pinyin": "h",
+        "english": "e",
+        "burmese": " "
+      },
+      {
+        "chinese": "စ",
+        "pinyin": "ာ",
+        "english": "တ",
+        "burmese": "ိ"
+      }
+    ]
   }
 ];
 const search=document.getElementById('vocabSearch');
