@@ -332,7 +332,7 @@ function renderQuiz(retryCurrent=false){
  if(!selectedLevel||!selectedType){
   currentQuestion=null;quizState={};feedback.textContent='';
   el.innerHTML='<div class="practice-level-empty"><p>Please select an HSK level and a question type to begin the quiz.</p></div>';
-  document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;return;
+  document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('startQuiz').disabled=true;return;
  }
  if(selectedLevel!=='1'&&selectedLevel!=='2'){
   currentQuestion=null;quizState={};
@@ -371,8 +371,18 @@ function renderQuiz(retryCurrent=false){
  el.querySelectorAll('[data-word]').forEach(b=>b.addEventListener('click',()=>{if(b.disabled)return;b.disabled=true;quizState.words=(quizState.words||[]).concat(b.dataset.word);document.getElementById('sentenceAnswer').textContent=quizState.words.join('')}));
  document.getElementById('resetWords')?.addEventListener('click',()=>{quizState.words=[];el.querySelectorAll('[data-word]').forEach(b=>b.disabled=false);document.getElementById('sentenceAnswer').textContent='Tap the words in the correct order';});
 }
-document.getElementById('quizType').addEventListener('change',()=>renderQuiz());
-document.getElementById('hskLevel').addEventListener('change',()=>renderQuiz());
+function updateStartState(){
+ const ready=!!document.getElementById('hskLevel').value&&!!document.getElementById('quizType').value;
+ document.getElementById('startQuiz').disabled=!ready;
+ document.getElementById('quizContent').innerHTML='<div class="practice-level-empty"><p>Please select an HSK level and a question type, then press START.</p></div>';
+ document.getElementById('quizFeedback').textContent='';
+ document.getElementById('checkQuiz').disabled=true;
+ document.getElementById('nextQuiz').disabled=true;
+ currentQuestion=null;quizState={};
+}
+document.getElementById('quizType').addEventListener('change',updateStartState);
+document.getElementById('hskLevel').addEventListener('change',updateStartState);
+document.getElementById('startQuiz').addEventListener('click',()=>renderQuiz());
 document.getElementById('checkQuiz').addEventListener('click',()=>{
  const checkButton=document.getElementById('checkQuiz');
  if(checkButton.dataset.retry==='true'){renderQuiz(true);return;}
