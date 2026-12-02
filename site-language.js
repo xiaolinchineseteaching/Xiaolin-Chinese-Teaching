@@ -22,6 +22,30 @@ function apply(lang){
  const select=document.getElementById('pageLanguage');if(select&&select.value!==lang)select.value=lang;
 }
 document.addEventListener('DOMContentLoaded',()=>{
+ const courseMenu=document.querySelector('.nav-course-menu');
+ const courseTrigger=document.querySelector('.nav-course-trigger');
+ if(courseMenu&&courseTrigger){
+  courseTrigger.setAttribute('aria-haspopup','true');
+  courseTrigger.setAttribute('aria-expanded','false');
+  courseTrigger.addEventListener('click',event=>{
+   event.preventDefault();
+   const opened=courseMenu.classList.toggle('is-open');
+   courseTrigger.setAttribute('aria-expanded',String(opened));
+  });
+  document.addEventListener('click',event=>{
+   if(!courseMenu.contains(event.target)){
+    courseMenu.classList.remove('is-open');
+    courseTrigger.setAttribute('aria-expanded','false');
+   }
+  });
+  document.addEventListener('keydown',event=>{
+   if(event.key==='Escape'){
+    courseMenu.classList.remove('is-open');
+    courseTrigger.setAttribute('aria-expanded','false');
+    courseTrigger.focus();
+   }
+  });
+ }
  apply(localStorage.getItem('xiaolinSiteLanguage')||'en');
  const select=document.getElementById('pageLanguage');if(select)select.addEventListener('change',()=>apply(select.value));
 });
