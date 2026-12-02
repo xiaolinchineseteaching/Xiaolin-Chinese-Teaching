@@ -100,6 +100,46 @@ const hsk1VideoIds = [
   "4oXb1qyGvDA",
   "Lum1uyo_DbU"
 ];
+const hsk2VideoIds = [
+  "FosW5biIOL8",
+  "gLAHXyTlV7E",
+  "COvuCVNRnfg",
+  "8AHLR7pVCLA",
+  "ASOgKKYhCDQ",
+  "ynmnAXLxfII",
+  "pAgDUC0WovE",
+  "uMs85Rfyp28",
+  "hFhiMbrpw1I",
+  "zqu52ifkNbY",
+  "rUNL9gfDfSs",
+  "zfeQ-Q3wGLA",
+  "pCQBS2M0rew",
+  "qJ-garSjbHs",
+  "sgPHa29E09M",
+  "C1v9STovUCQ",
+  "63YzIvnttl4",
+  "2HBzvB_gnFg",
+  "rxFOHjUuBIw",
+  "pOlONG9CgH4",
+  "_KGNGNJaFmI",
+  "80bG2xRUkmQ",
+  "Q9b0nPZjRYM",
+  "qaDriCvRaiY",
+  "h3TGsPIRQmg",
+  "cREtddeMtNM",
+  "1SsQl5dYJr4",
+  "RLqsvPJ4QgA",
+  "zSA-r1MLT7U",
+  "wX14xrL8ln8",
+  "-stL8h1MkDw",
+  "Hmt-vd07wNY",
+  "w-88AUTyQ3I",
+  "GVGx4lqCNlg",
+  "-DTctprSfVU",
+  "87C1XBXXDiU",
+  "tU-t2PorWlM",
+  "FXLBij0WJJs"
+];
 const params=new URLSearchParams(window.location.search);
 const courseId=params.get('course')||'hsk1';
 const course=courseCatalog[courseId];
@@ -113,14 +153,14 @@ window.onYouTubeIframeAPIReady=function(){
  if(!course)return;
  ytPlayer=new YT.Player('lessonPlayer',{width:'100%',height:'100%',videoId:'',playerVars:{playsinline:1,rel:0},events:{onReady:function(){ytReady=true;cueCurrentLesson();}}});
 };
-function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){if(courseId==='hsk1'&&hsk1VideoIds[current]){ytPlayer.cueVideoById(hsk1VideoIds[current]);}else{ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}}
+function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){if(courseId==='hsk1'&&hsk1VideoIds[current]){ytPlayer.cueVideoById(hsk1VideoIds[current]);}else if(courseId==='hsk2'&&hsk2VideoIds[current]){ytPlayer.cueVideoById(hsk2VideoIds[current]);}else{ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}}
 
 let saved={};
 try{saved=JSON.parse(localStorage.getItem(progressKey)||'{}')}catch(e){saved={}}
 if(!saved[courseId])saved[courseId]=[];
 let current=0;
 const completed=()=>saved[courseId]||[];
-const lessonLabel=i=>courseId==='hsk1'?(hsk1Lessons[i]||('Video lesson '+String(i+1).padStart(2,'0'))):('Video lesson '+String(i+1).padStart(2,'0'));
+const lessonLabel=i=>courseId==='hsk1'?(hsk1Lessons[i]||('Video lesson '+String(i+1).padStart(2,'0'))):(courseId==='hsk2'?'HSK 2 · Video lesson '+String(i+1).padStart(2,'0'):'Video lesson '+String(i+1).padStart(2,'0'));
 function save(){localStorage.setItem(progressKey,JSON.stringify(saved))}
 function renderList(){
  list.innerHTML='';
