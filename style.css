@@ -249,3 +249,13 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .quiz-hint-button:hover{background:#f3e5d4}
 .quiz-hint-button:disabled{opacity:.65;cursor:default}
 .quiz-hint-text{margin:10px 0 0;color:#655b52;line-height:1.7;font-size:12px}
+
+
+/* Language selector in the upper-right header area. */
+.header-actions{display:flex;align-items:center;gap:14px}
+.language-picker{display:inline-flex;align-items:center}
+.language-picker select{appearance:auto;min-width:104px;padding:9px 25px 9px 10px;border:1px solid var(--line);border-radius:4px;background:#fff;color:#514c47;font:600 11px "DM Sans","Noto Sans SC",sans-serif;cursor:pointer}
+.language-picker select:focus{outline:2px solid #b88a58;outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1050px){.header-actions{gap:8px}.header-actions .login-link{display:none}}
+@media(max-width:760px){.header-actions{margin-left:auto;margin-right:12px}.header-actions .header-cta{display:none}.language-picker select{min-width:92px;padding:8px}}
