@@ -70,3 +70,15 @@ document.getElementById('menuToggle').addEventListener('click',()=>document.getE
 .course-card-content{padding:19px;display:flex;flex-direction:column;flex:1}
 .course-card-content .course-card-foot{margin-top:auto;padding-top:16px}
 @media(max-width:700px){.course-photo{height:180px}}
+
+/* Recommended channel feature */
+.mandarin-corner-section{padding:68px 7%;background:#f7f1e9;border-top:1px solid #eee5da;border-bottom:1px solid #eee5da}
+.mandarin-corner-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.5fr);gap:clamp(28px,5vw,68px);align-items:center}
+.mandarin-corner-art{min-height:260px;border-radius:16px;background:linear-gradient(145deg,#312b28,#171514);display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;color:#fff;box-shadow:0 14px 34px rgba(30,20,14,.13)}
+.mandarin-corner-art:before,.mandarin-corner-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;width:230px;height:230px}.mandarin-corner-art:after{width:310px;height:310px}
+.mc-chinese{font-family:"Noto Serif SC",serif;font-size:clamp(65px,8vw,100px);font-weight:700;color:#f1d8b8;z-index:1;letter-spacing:.08em}
+.mc-caption{z-index:1;font-size:9px;letter-spacing:.2em;margin-top:12px;color:#e5c5a0}
+.mandarin-corner-copy h2{font-size:clamp(27px,3.4vw,40px);line-height:1.15;letter-spacing:-.04em;margin:12px 0 16px;color:#292321}
+.mandarin-corner-copy>p{font-size:13px;line-height:1.85;color:#665c55;margin:0 0 12px}
+.mandarin-corner-copy .mc-note{font-size:12px;color:#8b302f;font-weight:600;margin:0 0 22px}
+@media(max-width:700px){.mandarin-corner-section{padding:48px 6%}.mandarin-corner-inner{grid-template-columns:1fr;gap:26px}.mandarin-corner-art{min-height:190px}}
