@@ -140,6 +140,69 @@ const hsk2VideoIds = [
   "tU-t2PorWlM",
   "FXLBij0WJJs"
 ];
+const hsk3VideoIds = [
+  "CvG6EvAiaTo",
+  "5ouxk4HDj20",
+  "orHgvdHncAE",
+  "itSDR7EVjdE",
+  "BtP13SEe6hg",
+  "YqmxtckvHs8",
+  "dVMRq2pul2s",
+  "sQwBARfomWk",
+  "wbwACSnzclY",
+  "Y2_LDJviXI0",
+  "QQ4FQx7qvF0",
+  "OtVEoyBQnnk",
+  "n8T8W8daOkg",
+  "AQZJspl_-Yo",
+  "QHibUQEHT58",
+  "DgAiah2J4sk",
+  "U7Bwz2JrP28",
+  "AUbjr0Sa3Cw",
+  "mDodbyzNITM",
+  "GUjLsCmvaeU",
+  "16oPD1Usu7c",
+  "laiE-jS1dKQ",
+  "EsvSbaNJapY",
+  "RcQRFUizoxY",
+  "EAGXr7IXWFk",
+  "q2VwQQZnJgs",
+  "d6ls0oBwwQ8",
+  "XZd3HQBCtrk",
+  "xDj1zGI006s",
+  "sjunFHNyIpg",
+  "nxJNBg0xJL4",
+  "I8vRqm1NoxU",
+  "_c9d9sk65mc",
+  "JlgOmGAOrtU",
+  "Frqj9sPkvPo",
+  "cBA1SQljZfQ",
+  "pVozG2deC6Y",
+  "pvkSOL1slpw",
+  "EuCShYCJWXU",
+  "5qSF3aiFmkE",
+  "JsHYBHtiulw",
+  "z2kHpaJa0ZU",
+  "_BBRryWCCqQ",
+  "a4zzj6wTHdU",
+  "30KwBhHKBTU",
+  "g6qqSU9sj8s",
+  "As9Evz0vpE4",
+  "TQ7bI3a_W5U",
+  "XN5GxPqBmsI",
+  "WDP9AhpdefM",
+  "JfnWijyiQf0",
+  "CkkqTthF6fs",
+  "ewtRBvD3LwM",
+  "71n97A__qDU",
+  "wFrTdjW3Yo0",
+  "Pn6bk1G2Qbw",
+  "oNkrWgmHkzY",
+  "XWvbFzooe-Q",
+  "XwE1BTPAnl4",
+  "-surJiJcmfw",
+  "3HeE09-N0Vo"
+];
 const params=new URLSearchParams(window.location.search);
 const courseId=params.get('course')||'hsk1';
 const course=courseCatalog[courseId];
@@ -153,14 +216,14 @@ window.onYouTubeIframeAPIReady=function(){
  if(!course)return;
  ytPlayer=new YT.Player('lessonPlayer',{width:'100%',height:'100%',videoId:'',playerVars:{playsinline:1,rel:0},events:{onReady:function(){ytReady=true;cueCurrentLesson();}}});
 };
-function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){if(courseId==='hsk1'&&hsk1VideoIds[current]){ytPlayer.cueVideoById(hsk1VideoIds[current]);}else if(courseId==='hsk2'&&hsk2VideoIds[current]){ytPlayer.cueVideoById(hsk2VideoIds[current]);}else{ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}}
+function cueCurrentLesson(){if(ytReady&&ytPlayer&&course){if(courseId==='hsk1'&&hsk1VideoIds[current]){ytPlayer.cueVideoById(hsk1VideoIds[current]);}else if(courseId==='hsk2'&&hsk2VideoIds[current]){ytPlayer.cueVideoById(hsk2VideoIds[current]);}else if(courseId==='hsk3'&&hsk3VideoIds[current]){ytPlayer.cueVideoById(hsk3VideoIds[current]);}else{ytPlayer.cuePlaylist({list:course.playlist,listType:'playlist',index:current});}}}
 
 let saved={};
 try{saved=JSON.parse(localStorage.getItem(progressKey)||'{}')}catch(e){saved={}}
 if(!saved[courseId])saved[courseId]=[];
 let current=0;
 const completed=()=>saved[courseId]||[];
-const lessonLabel=i=>courseId==='hsk1'?(hsk1Lessons[i]||('Video lesson '+String(i+1).padStart(2,'0'))):(courseId==='hsk2'?'HSK 2 · Video lesson '+String(i+1).padStart(2,'0'):'Video lesson '+String(i+1).padStart(2,'0'));
+const lessonLabel=i=>courseId==='hsk1'?(hsk1Lessons[i]||('Video lesson '+String(i+1).padStart(2,'0'))):(courseId==='hsk2'?'HSK 2 · Video lesson '+String(i+1).padStart(2,'0'):(courseId==='hsk3'?'HSK 3 · Video lesson '+String(i+1).padStart(2,'0'):'Video lesson '+String(i+1).padStart(2,'0')));
 function save(){localStorage.setItem(progressKey,JSON.stringify(saved))}
 function renderList(){
  list.innerHTML='';
