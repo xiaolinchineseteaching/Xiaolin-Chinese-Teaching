@@ -296,6 +296,21 @@ const quizBank={
 let quizMode='mcq',quizState={},currentQuestion=null,questionIndex=0;
 const pick=arr=>arr[Math.floor(Math.random()*arr.length)];
 function renderQuiz(){
+ const selectedLevel=document.getElementById('hskLevel').value;
+ const badge=document.getElementById('levelBadge');
+ badge.textContent=selectedLevel==='12'?'HSK 1–2':'HSK '+selectedLevel;
+ const el=document.getElementById('quizContent');
+ const feedback=document.getElementById('quizFeedback');
+ if(selectedLevel!=='12'){
+  currentQuestion=null;quizState={};
+  el.innerHTML=`<div class="practice-level-empty"><h3>HSK ${selectedLevel} practice is coming soon</h3><p>The current Vocabulary Corner contains HSK 1 and HSK 2 entries. HSK ${selectedLevel} questions will appear here when that level’s vocabulary and examples are added.</p><p>Please choose <strong>HSK 1–2</strong> to practise the available questions.</p></div>`;
+  feedback.textContent='';
+  document.getElementById('checkQuiz').disabled=true;
+  document.getElementById('nextQuiz').disabled=true;
+  return;
+ }
+ document.getElementById('checkQuiz').disabled=false;
+ document.getElementById('nextQuiz').disabled=false;
  quizMode=document.getElementById('quizType').value;
  const pool=quizBank[quizMode];currentQuestion=pick(pool);quizState={};
  const q=currentQuestion,el=document.getElementById('quizContent');
@@ -320,8 +335,9 @@ function renderQuiz(){
  document.getElementById('resetWords')?.addEventListener('click',()=>{quizState.words=[];el.querySelectorAll('[data-word]').forEach(b=>b.disabled=false);document.getElementById('sentenceAnswer').textContent='Tap the words in the correct order';});
 }
 document.getElementById('quizType').addEventListener('change',renderQuiz);
+document.getElementById('hskLevel').addEventListener('change',renderQuiz);
 document.getElementById('checkQuiz').addEventListener('click',()=>{
- const q=currentQuestion;let ok=false;
+ const q=currentQuestion;if(!q)return;let ok=false;
  if(quizMode==='mcq'||quizMode==='tf')ok=quizState.answer===q.answer;
  else if(quizMode==='matching')ok=JSON.stringify(quizState.matches||[])===JSON.stringify(q.pairs.map(x=>x[1]));
  else ok=(quizState.words||[]).join('')===q.answer;
