@@ -11610,8 +11610,20 @@ document.getElementById('checkQuiz').addEventListener('click',()=>{
  }else{
   const motivation=['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'];
   const message=motivation[Math.floor(Math.random()*motivation.length)];
-  f.textContent=message+' '+q.why;
+  const hints={
+   mcq:'Read the example sentence carefully. Think about how the Chinese word is used in that situation.',
+   tf:'Check the meaning of the Chinese word, then compare it carefully with the statement.',
+   matching:'Look at each Chinese word one by one. Match the meanings you are most sure about first, then review the remaining pairs.',
+   reorder:'Start by finding the subject, then place the time or place phrase and verb in a natural Chinese word order.'
+  };
   f.className='quiz-feedback try-again';
+  f.innerHTML='<span>'+message+'</span> <button type="button" class="quiz-hint-button" id="showQuizHint">Hint</button><p class="quiz-hint-text" id="quizHintText" hidden></p>';
+  document.getElementById('showQuizHint').addEventListener('click',()=>{
+   const hint=document.getElementById('quizHintText');
+   hint.textContent=q.hint||hints[quizMode]||'Read the question again and look for clues in the words provided.';
+   hint.hidden=false;
+   document.getElementById('showQuizHint').disabled=true;
+  });
   if('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window){
    window.speechSynthesis.cancel();
    const cheer=new SpeechSynthesisUtterance(message);
