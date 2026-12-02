@@ -661,10 +661,24 @@ const vocabulary=[
     "english": "son",
     "burmese": "သား",
     "level": 1,
-    "example": "我今天学了“儿子”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “érzi” zhège cí.",
-    "exampleEnglish": "I learned the word “儿子” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “儿子” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我儿子今年五岁。",
+    "examplePinyin": "Wǒ érzi jīnnián wǔ suì.",
+    "exampleEnglish": "My son is five years old this year.",
+    "exampleBurmese": "ဒီနှစ် ကျွန်တော့်သားက အသက်ငါးနှစ်ရှိပြီ။",
+    "examples": [
+      {
+        "chinese": "我儿子今年五岁。",
+        "pinyin": "Wǒ érzi jīnnián wǔ suì.",
+        "english": "My son is five years old this year.",
+        "burmese": "ဒီနှစ် ကျွန်တော့်သားက အသက်ငါးနှစ်ရှိပြီ။"
+      },
+      {
+        "chinese": "我儿子喜欢看书。",
+        "pinyin": "Wǒ érzi xǐhuan kàn shū.",
+        "english": "My son likes reading books.",
+        "burmese": "ကျွန်တော့်သားက စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။"
+      }
+    ]
   },
   {
     "word": "二",
@@ -672,10 +686,24 @@ const vocabulary=[
     "english": "two",
     "burmese": "နှစ်",
     "level": 1,
-    "example": "我今天学了“二”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “èr” zhège cí.",
-    "exampleEnglish": "I learned the word “二” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “二” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我有两个苹果。",
+    "examplePinyin": "Wǒ yǒu liǎng ge píngguǒ.",
+    "exampleEnglish": "I have two apples.",
+    "exampleBurmese": "ကျွန်တော့်မှာ ပန်းသီးနှစ်လုံးရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我有两个苹果。",
+        "pinyin": "Wǒ yǒu liǎng ge píngguǒ.",
+        "english": "I have two apples.",
+        "burmese": "ကျွန်တော့်မှာ ပန်းသီးနှစ်လုံးရှိတယ်။"
+      },
+      {
+        "chinese": "我们两点见。",
+        "pinyin": "Wǒmen liǎng diǎn jiàn.",
+        "english": "Let's meet at two o’clock.",
+        "burmese": "ကျွန်တော်တို့ နှစ်နာရီမှာ တွေ့ကြမယ်။"
+      }
+    ]
   },
   {
     "word": "饭店",
@@ -683,10 +711,24 @@ const vocabulary=[
     "english": "restaurant; hotel",
     "burmese": "စားသောက်ဆိုင်;ဟိုတယ်",
     "level": 1,
-    "example": "我今天学了“饭店”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “fàndiàn” zhège cí.",
-    "exampleEnglish": "I learned the word “饭店” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “饭店” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我们晚上去饭店吃饭。",
+    "examplePinyin": "Wǒmen wǎnshang qù fàndiàn chīfàn.",
+    "exampleEnglish": "We are going to a restaurant for dinner tonight.",
+    "exampleBurmese": "ဒီည ကျွန်တော်တို့ စားသောက်ဆိုင်ကို ညစာစားဖို့ သွားမယ်။",
+    "examples": [
+      {
+        "chinese": "我们晚上去饭店吃饭。",
+        "pinyin": "Wǒmen wǎnshang qù fàndiàn chīfàn.",
+        "english": "We are going to a restaurant for dinner tonight.",
+        "burmese": "ဒီည ကျွန်တော်တို့ စားသောက်ဆိုင်ကို ညစာစားဖို့ သွားမယ်။"
+      },
+      {
+        "chinese": "这家饭店很好。",
+        "pinyin": "Zhè jiā fàndiàn hěn hǎo.",
+        "english": "This restaurant is very good.",
+        "burmese": "ဒီစားသောက်ဆိုင်က အရမ်းကောင်းတယ်။"
+      }
+    ]
   },
   {
     "word": "飞机",
@@ -694,10 +736,24 @@ const vocabulary=[
     "english": "airplane",
     "burmese": "လေယာဉ်",
     "level": 1,
-    "example": "我今天学了“飞机”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “fēijī” zhège cí.",
-    "exampleEnglish": "I learned the word “飞机” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “飞机” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我明天坐飞机去北京。",
+    "examplePinyin": "Wǒ míngtiān zuò fēijī qù Běijīng.",
+    "exampleEnglish": "I am taking a plane to Beijing tomorrow.",
+    "exampleBurmese": "မနက်ဖြန် ကျွန်တော် လေယာဉ်စီးပြီး ပေကျင်းကို သွားမယ်။",
+    "examples": [
+      {
+        "chinese": "我明天坐飞机去北京。",
+        "pinyin": "Wǒ míngtiān zuò fēijī qù Běijīng.",
+        "english": "I am taking a plane to Beijing tomorrow.",
+        "burmese": "မနက်ဖြန် ကျွန်တော် လေယာဉ်စီးပြီး ပေကျင်းကို သွားမယ်။"
+      },
+      {
+        "chinese": "飞机几点到？",
+        "pinyin": "Fēijī jǐ diǎn dào?",
+        "english": "What time does the plane arrive?",
+        "burmese": "လေယာဉ်က ဘယ်နှနာရီမှာ ရောက်မလဲ။"
+      }
+    ]
   },
   {
     "word": "分钟",
@@ -705,10 +761,24 @@ const vocabulary=[
     "english": "minute; (measure word for time)",
     "burmese": "မိနစ်",
     "level": 1,
-    "example": "我今天学了“分钟”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “fēnzhōng” zhège cí.",
-    "exampleEnglish": "I learned the word “分钟” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “分钟” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我等你十分钟。",
+    "examplePinyin": "Wǒ děng nǐ shí fēnzhōng.",
+    "exampleEnglish": "I'll wait for you for ten minutes.",
+    "exampleBurmese": "မင်းကို ဆယ်မိနစ် စောင့်မယ်။",
+    "examples": [
+      {
+        "chinese": "我等你十分钟。",
+        "pinyin": "Wǒ děng nǐ shí fēnzhōng.",
+        "english": "I'll wait for you for ten minutes.",
+        "burmese": "မင်းကို ဆယ်မိနစ် စောင့်မယ်။"
+      },
+      {
+        "chinese": "从家到学校要二十分钟。",
+        "pinyin": "Cóng jiā dào xuéxiào yào èrshí fēnzhōng.",
+        "english": "It takes twenty minutes to get from home to school.",
+        "burmese": "အိမ်ကနေ ကျောင်းအထိ မိနစ်နှစ်ဆယ် ကြာတယ်။"
+      }
+    ]
   },
   {
     "word": "高兴",
@@ -716,10 +786,24 @@ const vocabulary=[
     "english": "happy; glad",
     "burmese": "ပျော်ရွှင်သည်",
     "level": 1,
-    "example": "我今天学了“高兴”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “gāoxìng” zhège cí.",
-    "exampleEnglish": "I learned the word “高兴” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “高兴” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "今天见到你，我很高兴。",
+    "examplePinyin": "Jīntiān jiàn dào nǐ, wǒ hěn gāoxìng.",
+    "exampleEnglish": "I'm very happy to see you today.",
+    "exampleBurmese": "ဒီနေ့ မင်းကို တွေ့ရလို့ ကျွန်တော် အရမ်းဝမ်းသာတယ်။",
+    "examples": [
+      {
+        "chinese": "今天见到你，我很高兴。",
+        "pinyin": "Jīntiān jiàn dào nǐ, wǒ hěn gāoxìng.",
+        "english": "I'm very happy to see you today.",
+        "burmese": "ဒီနေ့ မင်းကို တွေ့ရလို့ ကျွန်တော် အရမ်းဝမ်းသာတယ်။"
+      },
+      {
+        "chinese": "她听了这个消息很高兴。",
+        "pinyin": "Tā tīng le zhège xiāoxi hěn gāoxìng.",
+        "english": "She was very happy to hear this news.",
+        "burmese": "ဒီသတင်းကို ကြားပြီး သူမ အရမ်းဝမ်းသာသွားတယ်။"
+      }
+    ]
   },
   {
     "word": "个",
@@ -727,10 +811,24 @@ const vocabulary=[
     "english": "general measure word",
     "burmese": "အထွေထွေ ရေတွက်စကားလုံး",
     "level": 1,
-    "example": "我今天学了“个”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “ge” zhège cí.",
-    "exampleEnglish": "I learned the word “个” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “个” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我有一个哥哥。",
+    "examplePinyin": "Wǒ yǒu yí ge gēge.",
+    "exampleEnglish": "I have an older brother.",
+    "exampleBurmese": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက်ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我有一个哥哥。",
+        "pinyin": "Wǒ yǒu yí ge gēge.",
+        "english": "I have an older brother.",
+        "burmese": "ကျွန်တော့်မှာ အစ်ကိုတစ်ယောက်ရှိတယ်။"
+      },
+      {
+        "chinese": "请给我一个苹果。",
+        "pinyin": "Qǐng gěi wǒ yí ge píngguǒ.",
+        "english": "Please give me an apple.",
+        "burmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်ကို ပန်းသီးတစ်လုံးပေးပါ။"
+      }
+    ]
   },
   {
     "word": "工作",
@@ -738,10 +836,24 @@ const vocabulary=[
     "english": "work; a job",
     "burmese": "အလုပ်;အလုပ်လုပ်သည်",
     "level": 1,
-    "example": "我今天学了“工作”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “gōngzuò” zhège cí.",
-    "exampleEnglish": "I learned the word “工作” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “工作” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我爸爸在医院工作。",
+    "examplePinyin": "Wǒ bàba zài yīyuàn gōngzuò.",
+    "exampleEnglish": "My father works at a hospital.",
+    "exampleBurmese": "ကျွန်တော့်အဖေက ဆေးရုံမှာ အလုပ်လုပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "我爸爸在医院工作。",
+        "pinyin": "Wǒ bàba zài yīyuàn gōngzuò.",
+        "english": "My father works at a hospital.",
+        "burmese": "ကျွန်တော့်အဖေက ဆေးရုံမှာ အလုပ်လုပ်တယ်။"
+      },
+      {
+        "chinese": "你在哪儿工作？",
+        "pinyin": "Nǐ zài nǎr gōngzuò?",
+        "english": "Where do you work?",
+        "burmese": "မင်း ဘယ်မှာ အလုပ်လုပ်သလဲ။"
+      }
+    ]
   },
   {
     "word": "狗",
@@ -749,10 +861,24 @@ const vocabulary=[
     "english": "dog",
     "burmese": "ခွေး",
     "level": 1,
-    "example": "我今天学了“狗”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “gǒu” zhège cí.",
-    "exampleEnglish": "I learned the word “狗” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “狗” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我家有一只小狗。",
+    "examplePinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.",
+    "exampleEnglish": "My family has a little dog.",
+    "exampleBurmese": "ကျွန်တော်တို့အိမ်မှာ ခွေးလေးတစ်ကောင်ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我家有一只小狗。",
+        "pinyin": "Wǒ jiā yǒu yì zhī xiǎo gǒu.",
+        "english": "My family has a little dog.",
+        "burmese": "ကျွန်တော်တို့အိမ်မှာ ခွေးလေးတစ်ကောင်ရှိတယ်။"
+      },
+      {
+        "chinese": "那只狗很可爱。",
+        "pinyin": "Nà zhī gǒu hěn kě'ài.",
+        "english": "That dog is very cute.",
+        "burmese": "အဲဒီခွေးက အရမ်းချစ်စရာကောင်းတယ်။"
+      }
+    ]
   },
   {
     "word": "汉语",
@@ -760,10 +886,24 @@ const vocabulary=[
     "english": "Chinese language",
     "burmese": "တရုတ်ဘာသာစကား",
     "level": 1,
-    "example": "我今天学了“汉语”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “Hànyǔ” zhège cí.",
-    "exampleEnglish": "I learned the word “汉语” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “汉语” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我每天学习汉语。",
+    "examplePinyin": "Wǒ měitiān xuéxí Hànyǔ.",
+    "exampleEnglish": "I study Chinese every day.",
+    "exampleBurmese": "ကျွန်တော် နေ့တိုင်း တရုတ်ဘာသာစကားကို လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天学习汉语。",
+        "pinyin": "Wǒ měitiān xuéxí Hànyǔ.",
+        "english": "I study Chinese every day.",
+        "burmese": "ကျွန်တော် နေ့တိုင်း တရုတ်ဘာသာစကားကို လေ့လာတယ်။"
+      },
+      {
+        "chinese": "你会说汉语吗？",
+        "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+        "english": "Can you speak Chinese?",
+        "burmese": "မင်း တရုတ်ဘာသာစကား ပြောတတ်သလား။"
+      }
+    ]
   },
   {
     "word": "好",
@@ -771,10 +911,24 @@ const vocabulary=[
     "english": "good",
     "burmese": "ကောင်းသည်",
     "level": 1,
-    "example": "我今天学了“好”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hǎo” zhège cí.",
-    "exampleEnglish": "I learned the word “好” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “好” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "这个苹果很好吃。",
+    "examplePinyin": "Zhège píngguǒ hěn hǎochī.",
+    "exampleEnglish": "This apple is very tasty.",
+    "exampleBurmese": "ဒီပန်းသီးက အရမ်းစားလို့ကောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "这个苹果很好吃。",
+        "pinyin": "Zhège píngguǒ hěn hǎochī.",
+        "english": "This apple is very tasty.",
+        "burmese": "ဒီပန်းသီးက အရမ်းစားလို့ကောင်းတယ်။"
+      },
+      {
+        "chinese": "今天天气很好。",
+        "pinyin": "Jīntiān tiānqì hěn hǎo.",
+        "english": "The weather is very nice today.",
+        "burmese": "ဒီနေ့ ရာသီဥတု အရမ်းကောင်းတယ်။"
+      }
+    ]
   },
   {
     "word": "号",
@@ -782,10 +936,24 @@ const vocabulary=[
     "english": "number; day of a month",
     "burmese": "ရက်စွဲ;နံပါတ်",
     "level": 1,
-    "example": "我今天学了“号”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hào” zhège cí.",
-    "exampleEnglish": "I learned the word “号” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “号” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "今天是几月几号？",
+    "examplePinyin": "Jīntiān shì jǐ yuè jǐ hào?",
+    "exampleEnglish": "What is today's date?",
+    "exampleBurmese": "ဒီနေ့ ဘယ်လ ဘယ်နှရက်လဲ။",
+    "examples": [
+      {
+        "chinese": "今天是几月几号？",
+        "pinyin": "Jīntiān shì jǐ yuè jǐ hào?",
+        "english": "What is today's date?",
+        "burmese": "ဒီနေ့ ဘယ်လ ဘယ်နှရက်လဲ။"
+      },
+      {
+        "chinese": "我的电话号是八八八八。",
+        "pinyin": "Wǒ de diànhuà hào shì bā bā bā bā.",
+        "english": "My telephone number is 8888.",
+        "burmese": "ကျွန်တော့်ဖုန်းနံပါတ်က ၈၈၈၈ ပါ။"
+      }
+    ]
   },
   {
     "word": "喝",
@@ -793,10 +961,24 @@ const vocabulary=[
     "english": "to drink",
     "burmese": "သောက်သည်",
     "level": 1,
-    "example": "我今天学了“喝”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hē” zhège cí.",
-    "exampleEnglish": "I learned the word “喝” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “喝” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我早上喝牛奶。",
+    "examplePinyin": "Wǒ zǎoshang hē niúnǎi.",
+    "exampleEnglish": "I drink milk in the morning.",
+    "exampleBurmese": "မနက်ခင်းမှာ ကျွန်တော် နို့သောက်တယ်။",
+    "examples": [
+      {
+        "chinese": "我早上喝牛奶。",
+        "pinyin": "Wǒ zǎoshang hē niúnǎi.",
+        "english": "I drink milk in the morning.",
+        "burmese": "မနက်ခင်းမှာ ကျွန်တော် နို့သောက်တယ်။"
+      },
+      {
+        "chinese": "你想喝茶还是水？",
+        "pinyin": "Nǐ xiǎng hē chá háishi shuǐ?",
+        "english": "Would you like to drink tea or water?",
+        "burmese": "မင်း လက်ဖက်ရည်သောက်ချင်လား၊ ရေသောက်ချင်လား။"
+      }
+    ]
   },
   {
     "word": "和",
@@ -804,10 +986,24 @@ const vocabulary=[
     "english": "and; with",
     "burmese": "နှင့်;အတူ",
     "level": 1,
-    "example": "我今天学了“和”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hé” zhège cí.",
-    "exampleEnglish": "I learned the word “和” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “和” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我和朋友去看电影。",
+    "examplePinyin": "Wǒ hé péngyou qù kàn diànyǐng.",
+    "exampleEnglish": "I am going to watch a movie with a friend.",
+    "exampleBurmese": "ကျွန်တော် သူငယ်ချင်းနဲ့အတူ ရုပ်ရှင်သွားကြည့်မယ်။",
+    "examples": [
+      {
+        "chinese": "我和朋友去看电影。",
+        "pinyin": "Wǒ hé péngyou qù kàn diànyǐng.",
+        "english": "I am going to watch a movie with a friend.",
+        "burmese": "ကျွန်တော် သူငယ်ချင်းနဲ့အတူ ရုပ်ရှင်သွားကြည့်မယ်။"
+      },
+      {
+        "chinese": "桌子上有书和杯子。",
+        "pinyin": "Zhuōzi shàng yǒu shū hé bēizi.",
+        "english": "There are books and cups on the table.",
+        "burmese": "စားပွဲပေါ်မှာ စာအုပ်တွေနဲ့ ခွက်တွေရှိတယ်။"
+      }
+    ]
   },
   {
     "word": "很",
@@ -815,10 +1011,24 @@ const vocabulary=[
     "english": "very; quite",
     "burmese": "အလွန်",
     "level": 1,
-    "example": "我今天学了“很”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hěn” zhège cí.",
-    "exampleEnglish": "I learned the word “很” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “很” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "今天很热。",
+    "examplePinyin": "Jīntiān hěn rè.",
+    "exampleEnglish": "It is very hot today.",
+    "exampleBurmese": "ဒီနေ့ အရမ်းပူတယ်။",
+    "examples": [
+      {
+        "chinese": "今天很热。",
+        "pinyin": "Jīntiān hěn rè.",
+        "english": "It is very hot today.",
+        "burmese": "ဒီနေ့ အရမ်းပူတယ်။"
+      },
+      {
+        "chinese": "这个电影很好看。",
+        "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+        "english": "This movie is very good.",
+        "burmese": "ဒီရုပ်ရှင်က အရမ်းကြည့်လို့ကောင်းတယ်။"
+      }
+    ]
   },
   {
     "word": "后面",
@@ -826,10 +1036,24 @@ const vocabulary=[
     "english": "back; behind",
     "burmese": "နောက်ဘက်",
     "level": 1,
-    "example": "我今天学了“后面”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “hòumian” zhège cí.",
-    "exampleEnglish": "I learned the word “后面” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “后面” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "学校在我家后面。",
+    "examplePinyin": "Xuéxiào zài wǒ jiā hòumian.",
+    "exampleEnglish": "The school is behind my home.",
+    "exampleBurmese": "ကျောင်းက ကျွန်တော့်အိမ်ရဲ့ နောက်ဘက်မှာရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "学校在我家后面。",
+        "pinyin": "Xuéxiào zài wǒ jiā hòumian.",
+        "english": "The school is behind my home.",
+        "burmese": "ကျောင်းက ကျွန်တော့်အိမ်ရဲ့ နောက်ဘက်မှာရှိတယ်။"
+      },
+      {
+        "chinese": "请坐在我后面。",
+        "pinyin": "Qǐng zuò zài wǒ hòumian.",
+        "english": "Please sit behind me.",
+        "burmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်နောက်မှာ ထိုင်ပါ။"
+      }
+    ]
   },
   {
     "word": "回",
@@ -837,10 +1061,24 @@ const vocabulary=[
     "english": "to return; to reply; to go back",
     "burmese": "ပြန်လာသည်;ပြန်သည်",
     "level": 1,
-    "example": "我今天学了“回”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “huí” zhège cí.",
-    "exampleEnglish": "I learned the word “回” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “回” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我下午回家。",
+    "examplePinyin": "Wǒ xiàwǔ huí jiā.",
+    "exampleEnglish": "I return home in the afternoon.",
+    "exampleBurmese": "နေ့လယ်ပိုင်းမှာ ကျွန်တော် အိမ်ပြန်မယ်။",
+    "examples": [
+      {
+        "chinese": "我下午回家。",
+        "pinyin": "Wǒ xiàwǔ huí jiā.",
+        "english": "I return home in the afternoon.",
+        "burmese": "နေ့လယ်ပိုင်းမှာ ကျွန်တော် အိမ်ပြန်မယ်။"
+      },
+      {
+        "chinese": "他明天回来。",
+        "pinyin": "Tā míngtiān huílai.",
+        "english": "He will come back tomorrow.",
+        "burmese": "သူ မနက်ဖြန် ပြန်လာမယ်။"
+      }
+    ]
   },
   {
     "word": "会",
@@ -848,10 +1086,24 @@ const vocabulary=[
     "english": "know how to",
     "burmese": "တတ်သည်;လုပ်နိုင်သည်",
     "level": 1,
-    "example": "我今天学了“会”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “huì” zhège cí.",
-    "exampleEnglish": "I learned the word “会” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “会” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我会说一点儿汉语。",
+    "examplePinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+    "exampleEnglish": "I can speak a little Chinese.",
+    "exampleBurmese": "ကျွန်တော် တရုတ်စကား နည်းနည်း ပြောတတ်တယ်။",
+    "examples": [
+      {
+        "chinese": "我会说一点儿汉语。",
+        "pinyin": "Wǒ huì shuō yìdiǎnr Hànyǔ.",
+        "english": "I can speak a little Chinese.",
+        "burmese": "ကျွန်တော် တရုတ်စကား နည်းနည်း ပြောတတ်တယ်။"
+      },
+      {
+        "chinese": "你会写汉字吗？",
+        "pinyin": "Nǐ huì xiě Hànzì ma?",
+        "english": "Can you write Chinese characters?",
+        "burmese": "မင်း တရုတ်စာလုံးတွေ ရေးတတ်သလား။"
+      }
+    ]
   },
   {
     "word": "几",
@@ -859,10 +1111,24 @@ const vocabulary=[
     "english": "how many; several; a few",
     "burmese": "ဘယ်နှခု;အနည်းငယ်",
     "level": 1,
-    "example": "我今天学了“几”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “jǐ” zhège cí.",
-    "exampleEnglish": "I learned the word “几” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “几” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "你家有几个人？",
+    "examplePinyin": "Nǐ jiā yǒu jǐ ge rén?",
+    "exampleEnglish": "How many people are there in your family?",
+    "exampleBurmese": "မင်းမိသားစုမှာ လူဘယ်နှယောက်ရှိသလဲ။",
+    "examples": [
+      {
+        "chinese": "你家有几个人？",
+        "pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+        "english": "How many people are there in your family?",
+        "burmese": "မင်းမိသားစုမှာ လူဘယ်နှယောက်ရှိသလဲ။"
+      },
+      {
+        "chinese": "你买了几个苹果？",
+        "pinyin": "Nǐ mǎi le jǐ ge píngguǒ?",
+        "english": "How many apples did you buy?",
+        "burmese": "မင်း ပန်းသီး ဘယ်နှလုံး ဝယ်ခဲ့သလဲ။"
+      }
+    ]
   },
   {
     "word": "家",
@@ -870,10 +1136,24 @@ const vocabulary=[
     "english": "family; home",
     "burmese": "မိသားစု;အိမ်",
     "level": 1,
-    "example": "我今天学了“家”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “jiā” zhège cí.",
-    "exampleEnglish": "I learned the word “家” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “家” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我家在学校附近。",
+    "examplePinyin": "Wǒ jiā zài xuéxiào fùjìn.",
+    "exampleEnglish": "My home is near the school.",
+    "exampleBurmese": "ကျွန်တော့်အိမ်က ကျောင်းအနီးမှာရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我家在学校附近。",
+        "pinyin": "Wǒ jiā zài xuéxiào fùjìn.",
+        "english": "My home is near the school.",
+        "burmese": "ကျွန်တော့်အိမ်က ကျောင်းအနီးမှာရှိတယ်။"
+      },
+      {
+        "chinese": "你家有几口人？",
+        "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+        "english": "How many people are in your family?",
+        "burmese": "မင်းမိသားစုမှာ လူဘယ်နှယောက်ရှိသလဲ။"
+      }
+    ]
   },
   {
     "word": "叫",
@@ -881,10 +1161,24 @@ const vocabulary=[
     "english": "to be called",
     "burmese": "အမည်ခေါ်သည်",
     "level": 1,
-    "example": "我今天学了“叫”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “jiào” zhège cí.",
-    "exampleEnglish": "I learned the word “叫” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “叫” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我叫小林。",
+    "examplePinyin": "Wǒ jiào Xiǎolín.",
+    "exampleEnglish": "My name is Xiaolin.",
+    "exampleBurmese": "ကျွန်တော့်နာမည် ရှောင်လင်ပါ။",
+    "examples": [
+      {
+        "chinese": "我叫小林。",
+        "pinyin": "Wǒ jiào Xiǎolín.",
+        "english": "My name is Xiaolin.",
+        "burmese": "ကျွန်တော့်နာမည် ရှောင်လင်ပါ။"
+      },
+      {
+        "chinese": "她叫什么名字？",
+        "pinyin": "Tā jiào shénme míngzi?",
+        "english": "What is her name?",
+        "burmese": "သူမနာမည် ဘယ်လိုခေါ်သလဲ။"
+      }
+    ]
   },
   {
     "word": "今天",
@@ -892,10 +1186,24 @@ const vocabulary=[
     "english": "today",
     "burmese": "ယနေ့",
     "level": 1,
-    "example": "我今天学了“今天”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “jīntiān” zhège cí.",
-    "exampleEnglish": "I learned the word “今天” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “今天” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "今天我不去学校。",
+    "examplePinyin": "Jīntiān wǒ bú qù xuéxiào.",
+    "exampleEnglish": "I am not going to school today.",
+    "exampleBurmese": "ဒီနေ့ ကျွန်တော် ကျောင်းမသွားဘူး။",
+    "examples": [
+      {
+        "chinese": "今天我不去学校。",
+        "pinyin": "Jīntiān wǒ bú qù xuéxiào.",
+        "english": "I am not going to school today.",
+        "burmese": "ဒီနေ့ ကျွန်တော် ကျောင်းမသွားဘူး။"
+      },
+      {
+        "chinese": "今天是我的生日。",
+        "pinyin": "Jīntiān shì wǒ de shēngrì.",
+        "english": "Today is my birthday.",
+        "burmese": "ဒီနေ့က ကျွန်တော့်မွေးနေ့ပါ။"
+      }
+    ]
   },
   {
     "word": "九",
@@ -903,10 +1211,24 @@ const vocabulary=[
     "english": "nine",
     "burmese": "ကိုး",
     "level": 1,
-    "example": "我今天学了“九”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “jiǔ” zhège cí.",
-    "exampleEnglish": "I learned the word “九” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “九” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我有九本书。",
+    "examplePinyin": "Wǒ yǒu jiǔ běn shū.",
+    "exampleEnglish": "I have nine books.",
+    "exampleBurmese": "ကျွန်တော့်မှာ စာအုပ်ကိုးအုပ်ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我有九本书。",
+        "pinyin": "Wǒ yǒu jiǔ běn shū.",
+        "english": "I have nine books.",
+        "burmese": "ကျွန်တော့်မှာ စာအုပ်ကိုးအုပ်ရှိတယ်။"
+      },
+      {
+        "chinese": "现在九点了。",
+        "pinyin": "Xiànzài jiǔ diǎn le.",
+        "english": "It is nine o’clock now.",
+        "burmese": "အခု ကိုးနာရီထိုးပြီ။"
+      }
+    ]
   },
   {
     "word": "开",
@@ -914,10 +1236,24 @@ const vocabulary=[
     "english": "to open; to start; to operate (a vehicle)",
     "burmese": "ဖွင့်သည်;စတင်သည်",
     "level": 1,
-    "example": "我今天学了“开”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “kāi” zhège cí.",
-    "exampleEnglish": "I learned the word “开” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “开” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "请开门。",
+    "examplePinyin": "Qǐng kāi mén.",
+    "exampleEnglish": "Please open the door.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး တံခါးဖွင့်ပါ။",
+    "examples": [
+      {
+        "chinese": "请开门。",
+        "pinyin": "Qǐng kāi mén.",
+        "english": "Please open the door.",
+        "burmese": "ကျေးဇူးပြုပြီး တံခါးဖွင့်ပါ။"
+      },
+      {
+        "chinese": "爸爸会开车。",
+        "pinyin": "Bàba huì kāi chē.",
+        "english": "Dad can drive a car.",
+        "burmese": "အဖေ ကားမောင်းတတ်တယ်။"
+      }
+    ]
   },
   {
     "word": "看",
@@ -925,10 +1261,24 @@ const vocabulary=[
     "english": "see; look at; to watch",
     "burmese": "ကြည့်သည်",
     "level": 1,
-    "example": "我今天学了“看”这个词。",
-    "examplePinyin": "Wǒ jīntiān xué le “kàn” zhège cí.",
-    "exampleEnglish": "I learned the word “看” today.",
-    "exampleBurmese": "ယနေ့ ကျွန်ုပ် “看” ဟူသော စကားလုံးကို သင်ယူခဲ့သည်။"
+    "example": "我喜欢看书。",
+    "examplePinyin": "Wǒ xǐhuan kàn shū.",
+    "exampleEnglish": "I like reading books.",
+    "exampleBurmese": "ကျွန်တော် စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "我喜欢看书。",
+        "pinyin": "Wǒ xǐhuan kàn shū.",
+        "english": "I like reading books.",
+        "burmese": "ကျွန်တော် စာအုပ်ဖတ်ရတာ ကြိုက်တယ်။"
+      },
+      {
+        "chinese": "晚上我们一起看电视。",
+        "pinyin": "Wǎnshang wǒmen yìqǐ kàn diànshì.",
+        "english": "We watch television together in the evening.",
+        "burmese": "ညနေပိုင်းမှာ ကျွန်တော်တို့ အတူတူ တီဗီကြည့်ကြတယ်။"
+      }
+    ]
   },
   {
     "word": "看见",
