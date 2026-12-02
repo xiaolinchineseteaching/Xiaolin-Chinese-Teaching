@@ -14,15 +14,15 @@
 <header class="site-header">
 <a class="brand" href="#home"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
 <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
-<nav id="mainNav"><a href="#home">Home</a><a href="#courses">Courses</a><a href="#quizzes">Practice</a><a href="#membership">Membership</a></nav>
-<div class="header-actions"><a class="login-link" href="#student-account">Student login</a><a class="header-cta" href="#courses">Explore courses <span>↗</span></a></div>
+<nav id="mainNav"><a href="#home">Home</a><a href="courses.html">Courses</a><a href="#quizzes">Practice</a><a href="#membership">Membership</a></nav>
+<div class="header-actions"><a class="login-link" href="#student-account">Student login</a><a class="header-cta" href="courses.html">Explore courses <span>↗</span></a></div>
 </header>
 <main>
 <section class="hero" id="home">
 <div class="hero-copy"><div class="eyebrow"><span></span> YOUR CHINESE LEARNING JOURNEY STARTS HERE</div>
 <h1>Learn Chinese<br><em>with confidence.</em></h1>
 <p class="hero-lead">A clear path from your first Chinese words to HSK exam preparation. Learn with structured video lessons, vocabulary, listening practice and interactive quizzes.</p>
-<div class="hero-actions"><a class="button button-red" href="#courses">Explore courses <span>→</span></a><a class="text-link" href="#quizzes">Try a free quiz ↗</a></div>
+<div class="hero-actions"><a class="button button-red" href="courses.html">Explore courses <span>→</span></a><a class="text-link" href="#quizzes">Try a free quiz ↗</a></div>
 <div class="hero-note"><span class="hero-seal">学</span><span>Study at your own pace. Build your Chinese one lesson at a time.</span></div>
 </div>
 <div class="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="hero-character">中文</div><div class="art-card art-card-top"><span class="mini-label">TODAY'S WORD</span><strong>学习</strong><span>xué xí · to study</span></div><div class="art-card art-card-bottom"><span class="sound-icon">♫</span><div><strong>Watch · Practise · Improve</strong><small>Small steps make progress.</small></div></div><span class="art-stamp">你好</span></div>
@@ -32,24 +32,14 @@
 <div class="channel-intro-art"><span class="channel-intro-chinese">学中文</span><strong>Learn · Practise · Grow</strong><span>一起学习中文</span></div>
 </section>
 <section class="trust-strip"><div><strong>HSK 1–6</strong><span>Structured learning paths</span></div><div><strong>Video lessons</strong><span>Learn with Xiaolin</span></div><div><strong>中文 · EN · မြန်မာ</strong><span>Multilingual support</span></div><div><strong>Learn at your pace</strong><span>Build skills step by step</span></div></section>
-<section class="section" id="courses">
-<div class="section-heading"><div><div class="eyebrow">COURSE LIBRARY</div><h2>Find your learning path</h2></div><p>Start with a free lesson or explore a course that matches your Chinese level.</p></div>
-<div class="course-intro-banner"><div><strong>From beginner to advanced</strong><span>Explore Xiaolin's HSK, listening and speaking learning resources.</span></div><a href="#membership">Explore membership ↗</a></div>
-<div class="progress-summary"><div><div><strong>Your learning progress</strong><span id="progressText">0 of 11 course units completed</span></div><strong id="progressPercent">0%</strong></div><div class="progress-track"><span id="overallProgress"></span></div><small>Demo progress is currently saved in this browser only. Online student accounts and cross-device syncing are planned for a later development phase.</small></div>
-<div class="course-grid" id="courseGrid"></div>
-<div class="lesson-workspace" id="lessonWorkspace"><div class="lesson-heading"><div><div class="eyebrow">COURSE PREVIEW</div><h3 id="lessonTitle">Start with HSK 1</h3><p id="lessonDescription">Choose a course card to explore its playlist.</p></div><span class="lesson-status" id="lessonStatus">Ready to learn</span></div>
-<div class="video-frame"><iframe id="coursePlayer" src="https://www.youtube-nocookie.com/embed/videoseries?list=PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ" title="Xiaolin Chinese Teaching course video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<div class="lesson-actions"><a class="button button-dark" id="openPlaylist" href="https://www.youtube.com/playlist?list=PL-xEf99u1CLAh9yMdNkYlGiL7cSn8XvcJ" target="_blank" rel="noopener">Open playlist on YouTube ↗</a><button class="button button-red" id="completeLesson">✓ Mark this unit complete</button></div>
-</div>
-<p class="table-note">Course cards use the playlist links and video counts supplied for the project. The playlist videos have not yet been individually checked and arranged into chapter-by-chapter lessons.</p>
-</section>
+
 
 <section class="quiz-section" id="quizzes"><div class="quiz-intro"><div class="eyebrow light">PRACTICE MAKES PROGRESS</div><h2>Learn it.<br>Test it.</h2><p>Try different question formats and get instant feedback on your answers.</p><div class="quiz-types"><span>✓ Multiple choice</span><span>✓ True / False</span><span>✓ Matching</span><span>✓ Sentence ordering</span></div></div>
 <div class="quiz-box"><div class="quiz-box-head"><span>FREE BEGINNER PRACTICE</span><span class="question-count">HSK STARTER</span></div><label class="quiz-select-label" for="quizType">Choose quiz type</label><select id="quizType" class="quiz-type-select"><option value="mcq">Multiple choice</option><option value="tf">True or False</option><option value="matching">Matching</option><option value="reorder">Rearrange the sentence</option></select><div id="quizContent"></div><div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div><div class="quiz-controls"><button class="button button-red" id="checkQuiz">Check answer</button><button class="button button-outline" id="nextQuiz">Try another</button></div></div>
 </section>
 <section class="section membership-section" id="membership"><div class="section-heading"><div><div class="eyebrow">MEMBERSHIP</div><h2>Choose how you learn</h2></div><p>Start with free resources. Upgrade when you're ready for a more complete learning experience.</p></div>
 <div class="membership-grid">
-<article class="membership-card"><span class="plan-label">GET STARTED</span><h3>Free</h3><div class="plan-price">$0 <small>/ forever</small></div><p>Explore Chinese learning with selected free resources.</p><ul><li>Selected free lessons</li><li>Public YouTube videos</li><li>Starter vocabulary</li><li>Free practice quizzes</li></ul><a class="button button-outline" href="#courses">Explore free learning</a></article>
+<article class="membership-card"><span class="plan-label">GET STARTED</span><h3>Free</h3><div class="plan-price">$0 <small>/ forever</small></div><p>Explore Chinese learning with selected free resources.</p><ul><li>Selected free lessons</li><li>Public YouTube videos</li><li>Starter vocabulary</li><li>Free practice quizzes</li></ul><a class="button button-outline" href="courses.html">Explore free learning</a></article>
 <article class="membership-card premium-card"><span class="plan-label">PREMIUM MEMBERSHIP</span><h3>Monthly</h3><div class="plan-price">$5.90 <small>/ month</small></div><p>Learn with a subscription that renews monthly.</p><ul><li>Access to included premium courses</li><li>Structured lessons and practice</li><li>Premium learning materials</li><li>Learning progress dashboard</li></ul><a class="button button-red" href="#student-account">Premium access planned</a></article>
 <article class="membership-card"><span class="plan-label">BEST ANNUAL VALUE</span><h3>Yearly</h3><div class="plan-price">$59 <small>/ year</small></div><p>Enjoy premium learning with annual billing.</p><ul><li>All included premium benefits</li><li>One annual subscription payment</li><li>Save $11.80 vs monthly billing</li><li>Access while membership is active</li></ul><a class="button button-outline" href="#student-account">Premium access planned</a></article>
 </div>
@@ -65,7 +55,7 @@
 <p class="mc-note">Make it part of your learning routine: listen, notice new expressions, and practise using them in your own conversations.</p>
 <a class="button button-red" href="https://www.youtube.com/@mandarin_corner" target="_blank" rel="noopener">Explore Mandarin Corner on YouTube ↗</a>
 </div></div></section>
-<section class="closing-cta"><div><div class="eyebrow light">YOUR NEXT CHAPTER STARTS NOW</div><h2>一步一步，学好中文。</h2><p>One step at a time. Let's learn Chinese together.</p></div><a class="button button-white" href="#courses">Start learning →</a></section>
+<section class="closing-cta"><div><div class="eyebrow light">YOUR NEXT CHAPTER STARTS NOW</div><h2>一步一步，学好中文。</h2><p>One step at a time. Let's learn Chinese together.</p></div><a class="button button-white" href="courses.html">Start learning →</a></section>
 </main>
 <section class="social-section" id="social-links">
 <div class="social-inner"><div class="eyebrow">STAY CONNECTED</div><h2>Follow Xiaolin Chinese Teaching</h2><p>Connect with us on your favourite platforms for more Chinese learning content and updates.</p>
@@ -78,6 +68,6 @@
 <a class="social-card" href="https://www.threads.net/@xiaolinchineseteaching?invite=0" target="_blank" rel="noopener"><span class="social-icon social-threads">@</span><span><strong>Threads</strong><small>@xiaolinchineseteaching</small></span><b>↗</b></a>
 <a class="social-card" href="https://t.me/learnchinesewithxiaolin" target="_blank" rel="noopener"><span class="social-icon social-telegram">➤</span><span><strong>Telegram</strong><small>learnchinesewithxiaolin</small></span><b>↗</b></a>
 </div></div></section>
-<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><div class="footer-links"><a href="#courses">Courses</a><a href="#membership">Membership</a><a href="https://www.youtube.com/@XiaolinChineseTeaching" target="_blank" rel="noopener">YouTube</a><a href="mailto:xiaolinchineseteaching@gmail.com?subject=Business%20Inquiry">Business inquiries: xiaolinchineseteaching@gmail.com</a></div><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><div class="footer-links"><a href="courses.html">Courses</a><a href="#membership">Membership</a><a href="https://www.youtube.com/@XiaolinChineseTeaching" target="_blank" rel="noopener">YouTube</a><a href="mailto:xiaolinchineseteaching@gmail.com?subject=Business%20Inquiry">Business inquiries: xiaolinchineseteaching@gmail.com</a></div><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
 <script src="script.js?v=hsk1-burmese-20261202"></script>
 </body></html>
