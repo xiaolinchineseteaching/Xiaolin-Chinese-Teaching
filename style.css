@@ -242,3 +242,10 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .quiz-box{width:100%;max-width:none;padding-left:clamp(28px,4vw,56px);padding-right:clamp(28px,4vw,56px)}
 .quiz-start-button{display:block;margin:18px auto 12px;min-width:180px}
 @media(max-width:900px){.quiz-section{grid-template-columns:1fr}.quiz-box{width:100%}}
+
+
+/* Hint shown after an incorrect practice answer. */
+.quiz-hint-button{display:inline-block;margin-left:9px;padding:5px 13px;border:1px solid #b88a58;border-radius:4px;background:#fff8ef;color:#875b31;font:inherit;font-weight:700;cursor:pointer}
+.quiz-hint-button:hover{background:#f3e5d4}
+.quiz-hint-button:disabled{opacity:.65;cursor:default}
+.quiz-hint-text{margin:10px 0 0;color:#655b52;line-height:1.7;font-size:12px}
