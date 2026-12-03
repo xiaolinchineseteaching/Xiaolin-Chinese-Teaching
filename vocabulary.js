@@ -28398,6 +28398,206 @@ const vocabulary=[
         "burmese": "ဒီရှေးဟောင်းဒဏ္ဍာရီဟာ နှစ်ရာပေါင်းများစွာ လက်ဆင့်ကမ်း ပြောလာခဲ့ကြတယ်။"
       }
     ]
+  },
+  {
+    "word": "传统",
+    "pinyin": "chuántǒng",
+    "english": "tradition; traditional",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "窗帘",
+    "pinyin": "chuānglián",
+    "english": "window curtain",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "闯",
+    "pinyin": "chuǎng",
+    "english": "rush; break through; to temper oneself (by battling difficulties)",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "创造",
+    "pinyin": "chuàngzào",
+    "english": "create; bring about; creativity",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "吹",
+    "pinyin": "chuī",
+    "english": "to blow; to blast; to puff",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "词汇",
+    "pinyin": "cíhuì",
+    "english": "vocabulary",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "辞职",
+    "pinyin": "cízhí",
+    "english": "resign from a position",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "此外",
+    "pinyin": "cǐwài",
+    "english": "besides; in addition; moreover",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "次要",
+    "pinyin": "cìyào",
+    "english": "secondary; less important",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "刺激",
+    "pinyin": "cìjī",
+    "english": "exciting; provoke; irritate",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "匆忙",
+    "pinyin": "cōngmáng",
+    "english": "hasty; hurried",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "从此",
+    "pinyin": "cóngcǐ",
+    "english": "from now on; since then",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "从而",
+    "pinyin": "cóng'ér",
+    "english": "thus; thereby; as a result",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "从前",
+    "pinyin": "cóngqián",
+    "english": "previously; formerly; in the past",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "从事",
+    "pinyin": "cóngshì",
+    "english": "go for; engage in; deal with",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "粗糙",
+    "pinyin": "cūcāo",
+    "english": "coarse",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "促进",
+    "pinyin": "cùjìn",
+    "english": "promote (an idea or cause); to advance",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "促使",
+    "pinyin": "cùshǐ",
+    "english": "to urge; impel; to cause; to push",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "醋",
+    "pinyin": "cù",
+    "english": "vinegar",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "催",
+    "pinyin": "cuī",
+    "english": "to press; to urge; to hurry",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "存在",
+    "pinyin": "cúnzài",
+    "english": "to exist; to be",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "措施",
+    "pinyin": "cuòshī",
+    "english": "measure; step (to be taken)",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "答应",
+    "pinyin": "dāying",
+    "english": "to respond; to promise; to answer; agree",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "达到",
+    "pinyin": "dádào",
+    "english": "achieve; attain; to reach",
+    "burmese": "",
+    "level": 5,
+    "examples": []
+  },
+  {
+    "word": "打工",
+    "pinyin": "dǎgōng",
+    "english": "work a part time job; (regional) do manual labor; do odd jobs",
+    "burmese": "",
+    "level": 5,
+    "examples": []
   }
 ];
 
