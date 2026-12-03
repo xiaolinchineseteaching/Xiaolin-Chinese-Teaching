@@ -6883,6 +6883,657 @@ const quizBank={
     "example": "我正在学习“声音”这个词。",
     "level": 3
   }
+,
+  {
+    "q": "What does 世界 (shìjiè) mean?",
+    "options": [
+      "world",
+      "sun",
+      "leg",
+      "first; early; before"
+    ],
+    "answer": 0,
+    "why": "世界 (shìjiè) means world.",
+    "example": "我每天都在学习世界。",
+    "level": 3
+  },
+  {
+    "q": "What does 试 (shì) mean?",
+    "options": [
+      "special; especially; particular",
+      "complete; accomplish; fulfill",
+      "believe; be convinced of",
+      "try; test; examination"
+    ],
+    "answer": 3,
+    "why": "试 (shì) means try; test; examination.",
+    "example": "我每天都在学习试。",
+    "level": 3
+  },
+  {
+    "q": "What does 瘦 (shòu) mean?",
+    "options": [
+      "bowl; cup",
+      "banana",
+      "thin; lean; tight",
+      "ache; sore; hurt; love fondly"
+    ],
+    "answer": 2,
+    "why": "瘦 (shòu) means thin; lean; tight.",
+    "example": "我每天都在学习瘦。",
+    "level": 3
+  },
+  {
+    "q": "What does 叔叔 (shūshu) mean?",
+    "options": [
+      "direction; towards; turn to; face",
+      "father's younger brother; uncle",
+      "raise; heighten; improve",
+      "ten thousand"
+    ],
+    "answer": 1,
+    "why": "叔叔 (shūshu) means father's younger brother; uncle.",
+    "example": "我每天都在学习叔叔。",
+    "level": 3
+  },
+  {
+    "q": "What does 舒服 (shūfu) mean?",
+    "options": [
+      "comfortable; feeling well",
+      "physical education; sports",
+      "forget",
+      "be like; resemble; appearance; appear"
+    ],
+    "answer": 0,
+    "why": "舒服 (shūfu) means comfortable; feeling well.",
+    "example": "我每天都在学习舒服。",
+    "level": 3
+  },
+  {
+    "q": "What does 树 (shù) mean?",
+    "options": [
+      "sweet",
+      "for; because of; to; for the sake of",
+      "be careful",
+      "tree"
+    ],
+    "answer": 3,
+    "why": "树 (shù) means tree.",
+    "example": "我每天都在学习树。",
+    "level": 3
+  },
+  {
+    "q": "What does 数学 (shùxué) mean?",
+    "options": [
+      "in order to; for the sake of",
+      "school principal; headmaster; president",
+      "mathematics",
+      "strip; measure word for long thin objects; item"
+    ],
+    "answer": 2,
+    "why": "数学 (shùxué) means mathematics.",
+    "example": "我每天都在学习数学。",
+    "level": 3
+  },
+  {
+    "q": "What does 刷牙 (shuāyá) mean?",
+    "options": [
+      "news",
+      "brush one's teeth",
+      "colleague; co-worker",
+      "position; location; polite measure word for people"
+    ],
+    "answer": 1,
+    "why": "刷牙 (shuāyá) means brush one's teeth.",
+    "example": "我每天都在学习刷牙。",
+    "level": 3
+  },
+  {
+    "q": "What does 双 (shuāng) mean?",
+    "options": [
+      "two; double; measure word for pairs",
+      "agree; consent; approve",
+      "culture; civilization",
+      "fresh; new; novel"
+    ],
+    "answer": 0,
+    "why": "双 (shuāng) means two; double; measure word for pairs.",
+    "example": "我每天都在学习双。",
+    "level": 3
+  },
+  {
+    "q": "What does 水平 (shuǐpíng) mean?",
+    "options": [
+      "hair on the head",
+      "west; Kangxi radical 146",
+      "credit card",
+      "level; standard; horizontal"
+    ],
+    "answer": 3,
+    "why": "水平 (shuǐpíng) means level; standard; horizontal.",
+    "example": "我每天都在学习水平。",
+    "level": 3
+  },
+  {
+    "q": "What does 司机 (sījī) mean?",
+    "options": [
+      "habit; be accustomed to; usual practice",
+      "suitcase; trunk",
+      "driver; chauffeur",
+      "sudden; abrupt"
+    ],
+    "answer": 2,
+    "why": "司机 (sījī) means driver; chauffeur.",
+    "example": "我每天都在学习司机。",
+    "level": 3
+  },
+  {
+    "q": "What does 太阳 (tàiyáng) mean?",
+    "options": [
+      "panda",
+      "sun",
+      "library",
+      "toilet; lavatory; washroom"
+    ],
+    "answer": 1,
+    "why": "太阳 (tàiyáng) means sun.",
+    "example": "我每天都在学习太阳。",
+    "level": 3
+  },
+  {
+    "q": "What does 特别 (tèbié) mean?",
+    "options": [
+      "special; especially; particular",
+      "leg",
+      "bathe; take a bath or shower",
+      "need; want; demand"
+    ],
+    "answer": 0,
+    "why": "特别 (tèbié) means special; especially; particular.",
+    "example": "我每天都在学习特别。",
+    "level": 3
+  },
+  {
+    "q": "What does 疼 (téng) mean?",
+    "options": [
+      "complete; accomplish; fulfill",
+      "summer",
+      "world",
+      "ache; sore; hurt; love fondly"
+    ],
+    "answer": 3,
+    "why": "疼 (téng) means ache; sore; hurt; love fondly.",
+    "example": "我每天都在学习疼。",
+    "level": 3
+  },
+  {
+    "q": "What does 提高 (tígāo) mean?",
+    "options": [
+      "first; early; before",
+      "try; test; examination",
+      "raise; heighten; improve",
+      "bowl; cup"
+    ],
+    "answer": 2,
+    "why": "提高 (tígāo) means raise; heighten; improve.",
+    "example": "我每天都在学习提高。",
+    "level": 3
+  },
+  {
+    "q": "What does 体育 (tǐyù) mean?",
+    "options": [
+      "thin; lean; tight",
+      "physical education; sports",
+      "ten thousand",
+      "believe; be convinced of"
+    ],
+    "answer": 1,
+    "why": "体育 (tǐyù) means physical education; sports.",
+    "example": "我每天都在学习体育。",
+    "level": 3
+  },
+  {
+    "q": "What does 甜 (tián) mean?",
+    "options": [
+      "sweet",
+      "forget",
+      "banana",
+      "father's younger brother; uncle"
+    ],
+    "answer": 0,
+    "why": "甜 (tián) means sweet.",
+    "example": "我每天都在学习甜。",
+    "level": 3
+  },
+  {
+    "q": "What does 条 (tiáo) mean?",
+    "options": [
+      "for; because of; to; for the sake of",
+      "direction; towards; turn to; face",
+      "comfortable; feeling well",
+      "strip; measure word for long thin objects; item"
+    ],
+    "answer": 3,
+    "why": "条 (tiáo) means strip; measure word for long thin objects; item.",
+    "example": "我每天都在学习条。",
+    "level": 3
+  },
+  {
+    "q": "What does 同事 (tóngshì) mean?",
+    "options": [
+      "be like; resemble; appearance; appear",
+      "tree",
+      "colleague; co-worker",
+      "in order to; for the sake of"
+    ],
+    "answer": 2,
+    "why": "同事 (tóngshì) means colleague; co-worker.",
+    "example": "我每天都在学习同事。",
+    "level": 3
+  },
+  {
+    "q": "What does 同意 (tóngyì) mean?",
+    "options": [
+      "mathematics",
+      "agree; consent; approve",
+      "position; location; polite measure word for people",
+      "be careful"
+    ],
+    "answer": 1,
+    "why": "同意 (tóngyì) means agree; consent; approve.",
+    "example": "我每天都在学习同意。",
+    "level": 3
+  },
+  {
+    "q": "What does 头发 (tóufa) mean?",
+    "options": [
+      "hair on the head",
+      "culture; civilization",
+      "school principal; headmaster; president",
+      "brush one's teeth"
+    ],
+    "answer": 0,
+    "why": "头发 (tóufa) means hair on the head.",
+    "example": "我每天都在学习头发。",
+    "level": 3
+  },
+  {
+    "q": "What does 突然 (tūrán) mean?",
+    "options": [
+      "west; Kangxi radical 146",
+      "news",
+      "two; double; measure word for pairs",
+      "sudden; abrupt"
+    ],
+    "answer": 3,
+    "why": "突然 (tūrán) means sudden; abrupt.",
+    "example": "我每天都在学习突然。",
+    "level": 3
+  },
+  {
+    "q": "What does 图书馆 (túshūguǎn) mean?",
+    "options": [
+      "fresh; new; novel",
+      "level; standard; horizontal",
+      "library",
+      "habit; be accustomed to; usual practice"
+    ],
+    "answer": 2,
+    "why": "图书馆 (túshūguǎn) means library.",
+    "example": "我每天都在学习图书馆。",
+    "level": 3
+  },
+  {
+    "q": "What does 腿 (tuǐ) mean?",
+    "options": [
+      "driver; chauffeur",
+      "leg",
+      "toilet; lavatory; washroom",
+      "credit card"
+    ],
+    "answer": 1,
+    "why": "腿 (tuǐ) means leg.",
+    "example": "我每天都在学习腿。",
+    "level": 3
+  },
+  {
+    "q": "What does 完成 (wánchéng) mean?",
+    "options": [
+      "complete; accomplish; fulfill",
+      "bathe; take a bath or shower",
+      "suitcase; trunk",
+      "sun"
+    ],
+    "answer": 0,
+    "why": "完成 (wánchéng) means complete; accomplish; fulfill.",
+    "example": "我每天都在学习完成。",
+    "level": 3
+  },
+  {
+    "q": "What does 碗 (wǎn) mean?",
+    "options": [
+      "summer",
+      "panda",
+      "special; especially; particular",
+      "bowl; cup"
+    ],
+    "answer": 3,
+    "why": "碗 (wǎn) means bowl; cup.",
+    "example": "我每天都在学习碗。",
+    "level": 3
+  },
+  {
+    "q": "What does 万 (wàn) mean?",
+    "options": [
+      "need; want; demand",
+      "ache; sore; hurt; love fondly",
+      "ten thousand",
+      "first; early; before"
+    ],
+    "answer": 2,
+    "why": "万 (wàn) means ten thousand.",
+    "example": "我每天都在学习万。",
+    "level": 3
+  },
+  {
+    "q": "What does 忘记 (wàngjì) mean?",
+    "options": [
+      "raise; heighten; improve",
+      "forget",
+      "believe; be convinced of",
+      "world"
+    ],
+    "answer": 1,
+    "why": "忘记 (wàngjì) means forget.",
+    "example": "我每天都在学习忘记。",
+    "level": 3
+  },
+  {
+    "q": "What does 为 (wèi) mean?",
+    "options": [
+      "for; because of; to; for the sake of",
+      "banana",
+      "try; test; examination",
+      "physical education; sports"
+    ],
+    "answer": 0,
+    "why": "为 (wèi) means for; because of; to; for the sake of.",
+    "example": "我每天都在学习为。",
+    "level": 3
+  },
+  {
+    "q": "What does 为了 (wèile) mean?",
+    "options": [
+      "direction; towards; turn to; face",
+      "thin; lean; tight",
+      "sweet",
+      "in order to; for the sake of"
+    ],
+    "answer": 3,
+    "why": "为了 (wèile) means in order to; for the sake of.",
+    "example": "我每天都在学习为了。",
+    "level": 3
+  },
+  {
+    "q": "What does 位 (wèi) mean?",
+    "options": [
+      "father's younger brother; uncle",
+      "strip; measure word for long thin objects; item",
+      "position; location; polite measure word for people",
+      "be like; resemble; appearance; appear"
+    ],
+    "answer": 2,
+    "why": "位 (wèi) means position; location; polite measure word for people.",
+    "example": "我每天都在学习位。",
+    "level": 3
+  },
+  {
+    "q": "What does 文化 (wénhuà) mean?",
+    "options": [
+      "colleague; co-worker",
+      "culture; civilization",
+      "be careful",
+      "comfortable; feeling well"
+    ],
+    "answer": 1,
+    "why": "文化 (wénhuà) means culture; civilization.",
+    "example": "我每天都在学习文化。",
+    "level": 3
+  },
+  {
+    "q": "What does 西 (xī) mean?",
+    "options": [
+      "west; Kangxi radical 146",
+      "school principal; headmaster; president",
+      "tree",
+      "agree; consent; approve"
+    ],
+    "answer": 0,
+    "why": "西 (xī) means west; Kangxi radical 146.",
+    "example": "我每天都在学习西。",
+    "level": 3
+  },
+  {
+    "q": "What does 习惯 (xíguàn) mean?",
+    "options": [
+      "news",
+      "mathematics",
+      "hair on the head",
+      "habit; be accustomed to; usual practice"
+    ],
+    "answer": 3,
+    "why": "习惯 (xíguàn) means habit; be accustomed to; usual practice.",
+    "example": "我每天都在学习习惯。",
+    "level": 3
+  },
+  {
+    "q": "What does 洗手间 (xǐshǒujiān) mean?",
+    "options": [
+      "brush one's teeth",
+      "sudden; abrupt",
+      "toilet; lavatory; washroom",
+      "fresh; new; novel"
+    ],
+    "answer": 2,
+    "why": "洗手间 (xǐshǒujiān) means toilet; lavatory; washroom.",
+    "example": "我每天都在学习洗手间。",
+    "level": 3
+  },
+  {
+    "q": "What does 洗澡 (xǐzǎo) mean?",
+    "options": [
+      "library",
+      "bathe; take a bath or shower",
+      "credit card",
+      "two; double; measure word for pairs"
+    ],
+    "answer": 1,
+    "why": "洗澡 (xǐzǎo) means bathe; take a bath or shower.",
+    "example": "我每天都在学习洗澡。",
+    "level": 3
+  },
+  {
+    "q": "What does 夏 (xià) mean?",
+    "options": [
+      "summer",
+      "suitcase; trunk",
+      "level; standard; horizontal",
+      "leg"
+    ],
+    "answer": 0,
+    "why": "夏 (xià) means summer.",
+    "example": "我每天都在学习夏。",
+    "level": 3
+  },
+  {
+    "q": "What does 先 (xiān) mean?",
+    "options": [
+      "panda",
+      "driver; chauffeur",
+      "complete; accomplish; fulfill",
+      "first; early; before"
+    ],
+    "answer": 3,
+    "why": "先 (xiān) means first; early; before.",
+    "example": "我每天都在学习先。",
+    "level": 3
+  },
+  {
+    "q": "What does 相信 (xiāngxìn) mean?",
+    "options": [
+      "sun",
+      "bowl; cup",
+      "believe; be convinced of",
+      "need; want; demand"
+    ],
+    "answer": 2,
+    "why": "相信 (xiāngxìn) means believe; be convinced of.",
+    "example": "我每天都在学习相信。",
+    "level": 3
+  },
+  {
+    "q": "What does 香蕉 (xiāngjiāo) mean?",
+    "options": [
+      "ten thousand",
+      "banana",
+      "world",
+      "special; especially; particular"
+    ],
+    "answer": 1,
+    "why": "香蕉 (xiāngjiāo) means banana.",
+    "example": "我每天都在学习香蕉。",
+    "level": 3
+  },
+  {
+    "q": "What does 向 (xiàng) mean?",
+    "options": [
+      "direction; towards; turn to; face",
+      "try; test; examination",
+      "ache; sore; hurt; love fondly",
+      "forget"
+    ],
+    "answer": 0,
+    "why": "向 (xiàng) means direction; towards; turn to; face.",
+    "example": "我每天都在学习向。",
+    "level": 3
+  },
+  {
+    "q": "What does 像 (xiàng) mean?",
+    "options": [
+      "thin; lean; tight",
+      "raise; heighten; improve",
+      "for; because of; to; for the sake of",
+      "be like; resemble; appearance; appear"
+    ],
+    "answer": 3,
+    "why": "像 (xiàng) means be like; resemble; appearance; appear.",
+    "example": "我每天都在学习像。",
+    "level": 3
+  },
+  {
+    "q": "What does 小心 (xiǎoxīn) mean?",
+    "options": [
+      "physical education; sports",
+      "in order to; for the sake of",
+      "be careful",
+      "father's younger brother; uncle"
+    ],
+    "answer": 2,
+    "why": "小心 (xiǎoxīn) means be careful.",
+    "example": "我每天都在学习小心。",
+    "level": 3
+  },
+  {
+    "q": "What does 校长 (xiàozhǎng) mean?",
+    "options": [
+      "position; location; polite measure word for people",
+      "school principal; headmaster; president",
+      "comfortable; feeling well",
+      "sweet"
+    ],
+    "answer": 1,
+    "why": "校长 (xiàozhǎng) means school principal; headmaster; president.",
+    "example": "我每天都在学习校长。",
+    "level": 3
+  },
+  {
+    "q": "What does 新闻 (xīnwén) mean?",
+    "options": [
+      "news",
+      "tree",
+      "strip; measure word for long thin objects; item",
+      "culture; civilization"
+    ],
+    "answer": 0,
+    "why": "新闻 (xīnwén) means news.",
+    "example": "我每天都在学习新闻。",
+    "level": 3
+  },
+  {
+    "q": "What does 新鲜 (xīnxiān) mean?",
+    "options": [
+      "mathematics",
+      "colleague; co-worker",
+      "west; Kangxi radical 146",
+      "fresh; new; novel"
+    ],
+    "answer": 3,
+    "why": "新鲜 (xīnxiān) means fresh; new; novel.",
+    "example": "我每天都在学习新鲜。",
+    "level": 3
+  },
+  {
+    "q": "What does 信用卡 (xìnyòngkǎ) mean?",
+    "options": [
+      "agree; consent; approve",
+      "habit; be accustomed to; usual practice",
+      "credit card",
+      "brush one's teeth"
+    ],
+    "answer": 2,
+    "why": "信用卡 (xìnyòngkǎ) means credit card.",
+    "example": "我每天都在学习信用卡。",
+    "level": 3
+  },
+  {
+    "q": "What does 行李箱 (xínglǐxiāng) mean?",
+    "options": [
+      "toilet; lavatory; washroom",
+      "suitcase; trunk",
+      "two; double; measure word for pairs",
+      "hair on the head"
+    ],
+    "answer": 1,
+    "why": "行李箱 (xínglǐxiāng) means suitcase; trunk.",
+    "example": "我每天都在学习行李箱。",
+    "level": 3
+  },
+  {
+    "q": "What does 熊猫 (xióngmāo) mean?",
+    "options": [
+      "panda",
+      "level; standard; horizontal",
+      "sudden; abrupt",
+      "bathe; take a bath or shower"
+    ],
+    "answer": 0,
+    "why": "熊猫 (xióngmāo) means panda.",
+    "example": "我每天都在学习熊猫。",
+    "level": 3
+  },
+  {
+    "q": "What does 需要 (xūyào) mean?",
+    "options": [
+      "driver; chauffeur",
+      "library",
+      "summer",
+      "need; want; demand"
+    ],
+    "answer": 3,
+    "why": "需要 (xūyào) means need; want; demand.",
+    "example": "我每天都在学习需要。",
+    "level": 3
+  }
 ],
   "tf": [
     {
@@ -10065,6 +10716,307 @@ const quizBank={
     "why": "声音 means sound; voice.",
     "level": 3
   }
+,
+  {
+    "q": "“世界” (shìjiè) means “world”.",
+    "answer": 0,
+    "why": "世界 means world.",
+    "level": 3
+  },
+  {
+    "q": "“试” (shì) means “colleague; co-worker”.",
+    "answer": 1,
+    "why": "试 means try; test; examination, not colleague; co-worker.",
+    "level": 3
+  },
+  {
+    "q": "“瘦” (shòu) means “thin; lean; tight”.",
+    "answer": 0,
+    "why": "瘦 means thin; lean; tight.",
+    "level": 3
+  },
+  {
+    "q": "“叔叔” (shūshu) means “hair on the head”.",
+    "answer": 1,
+    "why": "叔叔 means father's younger brother; uncle, not hair on the head.",
+    "level": 3
+  },
+  {
+    "q": "“舒服” (shūfu) means “comfortable; feeling well”.",
+    "answer": 0,
+    "why": "舒服 means comfortable; feeling well.",
+    "level": 3
+  },
+  {
+    "q": "“树” (shù) means “library”.",
+    "answer": 1,
+    "why": "树 means tree, not library.",
+    "level": 3
+  },
+  {
+    "q": "“数学” (shùxué) means “mathematics”.",
+    "answer": 0,
+    "why": "数学 means mathematics.",
+    "level": 3
+  },
+  {
+    "q": "“刷牙” (shuāyá) means “complete; accomplish; fulfill”.",
+    "answer": 1,
+    "why": "刷牙 means brush one's teeth, not complete; accomplish; fulfill.",
+    "level": 3
+  },
+  {
+    "q": "“双” (shuāng) means “two; double; measure word for pairs”.",
+    "answer": 0,
+    "why": "双 means two; double; measure word for pairs.",
+    "level": 3
+  },
+  {
+    "q": "“水平” (shuǐpíng) means “ten thousand”.",
+    "answer": 1,
+    "why": "水平 means level; standard; horizontal, not ten thousand.",
+    "level": 3
+  },
+  {
+    "q": "“司机” (sījī) means “driver; chauffeur”.",
+    "answer": 0,
+    "why": "司机 means driver; chauffeur.",
+    "level": 3
+  },
+  {
+    "q": "“太阳” (tàiyáng) means “for; because of; to; for the sake of”.",
+    "answer": 1,
+    "why": "太阳 means sun, not for; because of; to; for the sake of.",
+    "level": 3
+  },
+  {
+    "q": "“特别” (tèbié) means “special; especially; particular”.",
+    "answer": 0,
+    "why": "特别 means special; especially; particular.",
+    "level": 3
+  },
+  {
+    "q": "“疼” (téng) means “position; location; polite measure word for people”.",
+    "answer": 1,
+    "why": "疼 means ache; sore; hurt; love fondly, not position; location; polite measure word for people.",
+    "level": 3
+  },
+  {
+    "q": "“提高” (tígāo) means “raise; heighten; improve”.",
+    "answer": 0,
+    "why": "提高 means raise; heighten; improve.",
+    "level": 3
+  },
+  {
+    "q": "“体育” (tǐyù) means “west; Kangxi radical 146”.",
+    "answer": 1,
+    "why": "体育 means physical education; sports, not west; Kangxi radical 146.",
+    "level": 3
+  },
+  {
+    "q": "“甜” (tián) means “sweet”.",
+    "answer": 0,
+    "why": "甜 means sweet.",
+    "level": 3
+  },
+  {
+    "q": "“条” (tiáo) means “toilet; lavatory; washroom”.",
+    "answer": 1,
+    "why": "条 means strip; measure word for long thin objects; item, not toilet; lavatory; washroom.",
+    "level": 3
+  },
+  {
+    "q": "“同事” (tóngshì) means “colleague; co-worker”.",
+    "answer": 0,
+    "why": "同事 means colleague; co-worker.",
+    "level": 3
+  },
+  {
+    "q": "“同意” (tóngyì) means “summer”.",
+    "answer": 1,
+    "why": "同意 means agree; consent; approve, not summer.",
+    "level": 3
+  },
+  {
+    "q": "“头发” (tóufa) means “hair on the head”.",
+    "answer": 0,
+    "why": "头发 means hair on the head.",
+    "level": 3
+  },
+  {
+    "q": "“突然” (tūrán) means “believe; be convinced of”.",
+    "answer": 1,
+    "why": "突然 means sudden; abrupt, not believe; be convinced of.",
+    "level": 3
+  },
+  {
+    "q": "“图书馆” (túshūguǎn) means “library”.",
+    "answer": 0,
+    "why": "图书馆 means library.",
+    "level": 3
+  },
+  {
+    "q": "“腿” (tuǐ) means “direction; towards; turn to; face”.",
+    "answer": 1,
+    "why": "腿 means leg, not direction; towards; turn to; face.",
+    "level": 3
+  },
+  {
+    "q": "“完成” (wánchéng) means “complete; accomplish; fulfill”.",
+    "answer": 0,
+    "why": "完成 means complete; accomplish; fulfill.",
+    "level": 3
+  },
+  {
+    "q": "“碗” (wǎn) means “be careful”.",
+    "answer": 1,
+    "why": "碗 means bowl; cup, not be careful.",
+    "level": 3
+  },
+  {
+    "q": "“万” (wàn) means “ten thousand”.",
+    "answer": 0,
+    "why": "万 means ten thousand.",
+    "level": 3
+  },
+  {
+    "q": "“忘记” (wàngjì) means “news”.",
+    "answer": 1,
+    "why": "忘记 means forget, not news.",
+    "level": 3
+  },
+  {
+    "q": "“为” (wèi) means “for; because of; to; for the sake of”.",
+    "answer": 0,
+    "why": "为 means for; because of; to; for the sake of.",
+    "level": 3
+  },
+  {
+    "q": "“为了” (wèile) means “credit card”.",
+    "answer": 1,
+    "why": "为了 means in order to; for the sake of, not credit card.",
+    "level": 3
+  },
+  {
+    "q": "“位” (wèi) means “position; location; polite measure word for people”.",
+    "answer": 0,
+    "why": "位 means position; location; polite measure word for people.",
+    "level": 3
+  },
+  {
+    "q": "“文化” (wénhuà) means “panda”.",
+    "answer": 1,
+    "why": "文化 means culture; civilization, not panda.",
+    "level": 3
+  },
+  {
+    "q": "“西” (xī) means “west; Kangxi radical 146”.",
+    "answer": 0,
+    "why": "西 means west; Kangxi radical 146.",
+    "level": 3
+  },
+  {
+    "q": "“习惯” (xíguàn) means “world”.",
+    "answer": 1,
+    "why": "习惯 means habit; be accustomed to; usual practice, not world.",
+    "level": 3
+  },
+  {
+    "q": "“洗手间” (xǐshǒujiān) means “toilet; lavatory; washroom”.",
+    "answer": 0,
+    "why": "洗手间 means toilet; lavatory; washroom.",
+    "level": 3
+  },
+  {
+    "q": "“洗澡” (xǐzǎo) means “thin; lean; tight”.",
+    "answer": 1,
+    "why": "洗澡 means bathe; take a bath or shower, not thin; lean; tight.",
+    "level": 3
+  },
+  {
+    "q": "“夏” (xià) means “summer”.",
+    "answer": 0,
+    "why": "夏 means summer.",
+    "level": 3
+  },
+  {
+    "q": "“先” (xiān) means “comfortable; feeling well”.",
+    "answer": 1,
+    "why": "先 means first; early; before, not comfortable; feeling well.",
+    "level": 3
+  },
+  {
+    "q": "“相信” (xiāngxìn) means “believe; be convinced of”.",
+    "answer": 0,
+    "why": "相信 means believe; be convinced of.",
+    "level": 3
+  },
+  {
+    "q": "“香蕉” (xiāngjiāo) means “mathematics”.",
+    "answer": 1,
+    "why": "香蕉 means banana, not mathematics.",
+    "level": 3
+  },
+  {
+    "q": "“向” (xiàng) means “direction; towards; turn to; face”.",
+    "answer": 0,
+    "why": "向 means direction; towards; turn to; face.",
+    "level": 3
+  },
+  {
+    "q": "“像” (xiàng) means “two; double; measure word for pairs”.",
+    "answer": 1,
+    "why": "像 means be like; resemble; appearance; appear, not two; double; measure word for pairs.",
+    "level": 3
+  },
+  {
+    "q": "“小心” (xiǎoxīn) means “be careful”.",
+    "answer": 0,
+    "why": "小心 means be careful.",
+    "level": 3
+  },
+  {
+    "q": "“校长” (xiàozhǎng) means “driver; chauffeur”.",
+    "answer": 1,
+    "why": "校长 means school principal; headmaster; president, not driver; chauffeur.",
+    "level": 3
+  },
+  {
+    "q": "“新闻” (xīnwén) means “news”.",
+    "answer": 0,
+    "why": "新闻 means news.",
+    "level": 3
+  },
+  {
+    "q": "“新鲜” (xīnxiān) means “special; especially; particular”.",
+    "answer": 1,
+    "why": "新鲜 means fresh; new; novel, not special; especially; particular.",
+    "level": 3
+  },
+  {
+    "q": "“信用卡” (xìnyòngkǎ) means “credit card”.",
+    "answer": 0,
+    "why": "信用卡 means credit card.",
+    "level": 3
+  },
+  {
+    "q": "“行李箱” (xínglǐxiāng) means “raise; heighten; improve”.",
+    "answer": 1,
+    "why": "行李箱 means suitcase; trunk, not raise; heighten; improve.",
+    "level": 3
+  },
+  {
+    "q": "“熊猫” (xióngmāo) means “panda”.",
+    "answer": 0,
+    "why": "熊猫 means panda.",
+    "level": 3
+  },
+  {
+    "q": "“需要” (xūyào) means “sweet”.",
+    "answer": 1,
+    "why": "需要 means need; want; demand, not sweet.",
+    "level": 3
+  }
 ],
   "matching": [
     {
@@ -13059,6 +14011,267 @@ const quizBank={
       ]
     ],
     "why": "如果 = if; in the event that; 伞 = umbrella; parasol; 上网 = go online; surf the web; 生气 = angry; mad; 声音 = sound; voice.",
+    "level": 3
+  }
+,
+  {
+    "pairs": [
+      [
+        "世界",
+        "world"
+      ],
+      [
+        "试",
+        "try; test; examination"
+      ],
+      [
+        "瘦",
+        "thin; lean; tight"
+      ],
+      [
+        "叔叔",
+        "father's younger brother; uncle"
+      ],
+      [
+        "舒服",
+        "comfortable; feeling well"
+      ]
+    ],
+    "why": "世界 = world; 试 = try; test; examination; 瘦 = thin; lean; tight; 叔叔 = father's younger brother; uncle; 舒服 = comfortable; feeling well.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "树",
+        "tree"
+      ],
+      [
+        "数学",
+        "mathematics"
+      ],
+      [
+        "刷牙",
+        "brush one's teeth"
+      ],
+      [
+        "双",
+        "two; double; measure word for pairs"
+      ],
+      [
+        "水平",
+        "level; standard; horizontal"
+      ]
+    ],
+    "why": "树 = tree; 数学 = mathematics; 刷牙 = brush one's teeth; 双 = two; double; measure word for pairs; 水平 = level; standard; horizontal.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "司机",
+        "driver; chauffeur"
+      ],
+      [
+        "太阳",
+        "sun"
+      ],
+      [
+        "特别",
+        "special; especially; particular"
+      ],
+      [
+        "疼",
+        "ache; sore; hurt; love fondly"
+      ],
+      [
+        "提高",
+        "raise; heighten; improve"
+      ]
+    ],
+    "why": "司机 = driver; chauffeur; 太阳 = sun; 特别 = special; especially; particular; 疼 = ache; sore; hurt; love fondly; 提高 = raise; heighten; improve.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "体育",
+        "physical education; sports"
+      ],
+      [
+        "甜",
+        "sweet"
+      ],
+      [
+        "条",
+        "strip; measure word for long thin objects; item"
+      ],
+      [
+        "同事",
+        "colleague; co-worker"
+      ],
+      [
+        "同意",
+        "agree; consent; approve"
+      ]
+    ],
+    "why": "体育 = physical education; sports; 甜 = sweet; 条 = strip; measure word for long thin objects; item; 同事 = colleague; co-worker; 同意 = agree; consent; approve.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "头发",
+        "hair on the head"
+      ],
+      [
+        "突然",
+        "sudden; abrupt"
+      ],
+      [
+        "图书馆",
+        "library"
+      ],
+      [
+        "腿",
+        "leg"
+      ],
+      [
+        "完成",
+        "complete; accomplish; fulfill"
+      ]
+    ],
+    "why": "头发 = hair on the head; 突然 = sudden; abrupt; 图书馆 = library; 腿 = leg; 完成 = complete; accomplish; fulfill.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "碗",
+        "bowl; cup"
+      ],
+      [
+        "万",
+        "ten thousand"
+      ],
+      [
+        "忘记",
+        "forget"
+      ],
+      [
+        "为",
+        "for; because of; to; for the sake of"
+      ],
+      [
+        "为了",
+        "in order to; for the sake of"
+      ]
+    ],
+    "why": "碗 = bowl; cup; 万 = ten thousand; 忘记 = forget; 为 = for; because of; to; for the sake of; 为了 = in order to; for the sake of.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "位",
+        "position; location; polite measure word for people"
+      ],
+      [
+        "文化",
+        "culture; civilization"
+      ],
+      [
+        "西",
+        "west; Kangxi radical 146"
+      ],
+      [
+        "习惯",
+        "habit; be accustomed to; usual practice"
+      ],
+      [
+        "洗手间",
+        "toilet; lavatory; washroom"
+      ]
+    ],
+    "why": "位 = position; location; polite measure word for people; 文化 = culture; civilization; 西 = west; Kangxi radical 146; 习惯 = habit; be accustomed to; usual practice; 洗手间 = toilet; lavatory; washroom.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "洗澡",
+        "bathe; take a bath or shower"
+      ],
+      [
+        "夏",
+        "summer"
+      ],
+      [
+        "先",
+        "first; early; before"
+      ],
+      [
+        "相信",
+        "believe; be convinced of"
+      ],
+      [
+        "香蕉",
+        "banana"
+      ]
+    ],
+    "why": "洗澡 = bathe; take a bath or shower; 夏 = summer; 先 = first; early; before; 相信 = believe; be convinced of; 香蕉 = banana.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "向",
+        "direction; towards; turn to; face"
+      ],
+      [
+        "像",
+        "be like; resemble; appearance; appear"
+      ],
+      [
+        "小心",
+        "be careful"
+      ],
+      [
+        "校长",
+        "school principal; headmaster; president"
+      ],
+      [
+        "新闻",
+        "news"
+      ]
+    ],
+    "why": "向 = direction; towards; turn to; face; 像 = be like; resemble; appearance; appear; 小心 = be careful; 校长 = school principal; headmaster; president; 新闻 = news.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "新鲜",
+        "fresh; new; novel"
+      ],
+      [
+        "信用卡",
+        "credit card"
+      ],
+      [
+        "行李箱",
+        "suitcase; trunk"
+      ],
+      [
+        "熊猫",
+        "panda"
+      ],
+      [
+        "需要",
+        "need; want; demand"
+      ]
+    ],
+    "why": "新鲜 = fresh; new; novel; 信用卡 = credit card; 行李箱 = suitcase; trunk; 熊猫 = panda; 需要 = need; want; demand.",
     "level": 3
   }
 ],
@@ -17510,6 +18723,129 @@ const quizBank={
     ],
     "answer": "外面下雨了，带上伞。",
     "why": "It is raining outside; take an umbrella.",
+    "level": 3
+  }
+,
+  {
+    "words": [
+      "我",
+      "相信",
+      "你",
+      "。"
+    ],
+    "answer": "我相信你。",
+    "why": "I believe you.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "每天",
+      "刷牙",
+      "两次",
+      "。"
+    ],
+    "answer": "我每天刷牙两次。",
+    "why": "I brush my teeth twice every day.",
+    "level": 3
+  },
+  {
+    "words": [
+      "太阳",
+      "今天",
+      "特别",
+      "大",
+      "。"
+    ],
+    "answer": "太阳今天特别大。",
+    "why": "The sun is especially bright today.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "小心",
+      "开车",
+      "。"
+    ],
+    "answer": "请小心开车。",
+    "why": "Please drive carefully.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "需要",
+      "一张",
+      "信用卡",
+      "。"
+    ],
+    "answer": "我需要一张信用卡。",
+    "why": "I need a credit card.",
+    "level": 3
+  },
+  {
+    "words": [
+      "他",
+      "在",
+      "图书馆",
+      "学习",
+      "。"
+    ],
+    "answer": "他在图书馆学习。",
+    "why": "He studies in the library.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我们",
+      "已经",
+      "完成",
+      "作业",
+      "了",
+      "。"
+    ],
+    "answer": "我们已经完成作业了。",
+    "why": "We have already finished the homework.",
+    "level": 3
+  },
+  {
+    "words": [
+      "夏天",
+      "我",
+      "喜欢",
+      "吃",
+      "香蕉",
+      "。"
+    ],
+    "answer": "夏天我喜欢吃香蕉。",
+    "why": "I like eating bananas in summer.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "把",
+      "行李箱",
+      "放在",
+      "这里",
+      "。"
+    ],
+    "answer": "请把行李箱放在这里。",
+    "why": "Please put the suitcase here.",
+    "level": 3
+  },
+  {
+    "words": [
+      "这个",
+      "问题",
+      "需要",
+      "特别",
+      "注意",
+      "。"
+    ],
+    "answer": "这个问题需要特别注意。",
+    "why": "This problem needs special attention.",
     "level": 3
   }
 ]
