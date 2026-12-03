@@ -29151,6 +29151,956 @@ const vocabulary=[
       "burmese": "ဒီရုပ်ရှင်ကို လူငယ်ဒါရိုက်တာတစ်ယောက်က ရိုက်ကူးထားတာပါ။"
     }
   ]
+},
+{
+  "word": "导致",
+  "pinyin": "dǎozhì",
+  "english": "lead to; cause",
+  "burmese": "ဖြစ်စေသည်",
+  "level": 5,
+  "example": "这场大雨导致了交通堵塞。",
+  "examplePinyin": "Zhè chǎng dàyǔ dǎozhì le jiāotōng dǔsè.",
+  "exampleEnglish": "The heavy rain caused a traffic jam.",
+  "exampleBurmese": "ဒီမိုးသည်းထန်မှုကြောင့် ယာဉ်ကြောပိတ်ဆို့မှု ဖြစ်ပွားခဲ့တယ်။",
+  "examples": [
+    {
+      "chinese": "这场大雨导致了交通堵塞。",
+      "pinyin": "Zhè chǎng dàyǔ dǎozhì le jiāotōng dǔsè.",
+      "english": "The heavy rain caused a traffic jam.",
+      "burmese": "ဒီမိုးသည်းထန်မှုကြောင့် ယာဉ်ကြောပိတ်ဆို့မှု ဖြစ်ပွားခဲ့တယ်။"
+    }
+  ]
+},
+{
+  "word": "岛屿",
+  "pinyin": "dǎoyǔ",
+  "english": "islands",
+  "burmese": "ကျွန်းများ",
+  "level": 5,
+  "example": "这些岛屿风景优美。",
+  "examplePinyin": "Zhèxiē dǎoyǔ fēngjǐng yōuměi.",
+  "exampleEnglish": "The scenery on these islands is beautiful.",
+  "exampleBurmese": "ဒီကျွန်းတွေမှာ ရှုခင်းလှပတယ်။",
+  "examples": [
+    {
+      "chinese": "这些岛屿风景优美。",
+      "pinyin": "Zhèxiē dǎoyǔ fēngjǐng yōuměi.",
+      "english": "The scenery on these islands is beautiful.",
+      "burmese": "ဒီကျွန်းတွေမှာ ရှုခင်းလှပတယ်။"
+    }
+  ]
+},
+{
+  "word": "倒霉",
+  "pinyin": "dǎoméi",
+  "english": "have bad luck",
+  "burmese": "ကံဆိုးသည်",
+  "level": 5,
+  "example": "今天真倒霉，出门就下雨了。",
+  "examplePinyin": "Jīntiān zhēn dǎoméi, chūmén jiù xiàyǔ le.",
+  "exampleEnglish": "I'm unlucky today; it rained as soon as I went out.",
+  "exampleBurmese": "ဒီနေ့ တကယ်ကံဆိုးတယ်၊ အပြင်ထွက်တာနဲ့ မိုးရွာလာတယ်။",
+  "examples": [
+    {
+      "chinese": "今天真倒霉，出门就下雨了。",
+      "pinyin": "Jīntiān zhēn dǎoméi, chūmén jiù xiàyǔ le.",
+      "english": "I'm unlucky today; it rained as soon as I went out.",
+      "burmese": "ဒီနေ့ တကယ်ကံဆိုးတယ်၊ အပြင်ထွက်တာနဲ့ မိုးရွာလာတယ်။"
+    }
+  ]
+},
+{
+  "word": "到达",
+  "pinyin": "dàodá",
+  "english": "reach; arrive",
+  "burmese": "ရောက်ရှိသည်",
+  "level": 5,
+  "example": "我们下午三点到达北京。",
+  "examplePinyin": "Wǒmen xiàwǔ sān diǎn dàodá Běijīng.",
+  "exampleEnglish": "We will arrive in Beijing at three in the afternoon.",
+  "exampleBurmese": "ကျွန်တော်တို့ ညနေသုံးနာရီမှာ ပေကျင်းကို ရောက်မယ်။",
+  "examples": [
+    {
+      "chinese": "我们下午三点到达北京。",
+      "pinyin": "Wǒmen xiàwǔ sān diǎn dàodá Běijīng.",
+      "english": "We will arrive in Beijing at three in the afternoon.",
+      "burmese": "ကျွန်တော်တို့ ညနေသုံးနာရီမှာ ပေကျင်းကို ရောက်မယ်။"
+    }
+  ]
+},
+{
+  "word": "道德",
+  "pinyin": "dàodé",
+  "english": "morals; morality; ethics",
+  "burmese": "ကိုယ်ကျင့်တရား; ကျင့်ဝတ်",
+  "level": 5,
+  "example": "我们应该遵守社会道德。",
+  "examplePinyin": "Wǒmen yīnggāi zūnshǒu shèhuì dàodé.",
+  "exampleEnglish": "We should observe social ethics.",
+  "exampleBurmese": "လူမှုကျင့်ဝတ်တွေကို လိုက်နာသင့်တယ်။",
+  "examples": [
+    {
+      "chinese": "我们应该遵守社会道德。",
+      "pinyin": "Wǒmen yīnggāi zūnshǒu shèhuì dàodé.",
+      "english": "We should observe social ethics.",
+      "burmese": "လူမှုကျင့်ဝတ်တွေကို လိုက်နာသင့်တယ်။"
+    }
+  ]
+},
+{
+  "word": "道理",
+  "pinyin": "dàolǐ",
+  "english": "reason; sense; argument",
+  "burmese": "အကြောင်းပြချက်; ဆင်ခြင်တုံတရား",
+  "level": 5,
+  "example": "他说的话很有道理。",
+  "examplePinyin": "Tā shuō de huà hěn yǒu dàolǐ.",
+  "exampleEnglish": "What he says makes a lot of sense.",
+  "exampleBurmese": "သူပြောတာမှာ အကြောင်းပြချက် ခိုင်လုံတယ်။",
+  "examples": [
+    {
+      "chinese": "他说的话很有道理。",
+      "pinyin": "Tā shuō de huà hěn yǒu dàolǐ.",
+      "english": "What he says makes a lot of sense.",
+      "burmese": "သူပြောတာမှာ အကြောင်းပြချက် ခိုင်လုံတယ်။"
+    }
+  ]
+},
+{
+  "word": "登记",
+  "pinyin": "dēngjì",
+  "english": "register; check in; enroll",
+  "burmese": "မှတ်ပုံတင်သည်; စာရင်းသွင်းသည်",
+  "level": 5,
+  "example": "请先到前台登记。",
+  "examplePinyin": "Qǐng xiān dào qiántái dēngjì.",
+  "exampleEnglish": "Please register at the front desk first.",
+  "exampleBurmese": "ဧည့်ကြိုကောင်တာမှာ အရင်ဆုံး စာရင်းသွင်းပါ။",
+  "examples": [
+    {
+      "chinese": "请先到前台登记。",
+      "pinyin": "Qǐng xiān dào qiántái dēngjì.",
+      "english": "Please register at the front desk first.",
+      "burmese": "ဧည့်ကြိုကောင်တာမှာ အရင်ဆုံး စာရင်းသွင်းပါ။"
+    }
+  ]
+},
+{
+  "word": "等待",
+  "pinyin": "děngdài",
+  "english": "wait for; expect",
+  "burmese": "စောင့်ဆိုင်းသည်",
+  "level": 5,
+  "example": "我在车站等待朋友。",
+  "examplePinyin": "Wǒ zài chēzhàn děngdài péngyou.",
+  "exampleEnglish": "I'm waiting for a friend at the station.",
+  "exampleBurmese": "ကျွန်တော် ဘူတာရုံမှာ သူငယ်ချင်းကို စောင့်နေတယ်။",
+  "examples": [
+    {
+      "chinese": "我在车站等待朋友。",
+      "pinyin": "Wǒ zài chēzhàn děngdài péngyou.",
+      "english": "I'm waiting for a friend at the station.",
+      "burmese": "ကျွန်တော် ဘူတာရုံမှာ သူငယ်ချင်းကို စောင့်နေတယ်။"
+    }
+  ]
+},
+{
+  "word": "等于",
+  "pinyin": "děngyú",
+  "english": "(math) equal to",
+  "burmese": "ညီမျှသည်",
+  "level": 5,
+  "example": "三加二等于五。",
+  "examplePinyin": "Sān jiā èr děngyú wǔ.",
+  "exampleEnglish": "Three plus two equals five.",
+  "exampleBurmese": "သုံးပေါင်းနှစ်သည် ငါးနှင့် ညီမျှသည်။",
+  "examples": [
+    {
+      "chinese": "三加二等于五。",
+      "pinyin": "Sān jiā èr děngyú wǔ.",
+      "english": "Three plus two equals five.",
+      "burmese": "သုံးပေါင်းနှစ်သည် ငါးနှင့် ညီမျှသည်။"
+    }
+  ]
+},
+{
+  "word": "滴",
+  "pinyin": "dī",
+  "english": "drip; drop; measure word for drops",
+  "burmese": "တစ်စက်ချင်းကျသည်; အရည်တစ်စက်",
+  "level": 5,
+  "example": "雨水一滴一滴地落下来。",
+  "examplePinyin": "Yǔshuǐ yì dī yì dī de luò xiàlái.",
+  "exampleEnglish": "Raindrops are falling one by one.",
+  "exampleBurmese": "မိုးရေတွေ တစ်စက်ပြီးတစ်စက် ကျလာတယ်။",
+  "examples": [
+    {
+      "chinese": "雨水一滴一滴地落下来。",
+      "pinyin": "Yǔshuǐ yì dī yì dī de luò xiàlái.",
+      "english": "Raindrops are falling one by one.",
+      "burmese": "မိုးရေတွေ တစ်စက်ပြီးတစ်စက် ကျလာတယ်။"
+    }
+  ]
+},
+{
+  "word": "的确",
+  "pinyin": "díquè",
+  "english": "really; indeed",
+  "burmese": "အမှန်တကယ်; တကယ်ပင်",
+  "level": 5,
+  "example": "这本书的确很有意思。",
+  "examplePinyin": "Zhè běn shū díquè hěn yǒu yìsi.",
+  "exampleEnglish": "This book is indeed very interesting.",
+  "exampleBurmese": "ဒီစာအုပ်က တကယ်ပဲ စိတ်ဝင်စားဖို့ကောင်းတယ်။",
+  "examples": [
+    {
+      "chinese": "这本书的确很有意思。",
+      "pinyin": "Zhè běn shū díquè hěn yǒu yìsi.",
+      "english": "This book is indeed very interesting.",
+      "burmese": "ဒီစာအုပ်က တကယ်ပဲ စိတ်ဝင်စားဖို့ကောင်းတယ်။"
+    }
+  ]
+},
+{
+  "word": "敌人",
+  "pinyin": "dírén",
+  "english": "enemy",
+  "burmese": "ရန်သူ",
+  "level": 5,
+  "example": "我们不能低估敌人的力量。",
+  "examplePinyin": "Wǒmen bù néng dīgū dírén de lìliàng.",
+  "exampleEnglish": "We must not underestimate the enemy's strength.",
+  "exampleBurmese": "ရန်သူရဲ့အင်အားကို လျှော့တွက်လို့မရဘူး။",
+  "examples": [
+    {
+      "chinese": "我们不能低估敌人的力量。",
+      "pinyin": "Wǒmen bù néng dīgū dírén de lìliàng.",
+      "english": "We must not underestimate the enemy's strength.",
+      "burmese": "ရန်သူရဲ့အင်အားကို လျှော့တွက်လို့မရဘူး။"
+    }
+  ]
+},
+{
+  "word": "地道",
+  "pinyin": "dìdao",
+  "english": "authentic; genuine; (dìdào) tunnel",
+  "burmese": "စစ်မှန်သော; ဒေသစစ်; ဥမင်လှိုဏ်ခေါင်း",
+  "level": 5,
+  "example": "这家餐厅的北京烤鸭很地道。",
+  "examplePinyin": "Zhè jiā cāntīng de Běijīng kǎoyā hěn dìdao.",
+  "exampleEnglish": "This restaurant's Peking duck is very authentic.",
+  "exampleBurmese": "ဒီဆိုင်ရဲ့ ပေကျင်းဘဲကင်က ဒေသစစ်အရသာရှိတယ်။",
+  "examples": [
+    {
+      "chinese": "这家餐厅的北京烤鸭很地道。",
+      "pinyin": "Zhè jiā cāntīng de Běijīng kǎoyā hěn dìdao.",
+      "english": "This restaurant's Peking duck is very authentic.",
+      "burmese": "ဒီဆိုင်ရဲ့ ပေကျင်းဘဲကင်က ဒေသစစ်အရသာရှိတယ်။"
+    }
+  ]
+},
+{
+  "word": "地理",
+  "pinyin": "dìlǐ",
+  "english": "geography",
+  "burmese": "ပထဝီဝင်",
+  "level": 5,
+  "example": "我从小就对地理很感兴趣。",
+  "examplePinyin": "Wǒ cóng xiǎo jiù duì dìlǐ hěn gǎn xìngqù.",
+  "exampleEnglish": "I've been interested in geography since childhood.",
+  "exampleBurmese": "ကျွန်တော် ငယ်ငယ်ကတည်းက ပထဝီဝင်ကို စိတ်ဝင်စားတယ်။",
+  "examples": [
+    {
+      "chinese": "我从小就对地理很感兴趣。",
+      "pinyin": "Wǒ cóng xiǎo jiù duì dìlǐ hěn gǎn xìngqù.",
+      "english": "I've been interested in geography since childhood.",
+      "burmese": "ကျွန်တော် ငယ်ငယ်ကတည်းက ပထဝီဝင်ကို စိတ်ဝင်စားတယ်။"
+    }
+  ]
+},
+{
+  "word": "地区",
+  "pinyin": "dìqū",
+  "english": "area; region; district",
+  "burmese": "ဒေသ; နယ်မြေ",
+  "level": 5,
+  "example": "这个地区冬天比较冷。",
+  "examplePinyin": "Zhège dìqū dōngtiān bǐjiào lěng.",
+  "exampleEnglish": "This region is relatively cold in winter.",
+  "exampleBurmese": "ဒီဒေသမှာ ဆောင်းရာသီဆို အတော်အေးတယ်။",
+  "examples": [
+    {
+      "chinese": "这个地区冬天比较冷。",
+      "pinyin": "Zhège dìqū dōngtiān bǐjiào lěng.",
+      "english": "This region is relatively cold in winter.",
+      "burmese": "ဒီဒေသမှာ ဆောင်းရာသီဆို အတော်အေးတယ်။"
+    }
+  ]
+},
+{
+  "word": "地毯",
+  "pinyin": "dìtǎn",
+  "english": "carpet; rug",
+  "burmese": "ကော်ဇော",
+  "level": 5,
+  "example": "客厅里铺着一块红色地毯。",
+  "examplePinyin": "Kètīng lǐ pūzhe yí kuài hóngsè dìtǎn.",
+  "exampleEnglish": "There is a red carpet in the living room.",
+  "exampleBurmese": "ဧည့်ခန်းထဲမှာ အနီရောင်ကော်ဇောတစ်ချပ် ခင်းထားတယ်။",
+  "examples": [
+    {
+      "chinese": "客厅里铺着一块红色地毯。",
+      "pinyin": "Kètīng lǐ pūzhe yí kuài hóngsè dìtǎn.",
+      "english": "There is a red carpet in the living room.",
+      "burmese": "ဧည့်ခန်းထဲမှာ အနီရောင်ကော်ဇောတစ်ချပ် ခင်းထားတယ်။"
+    }
+  ]
+},
+{
+  "word": "地位",
+  "pinyin": "dìwèi",
+  "english": "position; status",
+  "burmese": "အဆင့်အတန်း; ရာထူး",
+  "level": 5,
+  "example": "教育在社会发展中有重要地位。",
+  "examplePinyin": "Jiàoyù zài shèhuì fāzhǎn zhōng yǒu zhòngyào dìwèi.",
+  "exampleEnglish": "Education has an important place in social development.",
+  "exampleBurmese": "လူမှုဖွံ့ဖြိုးတိုးတက်မှုမှာ ပညာရေးက အရေးပါတဲ့ အခန်းကဏ္ဍရှိတယ်။",
+  "examples": [
+    {
+      "chinese": "教育在社会发展中有重要地位。",
+      "pinyin": "Jiàoyù zài shèhuì fāzhǎn zhōng yǒu zhòngyào dìwèi.",
+      "english": "Education has an important place in social development.",
+      "burmese": "လူမှုဖွံ့ဖြိုးတိုးတက်မှုမှာ ပညာရေးက အရေးပါတဲ့ အခန်းကဏ္ဍရှိတယ်။"
+    }
+  ]
+},
+{
+  "word": "地震",
+  "pinyin": "dìzhèn",
+  "english": "earthquake",
+  "burmese": "မြေငလျင်",
+  "level": 5,
+  "example": "地震发生时，应该马上离开建筑物。",
+  "examplePinyin": "Dìzhèn fāshēng shí, yīnggāi mǎshàng líkāi jiànzhùwù.",
+  "exampleEnglish": "When an earthquake occurs, leave the building immediately.",
+  "exampleBurmese": "မြေငလျင်လှုပ်တဲ့အခါ အဆောက်အအုံထဲကနေ ချက်ချင်းထွက်ပါ။",
+  "examples": [
+    {
+      "chinese": "地震发生时，应该马上离开建筑物。",
+      "pinyin": "Dìzhèn fāshēng shí, yīnggāi mǎshàng líkāi jiànzhùwù.",
+      "english": "When an earthquake occurs, leave the building immediately.",
+      "burmese": "မြေငလျင်လှုပ်တဲ့အခါ အဆောက်အအုံထဲကနေ ချက်ချင်းထွက်ပါ။"
+    }
+  ]
+},
+{
+  "word": "递",
+  "pinyin": "dì",
+  "english": "hand over; pass; give",
+  "burmese": "လက်ဆင့်ကမ်းပေးသည်; ပေးအပ်သည်",
+  "level": 5,
+  "example": "请把这份文件递给经理。",
+  "examplePinyin": "Qǐng bǎ zhè fèn wénjiàn dì gěi jīnglǐ.",
+  "exampleEnglish": "Please hand this document to the manager.",
+  "exampleBurmese": "ဒီစာရွက်စာတမ်းကို မန်နေဂျာဆီ ပေးပို့ပေးပါ။",
+  "examples": [
+    {
+      "chinese": "请把这份文件递给经理。",
+      "pinyin": "Qǐng bǎ zhè fèn wénjiàn dì gěi jīnglǐ.",
+      "english": "Please hand this document to the manager.",
+      "burmese": "ဒီစာရွက်စာတမ်းကို မန်နေဂျာဆီ ပေးပို့ပေးပါ။"
+    }
+  ]
+},
+{
+  "word": "点心",
+  "pinyin": "diǎnxin",
+  "english": "dim sum; light refreshments; snacks",
+  "burmese": "မုန့်ပဲသရေစာ; အဆာပြေမုန့်",
+  "level": 5,
+  "example": "下午我们一起吃点心吧。",
+  "examplePinyin": "Xiàwǔ wǒmen yìqǐ chī diǎnxin ba.",
+  "exampleEnglish": "Let's have some snacks together this afternoon.",
+  "exampleBurmese": "ဒီနေ့ညနေ အတူတူ အဆာပြေမုန့်စားကြရအောင်။",
+  "examples": [
+    {
+      "chinese": "下午我们一起吃点心吧。",
+      "pinyin": "Xiàwǔ wǒmen yìqǐ chī diǎnxin ba.",
+      "english": "Let's have some snacks together this afternoon.",
+      "burmese": "ဒီနေ့ညနေ အတူတူ အဆာပြေမုန့်စားကြရအောင်။"
+    }
+  ]
+},
+{
+  "word": "电池",
+  "pinyin": "diànchí",
+  "english": "battery",
+  "burmese": "ဓာတ်ခဲ; ဘက်ထရီ",
+  "level": 5,
+  "example": "遥控器的电池没电了。",
+  "examplePinyin": "Yáokòngqì de diànchí méi diàn le.",
+  "exampleEnglish": "The remote control's batteries are dead.",
+  "exampleBurmese": "ရီမုဒ်ကွန်ထရိုးရဲ့ ဓာတ်ခဲကုန်သွားပြီ။",
+  "examples": [
+    {
+      "chinese": "遥控器的电池没电了。",
+      "pinyin": "Yáokòngqì de diànchí méi diàn le.",
+      "english": "The remote control's batteries are dead.",
+      "burmese": "ရီမုဒ်ကွန်ထရိုးရဲ့ ဓာတ်ခဲကုန်သွားပြီ။"
+    }
+  ]
+},
+{
+  "word": "电台",
+  "pinyin": "diàntái",
+  "english": "transceiver; broadcasting station",
+  "burmese": "ရေဒီယိုအသံလွှင့်ဌာန; ဆက်သွယ်ရေးစက်",
+  "level": 5,
+  "example": "我每天早上听这个电台的新闻。",
+  "examplePinyin": "Wǒ měitiān zǎoshang tīng zhège diàntái de xīnwén.",
+  "exampleEnglish": "I listen to this radio station's news every morning.",
+  "exampleBurmese": "ကျွန်တော် မနက်တိုင်း ဒီရေဒီယိုဌာနရဲ့ သတင်းကို နားထောင်တယ်။",
+  "examples": [
+    {
+      "chinese": "我每天早上听这个电台的新闻。",
+      "pinyin": "Wǒ měitiān zǎoshang tīng zhège diàntái de xīnwén.",
+      "english": "I listen to this radio station's news every morning.",
+      "burmese": "ကျွန်တော် မနက်တိုင်း ဒီရေဒီယိုဌာနရဲ့ သတင်းကို နားထောင်တယ်။"
+    }
+  ]
+},
+{
+  "word": "钓",
+  "pinyin": "diào",
+  "english": "fish; go fishing",
+  "burmese": "ငါးမျှားသည်",
+  "level": 5,
+  "example": "爷爷喜欢在河边钓鱼。",
+  "examplePinyin": "Yéye xǐhuan zài hébiān diào yú.",
+  "exampleEnglish": "Grandpa likes fishing by the river.",
+  "exampleBurmese": "အဘိုးက မြစ်ကမ်းဘေးမှာ ငါးမျှားရတာ ကြိုက်တယ်။",
+  "examples": [
+    {
+      "chinese": "爷爷喜欢在河边钓鱼。",
+      "pinyin": "Yéye xǐhuan zài hébiān diào yú.",
+      "english": "Grandpa likes fishing by the river.",
+      "burmese": "အဘိုးက မြစ်ကမ်းဘေးမှာ ငါးမျှားရတာ ကြိုက်တယ်။"
+    }
+  ]
+},
+{
+  "word": "顶",
+  "pinyin": "dǐng",
+  "english": "top; roof; carry on head; prop up; measure word for hats",
+  "burmese": "ထိပ်; ခေါင်မိုး; ခေါင်းပေါ်တင်သည်; ဦးထုပ်တစ်လုံး",
+  "level": 5,
+  "example": "他头上戴着一顶帽子。",
+  "examplePinyin": "Tā tóu shàng dàizhe yì dǐng màozi.",
+  "exampleEnglish": "He is wearing a hat.",
+  "exampleBurmese": "သူ ခေါင်းပေါ်မှာ ဦးထုပ်တစ်လုံး ဆောင်းထားတယ်။",
+  "examples": [
+    {
+      "chinese": "他头上戴着一顶帽子。",
+      "pinyin": "Tā tóu shàng dàizhe yì dǐng màozi.",
+      "english": "He is wearing a hat.",
+      "burmese": "သူ ခေါင်းပေါ်မှာ ဦးထုပ်တစ်လုံး ဆောင်းထားတယ်။"
+    }
+  ]
+},
+{
+  "word": "动画片",
+  "pinyin": "dònghuàpiàn",
+  "english": "animated film; cartoon",
+  "burmese": "ကာတွန်းရုပ်ရှင်",
+  "level": 5,
+  "example": "孩子们喜欢看动画片。",
+  "examplePinyin": "Háizimen xǐhuan kàn dònghuàpiàn.",
+  "exampleEnglish": "Children like watching cartoons.",
+  "exampleBurmese": "ကလေးတွေက ကာတွန်းရုပ်ရှင်ကြည့်ရတာ ကြိုက်ကြတယ်။",
+  "examples": [
+    {
+      "chinese": "孩子们喜欢看动画片。",
+      "pinyin": "Háizimen xǐhuan kàn dònghuàpiàn.",
+      "english": "Children like watching cartoons.",
+      "burmese": "ကလေးတွေက ကာတွန်းရုပ်ရှင်ကြည့်ရတာ ကြိုက်ကြတယ်။"
+    }
+  ]
+},
+{
+  "word": "冻",
+  "pinyin": "dòng",
+  "english": "freeze; be frozen",
+  "burmese": "အေးခဲသည်; ခဲသွားသည်",
+  "level": 5,
+  "example": "天气太冷，水都冻成冰了。",
+  "examplePinyin": "Tiānqì tài lěng, shuǐ dōu dòng chéng bīng le.",
+  "exampleEnglish": "It was so cold that the water froze.",
+  "exampleBurmese": "ရာသီဥတုအရမ်းအေးလို့ ရေတွေ ရေခဲဖြစ်သွားတယ်။",
+  "examples": [
+    {
+      "chinese": "天气太冷，水都冻成冰了。",
+      "pinyin": "Tiānqì tài lěng, shuǐ dōu dòng chéng bīng le.",
+      "english": "It was so cold that the water froze.",
+      "burmese": "ရာသီဥတုအရမ်းအေးလို့ ရေတွေ ရေခဲဖြစ်သွားတယ်။"
+    }
+  ]
+},
+{
+  "word": "洞",
+  "pinyin": "dòng",
+  "english": "cave; hole",
+  "burmese": "ဂူ; အပေါက်",
+  "level": 5,
+  "example": "山上有一个很深的洞。",
+  "examplePinyin": "Shān shàng yǒu yí ge hěn shēn de dòng.",
+  "exampleEnglish": "There is a very deep cave on the mountain.",
+  "exampleBurmese": "တောင်ပေါ်မှာ အရမ်းနက်တဲ့ ဂူတစ်ဂူရှိတယ်။",
+  "examples": [
+    {
+      "chinese": "山上有一个很深的洞。",
+      "pinyin": "Shān shàng yǒu yí ge hěn shēn de dòng.",
+      "english": "There is a very deep cave on the mountain.",
+      "burmese": "တောင်ပေါ်မှာ အရမ်းနက်တဲ့ ဂူတစ်ဂူရှိတယ်။"
+    }
+  ]
+},
+{
+  "word": "豆腐",
+  "pinyin": "dòufu",
+  "english": "tofu; bean curd",
+  "burmese": "တို့ဖူး",
+  "level": 5,
+  "example": "这家店的麻婆豆腐很好吃。",
+  "examplePinyin": "Zhè jiā diàn de mápó dòufu hěn hǎochī.",
+  "exampleEnglish": "The mapo tofu here is delicious.",
+  "exampleBurmese": "ဒီဆိုင်ရဲ့ မာပိုတို့ဖူးက အရမ်းစားကောင်းတယ်။",
+  "examples": [
+    {
+      "chinese": "这家店的麻婆豆腐很好吃。",
+      "pinyin": "Zhè jiā diàn de mápó dòufu hěn hǎochī.",
+      "english": "The mapo tofu here is delicious.",
+      "burmese": "ဒီဆိုင်ရဲ့ မာပိုတို့ဖူးက အရမ်းစားကောင်းတယ်။"
+    }
+  ]
+},
+{
+  "word": "逗",
+  "pinyin": "dòu",
+  "english": "tease; amuse; stay; stop; funny",
+  "burmese": "စနောက်သည်; ရယ်မောစေသည်",
+  "level": 5,
+  "example": "弟弟讲笑话逗大家开心。",
+  "examplePinyin": "Dìdi jiǎng xiàohua dòu dàjiā kāixīn.",
+  "exampleEnglish": "My younger brother tells jokes to make everyone laugh.",
+  "exampleBurmese": "ညီလေးက လူတိုင်းပျော်အောင် ဟာသတွေ ပြောတယ်။",
+  "examples": [
+    {
+      "chinese": "弟弟讲笑话逗大家开心。",
+      "pinyin": "Dìdi jiǎng xiàohua dòu dàjiā kāixīn.",
+      "english": "My younger brother tells jokes to make everyone laugh.",
+      "burmese": "ညီလေးက လူတိုင်းပျော်အောင် ဟာသတွေ ပြောတယ်။"
+    }
+  ]
+},
+{
+  "word": "独立",
+  "pinyin": "dúlì",
+  "english": "independent",
+  "burmese": "လွတ်လပ်သော; ကိုယ်ပိုင်ရပ်တည်နိုင်သော",
+  "level": 5,
+  "example": "她大学毕业后开始独立生活。",
+  "examplePinyin": "Tā dàxué bìyè hòu kāishǐ dúlì shēnghuó.",
+  "exampleEnglish": "After graduating, she began living independently.",
+  "exampleBurmese": "တက္ကသိုလ်ပြီးတဲ့နောက် သူမ ကိုယ်ပိုင်လွတ်လပ်စွာ နေထိုင်ခဲ့တယ်။",
+  "examples": [
+    {
+      "chinese": "她大学毕业后开始独立生活。",
+      "pinyin": "Tā dàxué bìyè hòu kāishǐ dúlì shēnghuó.",
+      "english": "After graduating, she began living independently.",
+      "burmese": "တက္ကသိုလ်ပြီးတဲ့နောက် သူမ ကိုယ်ပိုင်လွတ်လပ်စွာ နေထိုင်ခဲ့တယ်။"
+    }
+  ]
+},
+{
+  "word": "独特",
+  "pinyin": "dútè",
+  "english": "unique; distinctive",
+  "burmese": "ထူးခြားသော; ကိုယ်ပိုင်လက္ခဏာရှိသော",
+  "level": 5,
+  "example": "每个地方都有独特的文化。",
+  "examplePinyin": "Měi ge dìfang dōu yǒu dútè de wénhuà.",
+  "exampleEnglish": "Every place has its own unique culture.",
+  "exampleBurmese": "နေရာတိုင်းမှာ ကိုယ်ပိုင်ထူးခြားတဲ့ ယဉ်ကျေးမှုရှိတယ်။",
+  "examples": [
+    {
+      "chinese": "每个地方都有独特的文化。",
+      "pinyin": "Měi ge dìfang dōu yǒu dútè de wénhuà.",
+      "english": "Every place has its own unique culture.",
+      "burmese": "နေရာတိုင်းမှာ ကိုယ်ပိုင်ထူးခြားတဲ့ ယဉ်ကျေးမှုရှိတယ်။"
+    }
+  ]
+},
+{
+  "word": "度过",
+  "pinyin": "dùguò",
+  "english": "spend; pass (time)",
+  "burmese": "အချိန်ကုန်ဆုံးသည်; ဖြတ်သန်းသည်",
+  "level": 5,
+  "example": "我们在海边度过了一个愉快的周末。",
+  "examplePinyin": "Wǒmen zài hǎibiān dùguò le yí ge yúkuài de zhōumò.",
+  "exampleEnglish": "We spent a pleasant weekend by the sea.",
+  "exampleBurmese": "ကျွန်တော်တို့ ပင်လယ်ကမ်းခြေမှာ ပျော်ရွှင်စရာ ပိတ်ရက်ကို ဖြတ်သန်းခဲ့တယ်။",
+  "examples": [
+    {
+      "chinese": "我们在海边度过了一个愉快的周末。",
+      "pinyin": "Wǒmen zài hǎibiān dùguò le yí ge yúkuài de zhōumò.",
+      "english": "We spent a pleasant weekend by the sea.",
+      "burmese": "ကျွန်တော်တို့ ပင်လယ်ကမ်းခြေမှာ ပျော်ရွှင်စရာ ပိတ်ရက်ကို ဖြတ်သန်းခဲ့တယ်။"
+    }
+  ]
+},
+{
+  "word": "断",
+  "pinyin": "duàn",
+  "english": "break; decide; absolutely (usually negative)",
+  "burmese": "ကျိုးသည်; ပြတ်တောက်သည်; လုံးဝ",
+  "level": 5,
+  "example": "电话突然断了。",
+  "examplePinyin": "Diànhuà tūrán duàn le.",
+  "exampleEnglish": "The phone call was suddenly cut off.",
+  "exampleBurmese": "ဖုန်းလိုင်းက ရုတ်တရက် ပြတ်သွားတယ်။",
+  "examples": [
+    {
+      "chinese": "电话突然断了。",
+      "pinyin": "Diànhuà tūrán duàn le.",
+      "english": "The phone call was suddenly cut off.",
+      "burmese": "ဖုန်းလိုင်းက ရုတ်တရက် ပြတ်သွားတယ်။"
+    }
+  ]
+},
+{
+  "word": "堆",
+  "pinyin": "duī",
+  "english": "pile; heap; stack; crowd",
+  "burmese": "ပုံ; အပုံ; စုပုံသည်",
+  "level": 5,
+  "example": "桌子上堆着很多书。",
+  "examplePinyin": "Zhuōzi shàng duīzhe hěn duō shū.",
+  "exampleEnglish": "Many books are piled on the table.",
+  "exampleBurmese": "စားပွဲပေါ်မှာ စာအုပ်တွေ အများကြီး ပုံထားတယ်။",
+  "examples": [
+    {
+      "chinese": "桌子上堆着很多书。",
+      "pinyin": "Zhuōzi shàng duīzhe hěn duō shū.",
+      "english": "Many books are piled on the table.",
+      "burmese": "စားပွဲပေါ်မှာ စာအုပ်တွေ အများကြီး ပုံထားတယ်။"
+    }
+  ]
+},
+{
+  "word": "对比",
+  "pinyin": "duìbǐ",
+  "english": "compare; contrast; comparison",
+  "burmese": "နှိုင်းယှဉ်သည်; ကွာခြားချက်ကို ဖော်ပြသည်",
+  "level": 5,
+  "example": "把这两种方法对比一下。",
+  "examplePinyin": "Bǎ zhè liǎng zhǒng fāngfǎ duìbǐ yíxià.",
+  "exampleEnglish": "Compare these two methods.",
+  "exampleBurmese": "ဒီနည်းလမ်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်ပါ။",
+  "examples": [
+    {
+      "chinese": "把这两种方法对比一下。",
+      "pinyin": "Bǎ zhè liǎng zhǒng fāngfǎ duìbǐ yíxià.",
+      "english": "Compare these two methods.",
+      "burmese": "ဒီနည်းလမ်းနှစ်ခုကို နှိုင်းယှဉ်ကြည့်ပါ။"
+    }
+  ]
+},
+{
+  "word": "对待",
+  "pinyin": "duìdài",
+  "english": "treat; deal with",
+  "burmese": "ဆက်ဆံသည်; ကိုင်တွယ်သည်",
+  "level": 5,
+  "example": "我们应该公平地对待每一个人。",
+  "examplePinyin": "Wǒmen yīnggāi gōngpíng de duìdài měi yí ge rén.",
+  "exampleEnglish": "We should treat everyone fairly.",
+  "exampleBurmese": "လူတိုင်းကို မျှမျှတတ ဆက်ဆံသင့်တယ်။",
+  "examples": [
+    {
+      "chinese": "我们应该公平地对待每一个人。",
+      "pinyin": "Wǒmen yīnggāi gōngpíng de duìdài měi yí ge rén.",
+      "english": "We should treat everyone fairly.",
+      "burmese": "လူတိုင်းကို မျှမျှတတ ဆက်ဆံသင့်တယ်။"
+    }
+  ]
+},
+{
+  "word": "对方",
+  "pinyin": "duìfāng",
+  "english": "the other party; counterpart",
+  "burmese": "တစ်ဖက်သူ; တစ်ဖက်အဖွဲ့",
+  "level": 5,
+  "example": "谈话时要认真听对方的意见。",
+  "examplePinyin": "Tánhuà shí yào rènzhēn tīng duìfāng de yìjiàn.",
+  "exampleEnglish": "Listen carefully to the other person's opinion.",
+  "exampleBurmese": "စကားပြောတဲ့အခါ တစ်ဖက်သူရဲ့အမြင်ကို သေချာနားထောင်ပါ။",
+  "examples": [
+    {
+      "chinese": "谈话时要认真听对方的意见。",
+      "pinyin": "Tánhuà shí yào rènzhēn tīng duìfāng de yìjiàn.",
+      "english": "Listen carefully to the other person's opinion.",
+      "burmese": "စကားပြောတဲ့အခါ တစ်ဖက်သူရဲ့အမြင်ကို သေချာနားထောင်ပါ။"
+    }
+  ]
+},
+{
+  "word": "对手",
+  "pinyin": "duìshǒu",
+  "english": "opponent; adversary; match",
+  "burmese": "ပြိုင်ဘက်; ရန်ဘက်",
+  "level": 5,
+  "example": "他是我在比赛中的强劲对手。",
+  "examplePinyin": "Tā shì wǒ zài bǐsài zhōng de qiángjìng duìshǒu.",
+  "exampleEnglish": "He is a strong opponent of mine.",
+  "exampleBurmese": "သူက ပြိုင်ပွဲမှာ ကျွန်တော့်ရဲ့ အင်အားကြီးတဲ့ ပြိုင်ဘက်ပါ။",
+  "examples": [
+    {
+      "chinese": "他是我在比赛中的强劲对手。",
+      "pinyin": "Tā shì wǒ zài bǐsài zhōng de qiángjìng duìshǒu.",
+      "english": "He is a strong opponent of mine.",
+      "burmese": "သူက ပြိုင်ပွဲမှာ ကျွန်တော့်ရဲ့ အင်အားကြီးတဲ့ ပြိုင်ဘက်ပါ။"
+    }
+  ]
+},
+{
+  "word": "对象",
+  "pinyin": "duìxiàng",
+  "english": "target; object; partner; boyfriend/girlfriend",
+  "burmese": "ပစ်မှတ်; အရာဝတ္ထု; ချစ်သူ",
+  "level": 5,
+  "example": "这项活动的对象是年轻人。",
+  "examplePinyin": "Zhè xiàng huódòng de duìxiàng shì niánqīng rén.",
+  "exampleEnglish": "The target group for this activity is young people.",
+  "exampleBurmese": "ဒီအစီအစဉ်ရဲ့ ရည်ရွယ်ထားတဲ့အုပ်စုက လူငယ်တွေပါ။",
+  "examples": [
+    {
+      "chinese": "这项活动的对象是年轻人。",
+      "pinyin": "Zhè xiàng huódòng de duìxiàng shì niánqīng rén.",
+      "english": "The target group for this activity is young people.",
+      "burmese": "ဒီအစီအစဉ်ရဲ့ ရည်ရွယ်ထားတဲ့အုပ်စုက လူငယ်တွေပါ။"
+    }
+  ]
+},
+{
+  "word": "兑换",
+  "pinyin": "duìhuàn",
+  "english": "exchange; convert (currencies)",
+  "burmese": "လဲလှယ်သည်; ငွေကြေးလဲလှယ်သည်",
+  "level": 5,
+  "example": "你可以在机场兑换外币。",
+  "examplePinyin": "Nǐ kěyǐ zài jīchǎng duìhuàn wàibì.",
+  "exampleEnglish": "You can exchange foreign currency at the airport.",
+  "exampleBurmese": "လေဆိပ်မှာ နိုင်ငံခြားငွေ လဲလှယ်နိုင်တယ်။",
+  "examples": [
+    {
+      "chinese": "你可以在机场兑换外币。",
+      "pinyin": "Nǐ kěyǐ zài jīchǎng duìhuàn wàibì.",
+      "english": "You can exchange foreign currency at the airport.",
+      "burmese": "လေဆိပ်မှာ နိုင်ငံခြားငွေ လဲလှယ်နိုင်တယ်။"
+    }
+  ]
+},
+{
+  "word": "吨",
+  "pinyin": "dūn",
+  "english": "ton",
+  "burmese": "တန် (အလေးချိန်ယူနစ်)",
+  "level": 5,
+  "example": "这辆卡车能装十吨货物。",
+  "examplePinyin": "Zhè liàng kǎchē néng zhuāng shí dūn huòwù.",
+  "exampleEnglish": "This truck can carry ten tons of goods.",
+  "exampleBurmese": "ဒီကုန်တင်ကားက ကုန်ပစ္စည်း ဆယ်တန် တင်နိုင်တယ်။",
+  "examples": [
+    {
+      "chinese": "这辆卡车能装十吨货物。",
+      "pinyin": "Zhè liàng kǎchē néng zhuāng shí dūn huòwù.",
+      "english": "This truck can carry ten tons of goods.",
+      "burmese": "ဒီကုန်တင်ကားက ကုန်ပစ္စည်း ဆယ်တန် တင်နိုင်တယ်။"
+    }
+  ]
+},
+{
+  "word": "蹲",
+  "pinyin": "dūn",
+  "english": "crouch; squat",
+  "burmese": "ထိုင်ချသည်; ဆောင့်ကြောင့်ထိုင်သည်",
+  "level": 5,
+  "example": "他蹲下来给小猫喂食。",
+  "examplePinyin": "Tā dūn xiàlái gěi xiǎomāo wèishí.",
+  "exampleEnglish": "He squatted down to feed the kitten.",
+  "exampleBurmese": "သူ ကြောင်လေးကို အစာကျွေးဖို့ ဆောင့်ကြောင့်ထိုင်လိုက်တယ်။",
+  "examples": [
+    {
+      "chinese": "他蹲下来给小猫喂食。",
+      "pinyin": "Tā dūn xiàlái gěi xiǎomāo wèishí.",
+      "english": "He squatted down to feed the kitten.",
+      "burmese": "သူ ကြောင်လေးကို အစာကျွေးဖို့ ဆောင့်ကြောင့်ထိုင်လိုက်တယ်။"
+    }
+  ]
+},
+{
+  "word": "顿",
+  "pinyin": "dùn",
+  "english": "pause; meal measure word; suddenly",
+  "burmese": "ခဏရပ်ခြင်း; အစားတစ်နပ်",
+  "level": 5,
+  "example": "我们一起吃了一顿丰盛的晚饭。",
+  "examplePinyin": "Wǒmen yìqǐ chī le yí dùn fēngshèng de wǎnfàn.",
+  "exampleEnglish": "We ate a hearty dinner together.",
+  "exampleBurmese": "ကျွန်တော်တို့ အတူတူ ညစာအဝဝ စားခဲ့ကြတယ်။",
+  "examples": [
+    {
+      "chinese": "我们一起吃了一顿丰盛的晚饭。",
+      "pinyin": "Wǒmen yìqǐ chī le yí dùn fēngshèng de wǎnfàn.",
+      "english": "We ate a hearty dinner together.",
+      "burmese": "ကျွန်တော်တို့ အတူတူ ညစာအဝဝ စားခဲ့ကြတယ်။"
+    }
+  ]
+},
+{
+  "word": "多亏",
+  "pinyin": "duōkuī",
+  "english": "thanks to; luckily",
+  "burmese": "ကျေးဇူးကြောင့်; ကံကောင်းထောက်မစွာ",
+  "level": 5,
+  "example": "多亏你的帮助，我才完成了工作。",
+  "examplePinyin": "Duōkuī nǐ de bāngzhù, wǒ cái wánchéng le gōngzuò.",
+  "exampleEnglish": "Thanks to your help, I finished the work.",
+  "exampleBurmese": "မင်းရဲ့အကူအညီကြောင့်ပဲ အလုပ်ကို ပြီးမြောက်နိုင်ခဲ့တာပါ။",
+  "examples": [
+    {
+      "chinese": "多亏你的帮助，我才完成了工作。",
+      "pinyin": "Duōkuī nǐ de bāngzhù, wǒ cái wánchéng le gōngzuò.",
+      "english": "Thanks to your help, I finished the work.",
+      "burmese": "မင်းရဲ့အကူအညီကြောင့်ပဲ အလုပ်ကို ပြီးမြောက်နိုင်ခဲ့တာပါ။"
+    }
+  ]
+},
+{
+  "word": "多余",
+  "pinyin": "duōyú",
+  "english": "unnecessary; superfluous; extra",
+  "burmese": "မလိုအပ်သော; ပိုလျှံသော",
+  "level": 5,
+  "example": "这些多余的东西可以送给别人。",
+  "examplePinyin": "Zhèxiē duōyú de dōngxi kěyǐ sòng gěi biérén.",
+  "exampleEnglish": "These extra things can be given to someone else.",
+  "exampleBurmese": "ဒီပိုနေတဲ့ပစ္စည်းတွေကို တခြားသူတွေကို ပေးလို့ရတယ်။",
+  "examples": [
+    {
+      "chinese": "这些多余的东西可以送给别人。",
+      "pinyin": "Zhèxiē duōyú de dōngxi kěyǐ sòng gěi biérén.",
+      "english": "These extra things can be given to someone else.",
+      "burmese": "ဒီပိုနေတဲ့ပစ္စည်းတွေကို တခြားသူတွေကို ပေးလို့ရတယ်။"
+    }
+  ]
+},
+{
+  "word": "朵",
+  "pinyin": "duǒ",
+  "english": "measure word for flowers and clouds",
+  "burmese": "ပန်းနှင့် တိမ်အတွက် ရေတွက်စကားလုံး",
+  "level": 5,
+  "example": "天上飘着几朵白云。",
+  "examplePinyin": "Tiān shàng piāozhe jǐ duǒ báiyún.",
+  "exampleEnglish": "A few white clouds are drifting across the sky.",
+  "exampleBurmese": "ကောင်းကင်မှာ တိမ်ဖြူလေးတချို့ လွင့်မျောနေတယ်။",
+  "examples": [
+    {
+      "chinese": "天上飘着几朵白云。",
+      "pinyin": "Tiān shàng piāozhe jǐ duǒ báiyún.",
+      "english": "A few white clouds are drifting across the sky.",
+      "burmese": "ကောင်းကင်မှာ တိမ်ဖြူလေးတချို့ လွင့်မျောနေတယ်။"
+    }
+  ]
+},
+{
+  "word": "躲藏",
+  "pinyin": "duǒcáng",
+  "english": "hide oneself; take cover",
+  "burmese": "ပုန်းအောင်းသည်; ခိုလှုံပုန်းကွယ်သည်",
+  "level": 5,
+  "example": "孩子们躲藏在树后面玩游戏。",
+  "examplePinyin": "Háizimen duǒcáng zài shù hòumiàn wán yóuxì.",
+  "exampleEnglish": "The children are playing by hiding behind the tree.",
+  "exampleBurmese": "ကလေးတွေက သစ်ပင်နောက်မှာ ပုန်းပြီး ကစားနေကြတယ်။",
+  "examples": [
+    {
+      "chinese": "孩子们躲藏在树后面玩游戏。",
+      "pinyin": "Háizimen duǒcáng zài shù hòumiàn wán yóuxì.",
+      "english": "The children are playing by hiding behind the tree.",
+      "burmese": "ကလေးတွေက သစ်ပင်နောက်မှာ ပုန်းပြီး ကစားနေကြတယ်။"
+    }
+  ]
+},
+{
+  "word": "恶劣",
+  "pinyin": "èliè",
+  "english": "vile; horrible; severe (conditions)",
+  "burmese": "ဆိုးရွားသော; အလွန်မကောင်းသော",
+  "level": 5,
+  "example": "恶劣的天气影响了航班。",
+  "examplePinyin": "Èliè de tiānqì yǐngxiǎng le hángbān.",
+  "exampleEnglish": "The bad weather affected the flights.",
+  "exampleBurmese": "ရာသီဥတုဆိုးရွားမှုက လေယာဉ်ခရီးစဉ်တွေကို ထိခိုက်စေခဲ့တယ်။",
+  "examples": [
+    {
+      "chinese": "恶劣的天气影响了航班。",
+      "pinyin": "Èliè de tiānqì yǐngxiǎng le hángbān.",
+      "english": "The bad weather affected the flights.",
+      "burmese": "ရာသီဥတုဆိုးရွားမှုက လေယာဉ်ခရီးစဉ်တွေကို ထိခိုက်စေခဲ့တယ်။"
+    }
+  ]
+},
+{
+  "word": "耳环",
+  "pinyin": "ěrhuán",
+  "english": "earring",
+  "burmese": "နားကပ်",
+  "level": 5,
+  "example": "她戴着一对漂亮的耳环。",
+  "examplePinyin": "Tā dàizhe yí duì piàoliang de ěrhuán.",
+  "exampleEnglish": "She is wearing a beautiful pair of earrings.",
+  "exampleBurmese": "သူမ နားကပ်လှလှတစ်စုံ ဆင်မြန်းထားတယ်။",
+  "examples": [
+    {
+      "chinese": "她戴着一对漂亮的耳环。",
+      "pinyin": "Tā dàizhe yí duì piàoliang de ěrhuán.",
+      "english": "She is wearing a beautiful pair of earrings.",
+      "burmese": "သူမ နားကပ်လှလှတစ်စုံ ဆင်မြန်းထားတယ်။"
+    }
+  ]
+},
+{
+  "word": "发表",
+  "pinyin": "fābiǎo",
+  "english": "publish; issue a statement; announce",
+  "burmese": "ထုတ်ဝေသည်; ကြေညာချက်ထုတ်ပြန်သည်; တင်ပြသည်",
+  "level": 5,
+  "example": "他在会议上发表了自己的看法。",
+  "examplePinyin": "Tā zài huìyì shàng fābiǎo le zìjǐ de kànfǎ.",
+  "exampleEnglish": "He expressed his views at the meeting.",
+  "exampleBurmese": "သူ အစည်းအဝေးမှာ သူ့အမြင်ကို တင်ပြခဲ့တယ်。",
+  "examples": [
+    {
+      "chinese": "他在会议上发表了自己的看法。",
+      "pinyin": "Tā zài huìyì shàng fābiǎo le zìjǐ de kànfǎ.",
+      "english": "He expressed his views at the meeting.",
+      "burmese": "သူ အစည်းအဝေးမှာ သူ့အမြင်ကို တင်ပြခဲ့တယ်。"
+    }
+  ]
 }
 ];
 
