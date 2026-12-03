@@ -20098,6 +20098,356 @@ const vocabulary=[
     "english": "roast duck",
     "burmese": "—",
     "level": 4
+  },
+  {
+    "word": "科学",
+    "pinyin": "kēxué",
+    "english": "science; scientific knowledge",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "棵",
+    "pinyin": "kē",
+    "english": "(measure word for plants)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "咳嗽",
+    "pinyin": "késou",
+    "english": "to cough",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "可怜",
+    "pinyin": "kělián",
+    "english": "pitiful; poor; pathetic",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "可是",
+    "pinyin": "kěshì",
+    "english": "but; however",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "可惜",
+    "pinyin": "kěxī",
+    "english": "it's a pity; regrettable; too bad",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "客厅",
+    "pinyin": "kètīng",
+    "english": "living room; parlor",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "肯定",
+    "pinyin": "kěndìng",
+    "english": "sure; definite; affirm; approve",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "空",
+    "pinyin": "kōng, kòng",
+    "english": "empty; sky | leave blank; leisure",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "空气",
+    "pinyin": "kōngqì",
+    "english": "air",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "恐怕",
+    "pinyin": "kǒngpà",
+    "english": "be afraid; to fear; I'm afraid that...",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "苦",
+    "pinyin": "kǔ",
+    "english": "bitter; miserable",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "矿泉水",
+    "pinyin": "kuàngquánshuǐ",
+    "english": "mineral water",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "困",
+    "pinyin": "kùn",
+    "english": "sleepy; surround; hard-pressed",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "困难",
+    "pinyin": "kùnnan",
+    "english": "difficulty; difficult; problem",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "垃圾桶",
+    "pinyin": "lājītǒng",
+    "english": "garbage can",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "拉",
+    "pinyin": "lā",
+    "english": "to pull; to play (string instruments); to drag",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "辣",
+    "pinyin": "là",
+    "english": "hot (spicy)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "来不及",
+    "pinyin": "lái bu jí",
+    "english": "there's not enough time (to do something); it's too late",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "来得及",
+    "pinyin": "lái de jí",
+    "english": "there's still time",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "来自",
+    "pinyin": "láizì",
+    "english": "come from (a place)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "懒",
+    "pinyin": "lǎn",
+    "english": "lazy",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "浪费",
+    "pinyin": "làngfèi",
+    "english": "to waste; squander",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "浪漫",
+    "pinyin": "làngmàn",
+    "english": "romantic",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "老虎",
+    "pinyin": "lǎohǔ",
+    "english": "tiger",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "冷静",
+    "pinyin": "lěngjìng",
+    "english": "calm; cool-headed; sober",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "礼拜天",
+    "pinyin": "lǐbàitiān",
+    "english": "Sunday",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "礼貌",
+    "pinyin": "lǐmào",
+    "english": "courtesy; politeness; manners",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "理发",
+    "pinyin": "lǐfà",
+    "english": "a barber; hairdressing; haircut",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "理解",
+    "pinyin": "lǐjiě",
+    "english": "comprehend; understand",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "理想",
+    "pinyin": "lǐxiǎng",
+    "english": "ideal",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "力气",
+    "pinyin": "lìqi",
+    "english": "physical strength; effort",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "厉害",
+    "pinyin": "lìhai",
+    "english": "terrible; formidable; fierce; cool; awesome",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "例如",
+    "pinyin": "lìrú",
+    "english": "for example; for instance",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "俩",
+    "pinyin": "liǎng",
+    "english": "(colloquial) two (people)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "连",
+    "pinyin": "lián",
+    "english": "even; including; join",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "联系",
+    "pinyin": "liánxì",
+    "english": "integrate; link; connection; contact",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "凉快",
+    "pinyin": "liángkuai",
+    "english": "nice and cool; pleasantly cool",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "零钱",
+    "pinyin": "língqián",
+    "english": "small change (of money)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "另外",
+    "pinyin": "lìngwài",
+    "english": "another; in addition; besides",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "留",
+    "pinyin": "liú",
+    "english": "to leave (behind, a message); to retain; to stay",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "流利",
+    "pinyin": "liúlì",
+    "english": "fluent",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "流行",
+    "pinyin": "liúxíng",
+    "english": "spread; prevalent; be popular",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "旅行",
+    "pinyin": "lǚxíng",
+    "english": "travel",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "律师",
+    "pinyin": "lǜshī",
+    "english": "lawyer",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "乱",
+    "pinyin": "luàn",
+    "english": "disorder; confusion; arbitrarily",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "麻烦",
+    "pinyin": "máfan",
+    "english": "trouble (someone); troubling; bothersome",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "马虎",
+    "pinyin": "mǎhu",
+    "english": "careless; sloppy; casual",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "满",
+    "pinyin": "mǎn",
+    "english": "full; abbreviation for Manchurian",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "毛",
+    "pinyin": "máo",
+    "english": "hair; fur; feather; dime (Kangxi radical 82)",
+    "burmese": "—",
+    "level": 4
   }
 ];
 
