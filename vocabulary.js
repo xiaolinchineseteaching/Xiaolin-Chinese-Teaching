@@ -15996,7 +15996,7 @@ const vocabulary=[
         "chinese": "见面时，他们高兴地抱在一起。",
         "pinyin": "Jiànmiàn shí, tāmen gāoxìng de bào zài yìqǐ.",
         "english": "When they met, they happily hugged each other.",
-        "burmese": "တွေ့တဲ့အခါ သူတို့ ဝမ်းသာအားရ ဖက်抱ခဲ့ကြတယ်။"
+        "burmese": "တွေ့တဲ့အခါ သူတို့ ဝမ်းသာအားရ ပွေ့ဖက်ခဲ့ကြတယ်။"
       }
     ]
   },
