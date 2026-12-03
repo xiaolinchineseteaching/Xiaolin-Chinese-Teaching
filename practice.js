@@ -4605,6 +4605,657 @@ const quizBank={
     "example": "这个地方很安静。",
     "level": 3
   }
+,
+  {
+    "q": "What does 地铁 (dìtiě) mean?",
+    "options": [
+      "subway",
+      "short (in length, duration, or height); lack",
+      "divide; part; minute; cent | component; share; ingredient",
+      "public park"
+    ],
+    "answer": 0,
+    "why": "地铁 (dìtiě) means subway.",
+    "example": "我每天坐地铁去上班。",
+    "level": 3
+  },
+  {
+    "q": "What does 地图 (dìtú) mean?",
+    "options": [
+      "paragraph; segment; section",
+      "(in the) vicinity; nearby; neighboring",
+      "story; tale",
+      "map"
+    ],
+    "answer": 3,
+    "why": "地图 (dìtú) means map.",
+    "example": "请在地图上找这个地方。",
+    "level": 3
+  },
+  {
+    "q": "What does 电梯 (diàntī) mean?",
+    "options": [
+      "revise; review",
+      "windy; wind blows",
+      "elevator",
+      "to exercise; work out; toughen; temper"
+    ],
+    "answer": 2,
+    "why": "电梯 (diàntī) means elevator.",
+    "example": "我们坐电梯上楼吧。",
+    "level": 3
+  },
+  {
+    "q": "What does 电子邮件 (diànzǐ yóujiàn) mean?",
+    "options": [
+      "close; shut; turn off; concern; relationship; mountain pass",
+      "email",
+      "how (wonderful, etc.); what (a great idea)",
+      "clean; neat and tidy"
+    ],
+    "answer": 1,
+    "why": "电子邮件 (diànzǐ yóujiàn) means email.",
+    "example": "我给老师发了一封电子邮件。",
+    "level": 3
+  },
+  {
+    "q": "What does 东 (dōng) mean?",
+    "options": [
+      "east",
+      "hungry",
+      "catch a cold; (common) cold",
+      "relation; relationship; concern"
+    ],
+    "answer": 0,
+    "why": "东 (dōng) means east.",
+    "example": "太阳从东边升起来。",
+    "level": 3
+  },
+  {
+    "q": "What does 冬 (dōng) mean?",
+    "options": [
+      "ear",
+      "be interested in",
+      "be concerned about; care for",
+      "winter"
+    ],
+    "answer": 3,
+    "why": "冬 (dōng) means winter.",
+    "example": "冬天这里常常下雪。",
+    "level": 3
+  },
+  {
+    "q": "What does 动物 (dòngwù) mean?",
+    "options": [
+      "just now; a moment ago",
+      "about; regarding; concerning",
+      "animal",
+      "send out; issue; show feelings | hair"
+    ],
+    "answer": 2,
+    "why": "动物 (dòngwù) means animal.",
+    "example": "我最喜欢的动物是猫。",
+    "level": 3
+  },
+  {
+    "q": "What does 短 (duǎn) mean?",
+    "options": [
+      "country; state; nation",
+      "short (in length, duration, or height); lack",
+      "have a fever",
+      "height; stature; build"
+    ],
+    "answer": 1,
+    "why": "短 (duǎn) means short (in length, duration, or height); lack.",
+    "example": "这条裙子有点儿短。",
+    "level": 3
+  },
+  {
+    "q": "What does 段 (duàn) mean?",
+    "options": [
+      "paragraph; segment; section",
+      "discover; find",
+      "according to; based on; basis",
+      "pass; cross; go over; (experience marker)"
+    ],
+    "answer": 0,
+    "why": "段 (duàn) means paragraph; segment; section.",
+    "example": "请读第一段。",
+    "level": 3
+  },
+  {
+    "q": "What does 锻炼 (duànliàn) mean?",
+    "options": [
+      "convenient",
+      "follow; go with; heel",
+      "in the past; formerly",
+      "to exercise; work out; toughen; temper"
+    ],
+    "answer": 3,
+    "why": "锻炼 (duànliàn) means to exercise; work out; toughen; temper.",
+    "example": "我每天早上锻炼身体。",
+    "level": 3
+  },
+  {
+    "q": "What does 多么 (duōme) mean?",
+    "options": [
+      "more; even more",
+      "or; still; nevertheless; had better",
+      "how (wonderful, etc.); what (a great idea)",
+      "put; place; release; free"
+    ],
+    "answer": 2,
+    "why": "多么 (duōme) means how (wonderful, etc.); what (a great idea).",
+    "example": "这里的风景多么美啊！",
+    "level": 3
+  },
+  {
+    "q": "What does 饿 (è) mean?",
+    "options": [
+      "be afraid of; fear",
+      "hungry",
+      "relax; feel relieved; rest assured",
+      "kilogram"
+    ],
+    "answer": 1,
+    "why": "饿 (è) means hungry.",
+    "example": "我现在很饿。",
+    "level": 3
+  },
+  {
+    "q": "What does 耳朵 (ěrduo) mean?",
+    "options": [
+      "ear",
+      "divide; part; minute; cent | component; share; ingredient",
+      "public park",
+      "blackboard"
+    ],
+    "answer": 0,
+    "why": "耳朵 (ěrduo) means ear.",
+    "example": "我的耳朵有点儿疼。",
+    "level": 3
+  },
+  {
+    "q": "What does 发 (fā, fà) mean?",
+    "options": [
+      "(in the) vicinity; nearby; neighboring",
+      "story; tale",
+      "afterwards; after; later",
+      "send out; issue; show feelings | hair"
+    ],
+    "answer": 3,
+    "why": "发 (fā, fà) means send out; issue; show feelings | hair.",
+    "example": "请把这封信发给他。",
+    "level": 3
+  },
+  {
+    "q": "What does 发烧 (fāshāo) mean?",
+    "options": [
+      "windy; wind blows",
+      "passport",
+      "have a fever",
+      "revise; review"
+    ],
+    "answer": 2,
+    "why": "发烧 (fāshāo) means have a fever.",
+    "example": "孩子发烧了，今天不去学校。",
+    "level": 3
+  },
+  {
+    "q": "What does 发现 (fāxiàn) mean?",
+    "options": [
+      "flower; blossom; spend money; cost",
+      "discover; find",
+      "clean; neat and tidy",
+      "close; shut; turn off; concern; relationship; mountain pass"
+    ],
+    "answer": 1,
+    "why": "发现 (fāxiàn) means discover; find.",
+    "example": "我发现桌子上有一本书。",
+    "level": 3
+  },
+  {
+    "q": "What does 方便 (fāngbiàn) mean?",
+    "options": [
+      "convenient",
+      "catch a cold; (common) cold",
+      "relation; relationship; concern",
+      "draw; picture; painting"
+    ],
+    "answer": 0,
+    "why": "方便 (fāngbiàn) means convenient.",
+    "example": "坐地铁去机场很方便。",
+    "level": 3
+  },
+  {
+    "q": "What does 放 (fàng) mean?",
+    "options": [
+      "be interested in",
+      "be concerned about; care for",
+      "bad; broken",
+      "put; place; release; free"
+    ],
+    "answer": 3,
+    "why": "放 (fàng) means put; place; release; free.",
+    "example": "请把书放在桌子上。",
+    "level": 3
+  },
+  {
+    "q": "What does 放心 (fàngxīn) mean?",
+    "options": [
+      "about; regarding; concerning",
+      "welcome; greet",
+      "relax; feel relieved; rest assured",
+      "just now; a moment ago"
+    ],
+    "answer": 2,
+    "why": "放心 (fàngxīn) means relax; feel relieved; rest assured.",
+    "example": "你放心，我会准时到。",
+    "level": 3
+  },
+  {
+    "q": "What does 分 (fēn, fèn) mean?",
+    "options": [
+      "subway",
+      "divide; part; minute; cent | component; share; ingredient",
+      "height; stature; build",
+      "country; state; nation"
+    ],
+    "answer": 1,
+    "why": "分 (fēn, fèn) means divide; part; minute; cent | component; share; ingredient.",
+    "example": "请把蛋糕分成四块。",
+    "level": 3
+  },
+  {
+    "q": "What does 附近 (fùjìn) mean?",
+    "options": [
+      "(in the) vicinity; nearby; neighboring",
+      "according to; based on; basis",
+      "pass; cross; go over; (experience marker)",
+      "map"
+    ],
+    "answer": 0,
+    "why": "附近 (fùjìn) means (in the) vicinity; nearby; neighboring.",
+    "example": "我家附近有一个公园。",
+    "level": 3
+  },
+  {
+    "q": "What does 复习 (fùxí) mean?",
+    "options": [
+      "follow; go with; heel",
+      "in the past; formerly",
+      "elevator",
+      "revise; review"
+    ],
+    "answer": 3,
+    "why": "复习 (fùxí) means revise; review.",
+    "example": "考试以前要好好复习。",
+    "level": 3
+  },
+  {
+    "q": "What does 干净 (gānjìng) mean?",
+    "options": [
+      "or; still; nevertheless; had better",
+      "email",
+      "clean; neat and tidy",
+      "more; even more"
+    ],
+    "answer": 2,
+    "why": "干净 (gānjìng) means clean; neat and tidy.",
+    "example": "这个房间很干净。",
+    "level": 3
+  },
+  {
+    "q": "What does 感冒 (gǎnmào) mean?",
+    "options": [
+      "east",
+      "catch a cold; (common) cold",
+      "kilogram",
+      "be afraid of; fear"
+    ],
+    "answer": 1,
+    "why": "感冒 (gǎnmào) means catch a cold; (common) cold.",
+    "example": "我感冒了，今天想休息。",
+    "level": 3
+  },
+  {
+    "q": "What does 感兴趣 (gǎn xìngqù) mean?",
+    "options": [
+      "be interested in",
+      "public park",
+      "blackboard",
+      "winter"
+    ],
+    "answer": 0,
+    "why": "感兴趣 (gǎn xìngqù) means be interested in.",
+    "example": "我对中国历史很感兴趣。",
+    "level": 3
+  },
+  {
+    "q": "What does 刚才 (gāngcái) mean?",
+    "options": [
+      "story; tale",
+      "afterwards; after; later",
+      "animal",
+      "just now; a moment ago"
+    ],
+    "answer": 3,
+    "why": "刚才 (gāngcái) means just now; a moment ago.",
+    "example": "刚才有人给你打电话。",
+    "level": 3
+  },
+  {
+    "q": "What does 个子 (gèzi) mean?",
+    "options": [
+      "passport",
+      "short (in length, duration, or height); lack",
+      "height; stature; build",
+      "windy; wind blows"
+    ],
+    "answer": 2,
+    "why": "个子 (gèzi) means height; stature; build.",
+    "example": "他个子很高。",
+    "level": 3
+  },
+  {
+    "q": "What does 根据 (gēnjù) mean?",
+    "options": [
+      "paragraph; segment; section",
+      "according to; based on; basis",
+      "close; shut; turn off; concern; relationship; mountain pass",
+      "flower; blossom; spend money; cost"
+    ],
+    "answer": 1,
+    "why": "根据 (gēnjù) means according to; based on; basis.",
+    "example": "根据天气预报，明天会下雨。",
+    "level": 3
+  },
+  {
+    "q": "What does 跟 (gēn) mean?",
+    "options": [
+      "follow; go with; heel",
+      "relation; relationship; concern",
+      "draw; picture; painting",
+      "to exercise; work out; toughen; temper"
+    ],
+    "answer": 0,
+    "why": "跟 (gēn) means follow; go with; heel.",
+    "example": "请跟我来。",
+    "level": 3
+  },
+  {
+    "q": "What does 更 (gèng) mean?",
+    "options": [
+      "be concerned about; care for",
+      "bad; broken",
+      "how (wonderful, etc.); what (a great idea)",
+      "more; even more"
+    ],
+    "answer": 3,
+    "why": "更 (gèng) means more; even more.",
+    "example": "今天比昨天更冷。",
+    "level": 3
+  },
+  {
+    "q": "What does 公斤 (gōngjīn) mean?",
+    "options": [
+      "welcome; greet",
+      "hungry",
+      "kilogram",
+      "about; regarding; concerning"
+    ],
+    "answer": 2,
+    "why": "公斤 (gōngjīn) means kilogram.",
+    "example": "这个西瓜有五公斤。",
+    "level": 3
+  },
+  {
+    "q": "What does 公园 (gōngyuán) mean?",
+    "options": [
+      "ear",
+      "public park",
+      "country; state; nation",
+      "subway"
+    ],
+    "answer": 1,
+    "why": "公园 (gōngyuán) means public park.",
+    "example": "孩子们在公园里玩。",
+    "level": 3
+  },
+  {
+    "q": "What does 故事 (gùshi) mean?",
+    "options": [
+      "story; tale",
+      "pass; cross; go over; (experience marker)",
+      "map",
+      "send out; issue; show feelings | hair"
+    ],
+    "answer": 0,
+    "why": "故事 (gùshi) means story; tale.",
+    "example": "奶奶每天晚上给我讲故事。",
+    "level": 3
+  },
+  {
+    "q": "What does 刮风 (guāfēng) mean?",
+    "options": [
+      "in the past; formerly",
+      "elevator",
+      "have a fever",
+      "windy; wind blows"
+    ],
+    "answer": 3,
+    "why": "刮风 (guāfēng) means windy; wind blows.",
+    "example": "今天外面刮风了。",
+    "level": 3
+  },
+  {
+    "q": "What does 关 (guān) mean?",
+    "options": [
+      "email",
+      "discover; find",
+      "close; shut; turn off; concern; relationship; mountain pass",
+      "or; still; nevertheless; had better"
+    ],
+    "answer": 2,
+    "why": "关 (guān) means close; shut; turn off; concern; relationship; mountain pass.",
+    "example": "出门以前请关门。",
+    "level": 3
+  },
+  {
+    "q": "What does 关系 (guānxi) mean?",
+    "options": [
+      "convenient",
+      "relation; relationship; concern",
+      "be afraid of; fear",
+      "east"
+    ],
+    "answer": 1,
+    "why": "关系 (guānxi) means relation; relationship; concern.",
+    "example": "我和他的关系很好。",
+    "level": 3
+  },
+  {
+    "q": "What does 关心 (guānxīn) mean?",
+    "options": [
+      "be concerned about; care for",
+      "blackboard",
+      "winter",
+      "put; place; release; free"
+    ],
+    "answer": 0,
+    "why": "关心 (guānxīn) means be concerned about; care for.",
+    "example": "父母很关心孩子。",
+    "level": 3
+  },
+  {
+    "q": "What does 关于 (guānyú) mean?",
+    "options": [
+      "afterwards; after; later",
+      "animal",
+      "relax; feel relieved; rest assured",
+      "about; regarding; concerning"
+    ],
+    "answer": 3,
+    "why": "关于 (guānyú) means about; regarding; concerning.",
+    "example": "我想问一个关于中文的问题。",
+    "level": 3
+  },
+  {
+    "q": "What does 国家 (guójiā) mean?",
+    "options": [
+      "short (in length, duration, or height); lack",
+      "divide; part; minute; cent | component; share; ingredient",
+      "country; state; nation",
+      "passport"
+    ],
+    "answer": 2,
+    "why": "国家 (guójiā) means country; state; nation.",
+    "example": "中国是一个很大的国家。",
+    "level": 3
+  },
+  {
+    "q": "What does 过 (guò) mean?",
+    "options": [
+      "(in the) vicinity; nearby; neighboring",
+      "pass; cross; go over; (experience marker)",
+      "flower; blossom; spend money; cost",
+      "paragraph; segment; section"
+    ],
+    "answer": 1,
+    "why": "过 (guò) means pass; cross; go over; (experience marker).",
+    "example": "我们过了马路。",
+    "level": 3
+  },
+  {
+    "q": "What does 过去 (guòqù) mean?",
+    "options": [
+      "in the past; formerly",
+      "draw; picture; painting",
+      "to exercise; work out; toughen; temper",
+      "revise; review"
+    ],
+    "answer": 0,
+    "why": "过去 (guòqù) means in the past; formerly.",
+    "example": "过去这里没有地铁。",
+    "level": 3
+  },
+  {
+    "q": "What does 还是 (háishi) mean?",
+    "options": [
+      "bad; broken",
+      "how (wonderful, etc.); what (a great idea)",
+      "clean; neat and tidy",
+      "or; still; nevertheless; had better"
+    ],
+    "answer": 3,
+    "why": "还是 (háishi) means or; still; nevertheless; had better.",
+    "example": "你喝茶还是喝咖啡？",
+    "level": 3
+  },
+  {
+    "q": "What does 害怕 (hàipà) mean?",
+    "options": [
+      "hungry",
+      "catch a cold; (common) cold",
+      "be afraid of; fear",
+      "welcome; greet"
+    ],
+    "answer": 2,
+    "why": "害怕 (hàipà) means be afraid of; fear.",
+    "example": "小孩子有时候害怕黑。",
+    "level": 3
+  },
+  {
+    "q": "What does 黑板 (hēibǎn) mean?",
+    "options": [
+      "be interested in",
+      "blackboard",
+      "subway",
+      "ear"
+    ],
+    "answer": 1,
+    "why": "黑板 (hēibǎn) means blackboard.",
+    "example": "老师在黑板上写汉字。",
+    "level": 3
+  },
+  {
+    "q": "What does 后来 (hòulái) mean?",
+    "options": [
+      "afterwards; after; later",
+      "map",
+      "send out; issue; show feelings | hair",
+      "just now; a moment ago"
+    ],
+    "answer": 0,
+    "why": "后来 (hòulái) means afterwards; after; later.",
+    "example": "后来我们成了好朋友。",
+    "level": 3
+  },
+  {
+    "q": "What does 护照 (hùzhào) mean?",
+    "options": [
+      "elevator",
+      "have a fever",
+      "height; stature; build",
+      "passport"
+    ],
+    "answer": 3,
+    "why": "护照 (hùzhào) means passport.",
+    "example": "出国的时候别忘了带护照。",
+    "level": 3
+  },
+  {
+    "q": "What does 花 (huā) mean?",
+    "options": [
+      "discover; find",
+      "according to; based on; basis",
+      "flower; blossom; spend money; cost",
+      "email"
+    ],
+    "answer": 2,
+    "why": "花 (huā) means flower; blossom; spend money; cost.",
+    "example": "花园里开了很多花。",
+    "level": 3
+  },
+  {
+    "q": "What does 画 (huà) mean?",
+    "options": [
+      "follow; go with; heel",
+      "draw; picture; painting",
+      "east",
+      "convenient"
+    ],
+    "answer": 1,
+    "why": "画 (huà) means draw; picture; painting.",
+    "example": "妹妹喜欢画花。",
+    "level": 3
+  },
+  {
+    "q": "What does 坏 (huài) mean?",
+    "options": [
+      "bad; broken",
+      "winter",
+      "put; place; release; free",
+      "more; even more"
+    ],
+    "answer": 0,
+    "why": "坏 (huài) means bad; broken.",
+    "example": "我的电脑坏了。",
+    "level": 3
+  },
+  {
+    "q": "What does 欢迎 (huānyíng) mean?",
+    "options": [
+      "animal",
+      "relax; feel relieved; rest assured",
+      "kilogram",
+      "welcome; greet"
+    ],
+    "answer": 3,
+    "why": "欢迎 (huānyíng) means welcome; greet.",
+    "example": "欢迎你来我们学校。",
+    "level": 3
+  }
 ],
   "tf": [
     {
@@ -6734,6 +7385,307 @@ const quizBank={
     "why": "地方 means place; space; room; part (fāng: local; regional).",
     "level": 3
   }
+,
+  {
+    "q": "“地铁” (dìtiě) means “subway”.",
+    "answer": 0,
+    "why": "地铁 means subway.",
+    "level": 3
+  },
+  {
+    "q": "“地图” (dìtú) means “ear”.",
+    "answer": 1,
+    "why": "地图 means map, not ear.",
+    "level": 3
+  },
+  {
+    "q": "“电梯” (diàntī) means “elevator”.",
+    "answer": 0,
+    "why": "电梯 means elevator.",
+    "level": 3
+  },
+  {
+    "q": "“电子邮件” (diànzǐ yóujiàn) means “have a fever”.",
+    "answer": 1,
+    "why": "电子邮件 means email, not have a fever.",
+    "level": 3
+  },
+  {
+    "q": "“东” (dōng) means “east”.",
+    "answer": 0,
+    "why": "东 means east.",
+    "level": 3
+  },
+  {
+    "q": "“冬” (dōng) means “convenient”.",
+    "answer": 1,
+    "why": "冬 means winter, not convenient.",
+    "level": 3
+  },
+  {
+    "q": "“动物” (dòngwù) means “animal”.",
+    "answer": 0,
+    "why": "动物 means animal.",
+    "level": 3
+  },
+  {
+    "q": "“短” (duǎn) means “relax; feel relieved; rest assured”.",
+    "answer": 1,
+    "why": "短 means short (in length, duration, or height); lack, not relax; feel relieved; rest assured.",
+    "level": 3
+  },
+  {
+    "q": "“段” (duàn) means “paragraph; segment; section”.",
+    "answer": 0,
+    "why": "段 means paragraph; segment; section.",
+    "level": 3
+  },
+  {
+    "q": "“锻炼” (duànliàn) means “(in the) vicinity; nearby; neighboring”.",
+    "answer": 1,
+    "why": "锻炼 means to exercise; work out; toughen; temper, not (in the) vicinity; nearby; neighboring.",
+    "level": 3
+  },
+  {
+    "q": "“多么” (duōme) means “how (wonderful, etc.); what (a great idea)”.",
+    "answer": 0,
+    "why": "多么 means how (wonderful, etc.); what (a great idea).",
+    "level": 3
+  },
+  {
+    "q": "“饿” (è) means “clean; neat and tidy”.",
+    "answer": 1,
+    "why": "饿 means hungry, not clean; neat and tidy.",
+    "level": 3
+  },
+  {
+    "q": "“耳朵” (ěrduo) means “ear”.",
+    "answer": 0,
+    "why": "耳朵 means ear.",
+    "level": 3
+  },
+  {
+    "q": "“发” (fā, fà) means “be interested in”.",
+    "answer": 1,
+    "why": "发 means send out; issue; show feelings | hair, not be interested in.",
+    "level": 3
+  },
+  {
+    "q": "“发烧” (fāshāo) means “have a fever”.",
+    "answer": 0,
+    "why": "发烧 means have a fever.",
+    "level": 3
+  },
+  {
+    "q": "“发现” (fāxiàn) means “height; stature; build”.",
+    "answer": 1,
+    "why": "发现 means discover; find, not height; stature; build.",
+    "level": 3
+  },
+  {
+    "q": "“方便” (fāngbiàn) means “convenient”.",
+    "answer": 0,
+    "why": "方便 means convenient.",
+    "level": 3
+  },
+  {
+    "q": "“放” (fàng) means “follow; go with; heel”.",
+    "answer": 1,
+    "why": "放 means put; place; release; free, not follow; go with; heel.",
+    "level": 3
+  },
+  {
+    "q": "“放心” (fàngxīn) means “relax; feel relieved; rest assured”.",
+    "answer": 0,
+    "why": "放心 means relax; feel relieved; rest assured.",
+    "level": 3
+  },
+  {
+    "q": "“分” (fēn, fèn) means “kilogram”.",
+    "answer": 1,
+    "why": "分 means divide; part; minute; cent | component; share; ingredient, not kilogram.",
+    "level": 3
+  },
+  {
+    "q": "“附近” (fùjìn) means “(in the) vicinity; nearby; neighboring”.",
+    "answer": 0,
+    "why": "附近 means (in the) vicinity; nearby; neighboring.",
+    "level": 3
+  },
+  {
+    "q": "“复习” (fùxí) means “story; tale”.",
+    "answer": 1,
+    "why": "复习 means revise; review, not story; tale.",
+    "level": 3
+  },
+  {
+    "q": "“干净” (gānjìng) means “clean; neat and tidy”.",
+    "answer": 0,
+    "why": "干净 means clean; neat and tidy.",
+    "level": 3
+  },
+  {
+    "q": "“感冒” (gǎnmào) means “close; shut; turn off; concern; relationship; mountain pass”.",
+    "answer": 1,
+    "why": "感冒 means catch a cold; (common) cold, not close; shut; turn off; concern; relationship; mountain pass.",
+    "level": 3
+  },
+  {
+    "q": "“感兴趣” (gǎn xìngqù) means “be interested in”.",
+    "answer": 0,
+    "why": "感兴趣 means be interested in.",
+    "level": 3
+  },
+  {
+    "q": "“刚才” (gāngcái) means “be concerned about; care for”.",
+    "answer": 1,
+    "why": "刚才 means just now; a moment ago, not be concerned about; care for.",
+    "level": 3
+  },
+  {
+    "q": "“个子” (gèzi) means “height; stature; build”.",
+    "answer": 0,
+    "why": "个子 means height; stature; build.",
+    "level": 3
+  },
+  {
+    "q": "“根据” (gēnjù) means “country; state; nation”.",
+    "answer": 1,
+    "why": "根据 means according to; based on; basis, not country; state; nation.",
+    "level": 3
+  },
+  {
+    "q": "“跟” (gēn) means “follow; go with; heel”.",
+    "answer": 0,
+    "why": "跟 means follow; go with; heel.",
+    "level": 3
+  },
+  {
+    "q": "“更” (gèng) means “in the past; formerly”.",
+    "answer": 1,
+    "why": "更 means more; even more, not in the past; formerly.",
+    "level": 3
+  },
+  {
+    "q": "“公斤” (gōngjīn) means “kilogram”.",
+    "answer": 0,
+    "why": "公斤 means kilogram.",
+    "level": 3
+  },
+  {
+    "q": "“公园” (gōngyuán) means “be afraid of; fear”.",
+    "answer": 1,
+    "why": "公园 means public park, not be afraid of; fear.",
+    "level": 3
+  },
+  {
+    "q": "“故事” (gùshi) means “story; tale”.",
+    "answer": 0,
+    "why": "故事 means story; tale.",
+    "level": 3
+  },
+  {
+    "q": "“刮风” (guāfēng) means “afterwards; after; later”.",
+    "answer": 1,
+    "why": "刮风 means windy; wind blows, not afterwards; after; later.",
+    "level": 3
+  },
+  {
+    "q": "“关” (guān) means “close; shut; turn off; concern; relationship; mountain pass”.",
+    "answer": 0,
+    "why": "关 means close; shut; turn off; concern; relationship; mountain pass.",
+    "level": 3
+  },
+  {
+    "q": "“关系” (guānxi) means “flower; blossom; spend money; cost”.",
+    "answer": 1,
+    "why": "关系 means relation; relationship; concern, not flower; blossom; spend money; cost.",
+    "level": 3
+  },
+  {
+    "q": "“关心” (guānxīn) means “be concerned about; care for”.",
+    "answer": 0,
+    "why": "关心 means be concerned about; care for.",
+    "level": 3
+  },
+  {
+    "q": "“关于” (guānyú) means “bad; broken”.",
+    "answer": 1,
+    "why": "关于 means about; regarding; concerning, not bad; broken.",
+    "level": 3
+  },
+  {
+    "q": "“国家” (guójiā) means “country; state; nation”.",
+    "answer": 0,
+    "why": "国家 means country; state; nation.",
+    "level": 3
+  },
+  {
+    "q": "“过” (guò) means “subway”.",
+    "answer": 1,
+    "why": "过 means pass; cross; go over; (experience marker), not subway.",
+    "level": 3
+  },
+  {
+    "q": "“过去” (guòqù) means “in the past; formerly”.",
+    "answer": 0,
+    "why": "过去 means in the past; formerly.",
+    "level": 3
+  },
+  {
+    "q": "“还是” (háishi) means “elevator”.",
+    "answer": 1,
+    "why": "还是 means or; still; nevertheless; had better, not elevator.",
+    "level": 3
+  },
+  {
+    "q": "“害怕” (hàipà) means “be afraid of; fear”.",
+    "answer": 0,
+    "why": "害怕 means be afraid of; fear.",
+    "level": 3
+  },
+  {
+    "q": "“黑板” (hēibǎn) means “east”.",
+    "answer": 1,
+    "why": "黑板 means blackboard, not east.",
+    "level": 3
+  },
+  {
+    "q": "“后来” (hòulái) means “afterwards; after; later”.",
+    "answer": 0,
+    "why": "后来 means afterwards; after; later.",
+    "level": 3
+  },
+  {
+    "q": "“护照” (hùzhào) means “animal”.",
+    "answer": 1,
+    "why": "护照 means passport, not animal.",
+    "level": 3
+  },
+  {
+    "q": "“花” (huā) means “flower; blossom; spend money; cost”.",
+    "answer": 0,
+    "why": "花 means flower; blossom; spend money; cost.",
+    "level": 3
+  },
+  {
+    "q": "“画” (huà) means “paragraph; segment; section”.",
+    "answer": 1,
+    "why": "画 means draw; picture; painting, not paragraph; segment; section.",
+    "level": 3
+  },
+  {
+    "q": "“坏” (huài) means “bad; broken”.",
+    "answer": 0,
+    "why": "坏 means bad; broken.",
+    "level": 3
+  },
+  {
+    "q": "“欢迎” (huānyíng) means “how (wonderful, etc.); what (a great idea)”.",
+    "answer": 1,
+    "why": "欢迎 means welcome; greet, not how (wonderful, etc.); what (a great idea).",
+    "level": 3
+  }
 ],
   "matching": [
     {
@@ -8815,6 +9767,267 @@ const quizBank={
       ]
     ],
     "why": "蛋糕 = cake; 当然 = of course; naturally; 地 = earth; ground | (adverbial particle); 灯 = lamp; light; 地方 = place; space; room; part (fāng: local; regional).",
+    "level": 3
+  }
+,
+  {
+    "pairs": [
+      [
+        "地铁",
+        "subway"
+      ],
+      [
+        "地图",
+        "map"
+      ],
+      [
+        "电梯",
+        "elevator"
+      ],
+      [
+        "电子邮件",
+        "email"
+      ],
+      [
+        "东",
+        "east"
+      ]
+    ],
+    "why": "地铁 = subway; 地图 = map; 电梯 = elevator; 电子邮件 = email; 东 = east.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "冬",
+        "winter"
+      ],
+      [
+        "动物",
+        "animal"
+      ],
+      [
+        "短",
+        "short (in length, duration, or height); lack"
+      ],
+      [
+        "段",
+        "paragraph; segment; section"
+      ],
+      [
+        "锻炼",
+        "to exercise; work out; toughen; temper"
+      ]
+    ],
+    "why": "冬 = winter; 动物 = animal; 短 = short (in length, duration, or height); lack; 段 = paragraph; segment; section; 锻炼 = to exercise; work out; toughen; temper.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "多么",
+        "how (wonderful, etc.); what (a great idea)"
+      ],
+      [
+        "饿",
+        "hungry"
+      ],
+      [
+        "耳朵",
+        "ear"
+      ],
+      [
+        "发",
+        "send out; issue; show feelings | hair"
+      ],
+      [
+        "发烧",
+        "have a fever"
+      ]
+    ],
+    "why": "多么 = how (wonderful, etc.); what (a great idea); 饿 = hungry; 耳朵 = ear; 发 = send out; issue; show feelings | hair; 发烧 = have a fever.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "发现",
+        "discover; find"
+      ],
+      [
+        "方便",
+        "convenient"
+      ],
+      [
+        "放",
+        "put; place; release; free"
+      ],
+      [
+        "放心",
+        "relax; feel relieved; rest assured"
+      ],
+      [
+        "分",
+        "divide; part; minute; cent | component; share; ingredient"
+      ]
+    ],
+    "why": "发现 = discover; find; 方便 = convenient; 放 = put; place; release; free; 放心 = relax; feel relieved; rest assured; 分 = divide; part; minute; cent | component; share; ingredient.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "附近",
+        "(in the) vicinity; nearby; neighboring"
+      ],
+      [
+        "复习",
+        "revise; review"
+      ],
+      [
+        "干净",
+        "clean; neat and tidy"
+      ],
+      [
+        "感冒",
+        "catch a cold; (common) cold"
+      ],
+      [
+        "感兴趣",
+        "be interested in"
+      ]
+    ],
+    "why": "附近 = (in the) vicinity; nearby; neighboring; 复习 = revise; review; 干净 = clean; neat and tidy; 感冒 = catch a cold; (common) cold; 感兴趣 = be interested in.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "刚才",
+        "just now; a moment ago"
+      ],
+      [
+        "个子",
+        "height; stature; build"
+      ],
+      [
+        "根据",
+        "according to; based on; basis"
+      ],
+      [
+        "跟",
+        "follow; go with; heel"
+      ],
+      [
+        "更",
+        "more; even more"
+      ]
+    ],
+    "why": "刚才 = just now; a moment ago; 个子 = height; stature; build; 根据 = according to; based on; basis; 跟 = follow; go with; heel; 更 = more; even more.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "公斤",
+        "kilogram"
+      ],
+      [
+        "公园",
+        "public park"
+      ],
+      [
+        "故事",
+        "story; tale"
+      ],
+      [
+        "刮风",
+        "windy; wind blows"
+      ],
+      [
+        "关",
+        "close; shut; turn off; concern; relationship; mountain pass"
+      ]
+    ],
+    "why": "公斤 = kilogram; 公园 = public park; 故事 = story; tale; 刮风 = windy; wind blows; 关 = close; shut; turn off; concern; relationship; mountain pass.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "关系",
+        "relation; relationship; concern"
+      ],
+      [
+        "关心",
+        "be concerned about; care for"
+      ],
+      [
+        "关于",
+        "about; regarding; concerning"
+      ],
+      [
+        "国家",
+        "country; state; nation"
+      ],
+      [
+        "过",
+        "pass; cross; go over; (experience marker)"
+      ]
+    ],
+    "why": "关系 = relation; relationship; concern; 关心 = be concerned about; care for; 关于 = about; regarding; concerning; 国家 = country; state; nation; 过 = pass; cross; go over; (experience marker).",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "过去",
+        "in the past; formerly"
+      ],
+      [
+        "还是",
+        "or; still; nevertheless; had better"
+      ],
+      [
+        "害怕",
+        "be afraid of; fear"
+      ],
+      [
+        "黑板",
+        "blackboard"
+      ],
+      [
+        "后来",
+        "afterwards; after; later"
+      ]
+    ],
+    "why": "过去 = in the past; formerly; 还是 = or; still; nevertheless; had better; 害怕 = be afraid of; fear; 黑板 = blackboard; 后来 = afterwards; after; later.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "护照",
+        "passport"
+      ],
+      [
+        "花",
+        "flower; blossom; spend money; cost"
+      ],
+      [
+        "画",
+        "draw; picture; painting"
+      ],
+      [
+        "坏",
+        "bad; broken"
+      ],
+      [
+        "欢迎",
+        "welcome; greet"
+      ]
+    ],
+    "why": "护照 = passport; 花 = flower; blossom; spend money; cost; 画 = draw; picture; painting; 坏 = bad; broken; 欢迎 = welcome; greet.",
     "level": 3
   }
 ],
@@ -12862,6 +14075,121 @@ const quizBank={
     ],
     "answer": "这个地方很安静。",
     "why": "This place is very quiet.",
+    "level": 3
+  }
+,
+  {
+    "words": [
+      "我",
+      "每天",
+      "坐地铁",
+      "去上班",
+      "。"
+    ],
+    "answer": "我每天坐地铁去上班。",
+    "why": "I take the subway to work every day.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "在地图上",
+      "找",
+      "这个地方",
+      "。"
+    ],
+    "answer": "请在地图上找这个地方。",
+    "why": "Please find this place on the map.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "每天早上",
+      "锻炼身体",
+      "。"
+    ],
+    "answer": "我每天早上锻炼身体。",
+    "why": "I exercise every morning.",
+    "level": 3
+  },
+  {
+    "words": [
+      "你",
+      "对",
+      "什么运动",
+      "感兴趣",
+      "？"
+    ],
+    "answer": "你对什么运动感兴趣？",
+    "why": "What sports are you interested in?",
+    "level": 3
+  },
+  {
+    "words": [
+      "我家附近",
+      "有",
+      "一个公园",
+      "。"
+    ],
+    "answer": "我家附近有一个公园。",
+    "why": "There is a park near my home.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "把书",
+      "放在桌子上",
+      "。"
+    ],
+    "answer": "请把书放在桌子上。",
+    "why": "Please put the book on the table.",
+    "level": 3
+  },
+  {
+    "words": [
+      "老师",
+      "在黑板上",
+      "写汉字",
+      "。"
+    ],
+    "answer": "老师在黑板上写汉字。",
+    "why": "The teacher writes Chinese characters on the blackboard.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "去过中国",
+      "两次",
+      "。"
+    ],
+    "answer": "我去过中国两次。",
+    "why": "I have been to China twice.",
+    "level": 3
+  },
+  {
+    "words": [
+      "你",
+      "喝茶",
+      "还是",
+      "喝咖啡",
+      "？"
+    ],
+    "answer": "你喝茶还是喝咖啡？",
+    "why": "Would you like tea or coffee?",
+    "level": 3
+  },
+  {
+    "words": [
+      "欢迎",
+      "你",
+      "来我们学校",
+      "。"
+    ],
+    "answer": "欢迎你来我们学校。",
+    "why": "Welcome to our school.",
     "level": 3
   }
 ]
