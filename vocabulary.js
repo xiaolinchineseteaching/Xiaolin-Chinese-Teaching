@@ -25398,6 +25398,756 @@ const vocabulary=[
         "burmese": "မင်းရဲ့ဖိနပ်တွေ အရမ်းညစ်ပတ်နေတယ်၊ လျှော်ဖို့လိုတယ်။"
       }
     ]
+  },
+  {
+    "word": "责任",
+    "pinyin": "zérèn",
+    "english": "responsibility; blame; duty",
+    "burmese": "တာဝန်; တာဝန်ယူမှု",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他应该对自己的工作负责。",
+        "pinyin": "Tā yīnggāi duì zìjǐ de gōngzuò fùzé.",
+        "english": "He should take responsibility for his work.",
+        "burmese": "သူသည် မိမိအလုပ်အတွက် တာဝန်ယူသင့်သည်။"
+      }
+    ]
+  },
+  {
+    "word": "增加",
+    "pinyin": "zēngjiā",
+    "english": "to increase; to raise; add",
+    "burmese": "တိုးမြှင့်သည်; ထပ်ပေါင်းသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们需要增加学习时间。",
+        "pinyin": "Wǒmen xūyào zēngjiā xuéxí shíjiān.",
+        "english": "We need to increase our study time.",
+        "burmese": "ကျွန်တော်တို့ စာလေ့လာချိန်ကို တိုးမြှင့်ဖို့ လိုတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "占线",
+    "pinyin": "zhànxiàn",
+    "english": "the (phone) line is busy",
+    "burmese": "ဖုန်းလိုင်းမအားခြင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我给他打电话，可是一直占线。",
+        "pinyin": "Wǒ gěi tā dǎ diànhuà, kěshì yìzhí zhànxiàn.",
+        "english": "I called him, but the line was busy the whole time.",
+        "burmese": "သူ့ကို ဖုန်းဆက်ပေမဲ့ အမြဲလိုင်းမအားဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "招聘",
+    "pinyin": "zhāopìn",
+    "english": "recruitment; take job applications for a job",
+    "burmese": "အလုပ်ခန့်အပ်ရန် လူခေါ်ယူသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这家公司正在招聘新员工。",
+        "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn xīn yuángōng.",
+        "english": "This company is recruiting new employees.",
+        "burmese": "ဒီကုမ္ပဏီက ဝန်ထမ်းအသစ်တွေ ခေါ်ယူနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "照",
+    "pinyin": "zhào",
+    "english": "to shine; illuminate; according to",
+    "burmese": "ထွန်းလင်းသည်; အလင်းပေးသည်; အတိုင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "太阳照着大地。",
+        "pinyin": "Tàiyáng zhào zhe dàdì.",
+        "english": "The sun shines on the earth.",
+        "burmese": "နေက ကမ္ဘာမြေပေါ်ကို ထွန်းလင်းနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "真正",
+    "pinyin": "zhēnzhèng",
+    "english": "genuine; real; true",
+    "burmese": "စစ်မှန်သော; တကယ့်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这才是真正的友谊。",
+        "pinyin": "Zhè cái shì zhēnzhèng de yǒuyì.",
+        "english": "This is genuine friendship.",
+        "burmese": "ဒါမှ တကယ့်မိတ်ဆွေစိတ်ဓာတ်ပဲ။"
+      }
+    ]
+  },
+  {
+    "word": "整理",
+    "pinyin": "zhěnglǐ",
+    "english": "put in order; arrange; straighten up; to tidy; to pack (luggage)",
+    "burmese": "စီစဉ်သည်; သပ်ရပ်အောင်လုပ်သည်; ထုပ်ပိုးသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我每个星期整理一次房间。",
+        "pinyin": "Wǒ měi ge xīngqī zhěnglǐ yí cì fángjiān.",
+        "english": "I tidy my room once a week.",
+        "burmese": "ကျွန်တော် အပတ်တိုင်း အခန်းကို တစ်ကြိမ် သန့်ရှင်းစီစဉ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "正常",
+    "pinyin": "zhèngcháng",
+    "english": "normal; regular; ordinary",
+    "burmese": "ပုံမှန်; သာမန်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "手术以后，他的身体恢复正常了。",
+        "pinyin": "Shǒushù yǐhòu, tā de shēntǐ huīfù zhèngcháng le.",
+        "english": "After the operation, his body returned to normal.",
+        "burmese": "ခွဲစိတ်ကုသမှုအပြီး သူ့ခန္ဓာကိုယ် ပုံမှန်ပြန်ဖြစ်လာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "正好",
+    "pinyin": "zhènghǎo",
+    "english": "just (in time); just right; just enough; happen to; by chance",
+    "burmese": "အချိန်ကိုက်; ကွက်တိ; တိုက်တိုက်ဆိုင်ဆိုင်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你来得正好，我们一起吃饭吧。",
+        "pinyin": "Nǐ lái de zhènghǎo, wǒmen yìqǐ chīfàn ba.",
+        "english": "You came at just the right time; let's eat together.",
+        "burmese": "မင်း အချိန်ကိုက်ရောက်လာတာပဲ၊ အတူတူ ထမင်းစားကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "正确",
+    "pinyin": "zhèngquè",
+    "english": "correct; proper",
+    "burmese": "မှန်ကန်သော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你的答案是正确的。",
+        "pinyin": "Nǐ de dá'àn shì zhèngquè de.",
+        "english": "Your answer is correct.",
+        "burmese": "မင်းရဲ့အဖြေက မှန်ကန်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "正式",
+    "pinyin": "zhèngshì",
+    "english": "formal; official",
+    "burmese": "တရားဝင်; အခမ်းအနားဆန်သော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "下个月我们将正式开始上课。",
+        "pinyin": "Xià ge yuè wǒmen jiāng zhèngshì kāishǐ shàngkè.",
+        "english": "We will officially begin classes next month.",
+        "burmese": "နောက်လမှာ ကျွန်တော်တို့ အတန်းကို တရားဝင် စတင်မယ်။"
+      }
+    ]
+  },
+  {
+    "word": "证明",
+    "pinyin": "zhèngmíng",
+    "english": "proof; testify; confirm; certificate",
+    "burmese": "သက်သေပြသည်; အတည်ပြုသည်; အထောက်အထား",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请出示你的身份证明。",
+        "pinyin": "Qǐng chūshì nǐ de shēnfèn zhèngmíng.",
+        "english": "Please show your identification document.",
+        "burmese": "ကျေးဇူးပြုပြီး သင့်ရဲ့ အထောက်အထားကို ပြပါ။"
+      }
+    ]
+  },
+  {
+    "word": "之",
+    "pinyin": "zhī",
+    "english": "(literary equivalent to 的); (pronoun); of",
+    "burmese": "၏ (စာပေသုံး); ၎င်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这是我最喜欢的一本书。",
+        "pinyin": "Zhè shì wǒ zuì xǐhuan de yì běn shū.",
+        "english": "This is the book I like most.",
+        "burmese": "ဒါ ကျွန်တော် အကြိုက်ဆုံး စာအုပ်တစ်အုပ်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "支持",
+    "pinyin": "zhīchí",
+    "english": "sustain; hold out; support; stand by",
+    "burmese": "ထောက်ပံ့သည်; အားပေးထောက်ခံသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "谢谢你一直支持我的工作。",
+        "pinyin": "Xièxie nǐ yìzhí zhīchí wǒ de gōngzuò.",
+        "english": "Thank you for always supporting my work.",
+        "burmese": "ကျွန်တော့်အလုပ်ကို အမြဲအားပေးထောက်ခံပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "知识",
+    "pinyin": "zhīshi",
+    "english": "knowledge; intellectual",
+    "burmese": "အသိပညာ; ဗဟုသုတ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "学习语言需要积累知识。",
+        "pinyin": "Xuéxí yǔyán xūyào jīlěi zhīshi.",
+        "english": "Learning a language requires building up knowledge.",
+        "burmese": "ဘာသာစကားလေ့လာရာမှာ အသိပညာ စုဆောင်းဖို့ လိုတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "直接",
+    "pinyin": "zhíjiē",
+    "english": "direct; immediate",
+    "burmese": "တိုက်ရိုက်; ချက်ချင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请直接告诉我你的想法。",
+        "pinyin": "Qǐng zhíjiē gàosu wǒ nǐ de xiǎngfǎ.",
+        "english": "Please tell me your thoughts directly.",
+        "burmese": "ကျေးဇူးပြုပြီး မင်းရဲ့အတွေးကို တိုက်ရိုက်ပြောပါ။"
+      }
+    ]
+  },
+  {
+    "word": "值得",
+    "pinyin": "zhíde",
+    "english": "be worth; deserve",
+    "burmese": "တန်သည်; ထိုက်တန်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这本书很值得一读。",
+        "pinyin": "Zhè běn shū hěn zhíde yí dú.",
+        "english": "This book is well worth reading.",
+        "burmese": "ဒီစာအုပ်က ဖတ်ရတာ တကယ်တန်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "职业",
+    "pinyin": "zhíyè",
+    "english": "profession; occupation",
+    "burmese": "အလုပ်အကိုင်; အသက်မွေးဝမ်းကျောင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他的职业是医生。",
+        "pinyin": "Tā de zhíyè shì yīshēng.",
+        "english": "His profession is doctor.",
+        "burmese": "သူ့အသက်မွေးဝမ်းကျောင်းက ဆရာဝန်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "植物",
+    "pinyin": "zhíwù",
+    "english": "plant; botanical; vegetation",
+    "burmese": "အပင်; သစ်ပင်ပန်းမန်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "公园里有很多绿色植物。",
+        "pinyin": "Gōngyuán lǐ yǒu hěn duō lǜsè zhíwù.",
+        "english": "There are many green plants in the park.",
+        "burmese": "ပန်းခြံထဲမှာ စိမ်းလန်းတဲ့ အပင်တွေ အများကြီးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "只好",
+    "pinyin": "zhǐhǎo",
+    "english": "have to; be forced to",
+    "burmese": "မဖြစ်မနေ လုပ်ရသည်; လုပ်ရုံသာရှိသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "外面下雨了，我们只好待在家里。",
+        "pinyin": "Wàimiàn xiàyǔ le, wǒmen zhǐhǎo dāi zài jiā lǐ.",
+        "english": "It's raining outside, so we have no choice but to stay home.",
+        "burmese": "အပြင်မှာ မိုးရွာနေတော့ ကျွန်တော်တို့ အိမ်မှာပဲ နေရတော့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "只要",
+    "pinyin": "zhǐyào",
+    "english": "so long as; if only; provided that",
+    "burmese": "... သရွေ့; ... လျှင်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "只要努力学习，就会有进步。",
+        "pinyin": "Zhǐyào nǔlì xuéxí, jiù huì yǒu jìnbù.",
+        "english": "As long as you study hard, you will make progress.",
+        "burmese": "ကြိုးစားလေ့လာသရွေ့ တိုးတက်လာမှာပါ။"
+      }
+    ]
+  },
+  {
+    "word": "指",
+    "pinyin": "zhǐ",
+    "english": "finger; to point (at, to, out); refer to",
+    "burmese": "လက်ချောင်း; ညွှန်ပြသည်; ရည်ညွှန်းသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他用手指着地图上的一个地方。",
+        "pinyin": "Tā yòng shǒu zhǐ zhe dìtú shàng de yí ge dìfang.",
+        "english": "He pointed to a place on the map with his finger.",
+        "burmese": "သူက လက်ချောင်းနဲ့ မြေပုံပေါ်က နေရာတစ်ခုကို ညွှန်ပြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "至少",
+    "pinyin": "zhìshǎo",
+    "english": "at least; (to say the) least",
+    "burmese": "အနည်းဆုံး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "至少要提前十分钟到。",
+        "pinyin": "Zhìshǎo yào tíqián shí fēnzhōng dào.",
+        "english": "You should arrive at least ten minutes early.",
+        "burmese": "အနည်းဆုံး ဆယ်မိနစ် ကြိုရောက်သင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "质量",
+    "pinyin": "zhìliàng",
+    "english": "quality; mass (physics)",
+    "burmese": "အရည်အသွေး; ဒြပ်ထု",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这家餐厅的食物质量很好。",
+        "pinyin": "Zhè jiā cāntīng de shíwù zhìliàng hěn hǎo.",
+        "english": "The food quality at this restaurant is very good.",
+        "burmese": "ဒီစားသောက်ဆိုင်ရဲ့ အစားအစာအရည်အသွေးက အရမ်းကောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "重",
+    "pinyin": "zhòng",
+    "english": "heavy; serious; important",
+    "burmese": "လေးသော; အရေးကြီးသော; ပြင်းထန်သော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这个箱子太重了，我搬不动。",
+        "pinyin": "Zhège xiāngzi tài zhòng le, wǒ bān bu dòng.",
+        "english": "This suitcase is too heavy; I can't move it.",
+        "burmese": "ဒီသေတ္တာက အရမ်းလေးလို့ ကျွန်တော် မရွှေ့နိုင်ဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "重点",
+    "pinyin": "zhòngdiǎn",
+    "english": "emphasis; main point",
+    "burmese": "အဓိကအချက်; အလေးပေးရမည့်အချက်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "老师在课上讲了三个重点。",
+        "pinyin": "Lǎoshī zài kè shàng jiǎng le sān ge zhòngdiǎn.",
+        "english": "The teacher explained three main points in class.",
+        "burmese": "ဆရာက အတန်းထဲမှာ အဓိကအချက် သုံးချက်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "重视",
+    "pinyin": "zhòngshì",
+    "english": "to value; take seriously",
+    "burmese": "အလေးထားသည်; တန်ဖိုးထားသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们应该重视孩子的教育。",
+        "pinyin": "Wǒmen yīnggāi zhòngshì háizi de jiàoyù.",
+        "english": "We should take children's education seriously.",
+        "burmese": "ကလေးတွေရဲ့ ပညာရေးကို ကျွန်တော်တို့ အလေးထားသင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "周围",
+    "pinyin": "zhōuwéi",
+    "english": "surroundings; vicinity; environment",
+    "burmese": "ပတ်ဝန်းကျင်; အနီးအနား",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "学校周围有很多商店。",
+        "pinyin": "Xuéxiào zhōuwéi yǒu hěn duō shāngdiàn.",
+        "english": "There are many shops around the school.",
+        "burmese": "ကျောင်းပတ်ဝန်းကျင်မှာ ဆိုင်တွေ အများကြီးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "主意",
+    "pinyin": "zhǔyi",
+    "english": "plan; idea; decision",
+    "burmese": "အကြံဉာဏ်; စိတ်ကူး; ဆုံးဖြတ်ချက်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你有什么好主意吗？",
+        "pinyin": "Nǐ yǒu shénme hǎo zhǔyi ma?",
+        "english": "Do you have any good ideas?",
+        "burmese": "မင်းမှာ အကြံဉာဏ်ကောင်း ရှိလား။"
+      }
+    ]
+  },
+  {
+    "word": "祝贺",
+    "pinyin": "zhùhè",
+    "english": "congratulate",
+    "burmese": "ဂုဏ်ပြုသည်; ဝမ်းမြောက်ကြောင်းပြောသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "祝贺你通过了考试！",
+        "pinyin": "Zhùhè nǐ tōngguò le kǎoshì!",
+        "english": "Congratulations on passing the exam!",
+        "burmese": "စာမေးပွဲအောင်မြင်တဲ့အတွက် ဂုဏ်ယူပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "著名",
+    "pinyin": "zhùmíng",
+    "english": "famous; well-known; celebration",
+    "burmese": "ကျော်ကြားသော; ထင်ရှားသော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这是一位著名的作家。",
+        "pinyin": "Zhè shì yí wèi zhùmíng de zuòjiā.",
+        "english": "This is a famous writer.",
+        "burmese": "ဒါက ကျော်ကြားတဲ့ စာရေးဆရာတစ်ယောက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "专门",
+    "pinyin": "zhuānmén",
+    "english": "specialized",
+    "burmese": "အထူးပြုသော; သီးသန့်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他专门研究中国历史。",
+        "pinyin": "Tā zhuānmén yánjiū Zhōngguó lìshǐ.",
+        "english": "He specializes in researching Chinese history.",
+        "burmese": "သူက တရုတ်သမိုင်းကို အထူးပြုလေ့လာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "专业",
+    "pinyin": "zhuānyè",
+    "english": "profession; specialized field of study; major",
+    "burmese": "အထူးပြုဘာသာရပ်; ပညာရပ်နယ်ပယ်; အသက်မွေးဝမ်းကျောင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我大学的专业是中文。",
+        "pinyin": "Wǒ dàxué de zhuānyè shì Zhōngwén.",
+        "english": "My university major is Chinese.",
+        "burmese": "တက္ကသိုလ်မှာ ကျွန်တော့်အထူးပြုဘာသာရပ်က တရုတ်စာပါ။"
+      }
+    ]
+  },
+  {
+    "word": "转",
+    "pinyin": "zhuǎn, zhuàn",
+    "english": "to turn; to change; pass on; revolve; rotate",
+    "burmese": "လှည့်သည်; ပြောင်းလဲသည်; လွှဲပေးသည်; လည်ပတ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请把这封信转交给经理。",
+        "pinyin": "Qǐng bǎ zhè fēng xìn zhuǎnjiāo gěi jīnglǐ.",
+        "english": "Please pass this letter on to the manager.",
+        "burmese": "ဒီစာကို မန်နေဂျာဆီ လွှဲပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "赚",
+    "pinyin": "zhuàn",
+    "english": "earn; make a profit",
+    "burmese": "ငွေရှာသည်; အမြတ်ရသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他做生意赚了不少钱。",
+        "pinyin": "Tā zuò shēngyi zhuàn le bù shǎo qián.",
+        "english": "He earned quite a lot of money doing business.",
+        "burmese": "သူ စီးပွားရေးလုပ်ပြီး ငွေအတော်များများ ရှာခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "准确",
+    "pinyin": "zhǔnquè",
+    "english": "accurate; precise",
+    "burmese": "တိကျမှန်ကန်သော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请给我一个准确的地址。",
+        "pinyin": "Qǐng gěi wǒ yí ge zhǔnquè de dìzhǐ.",
+        "english": "Please give me an accurate address.",
+        "burmese": "ကျေးဇူးပြုပြီး တိကျတဲ့ လိပ်စာတစ်ခု ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "准时",
+    "pinyin": "zhǔnshí",
+    "english": "punctually; on time",
+    "burmese": "အချိန်မှန်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "明天请准时参加会议。",
+        "pinyin": "Míngtiān qǐng zhǔnshí cānjiā huìyì.",
+        "english": "Please attend the meeting on time tomorrow.",
+        "burmese": "မနက်ဖြန် အစည်းအဝေးကို အချိန်မှန် တက်ရောက်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "仔细",
+    "pinyin": "zǐxì",
+    "english": "careful; attentive; cautious",
+    "burmese": "ဂရုတစိုက်; သေချာသော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "做实验的时候一定要仔细。",
+        "pinyin": "Zuò shíyàn de shíhou yídìng yào zǐxì.",
+        "english": "You must be careful when doing experiments.",
+        "burmese": "စမ်းသပ်မှုလုပ်တဲ့အခါ သေချာဂရုစိုက်ရမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "自然",
+    "pinyin": "zìrán",
+    "english": "nature; natural",
+    "burmese": "သဘာဝ; သဘာဝကျသော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我喜欢大自然。",
+        "pinyin": "Wǒ xǐhuan dà zìrán.",
+        "english": "I like nature.",
+        "burmese": "ကျွန်တော် သဘာဝတရားကို နှစ်သက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "自信",
+    "pinyin": "zìxìn",
+    "english": "self-confidence",
+    "burmese": "ကိုယ့်ကိုယ်ကို ယုံကြည်မှု",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "她是一个很自信的人。",
+        "pinyin": "Tā shì yí ge hěn zìxìn de rén.",
+        "english": "She is a very confident person.",
+        "burmese": "သူမက ကိုယ့်ကိုယ်ကို ယုံကြည်မှုရှိတဲ့သူပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总结",
+    "pinyin": "zǒngjié",
+    "english": "summarize; conclude",
+    "burmese": "အနှစ်ချုပ်သည်; နိဂုံးချုပ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "学完这一课以后，我们来总结一下。",
+        "pinyin": "Xué wán zhè yí kè yǐhòu, wǒmen lái zǒngjié yíxià.",
+        "english": "After finishing this lesson, let's summarize it.",
+        "burmese": "ဒီသင်ခန်းစာပြီးရင် ကျွန်တော်တို့ အနှစ်ချုပ်ကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "租",
+    "pinyin": "zū",
+    "english": "to rent",
+    "burmese": "ငှားရမ်းသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我想在学校附近租一间房子。",
+        "pinyin": "Wǒ xiǎng zài xuéxiào fùjìn zū yì jiān fángzi.",
+        "english": "I want to rent a room near the school.",
+        "burmese": "ကျောင်းအနီးမှာ အခန်းတစ်ခန်း ငှားချင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "最好",
+    "pinyin": "zuìhǎo",
+    "english": "the best; had better ...; it would be best",
+    "burmese": "အကောင်းဆုံး; ... လုပ်တာ အကောင်းဆုံးဖြစ်မည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你最好早点儿出门。",
+        "pinyin": "Nǐ zuìhǎo zǎodiǎnr chūmén.",
+        "english": "You had better leave early.",
+        "burmese": "မင်း စောစောအိမ်က ထွက်တာ အကောင်းဆုံးပဲ။"
+      }
+    ]
+  },
+  {
+    "word": "尊重",
+    "pinyin": "zūnzhòng",
+    "english": "esteem; to respect; to value; to honor",
+    "burmese": "လေးစားသည်; တန်ဖိုးထားသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们应该尊重每个人的选择。",
+        "pinyin": "Wǒmen yīnggāi zūnzhòng měi ge rén de xuǎnzé.",
+        "english": "We should respect everyone's choices.",
+        "burmese": "လူတိုင်းရဲ့ ရွေးချယ်မှုကို ကျွန်တော်တို့ လေးစားသင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "左右",
+    "pinyin": "zuǒyòu",
+    "english": "about; approximate; around; left and right",
+    "burmese": "ခန့်မှန်းခြေ; ဘယ်နှင့်ညာ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "从这里到机场大约有十公里左右。",
+        "pinyin": "Cóng zhèlǐ dào jīchǎng dàyuē yǒu shí gōnglǐ zuǒyòu.",
+        "english": "It's about ten kilometers from here to the airport.",
+        "burmese": "ဒီကနေ လေဆိပ်အထိ ဆယ်ကီလိုမီတာခန့် ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "作家",
+    "pinyin": "zuòjiā",
+    "english": "author; writer",
+    "burmese": "စာရေးဆရာ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我姐姐是一位作家。",
+        "pinyin": "Wǒ jiějie shì yí wèi zuòjiā.",
+        "english": "My older sister is a writer.",
+        "burmese": "ကျွန်တော့်အစ်မက စာရေးဆရာမတစ်ယောက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "作用",
+    "pinyin": "zuòyòng",
+    "english": "action; activity; effect",
+    "burmese": "အကျိုးသက်ရောက်မှု; လုပ်ဆောင်ချက်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "运动对身体有很大的作用。",
+        "pinyin": "Yùndòng duì shēntǐ yǒu hěn dà de zuòyòng.",
+        "english": "Exercise has a great effect on the body.",
+        "burmese": "လေ့ကျင့်ခန်းလုပ်ခြင်းက ခန္ဓာကိုယ်အပေါ် အကျိုးသက်ရောက်မှု အများကြီးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "作者",
+    "pinyin": "zuòzhě",
+    "english": "author; writer",
+    "burmese": "စာရေးသူ; စာမူရှင်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这篇文章的作者是谁？",
+        "pinyin": "Zhè piān wénzhāng de zuòzhě shì shéi?",
+        "english": "Who is the author of this article?",
+        "burmese": "ဒီဆောင်းပါးရဲ့ စာရေးသူက ဘယ်သူလဲ။"
+      }
+    ]
+  },
+  {
+    "word": "座",
+    "pinyin": "zuò",
+    "english": "(mw for mountains, bridges, tall buildings, etc.); seat; base; stand; constellation",
+    "burmese": "တောင်၊ တံတား၊ အဆောက်အအုံ စသည်တို့အတွက် ရေတွက်စကားလုံး; ထိုင်ခုံ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "前面有一座很高的桥。",
+        "pinyin": "Qiánmiàn yǒu yí zuò hěn gāo de qiáo.",
+        "english": "There is a very tall bridge ahead.",
+        "burmese": "ရှေ့မှာ အရမ်းမြင့်တဲ့ တံတားတစ်စင်းရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "座位",
+    "pinyin": "zuòwèi",
+    "english": "seat; place",
+    "burmese": "ထိုင်ခုံ; နေရာ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请问，我的座位在哪里？",
+        "pinyin": "Qǐngwèn, wǒ de zuòwèi zài nǎlǐ?",
+        "english": "Excuse me, where is my seat?",
+        "burmese": "တစ်ဆိတ်လောက်၊ ကျွန်တော့်ထိုင်ခုံက ဘယ်မှာလဲ။"
+      }
+    ]
   }
 ];
 
