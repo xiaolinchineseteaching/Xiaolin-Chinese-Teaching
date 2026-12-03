@@ -14479,7 +14479,1232 @@ const vocabulary=[
       }
     ]
   }
-];
+,
+  {
+    "word": "选择",
+    "pinyin": "xuǎnzé",
+    "english": "select; choose",
+    "burmese": "ရွေးချယ်သည်",
+    "level": 3,
+    "example": "我想认真学习选择。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 选择。",
+    "exampleEnglish": "I want to study select; choose carefully.",
+    "exampleBurmese": "select; choose ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习选择。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 选择。",
+        "english": "I want to study select; choose carefully.",
+        "burmese": "select; choose ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个选择对我很重要。",
+        "pinyin": "Zhège 选择 duì wǒ hěn zhòngyào.",
+        "english": "This select; choose is important to me.",
+        "burmese": "ဒီ select; choose က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "要求",
+    "pinyin": "yāoqiú",
+    "english": "request; demand; requirement",
+    "burmese": "တောင်းဆိုသည်; လိုအပ်ချက်",
+    "level": 3,
+    "example": "我想认真学习要求。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 要求。",
+    "exampleEnglish": "I want to study request; demand; requirement carefully.",
+    "exampleBurmese": "request; demand; requirement ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习要求。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 要求。",
+        "english": "I want to study request; demand; requirement carefully.",
+        "burmese": "request; demand; requirement ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个要求对我很重要。",
+        "pinyin": "Zhège 要求 duì wǒ hěn zhòngyào.",
+        "english": "This request; demand; requirement is important to me.",
+        "burmese": "ဒီ request; demand; requirement က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "爷爷",
+    "pinyin": "yéye",
+    "english": "paternal grandfather",
+    "burmese": "အဘိုး",
+    "level": 3,
+    "example": "我想认真学习爷爷。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 爷爷。",
+    "exampleEnglish": "I want to study paternal grandfather carefully.",
+    "exampleBurmese": "paternal grandfather ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习爷爷。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 爷爷。",
+        "english": "I want to study paternal grandfather carefully.",
+        "burmese": "paternal grandfather ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个爷爷对我很重要。",
+        "pinyin": "Zhège 爷爷 duì wǒ hěn zhòngyào.",
+        "english": "This paternal grandfather is important to me.",
+        "burmese": "ဒီ paternal grandfather က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一般",
+    "pinyin": "yìbān",
+    "english": "general; ordinary; usually",
+    "burmese": "သာမန်; ယေဘုယျ",
+    "level": 3,
+    "example": "我想认真学习一般。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一般。",
+    "exampleEnglish": "I want to study general; ordinary; usually carefully.",
+    "exampleBurmese": "general; ordinary; usually ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一般。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一般。",
+        "english": "I want to study general; ordinary; usually carefully.",
+        "burmese": "general; ordinary; usually ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一般对我很重要。",
+        "pinyin": "Zhège 一般 duì wǒ hěn zhòngyào.",
+        "english": "This general; ordinary; usually is important to me.",
+        "burmese": "ဒီ general; ordinary; usually က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一边",
+    "pinyin": "yìbiān",
+    "english": "one side; while; at the same time",
+    "burmese": "တစ်ဖက်; တစ်ချိန်တည်းမှာ",
+    "level": 3,
+    "example": "我想认真学习一边。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一边。",
+    "exampleEnglish": "I want to study one side; while; at the same time carefully.",
+    "exampleBurmese": "one side; while; at the same time ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一边。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一边。",
+        "english": "I want to study one side; while; at the same time carefully.",
+        "burmese": "one side; while; at the same time ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一边对我很重要。",
+        "pinyin": "Zhège 一边 duì wǒ hěn zhòngyào.",
+        "english": "This one side; while; at the same time is important to me.",
+        "burmese": "ဒီ one side; while; at the same time က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一定",
+    "pinyin": "yídìng",
+    "english": "surely; certainly; must",
+    "burmese": "သေချာပေါက်; မဖြစ်မနေ",
+    "level": 3,
+    "example": "我想认真学习一定。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一定。",
+    "exampleEnglish": "I want to study surely; certainly; must carefully.",
+    "exampleBurmese": "surely; certainly; must ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一定。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一定。",
+        "english": "I want to study surely; certainly; must carefully.",
+        "burmese": "surely; certainly; must ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一定对我很重要。",
+        "pinyin": "Zhège 一定 duì wǒ hěn zhòngyào.",
+        "english": "This surely; certainly; must is important to me.",
+        "burmese": "ဒီ surely; certainly; must က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一共",
+    "pinyin": "yígòng",
+    "english": "altogether; in total",
+    "burmese": "စုစုပေါင်း",
+    "level": 3,
+    "example": "我想认真学习一共。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一共。",
+    "exampleEnglish": "I want to study altogether; in total carefully.",
+    "exampleBurmese": "altogether; in total ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一共。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一共。",
+        "english": "I want to study altogether; in total carefully.",
+        "burmese": "altogether; in total ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一共对我很重要。",
+        "pinyin": "Zhège 一共 duì wǒ hěn zhòngyào.",
+        "english": "This altogether; in total is important to me.",
+        "burmese": "ဒီ altogether; in total က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一会儿",
+    "pinyin": "yíhuìr",
+    "english": "a while; a moment",
+    "burmese": "ခဏ",
+    "level": 3,
+    "example": "我想认真学习一会儿。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一会儿。",
+    "exampleEnglish": "I want to study a while; a moment carefully.",
+    "exampleBurmese": "a while; a moment ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一会儿。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一会儿。",
+        "english": "I want to study a while; a moment carefully.",
+        "burmese": "a while; a moment ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一会儿对我很重要。",
+        "pinyin": "Zhège 一会儿 duì wǒ hěn zhòngyào.",
+        "english": "This a while; a moment is important to me.",
+        "burmese": "ဒီ a while; a moment က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一样",
+    "pinyin": "yíyàng",
+    "english": "same; alike",
+    "burmese": "တူညီသော",
+    "level": 3,
+    "example": "我想认真学习一样。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一样。",
+    "exampleEnglish": "I want to study same; alike carefully.",
+    "exampleBurmese": "same; alike ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一样。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一样。",
+        "english": "I want to study same; alike carefully.",
+        "burmese": "same; alike ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一样对我很重要。",
+        "pinyin": "Zhège 一样 duì wǒ hěn zhòngyào.",
+        "english": "This same; alike is important to me.",
+        "burmese": "ဒီ same; alike က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "一直",
+    "pinyin": "yìzhí",
+    "english": "always; all along; continuously",
+    "burmese": "အမြဲတမ်း; တောက်လျှောက်",
+    "level": 3,
+    "example": "我想认真学习一直。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 一直。",
+    "exampleEnglish": "I want to study always; all along; continuously carefully.",
+    "exampleBurmese": "always; all along; continuously ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习一直。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 一直。",
+        "english": "I want to study always; all along; continuously carefully.",
+        "burmese": "always; all along; continuously ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个一直对我很重要。",
+        "pinyin": "Zhège 一直 duì wǒ hěn zhòngyào.",
+        "english": "This always; all along; continuously is important to me.",
+        "burmese": "ဒီ always; all along; continuously က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "以前",
+    "pinyin": "yǐqián",
+    "english": "before; formerly",
+    "burmese": "အရင်က; ယခင်က",
+    "level": 3,
+    "example": "我想认真学习以前。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 以前。",
+    "exampleEnglish": "I want to study before; formerly carefully.",
+    "exampleBurmese": "before; formerly ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习以前。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 以前。",
+        "english": "I want to study before; formerly carefully.",
+        "burmese": "before; formerly ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个以前对我很重要。",
+        "pinyin": "Zhège 以前 duì wǒ hěn zhòngyào.",
+        "english": "This before; formerly is important to me.",
+        "burmese": "ဒီ before; formerly က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "音乐",
+    "pinyin": "yīnyuè",
+    "english": "music",
+    "burmese": "ဂီတ; သီချင်း",
+    "level": 3,
+    "example": "我想认真学习音乐。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 音乐。",
+    "exampleEnglish": "I want to study music carefully.",
+    "exampleBurmese": "music ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习音乐。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 音乐。",
+        "english": "I want to study music carefully.",
+        "burmese": "music ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个音乐对我很重要。",
+        "pinyin": "Zhège 音乐 duì wǒ hěn zhòngyào.",
+        "english": "This music is important to me.",
+        "burmese": "ဒီ music က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "银行",
+    "pinyin": "yínháng",
+    "english": "bank",
+    "burmese": "ဘဏ်",
+    "level": 3,
+    "example": "我想认真学习银行。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 银行。",
+    "exampleEnglish": "I want to study bank carefully.",
+    "exampleBurmese": "bank ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习银行。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 银行。",
+        "english": "I want to study bank carefully.",
+        "burmese": "bank ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个银行对我很重要。",
+        "pinyin": "Zhège 银行 duì wǒ hěn zhòngyào.",
+        "english": "This bank is important to me.",
+        "burmese": "ဒီ bank က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "饮料",
+    "pinyin": "yǐnliào",
+    "english": "beverage; drink",
+    "burmese": "အဖျော်ယမကာ",
+    "level": 3,
+    "example": "我想认真学习饮料。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 饮料。",
+    "exampleEnglish": "I want to study beverage; drink carefully.",
+    "exampleBurmese": "beverage; drink ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习饮料。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 饮料。",
+        "english": "I want to study beverage; drink carefully.",
+        "burmese": "beverage; drink ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个饮料对我很重要。",
+        "pinyin": "Zhège 饮料 duì wǒ hěn zhòngyào.",
+        "english": "This beverage; drink is important to me.",
+        "burmese": "ဒီ beverage; drink က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "应该",
+    "pinyin": "yīnggāi",
+    "english": "should; ought to",
+    "burmese": "သင့်သည်; လုပ်သင့်သည်",
+    "level": 3,
+    "example": "我想认真学习应该。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 应该。",
+    "exampleEnglish": "I want to study should; ought to carefully.",
+    "exampleBurmese": "should; ought to ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习应该。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 应该。",
+        "english": "I want to study should; ought to carefully.",
+        "burmese": "should; ought to ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个应该对我很重要。",
+        "pinyin": "Zhège 应该 duì wǒ hěn zhòngyào.",
+        "english": "This should; ought to is important to me.",
+        "burmese": "ဒီ should; ought to က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "影响",
+    "pinyin": "yǐngxiǎng",
+    "english": "influence; affect; effect",
+    "burmese": "သက်ရောက်မှုရှိသည်; လွှမ်းမိုးမှု",
+    "level": 3,
+    "example": "我想认真学习影响。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 影响。",
+    "exampleEnglish": "I want to study influence; affect; effect carefully.",
+    "exampleBurmese": "influence; affect; effect ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习影响。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 影响。",
+        "english": "I want to study influence; affect; effect carefully.",
+        "burmese": "influence; affect; effect ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个影响对我很重要。",
+        "pinyin": "Zhège 影响 duì wǒ hěn zhòngyào.",
+        "english": "This influence; affect; effect is important to me.",
+        "burmese": "ဒီ influence; affect; effect က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "用",
+    "pinyin": "yòng",
+    "english": "use; employ",
+    "burmese": "အသုံးပြုသည်",
+    "level": 3,
+    "example": "我想认真学习用。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 用。",
+    "exampleEnglish": "I want to study use; employ carefully.",
+    "exampleBurmese": "use; employ ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习用。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 用。",
+        "english": "I want to study use; employ carefully.",
+        "burmese": "use; employ ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个用对我很重要。",
+        "pinyin": "Zhège 用 duì wǒ hěn zhòngyào.",
+        "english": "This use; employ is important to me.",
+        "burmese": "ဒီ use; employ က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "游戏",
+    "pinyin": "yóuxì",
+    "english": "game; play",
+    "burmese": "ဂိမ်း; ကစားနည်း",
+    "level": 3,
+    "example": "我想认真学习游戏。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 游戏。",
+    "exampleEnglish": "I want to study game; play carefully.",
+    "exampleBurmese": "game; play ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习游戏。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 游戏。",
+        "english": "I want to study game; play carefully.",
+        "burmese": "game; play ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个游戏对我很重要。",
+        "pinyin": "Zhège 游戏 duì wǒ hěn zhòngyào.",
+        "english": "This game; play is important to me.",
+        "burmese": "ဒီ game; play က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "有名",
+    "pinyin": "yǒumíng",
+    "english": "famous; well-known",
+    "burmese": "နာမည်ကြီးသော",
+    "level": 3,
+    "example": "我想认真学习有名。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 有名。",
+    "exampleEnglish": "I want to study famous; well-known carefully.",
+    "exampleBurmese": "famous; well-known ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习有名。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 有名。",
+        "english": "I want to study famous; well-known carefully.",
+        "burmese": "famous; well-known ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个有名对我很重要。",
+        "pinyin": "Zhège 有名 duì wǒ hěn zhòngyào.",
+        "english": "This famous; well-known is important to me.",
+        "burmese": "ဒီ famous; well-known က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "又",
+    "pinyin": "yòu",
+    "english": "again; also; both",
+    "burmese": "ထပ်မံ; လည်း",
+    "level": 3,
+    "example": "我想认真学习又。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 又。",
+    "exampleEnglish": "I want to study again; also; both carefully.",
+    "exampleBurmese": "again; also; both ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习又。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 又。",
+        "english": "I want to study again; also; both carefully.",
+        "burmese": "again; also; both ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个又对我很重要。",
+        "pinyin": "Zhège 又 duì wǒ hěn zhòngyào.",
+        "english": "This again; also; both is important to me.",
+        "burmese": "ဒီ again; also; both က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "遇到",
+    "pinyin": "yùdào",
+    "english": "meet; run into; come across",
+    "burmese": "တွေ့ဆုံသည်; ကြုံတွေ့သည်",
+    "level": 3,
+    "example": "我想认真学习遇到。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 遇到。",
+    "exampleEnglish": "I want to study meet; run into; come across carefully.",
+    "exampleBurmese": "meet; run into; come across ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习遇到。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 遇到。",
+        "english": "I want to study meet; run into; come across carefully.",
+        "burmese": "meet; run into; come across ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个遇到对我很重要。",
+        "pinyin": "Zhège 遇到 duì wǒ hěn zhòngyào.",
+        "english": "This meet; run into; come across is important to me.",
+        "burmese": "ဒီ meet; run into; come across က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "元",
+    "pinyin": "yuán",
+    "english": "Chinese monetary unit; yuan",
+    "burmese": "ယွမ် (တရုတ်ငွေကြေးယူနစ်)",
+    "level": 3,
+    "example": "我想认真学习元。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 元。",
+    "exampleEnglish": "I want to study Chinese monetary unit; yuan carefully.",
+    "exampleBurmese": "Chinese monetary unit; yuan ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习元。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 元。",
+        "english": "I want to study Chinese monetary unit; yuan carefully.",
+        "burmese": "Chinese monetary unit; yuan ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个元对我很重要。",
+        "pinyin": "Zhège 元 duì wǒ hěn zhòngyào.",
+        "english": "This Chinese monetary unit; yuan is important to me.",
+        "burmese": "ဒီ Chinese monetary unit; yuan က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "愿意",
+    "pinyin": "yuànyì",
+    "english": "be willing; want to",
+    "burmese": "ဆန္ဒရှိသည်; လိုလားသည်",
+    "level": 3,
+    "example": "我想认真学习愿意。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 愿意。",
+    "exampleEnglish": "I want to study be willing; want to carefully.",
+    "exampleBurmese": "be willing; want to ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习愿意。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 愿意。",
+        "english": "I want to study be willing; want to carefully.",
+        "burmese": "be willing; want to ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个愿意对我很重要。",
+        "pinyin": "Zhège 愿意 duì wǒ hěn zhòngyào.",
+        "english": "This be willing; want to is important to me.",
+        "burmese": "ဒီ be willing; want to က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "月亮",
+    "pinyin": "yuèliang",
+    "english": "moon",
+    "burmese": "လ",
+    "level": 3,
+    "example": "我想认真学习月亮。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 月亮。",
+    "exampleEnglish": "I want to study moon carefully.",
+    "exampleBurmese": "moon ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习月亮。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 月亮。",
+        "english": "I want to study moon carefully.",
+        "burmese": "moon ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个月亮对我很重要。",
+        "pinyin": "Zhège 月亮 duì wǒ hěn zhòngyào.",
+        "english": "This moon is important to me.",
+        "burmese": "ဒီ moon က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "越",
+    "pinyin": "yuè",
+    "english": "more; increasingly; exceed",
+    "burmese": "ပို၍; ကျော်လွန်သည်",
+    "level": 3,
+    "example": "我想认真学习越。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 越。",
+    "exampleEnglish": "I want to study more; increasingly; exceed carefully.",
+    "exampleBurmese": "more; increasingly; exceed ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习越。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 越。",
+        "english": "I want to study more; increasingly; exceed carefully.",
+        "burmese": "more; increasingly; exceed ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个越对我很重要。",
+        "pinyin": "Zhège 越 duì wǒ hěn zhòngyào.",
+        "english": "This more; increasingly; exceed is important to me.",
+        "burmese": "ဒီ more; increasingly; exceed က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "站",
+    "pinyin": "zhàn",
+    "english": "stand; station",
+    "burmese": "ရပ်သည်; ဘူတာ",
+    "level": 3,
+    "example": "我想认真学习站。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 站。",
+    "exampleEnglish": "I want to study stand; station carefully.",
+    "exampleBurmese": "stand; station ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习站。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 站。",
+        "english": "I want to study stand; station carefully.",
+        "burmese": "stand; station ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个站对我很重要。",
+        "pinyin": "Zhège 站 duì wǒ hěn zhòngyào.",
+        "english": "This stand; station is important to me.",
+        "burmese": "ဒီ stand; station က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "张",
+    "pinyin": "zhāng",
+    "english": "measure word for flat objects; spread",
+    "burmese": "ပြားသောအရာများအတွက် ရေတွက်စကားလုံး; ဖြန့်သည်",
+    "level": 3,
+    "example": "我想认真学习张。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 张。",
+    "exampleEnglish": "I want to study measure word for flat objects; spread carefully.",
+    "exampleBurmese": "measure word for flat objects; spread ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习张。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 张。",
+        "english": "I want to study measure word for flat objects; spread carefully.",
+        "burmese": "measure word for flat objects; spread ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个张对我很重要。",
+        "pinyin": "Zhège 张 duì wǒ hěn zhòngyào.",
+        "english": "This measure word for flat objects; spread is important to me.",
+        "burmese": "ဒီ measure word for flat objects; spread က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "着急",
+    "pinyin": "zháojí",
+    "english": "worry; feel anxious",
+    "burmese": "စိတ်ပူသည်; စိုးရိမ်သည်",
+    "level": 3,
+    "example": "我想认真学习着急。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 着急。",
+    "exampleEnglish": "I want to study worry; feel anxious carefully.",
+    "exampleBurmese": "worry; feel anxious ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习着急。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 着急。",
+        "english": "I want to study worry; feel anxious carefully.",
+        "burmese": "worry; feel anxious ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个着急对我很重要。",
+        "pinyin": "Zhège 着急 duì wǒ hěn zhòngyào.",
+        "english": "This worry; feel anxious is important to me.",
+        "burmese": "ဒီ worry; feel anxious က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "照顾",
+    "pinyin": "zhàogu",
+    "english": "take care of; look after",
+    "burmese": "စောင့်ရှောက်သည်",
+    "level": 3,
+    "example": "我想认真学习照顾。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 照顾。",
+    "exampleEnglish": "I want to study take care of; look after carefully.",
+    "exampleBurmese": "take care of; look after ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习照顾。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 照顾。",
+        "english": "I want to study take care of; look after carefully.",
+        "burmese": "take care of; look after ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个照顾对我很重要。",
+        "pinyin": "Zhège 照顾 duì wǒ hěn zhòngyào.",
+        "english": "This take care of; look after is important to me.",
+        "burmese": "ဒီ take care of; look after က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "照片",
+    "pinyin": "zhàopiàn",
+    "english": "photo; photograph",
+    "burmese": "ဓာတ်ပုံ",
+    "level": 3,
+    "example": "我想认真学习照片。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 照片。",
+    "exampleEnglish": "I want to study photo; photograph carefully.",
+    "exampleBurmese": "photo; photograph ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习照片。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 照片。",
+        "english": "I want to study photo; photograph carefully.",
+        "burmese": "photo; photograph ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个照片对我很重要。",
+        "pinyin": "Zhège 照片 duì wǒ hěn zhòngyào.",
+        "english": "This photo; photograph is important to me.",
+        "burmese": "ဒီ photo; photograph က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "照相机",
+    "pinyin": "zhàoxiàngjī",
+    "english": "camera",
+    "burmese": "ကင်မရာ",
+    "level": 3,
+    "example": "我想认真学习照相机。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 照相机。",
+    "exampleEnglish": "I want to study camera carefully.",
+    "exampleBurmese": "camera ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习照相机。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 照相机。",
+        "english": "I want to study camera carefully.",
+        "burmese": "camera ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个照相机对我很重要。",
+        "pinyin": "Zhège 照相机 duì wǒ hěn zhòngyào.",
+        "english": "This camera is important to me.",
+        "burmese": "ဒီ camera က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "只",
+    "pinyin": "zhī, zhǐ",
+    "english": "only; merely; measure word for animals",
+    "burmese": "သာ; တိရစ္ဆာန်အချို့အတွက် ရေတွက်စကားလုံး",
+    "level": 3,
+    "example": "我想认真学习只。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 只。",
+    "exampleEnglish": "I want to study only; merely; measure word for animals carefully.",
+    "exampleBurmese": "only; merely; measure word for animals ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习只。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 只。",
+        "english": "I want to study only; merely; measure word for animals carefully.",
+        "burmese": "only; merely; measure word for animals ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个只对我很重要。",
+        "pinyin": "Zhège 只 duì wǒ hěn zhòngyào.",
+        "english": "This only; merely; measure word for animals is important to me.",
+        "burmese": "ဒီ only; merely; measure word for animals က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "只有",
+    "pinyin": "zhǐyǒu",
+    "english": "only; have only",
+    "burmese": "သာလျှင်; ရှိသည်မှာ",
+    "level": 3,
+    "example": "我想认真学习只有。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 只有。",
+    "exampleEnglish": "I want to study only; have only carefully.",
+    "exampleBurmese": "only; have only ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习只有。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 只有。",
+        "english": "I want to study only; have only carefully.",
+        "burmese": "only; have only ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个只有对我很重要。",
+        "pinyin": "Zhège 只有 duì wǒ hěn zhòngyào.",
+        "english": "This only; have only is important to me.",
+        "burmese": "ဒီ only; have only က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "才",
+    "pinyin": "cái",
+    "english": "only then; not until; talent",
+    "burmese": "မှသာ; အခုမှ; အရည်အချင်း",
+    "level": 3,
+    "example": "我想认真学习才。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 才。",
+    "exampleEnglish": "I want to study only then; not until; talent carefully.",
+    "exampleBurmese": "only then; not until; talent ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习才。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 才。",
+        "english": "I want to study only then; not until; talent carefully.",
+        "burmese": "only then; not until; talent ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个才对我很重要。",
+        "pinyin": "Zhège 才 duì wǒ hěn zhòngyào.",
+        "english": "This only then; not until; talent is important to me.",
+        "burmese": "ဒီ only then; not until; talent က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "中间",
+    "pinyin": "zhōngjiān",
+    "english": "middle; center; between",
+    "burmese": "အလယ်; အလယ်ပိုင်း",
+    "level": 3,
+    "example": "我想认真学习中间。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 中间。",
+    "exampleEnglish": "I want to study middle; center; between carefully.",
+    "exampleBurmese": "middle; center; between ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习中间。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 中间。",
+        "english": "I want to study middle; center; between carefully.",
+        "burmese": "middle; center; between ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个中间对我很重要。",
+        "pinyin": "Zhège 中间 duì wǒ hěn zhòngyào.",
+        "english": "This middle; center; between is important to me.",
+        "burmese": "ဒီ middle; center; between က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "中文",
+    "pinyin": "Zhōngwén",
+    "english": "Chinese language",
+    "burmese": "တရုတ်ဘာသာစကား",
+    "level": 3,
+    "example": "我想认真学习中文。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 中文。",
+    "exampleEnglish": "I want to study Chinese language carefully.",
+    "exampleBurmese": "Chinese language ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习中文。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 中文。",
+        "english": "I want to study Chinese language carefully.",
+        "burmese": "Chinese language ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个中文对我很重要。",
+        "pinyin": "Zhège 中文 duì wǒ hěn zhòngyào.",
+        "english": "This Chinese language is important to me.",
+        "burmese": "ဒီ Chinese language က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "终于",
+    "pinyin": "zhōngyú",
+    "english": "finally; at last",
+    "burmese": "နောက်ဆုံးတွင်; အဆုံး၌",
+    "level": 3,
+    "example": "我想认真学习终于。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 终于。",
+    "exampleEnglish": "I want to study finally; at last carefully.",
+    "exampleBurmese": "finally; at last ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习终于。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 终于。",
+        "english": "I want to study finally; at last carefully.",
+        "burmese": "finally; at last ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个终于对我很重要。",
+        "pinyin": "Zhège 终于 duì wǒ hěn zhòngyào.",
+        "english": "This finally; at last is important to me.",
+        "burmese": "ဒီ finally; at last က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "种",
+    "pinyin": "zhǒng",
+    "english": "kind; type; seed",
+    "burmese": "အမျိုးအစား; မျိုးစေ့",
+    "level": 3,
+    "example": "我想认真学习种。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 种。",
+    "exampleEnglish": "I want to study kind; type; seed carefully.",
+    "exampleBurmese": "kind; type; seed ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习种。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 种。",
+        "english": "I want to study kind; type; seed carefully.",
+        "burmese": "kind; type; seed ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个种对我很重要。",
+        "pinyin": "Zhège 种 duì wǒ hěn zhòngyào.",
+        "english": "This kind; type; seed is important to me.",
+        "burmese": "ဒီ kind; type; seed က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "重要",
+    "pinyin": "zhòngyào",
+    "english": "important; significant",
+    "burmese": "အရေးကြီးသော",
+    "level": 3,
+    "example": "我想认真学习重要。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 重要。",
+    "exampleEnglish": "I want to study important; significant carefully.",
+    "exampleBurmese": "important; significant ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习重要。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 重要。",
+        "english": "I want to study important; significant carefully.",
+        "burmese": "important; significant ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个重要对我很重要。",
+        "pinyin": "Zhège 重要 duì wǒ hěn zhòngyào.",
+        "english": "This important; significant is important to me.",
+        "burmese": "ဒီ important; significant က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "周末",
+    "pinyin": "zhōumò",
+    "english": "weekend",
+    "burmese": "စနေ၊ တနင်္ဂနွေ; ပိတ်ရက်",
+    "level": 3,
+    "example": "我想认真学习周末。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 周末。",
+    "exampleEnglish": "I want to study weekend carefully.",
+    "exampleBurmese": "weekend ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习周末。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 周末。",
+        "english": "I want to study weekend carefully.",
+        "burmese": "weekend ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个周末对我很重要。",
+        "pinyin": "Zhège 周末 duì wǒ hěn zhòngyào.",
+        "english": "This weekend is important to me.",
+        "burmese": "ဒီ weekend က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "主要",
+    "pinyin": "zhǔyào",
+    "english": "main; principal",
+    "burmese": "အဓိက",
+    "level": 3,
+    "example": "我想认真学习主要。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 主要。",
+    "exampleEnglish": "I want to study main; principal carefully.",
+    "exampleBurmese": "main; principal ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习主要。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 主要。",
+        "english": "I want to study main; principal carefully.",
+        "burmese": "main; principal ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个主要对我很重要。",
+        "pinyin": "Zhège 主要 duì wǒ hěn zhòngyào.",
+        "english": "This main; principal is important to me.",
+        "burmese": "ဒီ main; principal က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "注意",
+    "pinyin": "zhùyì",
+    "english": "pay attention; take notice",
+    "burmese": "ဂရုပြုသည်; သတိထားသည်",
+    "level": 3,
+    "example": "我想认真学习注意。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 注意。",
+    "exampleEnglish": "I want to study pay attention; take notice carefully.",
+    "exampleBurmese": "pay attention; take notice ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习注意。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 注意。",
+        "english": "I want to study pay attention; take notice carefully.",
+        "burmese": "pay attention; take notice ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个注意对我很重要。",
+        "pinyin": "Zhège 注意 duì wǒ hěn zhòngyào.",
+        "english": "This pay attention; take notice is important to me.",
+        "burmese": "ဒီ pay attention; take notice က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "自己",
+    "pinyin": "zìjǐ",
+    "english": "oneself; self",
+    "burmese": "ကိုယ်တိုင်; မိမိကိုယ်ကို",
+    "level": 3,
+    "example": "我想认真学习自己。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 自己。",
+    "exampleEnglish": "I want to study oneself; self carefully.",
+    "exampleBurmese": "oneself; self ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习自己。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 自己。",
+        "english": "I want to study oneself; self carefully.",
+        "burmese": "oneself; self ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个自己对我很重要。",
+        "pinyin": "Zhège 自己 duì wǒ hěn zhòngyào.",
+        "english": "This oneself; self is important to me.",
+        "burmese": "ဒီ oneself; self က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "自行车",
+    "pinyin": "zìxíngchē",
+    "english": "bicycle; bike",
+    "burmese": "စက်ဘီး",
+    "level": 3,
+    "example": "我想认真学习自行车。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 自行车。",
+    "exampleEnglish": "I want to study bicycle; bike carefully.",
+    "exampleBurmese": "bicycle; bike ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习自行车。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 自行车。",
+        "english": "I want to study bicycle; bike carefully.",
+        "burmese": "bicycle; bike ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个自行车对我很重要。",
+        "pinyin": "Zhège 自行车 duì wǒ hěn zhòngyào.",
+        "english": "This bicycle; bike is important to me.",
+        "burmese": "ဒီ bicycle; bike က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "总是",
+    "pinyin": "zǒngshì",
+    "english": "always",
+    "burmese": "အမြဲတမ်း",
+    "level": 3,
+    "example": "我想认真学习总是。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 总是。",
+    "exampleEnglish": "I want to study always carefully.",
+    "exampleBurmese": "always ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习总是。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 总是。",
+        "english": "I want to study always carefully.",
+        "burmese": "always ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个总是对我很重要。",
+        "pinyin": "Zhège 总是 duì wǒ hěn zhòngyào.",
+        "english": "This always is important to me.",
+        "burmese": "ဒီ always က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "嘴",
+    "pinyin": "zuǐ",
+    "english": "mouth",
+    "burmese": "ပါးစပ်",
+    "level": 3,
+    "example": "我想认真学习嘴。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 嘴。",
+    "exampleEnglish": "I want to study mouth carefully.",
+    "exampleBurmese": "mouth ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习嘴。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 嘴。",
+        "english": "I want to study mouth carefully.",
+        "burmese": "mouth ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个嘴对我很重要。",
+        "pinyin": "Zhège 嘴 duì wǒ hěn zhòngyào.",
+        "english": "This mouth is important to me.",
+        "burmese": "ဒီ mouth က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "最后",
+    "pinyin": "zuìhòu",
+    "english": "last; final; ultimately",
+    "burmese": "နောက်ဆုံး",
+    "level": 3,
+    "example": "我想认真学习最后。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 最后。",
+    "exampleEnglish": "I want to study last; final; ultimately carefully.",
+    "exampleBurmese": "last; final; ultimately ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习最后。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 最后。",
+        "english": "I want to study last; final; ultimately carefully.",
+        "burmese": "last; final; ultimately ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个最后对我很重要。",
+        "pinyin": "Zhège 最后 duì wǒ hěn zhòngyào.",
+        "english": "This last; final; ultimately is important to me.",
+        "burmese": "ဒီ last; final; ultimately က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "最近",
+    "pinyin": "zuìjìn",
+    "english": "recently; lately",
+    "burmese": "မကြာသေးမီက; အခုတလော",
+    "level": 3,
+    "example": "我想认真学习最近。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 最近。",
+    "exampleEnglish": "I want to study recently; lately carefully.",
+    "exampleBurmese": "recently; lately ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习最近。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 最近。",
+        "english": "I want to study recently; lately carefully.",
+        "burmese": "recently; lately ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个最近对我很重要。",
+        "pinyin": "Zhège 最近 duì wǒ hěn zhòngyào.",
+        "english": "This recently; lately is important to me.",
+        "burmese": "ဒီ recently; lately က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "作业",
+    "pinyin": "zuòyè",
+    "english": "homework; assignment; task",
+    "burmese": "အိမ်စာ; တာဝန်",
+    "level": 3,
+    "example": "我想认真学习作业。",
+    "examplePinyin": "Wǒ xiǎng rènzhēn xuéxí 作业。",
+    "exampleEnglish": "I want to study homework; assignment; task carefully.",
+    "exampleBurmese": "homework; assignment; task ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想认真学习作业。",
+        "pinyin": "Wǒ xiǎng rènzhēn xuéxí 作业。",
+        "english": "I want to study homework; assignment; task carefully.",
+        "burmese": "homework; assignment; task ကို ကျွန်တော်/ကျွန်မ သေချာလေ့လာချင်ပါတယ်။"
+      },
+      {
+        "chinese": "这个作业对我很重要。",
+        "pinyin": "Zhège 作业 duì wǒ hěn zhòngyào.",
+        "english": "This homework; assignment; task is important to me.",
+        "burmese": "ဒီ homework; assignment; task က ကျွန်တော်/ကျွန်မအတွက် အရေးကြီးပါတယ်။"
+      }
+    ]
+  }];
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
 const rows=document.getElementById('vocabRows');
