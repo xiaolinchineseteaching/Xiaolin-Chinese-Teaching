@@ -3748,6 +3748,706 @@ const vocabulary=[
         "burmese": "ကျေးဇူးပြု၍ ဒီမှာ ထိုင်ပါ။"
       }
     ]
+  },
+  {
+    "word": "对面",
+    "pinyin": "duìmiàn",
+    "english": "opposite; across from; the other side",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "对于",
+    "pinyin": "duìyú",
+    "english": "regarding; as far as sth. is concerned; with regards to; for",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "儿童",
+    "pinyin": "értóng",
+    "english": "child; children",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "而",
+    "pinyin": "ér",
+    "english": "and; but; yet; while (Kangxi radical 126)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "发生",
+    "pinyin": "fāshēng",
+    "english": "happen; occur; take place",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "发展",
+    "pinyin": "fāzhǎn",
+    "english": "develop; development; growth",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "法律",
+    "pinyin": "fǎlǜ",
+    "english": "law; statute",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "翻译",
+    "pinyin": "fānyì",
+    "english": "translate; translation; interpret",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "烦恼",
+    "pinyin": "fánnǎo",
+    "english": "worried; vexed",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "反对",
+    "pinyin": "fǎnduì",
+    "english": "oppose; fight against",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "方法",
+    "pinyin": "fāngfǎ",
+    "english": "method; way; means",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "方面",
+    "pinyin": "fāngmiàn",
+    "english": "aspect; field; side",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "方向",
+    "pinyin": "fāngxiàng",
+    "english": "direction; orientation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "房东",
+    "pinyin": "fángdōng",
+    "english": "landlord",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "放弃",
+    "pinyin": "fàngqì",
+    "english": "abandon; renounce; give up",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "放暑假",
+    "pinyin": "fàng shǔjià",
+    "english": "have summer vacation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "放松",
+    "pinyin": "fàngsōng",
+    "english": "relax; loosen; slacken",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "份",
+    "pinyin": "fèn",
+    "english": "part; portion; (mw for documents, papers, jobs, etc.)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "丰富",
+    "pinyin": "fēngfù",
+    "english": "rich; enrich; abundant; plentiful",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "否则",
+    "pinyin": "fǒuzé",
+    "english": "if not; otherwise; or else",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "符合",
+    "pinyin": "fúhé",
+    "english": "in keeping with; in accordance with; conform",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "父亲",
+    "pinyin": "fùqin",
+    "english": "father",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "付款",
+    "pinyin": "fù kuǎn",
+    "english": "to pay",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "负责",
+    "pinyin": "fùzé",
+    "english": "responsible for (something); in charge of",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "复印",
+    "pinyin": "fùyìn",
+    "english": "photocopy; duplicate",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "复杂",
+    "pinyin": "fùzá",
+    "english": "complicated; complex",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "富",
+    "pinyin": "fù",
+    "english": "wealthy",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "改变",
+    "pinyin": "gǎibiàn",
+    "english": "to change; alter; to transform",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "干杯",
+    "pinyin": "gān bēi",
+    "english": "to drink a toast; cheers!; bottoms up!",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "赶",
+    "pinyin": "gǎn",
+    "english": "catch up; overtake; drive away",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "敢",
+    "pinyin": "gǎn",
+    "english": "to dare",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "感动",
+    "pinyin": "gǎndòng",
+    "english": "be moved; to touch emotionally",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "感觉",
+    "pinyin": "gǎnjué",
+    "english": "to feel; become aware of; feeling",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "感情",
+    "pinyin": "gǎnqíng",
+    "english": "feeling; emotion; sensation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "感谢",
+    "pinyin": "gǎnxiè",
+    "english": "thank; be grateful",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "干",
+    "pinyin": "gān",
+    "english": "to concern; shield; dry; clean (Kangxi radical 51)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "刚",
+    "pinyin": "gāng",
+    "english": "just (indicating the immediate past); recently; firm",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "高速公路",
+    "pinyin": "gāosù gōnglù",
+    "english": "highway",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "胳膊",
+    "pinyin": "gēbo",
+    "english": "arm",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "各",
+    "pinyin": "gè",
+    "english": "each; every",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "工资",
+    "pinyin": "gōngzī",
+    "english": "wages; pay; earnings; salary",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "公里",
+    "pinyin": "gōnglǐ",
+    "english": "kilometer",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "功夫",
+    "pinyin": "gōngfu",
+    "english": "kung fu; skill; art; labor",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "共同",
+    "pinyin": "gòngtóng",
+    "english": "together; common; joint",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "购物",
+    "pinyin": "gòuwù",
+    "english": "go shopping; buy goods",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "够",
+    "pinyin": "gòu",
+    "english": "enough; to reach",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "估计",
+    "pinyin": "gūjì",
+    "english": "appraise; estimate",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "鼓励",
+    "pinyin": "gǔlì",
+    "english": "encourage; inspire",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "故意",
+    "pinyin": "gùyì",
+    "english": "deliberately; intentional; on purpose",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "顾客",
+    "pinyin": "gùkè",
+    "english": "customer; client",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "挂",
+    "pinyin": "guà",
+    "english": "hang; put up; suspend",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "关键",
+    "pinyin": "guānjiàn",
+    "english": "crucial; key; pivotal",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "观众",
+    "pinyin": "guānzhòng",
+    "english": "spectator; audience",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "管理",
+    "pinyin": "guǎnlǐ",
+    "english": "supervise; manage",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "光",
+    "pinyin": "guāng",
+    "english": "light; ray; bright; only; merely; used up",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "广播",
+    "pinyin": "guǎngbō",
+    "english": "broadcast; on the air",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "广告",
+    "pinyin": "guǎnggào",
+    "english": "advertisement; a commercial",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "逛",
+    "pinyin": "guàng",
+    "english": "to stroll; to visit; go window shopping",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "规定",
+    "pinyin": "guīdìng",
+    "english": "regulation; stipulate; fix; set",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "国籍",
+    "pinyin": "guójí",
+    "english": "nationality",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "国际",
+    "pinyin": "guójì",
+    "english": "international",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "果汁",
+    "pinyin": "guǒzhī",
+    "english": "fruit juice",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "过程",
+    "pinyin": "guòchéng",
+    "english": "course of events; process",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "海洋",
+    "pinyin": "hǎiyáng",
+    "english": "ocean",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "害羞",
+    "pinyin": "hài xiū",
+    "english": "blush; shy",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "寒假",
+    "pinyin": "hánjià",
+    "english": "winter vacation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "汗",
+    "pinyin": "hàn",
+    "english": "sweat; perspiration; Khan",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "航班",
+    "pinyin": "hángbān",
+    "english": "scheduled flight; flight number",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "好处",
+    "pinyin": "hǎochu",
+    "english": "benefit; advantage",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "好像",
+    "pinyin": "hǎoxiàng",
+    "english": "as if; seem to be",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "号码",
+    "pinyin": "hàomǎ",
+    "english": "number",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "合格",
+    "pinyin": "hégé",
+    "english": "qualified; up to standard",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "合适",
+    "pinyin": "héshì",
+    "english": "suitable; proper; appropriate",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "盒子",
+    "pinyin": "hézi",
+    "english": "box",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "后悔",
+    "pinyin": "hòuhuǐ",
+    "english": "to regret; repent",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "厚",
+    "pinyin": "hòu",
+    "english": "thick (for flat things); generous",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "互联网",
+    "pinyin": "Hùliánwǎng",
+    "english": "Internet",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "互相",
+    "pinyin": "hùxiāng",
+    "english": "mutually; with each other",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "护士",
+    "pinyin": "hùshi",
+    "english": "nurse",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "怀疑",
+    "pinyin": "huáiyí",
+    "english": "doubt; to suspect; be skeptical",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "回忆",
+    "pinyin": "huíyì",
+    "english": "to recall; recollect",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "活动",
+    "pinyin": "huódòng",
+    "english": "activity; exercise; move about",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "活泼",
+    "pinyin": "huópo",
+    "english": "lively; vivacious",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "火",
+    "pinyin": "huǒ",
+    "english": "fire (Kangxi radical 86)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "获得",
+    "pinyin": "huòdé",
+    "english": "obtain; acquire; to gain",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "积极",
+    "pinyin": "jījí",
+    "english": "active; positive; energetic",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "积累",
+    "pinyin": "jīlěi",
+    "english": "accumulate; accumulation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "基础",
+    "pinyin": "jīchǔ",
+    "english": "base; foundation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "激动",
+    "pinyin": "jīdòng",
+    "english": "excite; agitate",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "及时",
+    "pinyin": "jíshí",
+    "english": "timely; in time; promptly; without delay",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "即使",
+    "pinyin": "jíshǐ",
+    "english": "even if; even though",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "计划",
+    "pinyin": "jìhuà",
+    "english": "plan; project",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "记者",
+    "pinyin": "jìzhě",
+    "english": "reporter; journalist",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "技术",
+    "pinyin": "jìshù",
+    "english": "technology; technique; skill",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "既然",
+    "pinyin": "jìrán",
+    "english": "since; given that; now that",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "继续",
+    "pinyin": "jìxù",
+    "english": "to continue; to go on; to proceed",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "寄",
+    "pinyin": "jì",
+    "english": "send by mail",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "加班",
+    "pinyin": "jiā bān",
+    "english": "work overtime",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "加油站",
+    "pinyin": "jiāyóuzhàn",
+    "english": "gas station",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "家具",
+    "pinyin": "jiājù",
+    "english": "furniture",
+    "burmese": "—",
+    "level": 4
   }
 ];
 const rows=document.getElementById('vocabRows');
@@ -3767,9 +4467,9 @@ function renderVocabulary(){
  const found=vocabulary.filter(v=>(level==='all'||String(v.level)===level)&&[v.word,v.pinyin,v.english,v.burmese,...(v.examples||[]).flatMap(e=>[e.chinese,e.pinyin,e.english,e.burmese])].some(x=>String(x).toLowerCase().includes(term)));
  rows.innerHTML=found.length?found.map(v=>{
   const i=vocabulary.indexOf(v);
-  const examples=v.examples||[{chinese:v.example,pinyin:v.examplePinyin,english:v.exampleEnglish,burmese:v.exampleBurmese}];
-  return `<tr><td><strong class="vocab-word">${v.word}</strong><button class="speak-button" type="button" data-audio="word" data-index="${i}" aria-label="Listen to ${v.word}">🔊</button></td><td>${v.pinyin}</td><td>${v.english}</td><td>${v.burmese}</td><td><span class="level-pill">HSK ${v.level}</span></td></tr>
-  <tr class="vocab-example-row"><td colspan="5"><div class="vocab-example"><strong>例句 · EXAMPLE SENTENCES</strong>${examples.map((e,j)=>`<div class="vocab-example-item"><p class="example-chinese">${e.chinese}<button class="speak-button" type="button" data-audio="sentence" data-index="${i}" data-example="${j}">🔊 Listen</button></p><p class="example-pinyin">${e.pinyin}</p><p class="example-english">${e.english}</p><p class="example-burmese">${e.burmese}</p></div>`).join('')}</div></td></tr>`;
+  const examples=v.examples||((v.example||v.examplePinyin||v.exampleEnglish||v.exampleBurmese)?[{chinese:v.example,pinyin:v.examplePinyin,english:v.exampleEnglish,burmese:v.exampleBurmese}]:[]);
+  return `<tr><td><strong class="vocab-word">${v.word}</strong><button class="speak-button" type="button" data-audio="word" data-index="${i}" aria-label="Listen to ${v.word}">🔊</button></td><td>${v.pinyin}</td><td>${v.english}</td><td>${v.burmese||'—'}</td><td><span class="level-pill">HSK ${v.level}</span></td></tr>
+  ${examples.length?`<tr class="vocab-example-row"><td colspan="5"><div class="vocab-example"><strong>例句 · EXAMPLE SENTENCES</strong>${examples.map((e,j)=>`<div class="vocab-example-item"><p class="example-chinese">${e.chinese}<button class="speak-button" type="button" data-audio="sentence" data-index="${i}" data-example="${j}">🔊 Listen</button></p><p class="example-pinyin">${e.pinyin}</p><p class="example-english">${e.english}</p><p class="example-burmese">${e.burmese}</p></div>`).join('')}</div></td></tr>`:''}`;
  }).join(''):'<tr><td colspan="5">No matching words. Try another search.</td></tr>';
  rows.querySelectorAll('[data-audio]').forEach(btn=>btn.addEventListener('click',()=>{
   const v=vocabulary[Number(btn.dataset.index)];
