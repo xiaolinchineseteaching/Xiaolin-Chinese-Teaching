@@ -8171,6 +8171,656 @@ const quizBank={
       "why": "作业 (zuòyè) means homework; assignment; task.",
       "example": "我会用作业。",
       "level": 3
+    },
+    {
+      "q": "What does 爱情 (àiqíng) mean?",
+      "options": [
+        "(romantic) love",
+        "guarantee; ensure",
+        "express; show; indicate",
+        "toilet; bathroom; lavatory"
+      ],
+      "answer": 0,
+      "why": "爱情 (àiqíng) means (romantic) love.",
+      "example": "爱情是美好的。",
+      "level": 4
+    },
+    {
+      "q": "What does 安排 (ānpái) mean?",
+      "options": [
+        "arrange; plan",
+        "sign up; register; apply",
+        "perform; performance",
+        "almost; about the same"
+      ],
+      "answer": 0,
+      "why": "安排 (ānpái) means arrange; plan.",
+      "example": "我已经安排好了明天的工作。",
+      "level": 4
+    },
+    {
+      "q": "What does 安全 (ānquán) mean?",
+      "options": [
+        "safe; safety; secure",
+        "hold; hug; carry in one's arms",
+        "praise; commend",
+        "the Great Wall"
+      ],
+      "answer": 0,
+      "why": "安全 (ānquán) means safe; safety; secure.",
+      "example": "这里晚上很安全。",
+      "level": 4
+    },
+    {
+      "q": "What does 按时 (ànshí) mean?",
+      "options": [
+        "on time; on schedule",
+        "be sorry; apologetic",
+        "biscuit; cracker; cookie",
+        "the Yangtze River"
+      ],
+      "answer": 0,
+      "why": "按时 (ànshí) means on time; on schedule.",
+      "example": "请大家按时到学校。",
+      "level": 4
+    },
+    {
+      "q": "What does 按照 (ànzhào) mean?",
+      "options": [
+        "according to; in accordance with",
+        "(two, three, etc.) times; -fold",
+        "and; besides; moreover",
+        "taste; try the flavor"
+      ],
+      "answer": 0,
+      "why": "按照 (ànzhào) means according to; in accordance with.",
+      "example": "请按照说明完成练习。",
+      "level": 4
+    },
+    {
+      "q": "What does 百分之 (bǎifēnzhī) mean?",
+      "options": [
+        "percent",
+        "originally; at first",
+        "doctor; PhD",
+        "field; place; measure word for events"
+      ],
+      "answer": 0,
+      "why": "百分之 (bǎifēnzhī) means percent.",
+      "example": "百分之八十的学生通过了考试。",
+      "level": 4
+    },
+    {
+      "q": "What does 棒 (bàng) mean?",
+      "options": [
+        "excellent; great; stick",
+        "stupid; foolish; clumsy",
+        "have to; have no choice but to",
+        "surpass; exceed"
+      ],
+      "answer": 0,
+      "why": "棒 (bàng) means excellent; great; stick.",
+      "example": "你的中文说得真棒！",
+      "level": 4
+    },
+    {
+      "q": "What does 包子 (bāozi) mean?",
+      "options": [
+        "steamed stuffed bun",
+        "for example; for instance",
+        "no matter; regardless of",
+        "success; succeed"
+      ],
+      "answer": 0,
+      "why": "包子 (bāozi) means steamed stuffed bun.",
+      "example": "我早上买了两个包子。",
+      "level": 4
+    },
+    {
+      "q": "What does 保护 (bǎohù) mean?",
+      "options": [
+        "protect; defend",
+        "graduate; finish school",
+        "but; however; only; merely",
+        "become; turn into"
+      ],
+      "answer": 0,
+      "why": "保护 (bǎohù) means protect; defend.",
+      "example": "我们应该保护环境。",
+      "level": 4
+    },
+    {
+      "q": "What does 保证 (bǎozhèng) mean?",
+      "options": [
+        "guarantee; ensure",
+        "time; turn; throughout",
+        "not only; not just",
+        "honest; truthful"
+      ],
+      "answer": 0,
+      "why": "保证 (bǎozhèng) means guarantee; ensure.",
+      "example": "我保证明天准时到。",
+      "level": 4
+    },
+    {
+      "q": "What does 报名 (bàomíng) mean?",
+      "options": [
+        "sign up; register; apply",
+        "standard; norm; criterion",
+        "part; share; section",
+        "ride; take (a vehicle)"
+      ],
+      "answer": 0,
+      "why": "报名 (bàomíng) means sign up; register; apply.",
+      "example": "我想报名参加中文比赛。",
+      "level": 4
+    },
+    {
+      "q": "What does 抱 (bào) mean?",
+      "options": [
+        "hold; hug; carry in one's arms",
+        "form; table; document",
+        "wipe; rub; polish",
+        "be startled; shocked; amazed"
+      ],
+      "answer": 0,
+      "why": "抱 (bào) means hold; hug; carry in one's arms.",
+      "example": "妈妈抱着孩子走进房间。",
+      "level": 4
+    },
+    {
+      "q": "What does 抱歉 (bàoqiàn) mean?",
+      "options": [
+        "be sorry; apologetic",
+        "express; show; indicate",
+        "guess",
+        "again; anew; once more"
+      ],
+      "answer": 0,
+      "why": "抱歉 (bàoqiàn) means be sorry; apologetic.",
+      "example": "很抱歉，我来晚了。",
+      "level": 4
+    },
+    {
+      "q": "What does 倍 (bèi) mean?",
+      "options": [
+        "(two, three, etc.) times; -fold",
+        "perform; performance",
+        "material; materials",
+        "(romantic) love"
+      ],
+      "answer": 0,
+      "why": "倍 (bèi) means (two, three, etc.) times; -fold.",
+      "example": "今年的游客比去年多了一倍。",
+      "level": 4
+    },
+    {
+      "q": "What does 本来 (běnlái) mean?",
+      "options": [
+        "originally; at first",
+        "praise; commend",
+        "visit; tour; inspect",
+        "arrange; plan"
+      ],
+      "answer": 0,
+      "why": "本来 (běnlái) means originally; at first.",
+      "example": "我本来想坐公共汽车去。",
+      "level": 4
+    },
+    {
+      "q": "What does 笨 (bèn) mean?",
+      "options": [
+        "stupid; foolish; clumsy",
+        "biscuit; cracker; cookie",
+        "restaurant; dining hall; cafeteria",
+        "safe; safety; secure"
+      ],
+      "answer": 0,
+      "why": "笨 (bèn) means stupid; foolish; clumsy.",
+      "example": "我不是笨，只是还没学会。",
+      "level": 4
+    },
+    {
+      "q": "What does 比如 (bǐrú) mean?",
+      "options": [
+        "for example; for instance",
+        "and; besides; moreover",
+        "toilet; bathroom; lavatory",
+        "on time; on schedule"
+      ],
+      "answer": 0,
+      "why": "比如 (bǐrú) means for example; for instance.",
+      "example": "我喜欢水果，比如苹果和香蕉。",
+      "level": 4
+    },
+    {
+      "q": "What does 毕业 (bìyè) mean?",
+      "options": [
+        "graduate; finish school",
+        "doctor; PhD",
+        "almost; about the same",
+        "according to; in accordance with"
+      ],
+      "answer": 0,
+      "why": "毕业 (bìyè) means graduate; finish school.",
+      "example": "我明年就要大学毕业了。",
+      "level": 4
+    },
+    {
+      "q": "What does 遍 (biàn) mean?",
+      "options": [
+        "time; turn; throughout",
+        "have to; have no choice but to",
+        "the Great Wall",
+        "percent"
+      ],
+      "answer": 0,
+      "why": "遍 (biàn) means time; turn; throughout.",
+      "example": "这本书我已经看了两遍。",
+      "level": 4
+    },
+    {
+      "q": "What does 标准 (biāozhǔn) mean?",
+      "options": [
+        "standard; norm; criterion",
+        "no matter; regardless of",
+        "the Yangtze River",
+        "excellent; great; stick"
+      ],
+      "answer": 0,
+      "why": "标准 (biāozhǔn) means standard; norm; criterion.",
+      "example": "这个答案不符合标准。",
+      "level": 4
+    },
+    {
+      "q": "What does 表格 (biǎogé) mean?",
+      "options": [
+        "form; table; document",
+        "but; however; only; merely",
+        "taste; try the flavor",
+        "steamed stuffed bun"
+      ],
+      "answer": 0,
+      "why": "表格 (biǎogé) means form; table; document.",
+      "example": "请先填写这张表格。",
+      "level": 4
+    },
+    {
+      "q": "What does 表示 (biǎoshì) mean?",
+      "options": [
+        "express; show; indicate",
+        "not only; not just",
+        "field; place; measure word for events",
+        "protect; defend"
+      ],
+      "answer": 0,
+      "why": "表示 (biǎoshì) means express; show; indicate.",
+      "example": "他用微笑表示感谢。",
+      "level": 4
+    },
+    {
+      "q": "What does 表演 (biǎoyǎn) mean?",
+      "options": [
+        "perform; performance",
+        "part; share; section",
+        "surpass; exceed",
+        "guarantee; ensure"
+      ],
+      "answer": 0,
+      "why": "表演 (biǎoyǎn) means perform; performance.",
+      "example": "孩子们将在舞台上表演。",
+      "level": 4
+    },
+    {
+      "q": "What does 表扬 (biǎoyáng) mean?",
+      "options": [
+        "praise; commend",
+        "wipe; rub; polish",
+        "success; succeed",
+        "sign up; register; apply"
+      ],
+      "answer": 0,
+      "why": "表扬 (biǎoyáng) means praise; commend.",
+      "example": "老师表扬了认真学习的学生。",
+      "level": 4
+    },
+    {
+      "q": "What does 饼干 (bǐnggān) mean?",
+      "options": [
+        "biscuit; cracker; cookie",
+        "guess",
+        "become; turn into",
+        "hold; hug; carry in one's arms"
+      ],
+      "answer": 0,
+      "why": "饼干 (bǐnggān) means biscuit; cracker; cookie.",
+      "example": "我给孩子买了一包饼干。",
+      "level": 4
+    },
+    {
+      "q": "What does 并且 (bìngqiě) mean?",
+      "options": [
+        "and; besides; moreover",
+        "material; materials",
+        "honest; truthful",
+        "be sorry; apologetic"
+      ],
+      "answer": 0,
+      "why": "并且 (bìngqiě) means and; besides; moreover.",
+      "example": "她会说中文，并且会写汉字。",
+      "level": 4
+    },
+    {
+      "q": "What does 博士 (bóshì) mean?",
+      "options": [
+        "doctor; PhD",
+        "visit; tour; inspect",
+        "ride; take (a vehicle)",
+        "(two, three, etc.) times; -fold"
+      ],
+      "answer": 0,
+      "why": "博士 (bóshì) means doctor; PhD.",
+      "example": "她正在大学读博士。",
+      "level": 4
+    },
+    {
+      "q": "What does 不得不 (bùdébù) mean?",
+      "options": [
+        "have to; have no choice but to",
+        "restaurant; dining hall; cafeteria",
+        "be startled; shocked; amazed",
+        "originally; at first"
+      ],
+      "answer": 0,
+      "why": "不得不 (bùdébù) means have to; have no choice but to.",
+      "example": "下雨了，我们不得不留在家里。",
+      "level": 4
+    },
+    {
+      "q": "What does 不管 (bùguǎn) mean?",
+      "options": [
+        "no matter; regardless of",
+        "toilet; bathroom; lavatory",
+        "again; anew; once more",
+        "stupid; foolish; clumsy"
+      ],
+      "answer": 0,
+      "why": "不管 (bùguǎn) means no matter; regardless of.",
+      "example": "不管多忙，我每天都学习中文。",
+      "level": 4
+    },
+    {
+      "q": "What does 不过 (búguò) mean?",
+      "options": [
+        "but; however; only; merely",
+        "almost; about the same",
+        "(romantic) love",
+        "for example; for instance"
+      ],
+      "answer": 0,
+      "why": "不过 (búguò) means but; however; only; merely.",
+      "example": "这件衣服很漂亮，不过有点儿贵。",
+      "level": 4
+    },
+    {
+      "q": "What does 不仅 (bùjǐn) mean?",
+      "options": [
+        "not only; not just",
+        "the Great Wall",
+        "arrange; plan",
+        "graduate; finish school"
+      ],
+      "answer": 0,
+      "why": "不仅 (bùjǐn) means not only; not just.",
+      "example": "他不仅会说中文，还会说英文。",
+      "level": 4
+    },
+    {
+      "q": "What does 部分 (bùfen) mean?",
+      "options": [
+        "part; share; section",
+        "the Yangtze River",
+        "safe; safety; secure",
+        "time; turn; throughout"
+      ],
+      "answer": 0,
+      "why": "部分 (bùfen) means part; share; section.",
+      "example": "这部分内容比较难。",
+      "level": 4
+    },
+    {
+      "q": "What does 擦 (cā) mean?",
+      "options": [
+        "wipe; rub; polish",
+        "taste; try the flavor",
+        "on time; on schedule",
+        "standard; norm; criterion"
+      ],
+      "answer": 0,
+      "why": "擦 (cā) means wipe; rub; polish.",
+      "example": "请把桌子擦干净。",
+      "level": 4
+    },
+    {
+      "q": "What does 猜 (cāi) mean?",
+      "options": [
+        "guess",
+        "field; place; measure word for events",
+        "according to; in accordance with",
+        "form; table; document"
+      ],
+      "answer": 0,
+      "why": "猜 (cāi) means guess.",
+      "example": "你猜我今天遇到谁了？",
+      "level": 4
+    },
+    {
+      "q": "What does 材料 (cáiliào) mean?",
+      "options": [
+        "material; materials",
+        "surpass; exceed",
+        "percent",
+        "express; show; indicate"
+      ],
+      "answer": 0,
+      "why": "材料 (cáiliào) means material; materials.",
+      "example": "做蛋糕需要准备很多材料。",
+      "level": 4
+    },
+    {
+      "q": "What does 参观 (cānguān) mean?",
+      "options": [
+        "visit; tour; inspect",
+        "success; succeed",
+        "excellent; great; stick",
+        "perform; performance"
+      ],
+      "answer": 0,
+      "why": "参观 (cānguān) means visit; tour; inspect.",
+      "example": "明天我们去参观博物馆。",
+      "level": 4
+    },
+    {
+      "q": "What does 餐厅 (cāntīng) mean?",
+      "options": [
+        "restaurant; dining hall; cafeteria",
+        "become; turn into",
+        "steamed stuffed bun",
+        "praise; commend"
+      ],
+      "answer": 0,
+      "why": "餐厅 (cāntīng) means restaurant; dining hall; cafeteria.",
+      "example": "这家餐厅的服务很好。",
+      "level": 4
+    },
+    {
+      "q": "What does 厕所 (cèsuǒ) mean?",
+      "options": [
+        "toilet; bathroom; lavatory",
+        "honest; truthful",
+        "protect; defend",
+        "biscuit; cracker; cookie"
+      ],
+      "answer": 0,
+      "why": "厕所 (cèsuǒ) means toilet; bathroom; lavatory.",
+      "example": "请问，厕所在哪里？",
+      "level": 4
+    },
+    {
+      "q": "What does 差不多 (chàbuduō) mean?",
+      "options": [
+        "almost; about the same",
+        "ride; take (a vehicle)",
+        "guarantee; ensure",
+        "and; besides; moreover"
+      ],
+      "answer": 0,
+      "why": "差不多 (chàbuduō) means almost; about the same.",
+      "example": "我们差不多同时到达。",
+      "level": 4
+    },
+    {
+      "q": "What does 长城 (Chángchéng) mean?",
+      "options": [
+        "the Great Wall",
+        "be startled; shocked; amazed",
+        "sign up; register; apply",
+        "doctor; PhD"
+      ],
+      "answer": 0,
+      "why": "长城 (Chángchéng) means the Great Wall.",
+      "example": "我一直想去长城看看。",
+      "level": 4
+    },
+    {
+      "q": "What does 长江 (Chángjiāng) mean?",
+      "options": [
+        "the Yangtze River",
+        "again; anew; once more",
+        "hold; hug; carry in one's arms",
+        "have to; have no choice but to"
+      ],
+      "answer": 0,
+      "why": "长江 (Chángjiāng) means the Yangtze River.",
+      "example": "长江是中国很重要的一条河。",
+      "level": 4
+    },
+    {
+      "q": "What does 尝 (cháng) mean?",
+      "options": [
+        "taste; try the flavor",
+        "(romantic) love",
+        "be sorry; apologetic",
+        "no matter; regardless of"
+      ],
+      "answer": 0,
+      "why": "尝 (cháng) means taste; try the flavor.",
+      "example": "你尝尝这个汤吧。",
+      "level": 4
+    },
+    {
+      "q": "What does 场 (chǎng) mean?",
+      "options": [
+        "field; place; measure word for events",
+        "arrange; plan",
+        "(two, three, etc.) times; -fold",
+        "but; however; only; merely"
+      ],
+      "answer": 0,
+      "why": "场 (chǎng) means field; place; measure word for events.",
+      "example": "昨晚我们看了一场电影。",
+      "level": 4
+    },
+    {
+      "q": "What does 超过 (chāoguò) mean?",
+      "options": [
+        "surpass; exceed",
+        "safe; safety; secure",
+        "originally; at first",
+        "not only; not just"
+      ],
+      "answer": 0,
+      "why": "超过 (chāoguò) means surpass; exceed.",
+      "example": "今天的气温超过三十度。",
+      "level": 4
+    },
+    {
+      "q": "What does 成功 (chénggōng) mean?",
+      "options": [
+        "success; succeed",
+        "on time; on schedule",
+        "stupid; foolish; clumsy",
+        "part; share; section"
+      ],
+      "answer": 0,
+      "why": "成功 (chénggōng) means success; succeed.",
+      "example": "只要努力，就有机会成功。",
+      "level": 4
+    },
+    {
+      "q": "What does 成为 (chéngwéi) mean?",
+      "options": [
+        "become; turn into",
+        "according to; in accordance with",
+        "for example; for instance",
+        "wipe; rub; polish"
+      ],
+      "answer": 0,
+      "why": "成为 (chéngwéi) means become; turn into.",
+      "example": "她希望成为一名老师。",
+      "level": 4
+    },
+    {
+      "q": "What does 诚实 (chéngshí) mean?",
+      "options": [
+        "honest; truthful",
+        "percent",
+        "graduate; finish school",
+        "guess"
+      ],
+      "answer": 0,
+      "why": "诚实 (chéngshí) means honest; truthful.",
+      "example": "我们应该做一个诚实的人。",
+      "level": 4
+    },
+    {
+      "q": "What does 乘坐 (chéngzuò) mean?",
+      "options": [
+        "ride; take (a vehicle)",
+        "excellent; great; stick",
+        "time; turn; throughout",
+        "material; materials"
+      ],
+      "answer": 0,
+      "why": "乘坐 (chéngzuò) means ride; take (a vehicle).",
+      "example": "我们乘坐地铁去市中心。",
+      "level": 4
+    },
+    {
+      "q": "What does 吃惊 (chījīng) mean?",
+      "options": [
+        "be startled; shocked; amazed",
+        "steamed stuffed bun",
+        "standard; norm; criterion",
+        "visit; tour; inspect"
+      ],
+      "answer": 0,
+      "why": "吃惊 (chījīng) means be startled; shocked; amazed.",
+      "example": "听到这个消息，我很吃惊。",
+      "level": 4
+    },
+    {
+      "q": "What does 重新 (chóngxīn) mean?",
+      "options": [
+        "again; anew; once more",
+        "protect; defend",
+        "form; table; document",
+        "restaurant; dining hall; cafeteria"
+      ],
+      "answer": 0,
+      "why": "重新 (chóngxīn) means again; anew; once more.",
+      "example": "这句话请你重新说一遍。",
+      "level": 4
     }],
   "tf": [
     {
@@ -11948,6 +12598,306 @@ const quizBank={
       "answer": 1,
       "why": "作业 means homework; assignment; task.",
       "level": 3
+    },
+    {
+      "q": "爱情 (àiqíng) means “(romantic) love”.",
+      "answer": 1,
+      "why": "爱情 means (romantic) love.",
+      "level": 4
+    },
+    {
+      "q": "安排 (ānpái) means “originally; at first”.",
+      "answer": 0,
+      "why": "安排 means arrange; plan.",
+      "level": 4
+    },
+    {
+      "q": "安全 (ānquán) means “safe; safety; secure”.",
+      "answer": 1,
+      "why": "安全 means safe; safety; secure.",
+      "level": 4
+    },
+    {
+      "q": "按时 (ànshí) means “for example; for instance”.",
+      "answer": 0,
+      "why": "按时 means on time; on schedule.",
+      "level": 4
+    },
+    {
+      "q": "按照 (ànzhào) means “according to; in accordance with”.",
+      "answer": 1,
+      "why": "按照 means according to; in accordance with.",
+      "level": 4
+    },
+    {
+      "q": "百分之 (bǎifēnzhī) means “time; turn; throughout”.",
+      "answer": 0,
+      "why": "百分之 means percent.",
+      "level": 4
+    },
+    {
+      "q": "棒 (bàng) means “excellent; great; stick”.",
+      "answer": 1,
+      "why": "棒 means excellent; great; stick.",
+      "level": 4
+    },
+    {
+      "q": "包子 (bāozi) means “form; table; document”.",
+      "answer": 0,
+      "why": "包子 means steamed stuffed bun.",
+      "level": 4
+    },
+    {
+      "q": "保护 (bǎohù) means “protect; defend”.",
+      "answer": 1,
+      "why": "保护 means protect; defend.",
+      "level": 4
+    },
+    {
+      "q": "保证 (bǎozhèng) means “perform; performance”.",
+      "answer": 0,
+      "why": "保证 means guarantee; ensure.",
+      "level": 4
+    },
+    {
+      "q": "报名 (bàomíng) means “sign up; register; apply”.",
+      "answer": 1,
+      "why": "报名 means sign up; register; apply.",
+      "level": 4
+    },
+    {
+      "q": "抱 (bào) means “biscuit; cracker; cookie”.",
+      "answer": 0,
+      "why": "抱 means hold; hug; carry in one's arms.",
+      "level": 4
+    },
+    {
+      "q": "抱歉 (bàoqiàn) means “be sorry; apologetic”.",
+      "answer": 1,
+      "why": "抱歉 means be sorry; apologetic.",
+      "level": 4
+    },
+    {
+      "q": "倍 (bèi) means “doctor; PhD”.",
+      "answer": 0,
+      "why": "倍 means (two, three, etc.) times; -fold.",
+      "level": 4
+    },
+    {
+      "q": "本来 (běnlái) means “originally; at first”.",
+      "answer": 1,
+      "why": "本来 means originally; at first.",
+      "level": 4
+    },
+    {
+      "q": "笨 (bèn) means “no matter; regardless of”.",
+      "answer": 0,
+      "why": "笨 means stupid; foolish; clumsy.",
+      "level": 4
+    },
+    {
+      "q": "比如 (bǐrú) means “for example; for instance”.",
+      "answer": 1,
+      "why": "比如 means for example; for instance.",
+      "level": 4
+    },
+    {
+      "q": "毕业 (bìyè) means “not only; not just”.",
+      "answer": 0,
+      "why": "毕业 means graduate; finish school.",
+      "level": 4
+    },
+    {
+      "q": "遍 (biàn) means “time; turn; throughout”.",
+      "answer": 1,
+      "why": "遍 means time; turn; throughout.",
+      "level": 4
+    },
+    {
+      "q": "标准 (biāozhǔn) means “wipe; rub; polish”.",
+      "answer": 0,
+      "why": "标准 means standard; norm; criterion.",
+      "level": 4
+    },
+    {
+      "q": "表格 (biǎogé) means “form; table; document”.",
+      "answer": 1,
+      "why": "表格 means form; table; document.",
+      "level": 4
+    },
+    {
+      "q": "表示 (biǎoshì) means “material; materials”.",
+      "answer": 0,
+      "why": "表示 means express; show; indicate.",
+      "level": 4
+    },
+    {
+      "q": "表演 (biǎoyǎn) means “perform; performance”.",
+      "answer": 1,
+      "why": "表演 means perform; performance.",
+      "level": 4
+    },
+    {
+      "q": "表扬 (biǎoyáng) means “restaurant; dining hall; cafeteria”.",
+      "answer": 0,
+      "why": "表扬 means praise; commend.",
+      "level": 4
+    },
+    {
+      "q": "饼干 (bǐnggān) means “biscuit; cracker; cookie”.",
+      "answer": 1,
+      "why": "饼干 means biscuit; cracker; cookie.",
+      "level": 4
+    },
+    {
+      "q": "并且 (bìngqiě) means “almost; about the same”.",
+      "answer": 0,
+      "why": "并且 means and; besides; moreover.",
+      "level": 4
+    },
+    {
+      "q": "博士 (bóshì) means “doctor; PhD”.",
+      "answer": 1,
+      "why": "博士 means doctor; PhD.",
+      "level": 4
+    },
+    {
+      "q": "不得不 (bùdébù) means “the Yangtze River”.",
+      "answer": 0,
+      "why": "不得不 means have to; have no choice but to.",
+      "level": 4
+    },
+    {
+      "q": "不管 (bùguǎn) means “no matter; regardless of”.",
+      "answer": 1,
+      "why": "不管 means no matter; regardless of.",
+      "level": 4
+    },
+    {
+      "q": "不过 (búguò) means “field; place; measure word for events”.",
+      "answer": 0,
+      "why": "不过 means but; however; only; merely.",
+      "level": 4
+    },
+    {
+      "q": "不仅 (bùjǐn) means “not only; not just”.",
+      "answer": 1,
+      "why": "不仅 means not only; not just.",
+      "level": 4
+    },
+    {
+      "q": "部分 (bùfen) means “success; succeed”.",
+      "answer": 0,
+      "why": "部分 means part; share; section.",
+      "level": 4
+    },
+    {
+      "q": "擦 (cā) means “wipe; rub; polish”.",
+      "answer": 1,
+      "why": "擦 means wipe; rub; polish.",
+      "level": 4
+    },
+    {
+      "q": "猜 (cāi) means “honest; truthful”.",
+      "answer": 0,
+      "why": "猜 means guess.",
+      "level": 4
+    },
+    {
+      "q": "材料 (cáiliào) means “material; materials”.",
+      "answer": 1,
+      "why": "材料 means material; materials.",
+      "level": 4
+    },
+    {
+      "q": "参观 (cānguān) means “be startled; shocked; amazed”.",
+      "answer": 0,
+      "why": "参观 means visit; tour; inspect.",
+      "level": 4
+    },
+    {
+      "q": "餐厅 (cāntīng) means “restaurant; dining hall; cafeteria”.",
+      "answer": 1,
+      "why": "餐厅 means restaurant; dining hall; cafeteria.",
+      "level": 4
+    },
+    {
+      "q": "厕所 (cèsuǒ) means “(romantic) love”.",
+      "answer": 0,
+      "why": "厕所 means toilet; bathroom; lavatory.",
+      "level": 4
+    },
+    {
+      "q": "差不多 (chàbuduō) means “almost; about the same”.",
+      "answer": 1,
+      "why": "差不多 means almost; about the same.",
+      "level": 4
+    },
+    {
+      "q": "长城 (Chángchéng) means “safe; safety; secure”.",
+      "answer": 0,
+      "why": "长城 means the Great Wall.",
+      "level": 4
+    },
+    {
+      "q": "长江 (Chángjiāng) means “the Yangtze River”.",
+      "answer": 1,
+      "why": "长江 means the Yangtze River.",
+      "level": 4
+    },
+    {
+      "q": "尝 (cháng) means “according to; in accordance with”.",
+      "answer": 0,
+      "why": "尝 means taste; try the flavor.",
+      "level": 4
+    },
+    {
+      "q": "场 (chǎng) means “field; place; measure word for events”.",
+      "answer": 1,
+      "why": "场 means field; place; measure word for events.",
+      "level": 4
+    },
+    {
+      "q": "超过 (chāoguò) means “excellent; great; stick”.",
+      "answer": 0,
+      "why": "超过 means surpass; exceed.",
+      "level": 4
+    },
+    {
+      "q": "成功 (chénggōng) means “success; succeed”.",
+      "answer": 1,
+      "why": "成功 means success; succeed.",
+      "level": 4
+    },
+    {
+      "q": "成为 (chéngwéi) means “protect; defend”.",
+      "answer": 0,
+      "why": "成为 means become; turn into.",
+      "level": 4
+    },
+    {
+      "q": "诚实 (chéngshí) means “honest; truthful”.",
+      "answer": 1,
+      "why": "诚实 means honest; truthful.",
+      "level": 4
+    },
+    {
+      "q": "乘坐 (chéngzuò) means “sign up; register; apply”.",
+      "answer": 0,
+      "why": "乘坐 means ride; take (a vehicle).",
+      "level": 4
+    },
+    {
+      "q": "吃惊 (chījīng) means “be startled; shocked; amazed”.",
+      "answer": 1,
+      "why": "吃惊 means be startled; shocked; amazed.",
+      "level": 4
+    },
+    {
+      "q": "重新 (chóngxīn) means “be sorry; apologetic”.",
+      "answer": 0,
+      "why": "重新 means again; anew; once more.",
+      "level": 4
     }],
   "matching": [
     {
@@ -15461,6 +16411,266 @@ const quizBank={
       ],
       "why": "Match each Chinese word with its English meaning.",
       "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "爱情",
+          "(romantic) love"
+        ],
+        [
+          "安排",
+          "arrange; plan"
+        ],
+        [
+          "安全",
+          "safe; safety; secure"
+        ],
+        [
+          "按时",
+          "on time; on schedule"
+        ],
+        [
+          "按照",
+          "according to; in accordance with"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "百分之",
+          "percent"
+        ],
+        [
+          "棒",
+          "excellent; great; stick"
+        ],
+        [
+          "包子",
+          "steamed stuffed bun"
+        ],
+        [
+          "保护",
+          "protect; defend"
+        ],
+        [
+          "保证",
+          "guarantee; ensure"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "报名",
+          "sign up; register; apply"
+        ],
+        [
+          "抱",
+          "hold; hug; carry in one's arms"
+        ],
+        [
+          "抱歉",
+          "be sorry; apologetic"
+        ],
+        [
+          "倍",
+          "(two, three, etc.) times; -fold"
+        ],
+        [
+          "本来",
+          "originally; at first"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "笨",
+          "stupid; foolish; clumsy"
+        ],
+        [
+          "比如",
+          "for example; for instance"
+        ],
+        [
+          "毕业",
+          "graduate; finish school"
+        ],
+        [
+          "遍",
+          "time; turn; throughout"
+        ],
+        [
+          "标准",
+          "standard; norm; criterion"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "表格",
+          "form; table; document"
+        ],
+        [
+          "表示",
+          "express; show; indicate"
+        ],
+        [
+          "表演",
+          "perform; performance"
+        ],
+        [
+          "表扬",
+          "praise; commend"
+        ],
+        [
+          "饼干",
+          "biscuit; cracker; cookie"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "并且",
+          "and; besides; moreover"
+        ],
+        [
+          "博士",
+          "doctor; PhD"
+        ],
+        [
+          "不得不",
+          "have to; have no choice but to"
+        ],
+        [
+          "不管",
+          "no matter; regardless of"
+        ],
+        [
+          "不过",
+          "but; however; only; merely"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "不仅",
+          "not only; not just"
+        ],
+        [
+          "部分",
+          "part; share; section"
+        ],
+        [
+          "擦",
+          "wipe; rub; polish"
+        ],
+        [
+          "猜",
+          "guess"
+        ],
+        [
+          "材料",
+          "material; materials"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "参观",
+          "visit; tour; inspect"
+        ],
+        [
+          "餐厅",
+          "restaurant; dining hall; cafeteria"
+        ],
+        [
+          "厕所",
+          "toilet; bathroom; lavatory"
+        ],
+        [
+          "差不多",
+          "almost; about the same"
+        ],
+        [
+          "长城",
+          "the Great Wall"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "长江",
+          "the Yangtze River"
+        ],
+        [
+          "尝",
+          "taste; try the flavor"
+        ],
+        [
+          "场",
+          "field; place; measure word for events"
+        ],
+        [
+          "超过",
+          "surpass; exceed"
+        ],
+        [
+          "成功",
+          "success; succeed"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "成为",
+          "become; turn into"
+        ],
+        [
+          "诚实",
+          "honest; truthful"
+        ],
+        [
+          "乘坐",
+          "ride; take (a vehicle)"
+        ],
+        [
+          "吃惊",
+          "be startled; shocked; amazed"
+        ],
+        [
+          "重新",
+          "again; anew; once more"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
     }],
   "reorder": [
     {
@@ -20158,6 +21368,130 @@ const quizBank={
       "answer": "请注意听老师说话。",
       "why": "Arrange the words into a natural Chinese sentence.",
       "level": 3
+    },
+    {
+      "words": [
+        "我",
+        "已经",
+        "安排",
+        "好了",
+        "明天的工作",
+        "。"
+      ],
+      "answer": "我已经安排好了明天的工作。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "大家",
+        "按时",
+        "到",
+        "学校",
+        "。"
+      ],
+      "answer": "请大家按时到学校。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我们",
+        "应该",
+        "保护",
+        "环境",
+        "。"
+      ],
+      "answer": "我们应该保护环境。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我",
+        "想",
+        "报名",
+        "参加",
+        "中文比赛",
+        "。"
+      ],
+      "answer": "我想报名参加中文比赛。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "再",
+        "说",
+        "一遍",
+        "。"
+      ],
+      "answer": "请再说一遍。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "老师",
+        "表扬",
+        "了",
+        "认真学习的学生",
+        "。"
+      ],
+      "answer": "老师表扬了认真学习的学生。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "明天",
+        "我们",
+        "去",
+        "参观",
+        "博物馆",
+        "。"
+      ],
+      "answer": "明天我们去参观博物馆。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "这两个苹果",
+        "大小",
+        "差不多",
+        "。"
+      ],
+      "answer": "这两个苹果大小差不多。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "她",
+        "希望",
+        "成为",
+        "一名老师",
+        "。"
+      ],
+      "answer": "她希望成为一名老师。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "如果",
+        "做错了",
+        "我们",
+        "可以",
+        "重新开始",
+        "。"
+      ],
+      "answer": "如果做错了我们可以重新开始。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
     }]
 }
 const languageText={
