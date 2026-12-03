@@ -31248,6 +31248,481 @@ const vocabulary=[
         "burmese": "အမှားတွေ့ပြီးရင် ချက်ချင်း ပြင်ဆင်ရမယ်။"
       }
     ]
+  },
+  {
+    "word": "盖",
+    "pinyin": "gài",
+    "english": "lid; cover; to build",
+    "burmese": "အဖုံး; ဖုံးအုပ်သည်; ဆောက်လုပ်သည်",
+    "level": 5,
+    "example": "请把锅盖盖上。",
+    "examplePinyin": "Qǐng bǎ guōgài gài shàng.",
+    "exampleEnglish": "Please put the lid on the pot.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး အိုးအဖုံးကို ဖုံးပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请把锅盖盖上。",
+        "pinyin": "Qǐng bǎ guōgài gài shàng.",
+        "english": "Please put the lid on the pot.",
+        "burmese": "ကျေးဇူးပြုပြီး အိုးအဖုံးကို ဖုံးပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "概括",
+    "pinyin": "gàikuò",
+    "english": "summarize; generalize",
+    "burmese": "အကျဉ်းချုပ်သည်; ယေဘုယျဖော်ပြသည်",
+    "level": 5,
+    "example": "请用几句话概括这篇文章。",
+    "examplePinyin": "Qǐng yòng jǐ jù huà gàikuò zhè piān wénzhāng.",
+    "exampleEnglish": "Please summarize this article in a few sentences.",
+    "exampleBurmese": "ဒီဆောင်းပါးကို စာကြောင်းအနည်းငယ်နဲ့ အကျဉ်းချုပ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请用几句话概括这篇文章。",
+        "pinyin": "Qǐng yòng jǐ jù huà gàikuò zhè piān wénzhāng.",
+        "english": "Please summarize this article in a few sentences.",
+        "burmese": "ဒီဆောင်းပါးကို စာကြောင်းအနည်းငယ်နဲ့ အကျဉ်းချုပ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "概念",
+    "pinyin": "gàiniàn",
+    "english": "concept; idea",
+    "burmese": "အယူအဆ; သဘောတရား",
+    "level": 5,
+    "example": "这个概念不太容易理解。",
+    "examplePinyin": "Zhège gàiniàn bú tài róngyì lǐjiě.",
+    "exampleEnglish": "This concept is not very easy to understand.",
+    "exampleBurmese": "ဒီအယူအဆကို နားလည်ဖို့ သိပ်မလွယ်ဘူး။",
+    "examples": [
+      {
+        "chinese": "这个概念不太容易理解。",
+        "pinyin": "Zhège gàiniàn bú tài róngyì lǐjiě.",
+        "english": "This concept is not very easy to understand.",
+        "burmese": "ဒီအယူအဆကို နားလည်ဖို့ သိပ်မလွယ်ဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "干脆",
+    "pinyin": "gāncuì",
+    "english": "straightforward; simply; clear-cut",
+    "burmese": "ပြတ်ပြတ်သားသား; ရိုးရိုးရှင်းရှင်း",
+    "level": 5,
+    "example": "既然大家都同意，我们干脆现在就出发吧。",
+    "examplePinyin": "Jìrán dàjiā dōu tóngyì, wǒmen gāncuì xiànzài jiù chūfā ba.",
+    "exampleEnglish": "Since everyone agrees, let's simply set off now.",
+    "exampleBurmese": "အားလုံးသဘောတူကြပြီဆိုတော့ အခုချက်ချင်းပဲ ထွက်ကြရအောင်။",
+    "examples": [
+      {
+        "chinese": "既然大家都同意，我们干脆现在就出发吧。",
+        "pinyin": "Jìrán dàjiā dōu tóngyì, wǒmen gāncuì xiànzài jiù chūfā ba.",
+        "english": "Since everyone agrees, let's simply set off now.",
+        "burmese": "အားလုံးသဘောတူကြပြီဆိုတော့ အခုချက်ချင်းပဲ ထွက်ကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "干燥",
+    "pinyin": "gānzào",
+    "english": "dry; dryness",
+    "burmese": "ခြောက်သွေ့သော; ခြောက်သွေ့မှု",
+    "level": 5,
+    "example": "冬天的空气很干燥。",
+    "examplePinyin": "Dōngtiān de kōngqì hěn gānzào.",
+    "exampleEnglish": "The air is very dry in winter.",
+    "exampleBurmese": "ဆောင်းရာသီမှာ လေထုက အရမ်းခြောက်သွေ့တယ်။",
+    "examples": [
+      {
+        "chinese": "冬天的空气很干燥。",
+        "pinyin": "Dōngtiān de kōngqì hěn gānzào.",
+        "english": "The air is very dry in winter.",
+        "burmese": "ဆောင်းရာသီမှာ လေထုက အရမ်းခြောက်သွေ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "赶紧",
+    "pinyin": "gǎnjǐn",
+    "english": "at once; hurriedly; lose no time",
+    "burmese": "အမြန်; ချက်ချင်း",
+    "level": 5,
+    "example": "快下雨了，我们赶紧回家吧。",
+    "examplePinyin": "Kuài xiàyǔ le, wǒmen gǎnjǐn huí jiā ba.",
+    "exampleEnglish": "It's about to rain; let's hurry home.",
+    "exampleBurmese": "မိုးရွာတော့မယ်၊ အိမ်ကို အမြန်ပြန်ကြရအောင်။",
+    "examples": [
+      {
+        "chinese": "快下雨了，我们赶紧回家吧。",
+        "pinyin": "Kuài xiàyǔ le, wǒmen gǎnjǐn huí jiā ba.",
+        "english": "It's about to rain; let's hurry home.",
+        "burmese": "မိုးရွာတော့မယ်၊ အိမ်ကို အမြန်ပြန်ကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "赶快",
+    "pinyin": "gǎnkuài",
+    "english": "at once; immediately; hurry up",
+    "burmese": "အမြန်; ချက်ချင်း",
+    "level": 5,
+    "example": "时间不多了，赶快开始吧。",
+    "examplePinyin": "Shíjiān bù duō le, gǎnkuài kāishǐ ba.",
+    "exampleEnglish": "There isn't much time; let's start right away.",
+    "exampleBurmese": "အချိန်သိပ်မရှိတော့ဘူး၊ ချက်ချင်း စကြရအောင်။",
+    "examples": [
+      {
+        "chinese": "时间不多了，赶快开始吧。",
+        "pinyin": "Shíjiān bù duō le, gǎnkuài kāishǐ ba.",
+        "english": "There isn't much time; let's start right away.",
+        "burmese": "အချိန်သိပ်မရှိတော့ဘူး၊ ချက်ချင်း စကြရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "感激",
+    "pinyin": "gǎnjī",
+    "english": "feel grateful; appreciate",
+    "burmese": "ကျေးဇူးတင်ရှိသည်; ကျေးဇူးတင်လေးမြတ်သည်",
+    "level": 5,
+    "example": "我很感激你对我的帮助。",
+    "examplePinyin": "Wǒ hěn gǎnjī nǐ duì wǒ de bāngzhù.",
+    "exampleEnglish": "I'm very grateful for your help.",
+    "exampleBurmese": "မင်းရဲ့အကူအညီအတွက် အရမ်းကျေးဇူးတင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我很感激你对我的帮助。",
+        "pinyin": "Wǒ hěn gǎnjī nǐ duì wǒ de bāngzhù.",
+        "english": "I'm very grateful for your help.",
+        "burmese": "မင်းရဲ့အကူအညီအတွက် အရမ်းကျေးဇူးတင်ပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "感受",
+    "pinyin": "gǎnshòu",
+    "english": "feel; experience; feeling; impression",
+    "burmese": "ခံစားသည်; ခံစားချက်; အတွေ့အကြုံ",
+    "level": 5,
+    "example": "旅行让我感受到不同的文化。",
+    "examplePinyin": "Lǚxíng ràng wǒ gǎnshòu dào bùtóng de wénhuà.",
+    "exampleEnglish": "Traveling lets me experience different cultures.",
+    "exampleBurmese": "ခရီးသွားခြင်းက မတူညီတဲ့ ယဉ်ကျေးမှုတွေကို ခံစားသိရှိစေတယ်။",
+    "examples": [
+      {
+        "chinese": "旅行让我感受到不同的文化。",
+        "pinyin": "Lǚxíng ràng wǒ gǎnshòu dào bùtóng de wénhuà.",
+        "english": "Traveling lets me experience different cultures.",
+        "burmese": "ခရီးသွားခြင်းက မတူညီတဲ့ ယဉ်ကျေးမှုတွေကို ခံစားသိရှိစေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "感想",
+    "pinyin": "gǎnxiǎng",
+    "english": "thoughts; impressions; reflections",
+    "burmese": "အတွေးအမြင်; ခံစားချက်",
+    "level": 5,
+    "example": "看完这本书，你有什么感想？",
+    "examplePinyin": "Kàn wán zhè běn shū, nǐ yǒu shénme gǎnxiǎng?",
+    "exampleEnglish": "After reading this book, what are your thoughts?",
+    "exampleBurmese": "ဒီစာအုပ်ဖတ်ပြီးတော့ မင်းမှာ ဘယ်လိုအတွေးအမြင်တွေ ရှိလဲ။",
+    "examples": [
+      {
+        "chinese": "看完这本书，你有什么感想？",
+        "pinyin": "Kàn wán zhè běn shū, nǐ yǒu shénme gǎnxiǎng?",
+        "english": "After reading this book, what are your thoughts?",
+        "burmese": "ဒီစာအုပ်ဖတ်ပြီးတော့ မင်းမှာ ဘယ်လိုအတွေးအမြင်တွေ ရှိလဲ။"
+      }
+    ]
+  },
+  {
+    "word": "干活儿",
+    "pinyin": "gàn huór",
+    "english": "do manual labor; work",
+    "burmese": "အလုပ်လုပ်သည်; ကိုယ်လက်အလုပ်လုပ်သည်",
+    "level": 5,
+    "example": "他每天在工地干活儿。",
+    "examplePinyin": "Tā měitiān zài gōngdì gàn huór.",
+    "exampleEnglish": "He works at the construction site every day.",
+    "exampleBurmese": "သူက နေ့တိုင်း ဆောက်လုပ်ရေးလုပ်ငန်းခွင်မှာ အလုပ်လုပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "他每天在工地干活儿。",
+        "pinyin": "Tā měitiān zài gōngdì gàn huór.",
+        "english": "He works at the construction site every day.",
+        "burmese": "သူက နေ့တိုင်း ဆောက်လုပ်ရေးလုပ်ငန်းခွင်မှာ အလုပ်လုပ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "钢铁",
+    "pinyin": "gāngtiě",
+    "english": "steel; iron and steel",
+    "burmese": "သံမဏိ",
+    "level": 5,
+    "example": "这座城市以前以生产钢铁闻名。",
+    "examplePinyin": "Zhè zuò chéngshì yǐqián yǐ shēngchǎn gāngtiě wénmíng.",
+    "exampleEnglish": "This city used to be famous for steel production.",
+    "exampleBurmese": "ဒီမြို့ဟာ အရင်က သံမဏိထုတ်လုပ်မှုကြောင့် နာမည်ကြီးခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "这座城市以前以生产钢铁闻名。",
+        "pinyin": "Zhè zuò chéngshì yǐqián yǐ shēngchǎn gāngtiě wénmíng.",
+        "english": "This city used to be famous for steel production.",
+        "burmese": "ဒီမြို့ဟာ အရင်က သံမဏိထုတ်လုပ်မှုကြောင့် နာမည်ကြီးခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "高档",
+    "pinyin": "gāodàng",
+    "english": "high-class; top-quality; upscale",
+    "burmese": "အဆင့်မြင့်; အရည်အသွေးမြင့်",
+    "level": 5,
+    "example": "这家商店卖高档家具。",
+    "examplePinyin": "Zhè jiā shāngdiàn mài gāodàng jiājù.",
+    "exampleEnglish": "This shop sells high-end furniture.",
+    "exampleBurmese": "ဒီဆိုင်မှာ အဆင့်မြင့် ပရိဘောဂတွေ ရောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "这家商店卖高档家具。",
+        "pinyin": "Zhè jiā shāngdiàn mài gāodàng jiājù.",
+        "english": "This shop sells high-end furniture.",
+        "burmese": "ဒီဆိုင်မှာ အဆင့်မြင့် ပရိဘောဂတွေ ရောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "高级",
+    "pinyin": "gāojí",
+    "english": "advanced; high-level; high-grade",
+    "burmese": "အဆင့်မြင့်; အဆင့်မြင့်သော",
+    "level": 5,
+    "example": "她参加了一个高级汉语课程。",
+    "examplePinyin": "Tā cānjiā le yí ge gāojí Hànyǔ kèchéng.",
+    "exampleEnglish": "She joined an advanced Chinese course.",
+    "exampleBurmese": "သူမက အဆင့်မြင့် တရုတ်ဘာသာသင်တန်းတစ်ခုကို တက်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "她参加了一个高级汉语课程。",
+        "pinyin": "Tā cānjiā le yí ge gāojí Hànyǔ kèchéng.",
+        "english": "She joined an advanced Chinese course.",
+        "burmese": "သူမက အဆင့်မြင့် တရုတ်ဘာသာသင်တန်းတစ်ခုကို တက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "搞",
+    "pinyin": "gǎo",
+    "english": "do; make; be engaged in",
+    "burmese": "လုပ်သည်; ဆောင်ရွက်သည်",
+    "level": 5,
+    "example": "我们正在搞一个新的项目。",
+    "examplePinyin": "Wǒmen zhèngzài gǎo yí ge xīn de xiàngmù.",
+    "exampleEnglish": "We're working on a new project.",
+    "exampleBurmese": "ကျွန်တော်တို့ စီမံကိန်းအသစ်တစ်ခုကို လုပ်ဆောင်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "我们正在搞一个新的项目。",
+        "pinyin": "Wǒmen zhèngzài gǎo yí ge xīn de xiàngmù.",
+        "english": "We're working on a new project.",
+        "burmese": "ကျွန်တော်တို့ စီမံကိန်းအသစ်တစ်ခုကို လုပ်ဆောင်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "告别",
+    "pinyin": "gàobié",
+    "english": "say goodbye; take leave of",
+    "burmese": "နှုတ်ဆက်ခွဲခွာသည်",
+    "level": 5,
+    "example": "明天我要告别朋友，回老家了。",
+    "examplePinyin": "Míngtiān wǒ yào gàobié péngyou, huí lǎojiā le.",
+    "exampleEnglish": "Tomorrow I'll say goodbye to my friends and return to my hometown.",
+    "exampleBurmese": "မနက်ဖြန် သူငယ်ချင်းတွေကို နှုတ်ဆက်ပြီး ဇာတိမြို့ကို ပြန်တော့မယ်။",
+    "examples": [
+      {
+        "chinese": "明天我要告别朋友，回老家了。",
+        "pinyin": "Míngtiān wǒ yào gàobié péngyou, huí lǎojiā le.",
+        "english": "Tomorrow I'll say goodbye to my friends and return to my hometown.",
+        "burmese": "မနက်ဖြန် သူငယ်ချင်းတွေကို နှုတ်ဆက်ပြီး ဇာတိမြို့ကို ပြန်တော့မယ်။"
+      }
+    ]
+  },
+  {
+    "word": "格外",
+    "pinyin": "géwài",
+    "english": "especially; particularly; unusually",
+    "burmese": "အထူးသဖြင့်; ပိုမို၍",
+    "level": 5,
+    "example": "今天的天气格外好。",
+    "examplePinyin": "Jīntiān de tiānqì géwài hǎo.",
+    "exampleEnglish": "The weather is especially nice today.",
+    "exampleBurmese": "ဒီနေ့ ရာသီဥတုက အထူးကောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "今天的天气格外好。",
+        "pinyin": "Jīntiān de tiānqì géwài hǎo.",
+        "english": "The weather is especially nice today.",
+        "burmese": "ဒီနေ့ ရာသီဥတုက အထူးကောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "隔壁",
+    "pinyin": "gébì",
+    "english": "next door; neighboring",
+    "burmese": "ဘေးအခန်း; ဘေးအိမ်",
+    "level": 5,
+    "example": "我住在他家隔壁。",
+    "examplePinyin": "Wǒ zhù zài tā jiā gébì.",
+    "exampleEnglish": "I live next door to his house.",
+    "exampleBurmese": "ကျွန်တော် သူ့အိမ်ဘေးမှာ နေတယ်။",
+    "examples": [
+      {
+        "chinese": "我住在他家隔壁。",
+        "pinyin": "Wǒ zhù zài tā jiā gébì.",
+        "english": "I live next door to his house.",
+        "burmese": "ကျွန်တော် သူ့အိမ်ဘေးမှာ နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "个别",
+    "pinyin": "gèbié",
+    "english": "individual; specific; a few; isolated",
+    "burmese": "အချို့; တစ်ဦးချင်း; သီးခြား",
+    "level": 5,
+    "example": "个别学生还需要多练习。",
+    "examplePinyin": "Gèbié xuésheng hái xūyào duō liànxí.",
+    "exampleEnglish": "A few students still need more practice.",
+    "exampleBurmese": "ကျောင်းသားအချို့က လေ့ကျင့်မှု ပိုလုပ်ဖို့ လိုသေးတယ်။",
+    "examples": [
+      {
+        "chinese": "个别学生还需要多练习。",
+        "pinyin": "Gèbié xuésheng hái xūyào duō liànxí.",
+        "english": "A few students still need more practice.",
+        "burmese": "ကျောင်းသားအချို့က လေ့ကျင့်မှု ပိုလုပ်ဖို့ လိုသေးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "个人",
+    "pinyin": "gèrén",
+    "english": "individual; personal; oneself",
+    "burmese": "တစ်ဦးချင်း; ကိုယ်ပိုင်; ပုဂ္ဂိုလ်ရေး",
+    "level": 5,
+    "example": "这是我的个人意见。",
+    "examplePinyin": "Zhè shì wǒ de gèrén yìjiàn.",
+    "exampleEnglish": "This is my personal opinion.",
+    "exampleBurmese": "ဒါက ကျွန်တော့်ရဲ့ ကိုယ်ပိုင်အမြင်ပါ။",
+    "examples": [
+      {
+        "chinese": "这是我的个人意见。",
+        "pinyin": "Zhè shì wǒ de gèrén yìjiàn.",
+        "english": "This is my personal opinion.",
+        "burmese": "ဒါက ကျွန်တော့်ရဲ့ ကိုယ်ပိုင်အမြင်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "个性",
+    "pinyin": "gèxìng",
+    "english": "personality; individuality",
+    "burmese": "ကိုယ်ရည်ကိုယ်သွေး; ပင်ကိုယ်စရိုက်",
+    "level": 5,
+    "example": "她的个性很开朗。",
+    "examplePinyin": "Tā de gèxìng hěn kāilǎng.",
+    "exampleEnglish": "She has a very cheerful personality.",
+    "exampleBurmese": "သူမရဲ့ ပင်ကိုယ်စရိုက်က အရမ်းပွင့်လင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "她的个性很开朗。",
+        "pinyin": "Tā de gèxìng hěn kāilǎng.",
+        "english": "She has a very cheerful personality.",
+        "burmese": "သူမရဲ့ ပင်ကိုယ်စရိုက်က အရမ်းပွင့်လင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "各自",
+    "pinyin": "gèzì",
+    "english": "each; respective; individually",
+    "burmese": "အသီးသီး; တစ်ဦးစီ",
+    "level": 5,
+    "example": "下课以后，大家各自回家。",
+    "examplePinyin": "Xiàkè yǐhòu, dàjiā gèzì huí jiā.",
+    "exampleEnglish": "After class, everyone goes home separately.",
+    "exampleBurmese": "အတန်းပြီးတဲ့နောက် အားလုံး ကိုယ့်အိမ်ကိုယ် အသီးသီး ပြန်ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "下课以后，大家各自回家。",
+        "pinyin": "Xiàkè yǐhòu, dàjiā gèzì huí jiā.",
+        "english": "After class, everyone goes home separately.",
+        "burmese": "အတန်းပြီးတဲ့နောက် အားလုံး ကိုယ့်အိမ်ကိုယ် အသီးသီး ပြန်ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "根",
+    "pinyin": "gēn",
+    "english": "root; base; measure word for long slender objects",
+    "burmese": "အမြစ်; အခြေခံ; ရှည်လျားသွယ်လျသောအရာများအတွက် ရေတွက်စကားလုံး",
+    "level": 5,
+    "example": "桌子上有一根铅笔。",
+    "examplePinyin": "Zhuōzi shàng yǒu yì gēn qiānbǐ.",
+    "exampleEnglish": "There is a pencil on the table.",
+    "exampleBurmese": "စားပွဲပေါ်မှာ ခဲတံတစ်ချောင်း ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "桌子上有一根铅笔。",
+        "pinyin": "Zhuōzi shàng yǒu yì gēn qiānbǐ.",
+        "english": "There is a pencil on the table.",
+        "burmese": "စားပွဲပေါ်မှာ ခဲတံတစ်ချောင်း ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "根本",
+    "pinyin": "gēnběn",
+    "english": "root; fundamental; basically; not at all (with negation)",
+    "burmese": "အခြေခံ; အရင်းခံ; လုံးဝ (အငြင်းဝါကျတွင်)",
+    "level": 5,
+    "example": "这个问题根本不难。",
+    "examplePinyin": "Zhège wèntí gēnběn bù nán.",
+    "exampleEnglish": "This problem is not difficult at all.",
+    "exampleBurmese": "ဒီပြဿနာက လုံးဝ မခက်ပါဘူး။",
+    "examples": [
+      {
+        "chinese": "这个问题根本不难。",
+        "pinyin": "Zhège wèntí gēnběn bù nán.",
+        "english": "This problem is not difficult at all.",
+        "burmese": "ဒီပြဿနာက လုံးဝ မခက်ပါဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "工厂",
+    "pinyin": "gōngchǎng",
+    "english": "factory; plant",
+    "burmese": "စက်ရုံ",
+    "level": 5,
+    "example": "我爸爸在一家汽车工厂工作。",
+    "examplePinyin": "Wǒ bàba zài yì jiā qìchē gōngchǎng gōngzuò.",
+    "exampleEnglish": "My father works at a car factory.",
+    "exampleBurmese": "ကျွန်တော့်အဖေက ကားစက်ရုံတစ်ရုံမှာ အလုပ်လုပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "我爸爸在一家汽车工厂工作。",
+        "pinyin": "Wǒ bàba zài yì jiā qìchē gōngchǎng gōngzuò.",
+        "english": "My father works at a car factory.",
+        "burmese": "ကျွန်တော့်အဖေက ကားစက်ရုံတစ်ရုံမှာ အလုပ်လုပ်တယ်။"
+      }
+    ]
   }
 ];
 
