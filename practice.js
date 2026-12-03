@@ -9445,6 +9445,656 @@ const quizBank={
       "why": "对话 means dialogue; conversation.",
       "example": "请解释“对话”的意思。",
       "level": 4
+    },
+    {
+      "q": "What does 对面 (duìmiàn) mean?",
+      "options": [
+        "opposite; across from; the other side",
+        "landlord",
+        "change; alter; transform",
+        "each; every"
+      ],
+      "answer": 0,
+      "why": "对面 (duìmiàn) means opposite; across from; the other side.",
+      "example": "请用“对面”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 对于 (duìyú) mean?",
+      "options": [
+        "regarding; as far as something is concerned; for",
+        "abandon; renounce; give up",
+        "make a toast; cheers; bottoms up",
+        "wages; pay; earnings; salary"
+      ],
+      "answer": 0,
+      "why": "对于 (duìyú) means regarding; as far as something is concerned; for.",
+      "example": "请用“对于”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 儿童 (értóng) mean?",
+      "options": [
+        "child; children",
+        "have summer vacation",
+        "catch up; overtake; drive away",
+        "kilometer"
+      ],
+      "answer": 0,
+      "why": "儿童 (értóng) means child; children.",
+      "example": "请用“儿童”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 而 (ér) mean?",
+      "options": [
+        "and; but; yet; while",
+        "relax; loosen; slacken",
+        "dare; have the courage to",
+        "kung fu; skill; art; labor"
+      ],
+      "answer": 0,
+      "why": "而 (ér) means and; but; yet; while.",
+      "example": "请用“而”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 发生 (fāshēng) mean?",
+      "options": [
+        "happen; occur; take place",
+        "part; portion; measure word for documents, papers, jobs, etc.",
+        "be moved; touch emotionally",
+        "together; common; joint"
+      ],
+      "answer": 0,
+      "why": "发生 (fāshēng) means happen; occur; take place.",
+      "example": "请用“发生”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 发展 (fāzhǎn) mean?",
+      "options": [
+        "develop; development; growth",
+        "rich; enrich; abundant; plentiful",
+        "feel; become aware of; feeling",
+        "go shopping; buy goods"
+      ],
+      "answer": 0,
+      "why": "发展 (fāzhǎn) means develop; development; growth.",
+      "example": "请用“发展”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 法律 (fǎlǜ) mean?",
+      "options": [
+        "law; statute",
+        "if not; otherwise; or else",
+        "feeling; emotion; sensation",
+        "enough; to reach; be sufficient"
+      ],
+      "answer": 0,
+      "why": "法律 (fǎlǜ) means law; statute.",
+      "example": "请用“法律”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 翻译 (fānyì) mean?",
+      "options": [
+        "translate; translation; interpret",
+        "be in keeping with; in accordance with; conform",
+        "thank; be grateful",
+        "estimate; appraise"
+      ],
+      "answer": 0,
+      "why": "翻译 (fānyì) means translate; translation; interpret.",
+      "example": "请用“翻译”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 烦恼 (fánnǎo) mean?",
+      "options": [
+        "worried; vexed",
+        "father",
+        "dry; clean; to concern; shield",
+        "encourage; inspire"
+      ],
+      "answer": 0,
+      "why": "烦恼 (fánnǎo) means worried; vexed.",
+      "example": "请用“烦恼”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 反对 (fǎnduì) mean?",
+      "options": [
+        "oppose; fight against",
+        "pay; make a payment",
+        "just; recently; firm",
+        "deliberately; intentionally; on purpose"
+      ],
+      "answer": 0,
+      "why": "反对 (fǎnduì) means oppose; fight against.",
+      "example": "请用“反对”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 方法 (fāngfǎ) mean?",
+      "options": [
+        "method; way; means",
+        "be responsible for; be in charge of",
+        "highway; expressway",
+        "customer; client"
+      ],
+      "answer": 0,
+      "why": "方法 (fāngfǎ) means method; way; means.",
+      "example": "请用“方法”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 方面 (fāngmiàn) mean?",
+      "options": [
+        "aspect; field; side",
+        "photocopy; duplicate",
+        "arm",
+        "opposite; across from; the other side"
+      ],
+      "answer": 0,
+      "why": "方面 (fāngmiàn) means aspect; field; side.",
+      "example": "请用“方面”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 方向 (fāngxiàng) mean?",
+      "options": [
+        "direction; orientation",
+        "complicated; complex",
+        "each; every",
+        "regarding; as far as something is concerned; for"
+      ],
+      "answer": 0,
+      "why": "方向 (fāngxiàng) means direction; orientation.",
+      "example": "请用“方向”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 房东 (fángdōng) mean?",
+      "options": [
+        "landlord",
+        "wealthy; rich",
+        "wages; pay; earnings; salary",
+        "child; children"
+      ],
+      "answer": 0,
+      "why": "房东 (fángdōng) means landlord.",
+      "example": "请用“房东”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 放弃 (fàngqì) mean?",
+      "options": [
+        "abandon; renounce; give up",
+        "change; alter; transform",
+        "kilometer",
+        "and; but; yet; while"
+      ],
+      "answer": 0,
+      "why": "放弃 (fàngqì) means abandon; renounce; give up.",
+      "example": "请用“放弃”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 放暑假 (fàng shǔjià) mean?",
+      "options": [
+        "have summer vacation",
+        "make a toast; cheers; bottoms up",
+        "kung fu; skill; art; labor",
+        "happen; occur; take place"
+      ],
+      "answer": 0,
+      "why": "放暑假 (fàng shǔjià) means have summer vacation.",
+      "example": "请用“放暑假”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 放松 (fàngsōng) mean?",
+      "options": [
+        "relax; loosen; slacken",
+        "catch up; overtake; drive away",
+        "together; common; joint",
+        "develop; development; growth"
+      ],
+      "answer": 0,
+      "why": "放松 (fàngsōng) means relax; loosen; slacken.",
+      "example": "请用“放松”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 份 (fèn) mean?",
+      "options": [
+        "part; portion; measure word for documents, papers, jobs, etc.",
+        "dare; have the courage to",
+        "go shopping; buy goods",
+        "law; statute"
+      ],
+      "answer": 0,
+      "why": "份 (fèn) means part; portion; measure word for documents, papers, jobs, etc..",
+      "example": "请用“份”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 丰富 (fēngfù) mean?",
+      "options": [
+        "rich; enrich; abundant; plentiful",
+        "be moved; touch emotionally",
+        "enough; to reach; be sufficient",
+        "translate; translation; interpret"
+      ],
+      "answer": 0,
+      "why": "丰富 (fēngfù) means rich; enrich; abundant; plentiful.",
+      "example": "请用“丰富”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 否则 (fǒuzé) mean?",
+      "options": [
+        "if not; otherwise; or else",
+        "feel; become aware of; feeling",
+        "estimate; appraise",
+        "worried; vexed"
+      ],
+      "answer": 0,
+      "why": "否则 (fǒuzé) means if not; otherwise; or else.",
+      "example": "请用“否则”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 符合 (fúhé) mean?",
+      "options": [
+        "be in keeping with; in accordance with; conform",
+        "feeling; emotion; sensation",
+        "encourage; inspire",
+        "oppose; fight against"
+      ],
+      "answer": 0,
+      "why": "符合 (fúhé) means be in keeping with; in accordance with; conform.",
+      "example": "请用“符合”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 父亲 (fùqin) mean?",
+      "options": [
+        "father",
+        "thank; be grateful",
+        "deliberately; intentionally; on purpose",
+        "method; way; means"
+      ],
+      "answer": 0,
+      "why": "父亲 (fùqin) means father.",
+      "example": "请用“父亲”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 付款 (fùkuǎn) mean?",
+      "options": [
+        "pay; make a payment",
+        "dry; clean; to concern; shield",
+        "customer; client",
+        "aspect; field; side"
+      ],
+      "answer": 0,
+      "why": "付款 (fùkuǎn) means pay; make a payment.",
+      "example": "请用“付款”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 负责 (fùzé) mean?",
+      "options": [
+        "be responsible for; be in charge of",
+        "just; recently; firm",
+        "opposite; across from; the other side",
+        "direction; orientation"
+      ],
+      "answer": 0,
+      "why": "负责 (fùzé) means be responsible for; be in charge of.",
+      "example": "请用“负责”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 复印 (fùyìn) mean?",
+      "options": [
+        "photocopy; duplicate",
+        "highway; expressway",
+        "regarding; as far as something is concerned; for",
+        "landlord"
+      ],
+      "answer": 0,
+      "why": "复印 (fùyìn) means photocopy; duplicate.",
+      "example": "请用“复印”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 复杂 (fùzá) mean?",
+      "options": [
+        "complicated; complex",
+        "arm",
+        "child; children",
+        "abandon; renounce; give up"
+      ],
+      "answer": 0,
+      "why": "复杂 (fùzá) means complicated; complex.",
+      "example": "请用“复杂”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 富 (fù) mean?",
+      "options": [
+        "wealthy; rich",
+        "each; every",
+        "and; but; yet; while",
+        "have summer vacation"
+      ],
+      "answer": 0,
+      "why": "富 (fù) means wealthy; rich.",
+      "example": "请用“富”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 改变 (gǎibiàn) mean?",
+      "options": [
+        "change; alter; transform",
+        "wages; pay; earnings; salary",
+        "happen; occur; take place",
+        "relax; loosen; slacken"
+      ],
+      "answer": 0,
+      "why": "改变 (gǎibiàn) means change; alter; transform.",
+      "example": "请用“改变”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 干杯 (gān bēi) mean?",
+      "options": [
+        "make a toast; cheers; bottoms up",
+        "kilometer",
+        "develop; development; growth",
+        "part; portion; measure word for documents, papers, jobs, etc."
+      ],
+      "answer": 0,
+      "why": "干杯 (gān bēi) means make a toast; cheers; bottoms up.",
+      "example": "请用“干杯”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 赶 (gǎn) mean?",
+      "options": [
+        "catch up; overtake; drive away",
+        "kung fu; skill; art; labor",
+        "law; statute",
+        "rich; enrich; abundant; plentiful"
+      ],
+      "answer": 0,
+      "why": "赶 (gǎn) means catch up; overtake; drive away.",
+      "example": "请用“赶”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 敢 (gǎn) mean?",
+      "options": [
+        "dare; have the courage to",
+        "together; common; joint",
+        "translate; translation; interpret",
+        "if not; otherwise; or else"
+      ],
+      "answer": 0,
+      "why": "敢 (gǎn) means dare; have the courage to.",
+      "example": "请用“敢”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 感动 (gǎndòng) mean?",
+      "options": [
+        "be moved; touch emotionally",
+        "go shopping; buy goods",
+        "worried; vexed",
+        "be in keeping with; in accordance with; conform"
+      ],
+      "answer": 0,
+      "why": "感动 (gǎndòng) means be moved; touch emotionally.",
+      "example": "请用“感动”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 感觉 (gǎnjué) mean?",
+      "options": [
+        "feel; become aware of; feeling",
+        "enough; to reach; be sufficient",
+        "oppose; fight against",
+        "father"
+      ],
+      "answer": 0,
+      "why": "感觉 (gǎnjué) means feel; become aware of; feeling.",
+      "example": "请用“感觉”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 感情 (gǎnqíng) mean?",
+      "options": [
+        "feeling; emotion; sensation",
+        "estimate; appraise",
+        "method; way; means",
+        "pay; make a payment"
+      ],
+      "answer": 0,
+      "why": "感情 (gǎnqíng) means feeling; emotion; sensation.",
+      "example": "请用“感情”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 感谢 (gǎnxiè) mean?",
+      "options": [
+        "thank; be grateful",
+        "encourage; inspire",
+        "aspect; field; side",
+        "be responsible for; be in charge of"
+      ],
+      "answer": 0,
+      "why": "感谢 (gǎnxiè) means thank; be grateful.",
+      "example": "请用“感谢”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 干 (gān) mean?",
+      "options": [
+        "dry; clean; to concern; shield",
+        "deliberately; intentionally; on purpose",
+        "direction; orientation",
+        "photocopy; duplicate"
+      ],
+      "answer": 0,
+      "why": "干 (gān) means dry; clean; to concern; shield.",
+      "example": "请用“干”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 刚 (gāng) mean?",
+      "options": [
+        "just; recently; firm",
+        "customer; client",
+        "landlord",
+        "complicated; complex"
+      ],
+      "answer": 0,
+      "why": "刚 (gāng) means just; recently; firm.",
+      "example": "请用“刚”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 高速公路 (gāosù gōnglù) mean?",
+      "options": [
+        "highway; expressway",
+        "opposite; across from; the other side",
+        "abandon; renounce; give up",
+        "wealthy; rich"
+      ],
+      "answer": 0,
+      "why": "高速公路 (gāosù gōnglù) means highway; expressway.",
+      "example": "请用“高速公路”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 胳膊 (gēbo) mean?",
+      "options": [
+        "arm",
+        "regarding; as far as something is concerned; for",
+        "have summer vacation",
+        "change; alter; transform"
+      ],
+      "answer": 0,
+      "why": "胳膊 (gēbo) means arm.",
+      "example": "请用“胳膊”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 各 (gè) mean?",
+      "options": [
+        "each; every",
+        "child; children",
+        "relax; loosen; slacken",
+        "make a toast; cheers; bottoms up"
+      ],
+      "answer": 0,
+      "why": "各 (gè) means each; every.",
+      "example": "请用“各”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 工资 (gōngzī) mean?",
+      "options": [
+        "wages; pay; earnings; salary",
+        "and; but; yet; while",
+        "part; portion; measure word for documents, papers, jobs, etc.",
+        "catch up; overtake; drive away"
+      ],
+      "answer": 0,
+      "why": "工资 (gōngzī) means wages; pay; earnings; salary.",
+      "example": "请用“工资”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 公里 (gōnglǐ) mean?",
+      "options": [
+        "kilometer",
+        "happen; occur; take place",
+        "rich; enrich; abundant; plentiful",
+        "dare; have the courage to"
+      ],
+      "answer": 0,
+      "why": "公里 (gōnglǐ) means kilometer.",
+      "example": "请用“公里”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 功夫 (gōngfu) mean?",
+      "options": [
+        "kung fu; skill; art; labor",
+        "develop; development; growth",
+        "if not; otherwise; or else",
+        "be moved; touch emotionally"
+      ],
+      "answer": 0,
+      "why": "功夫 (gōngfu) means kung fu; skill; art; labor.",
+      "example": "请用“功夫”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 共同 (gòngtóng) mean?",
+      "options": [
+        "together; common; joint",
+        "law; statute",
+        "be in keeping with; in accordance with; conform",
+        "feel; become aware of; feeling"
+      ],
+      "answer": 0,
+      "why": "共同 (gòngtóng) means together; common; joint.",
+      "example": "请用“共同”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 购物 (gòuwù) mean?",
+      "options": [
+        "go shopping; buy goods",
+        "translate; translation; interpret",
+        "father",
+        "feeling; emotion; sensation"
+      ],
+      "answer": 0,
+      "why": "购物 (gòuwù) means go shopping; buy goods.",
+      "example": "请用“购物”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 够 (gòu) mean?",
+      "options": [
+        "enough; to reach; be sufficient",
+        "worried; vexed",
+        "pay; make a payment",
+        "thank; be grateful"
+      ],
+      "answer": 0,
+      "why": "够 (gòu) means enough; to reach; be sufficient.",
+      "example": "请用“够”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 估计 (gūjì) mean?",
+      "options": [
+        "estimate; appraise",
+        "oppose; fight against",
+        "be responsible for; be in charge of",
+        "dry; clean; to concern; shield"
+      ],
+      "answer": 0,
+      "why": "估计 (gūjì) means estimate; appraise.",
+      "example": "请用“估计”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 鼓励 (gǔlì) mean?",
+      "options": [
+        "encourage; inspire",
+        "method; way; means",
+        "photocopy; duplicate",
+        "just; recently; firm"
+      ],
+      "answer": 0,
+      "why": "鼓励 (gǔlì) means encourage; inspire.",
+      "example": "请用“鼓励”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 故意 (gùyì) mean?",
+      "options": [
+        "deliberately; intentionally; on purpose",
+        "aspect; field; side",
+        "complicated; complex",
+        "highway; expressway"
+      ],
+      "answer": 0,
+      "why": "故意 (gùyì) means deliberately; intentionally; on purpose.",
+      "example": "请用“故意”造一个句子。",
+      "level": 4
+    },
+    {
+      "q": "What does 顾客 (gùkè) mean?",
+      "options": [
+        "customer; client",
+        "direction; orientation",
+        "wealthy; rich",
+        "arm"
+      ],
+      "answer": 0,
+      "why": "顾客 (gùkè) means customer; client.",
+      "example": "请用“顾客”造一个句子。",
+      "level": 4
     }],
   "tf": [
     {
@@ -13810,6 +14460,306 @@ const quizBank={
       "answer": false,
       "why": "对话 means \"dialogue; conversation\".",
       "level": 4
+    },
+    {
+      "q": "对面 (duìmiàn) means “opposite; across from; the other side”.",
+      "answer": 1,
+      "why": "对面 means “opposite; across from; the other side”.",
+      "level": 4
+    },
+    {
+      "q": "对于 (duìyú) means “rich; enrich; abundant; plentiful”.",
+      "answer": 0,
+      "why": "对于 means “regarding; as far as something is concerned; for”.",
+      "level": 4
+    },
+    {
+      "q": "儿童 (értóng) means “child; children”.",
+      "answer": 1,
+      "why": "儿童 means “child; children”.",
+      "level": 4
+    },
+    {
+      "q": "而 (ér) means “be in keeping with; in accordance with; conform”.",
+      "answer": 0,
+      "why": "而 means “and; but; yet; while”.",
+      "level": 4
+    },
+    {
+      "q": "发生 (fāshēng) means “happen; occur; take place”.",
+      "answer": 1,
+      "why": "发生 means “happen; occur; take place”.",
+      "level": 4
+    },
+    {
+      "q": "发展 (fāzhǎn) means “pay; make a payment”.",
+      "answer": 0,
+      "why": "发展 means “develop; development; growth”.",
+      "level": 4
+    },
+    {
+      "q": "法律 (fǎlǜ) means “law; statute”.",
+      "answer": 1,
+      "why": "法律 means “law; statute”.",
+      "level": 4
+    },
+    {
+      "q": "翻译 (fānyì) means “photocopy; duplicate”.",
+      "answer": 0,
+      "why": "翻译 means “translate; translation; interpret”.",
+      "level": 4
+    },
+    {
+      "q": "烦恼 (fánnǎo) means “worried; vexed”.",
+      "answer": 1,
+      "why": "烦恼 means “worried; vexed”.",
+      "level": 4
+    },
+    {
+      "q": "反对 (fǎnduì) means “wealthy; rich”.",
+      "answer": 0,
+      "why": "反对 means “oppose; fight against”.",
+      "level": 4
+    },
+    {
+      "q": "方法 (fāngfǎ) means “method; way; means”.",
+      "answer": 1,
+      "why": "方法 means “method; way; means”.",
+      "level": 4
+    },
+    {
+      "q": "方面 (fāngmiàn) means “make a toast; cheers; bottoms up”.",
+      "answer": 0,
+      "why": "方面 means “aspect; field; side”.",
+      "level": 4
+    },
+    {
+      "q": "方向 (fāngxiàng) means “direction; orientation”.",
+      "answer": 1,
+      "why": "方向 means “direction; orientation”.",
+      "level": 4
+    },
+    {
+      "q": "房东 (fángdōng) means “dare; have the courage to”.",
+      "answer": 0,
+      "why": "房东 means “landlord”.",
+      "level": 4
+    },
+    {
+      "q": "放弃 (fàngqì) means “abandon; renounce; give up”.",
+      "answer": 1,
+      "why": "放弃 means “abandon; renounce; give up”.",
+      "level": 4
+    },
+    {
+      "q": "放暑假 (fàng shǔjià) means “feel; become aware of; feeling”.",
+      "answer": 0,
+      "why": "放暑假 means “have summer vacation”.",
+      "level": 4
+    },
+    {
+      "q": "放松 (fàngsōng) means “relax; loosen; slacken”.",
+      "answer": 1,
+      "why": "放松 means “relax; loosen; slacken”.",
+      "level": 4
+    },
+    {
+      "q": "份 (fèn) means “thank; be grateful”.",
+      "answer": 0,
+      "why": "份 means “part; portion; measure word for documents, papers, jobs, etc.”.",
+      "level": 4
+    },
+    {
+      "q": "丰富 (fēngfù) means “rich; enrich; abundant; plentiful”.",
+      "answer": 1,
+      "why": "丰富 means “rich; enrich; abundant; plentiful”.",
+      "level": 4
+    },
+    {
+      "q": "否则 (fǒuzé) means “just; recently; firm”.",
+      "answer": 0,
+      "why": "否则 means “if not; otherwise; or else”.",
+      "level": 4
+    },
+    {
+      "q": "符合 (fúhé) means “be in keeping with; in accordance with; conform”.",
+      "answer": 1,
+      "why": "符合 means “be in keeping with; in accordance with; conform”.",
+      "level": 4
+    },
+    {
+      "q": "父亲 (fùqin) means “arm”.",
+      "answer": 0,
+      "why": "父亲 means “father”.",
+      "level": 4
+    },
+    {
+      "q": "付款 (fùkuǎn) means “pay; make a payment”.",
+      "answer": 1,
+      "why": "付款 means “pay; make a payment”.",
+      "level": 4
+    },
+    {
+      "q": "负责 (fùzé) means “wages; pay; earnings; salary”.",
+      "answer": 0,
+      "why": "负责 means “be responsible for; be in charge of”.",
+      "level": 4
+    },
+    {
+      "q": "复印 (fùyìn) means “photocopy; duplicate”.",
+      "answer": 1,
+      "why": "复印 means “photocopy; duplicate”.",
+      "level": 4
+    },
+    {
+      "q": "复杂 (fùzá) means “kung fu; skill; art; labor”.",
+      "answer": 0,
+      "why": "复杂 means “complicated; complex”.",
+      "level": 4
+    },
+    {
+      "q": "富 (fù) means “wealthy; rich”.",
+      "answer": 1,
+      "why": "富 means “wealthy; rich”.",
+      "level": 4
+    },
+    {
+      "q": "改变 (gǎibiàn) means “go shopping; buy goods”.",
+      "answer": 0,
+      "why": "改变 means “change; alter; transform”.",
+      "level": 4
+    },
+    {
+      "q": "干杯 (gān bēi) means “make a toast; cheers; bottoms up”.",
+      "answer": 1,
+      "why": "干杯 means “make a toast; cheers; bottoms up”.",
+      "level": 4
+    },
+    {
+      "q": "赶 (gǎn) means “estimate; appraise”.",
+      "answer": 0,
+      "why": "赶 means “catch up; overtake; drive away”.",
+      "level": 4
+    },
+    {
+      "q": "敢 (gǎn) means “dare; have the courage to”.",
+      "answer": 1,
+      "why": "敢 means “dare; have the courage to”.",
+      "level": 4
+    },
+    {
+      "q": "感动 (gǎndòng) means “deliberately; intentionally; on purpose”.",
+      "answer": 0,
+      "why": "感动 means “be moved; touch emotionally”.",
+      "level": 4
+    },
+    {
+      "q": "感觉 (gǎnjué) means “feel; become aware of; feeling”.",
+      "answer": 1,
+      "why": "感觉 means “feel; become aware of; feeling”.",
+      "level": 4
+    },
+    {
+      "q": "感情 (gǎnqíng) means “opposite; across from; the other side”.",
+      "answer": 0,
+      "why": "感情 means “feeling; emotion; sensation”.",
+      "level": 4
+    },
+    {
+      "q": "感谢 (gǎnxiè) means “thank; be grateful”.",
+      "answer": 1,
+      "why": "感谢 means “thank; be grateful”.",
+      "level": 4
+    },
+    {
+      "q": "干 (gān) means “child; children”.",
+      "answer": 0,
+      "why": "干 means “dry; clean; to concern; shield”.",
+      "level": 4
+    },
+    {
+      "q": "刚 (gāng) means “just; recently; firm”.",
+      "answer": 1,
+      "why": "刚 means “just; recently; firm”.",
+      "level": 4
+    },
+    {
+      "q": "高速公路 (gāosù gōnglù) means “happen; occur; take place”.",
+      "answer": 0,
+      "why": "高速公路 means “highway; expressway”.",
+      "level": 4
+    },
+    {
+      "q": "胳膊 (gēbo) means “arm”.",
+      "answer": 1,
+      "why": "胳膊 means “arm”.",
+      "level": 4
+    },
+    {
+      "q": "各 (gè) means “law; statute”.",
+      "answer": 0,
+      "why": "各 means “each; every”.",
+      "level": 4
+    },
+    {
+      "q": "工资 (gōngzī) means “wages; pay; earnings; salary”.",
+      "answer": 1,
+      "why": "工资 means “wages; pay; earnings; salary”.",
+      "level": 4
+    },
+    {
+      "q": "公里 (gōnglǐ) means “worried; vexed”.",
+      "answer": 0,
+      "why": "公里 means “kilometer”.",
+      "level": 4
+    },
+    {
+      "q": "功夫 (gōngfu) means “kung fu; skill; art; labor”.",
+      "answer": 1,
+      "why": "功夫 means “kung fu; skill; art; labor”.",
+      "level": 4
+    },
+    {
+      "q": "共同 (gòngtóng) means “method; way; means”.",
+      "answer": 0,
+      "why": "共同 means “together; common; joint”.",
+      "level": 4
+    },
+    {
+      "q": "购物 (gòuwù) means “go shopping; buy goods”.",
+      "answer": 1,
+      "why": "购物 means “go shopping; buy goods”.",
+      "level": 4
+    },
+    {
+      "q": "够 (gòu) means “direction; orientation”.",
+      "answer": 0,
+      "why": "够 means “enough; to reach; be sufficient”.",
+      "level": 4
+    },
+    {
+      "q": "估计 (gūjì) means “estimate; appraise”.",
+      "answer": 1,
+      "why": "估计 means “estimate; appraise”.",
+      "level": 4
+    },
+    {
+      "q": "鼓励 (gǔlì) means “abandon; renounce; give up”.",
+      "answer": 0,
+      "why": "鼓励 means “encourage; inspire”.",
+      "level": 4
+    },
+    {
+      "q": "故意 (gùyì) means “deliberately; intentionally; on purpose”.",
+      "answer": 1,
+      "why": "故意 means “deliberately; intentionally; on purpose”.",
+      "level": 4
+    },
+    {
+      "q": "顾客 (gùkè) means “relax; loosen; slacken”.",
+      "answer": 0,
+      "why": "顾客 means “customer; client”.",
+      "level": 4
     }],
   "matching": [
     {
@@ -17834,6 +18784,266 @@ const quizBank={
         ]
       ],
       "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "对面",
+          "opposite; across from; the other side"
+        ],
+        [
+          "对于",
+          "regarding; as far as something is concerned; for"
+        ],
+        [
+          "儿童",
+          "child; children"
+        ],
+        [
+          "而",
+          "and; but; yet; while"
+        ],
+        [
+          "发生",
+          "happen; occur; take place"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "发展",
+          "develop; development; growth"
+        ],
+        [
+          "法律",
+          "law; statute"
+        ],
+        [
+          "翻译",
+          "translate; translation; interpret"
+        ],
+        [
+          "烦恼",
+          "worried; vexed"
+        ],
+        [
+          "反对",
+          "oppose; fight against"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "方法",
+          "method; way; means"
+        ],
+        [
+          "方面",
+          "aspect; field; side"
+        ],
+        [
+          "方向",
+          "direction; orientation"
+        ],
+        [
+          "房东",
+          "landlord"
+        ],
+        [
+          "放弃",
+          "abandon; renounce; give up"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "放暑假",
+          "have summer vacation"
+        ],
+        [
+          "放松",
+          "relax; loosen; slacken"
+        ],
+        [
+          "份",
+          "part; portion; measure word for documents, papers, jobs, etc."
+        ],
+        [
+          "丰富",
+          "rich; enrich; abundant; plentiful"
+        ],
+        [
+          "否则",
+          "if not; otherwise; or else"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "符合",
+          "be in keeping with; in accordance with; conform"
+        ],
+        [
+          "父亲",
+          "father"
+        ],
+        [
+          "付款",
+          "pay; make a payment"
+        ],
+        [
+          "负责",
+          "be responsible for; be in charge of"
+        ],
+        [
+          "复印",
+          "photocopy; duplicate"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "复杂",
+          "complicated; complex"
+        ],
+        [
+          "富",
+          "wealthy; rich"
+        ],
+        [
+          "改变",
+          "change; alter; transform"
+        ],
+        [
+          "干杯",
+          "make a toast; cheers; bottoms up"
+        ],
+        [
+          "赶",
+          "catch up; overtake; drive away"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "敢",
+          "dare; have the courage to"
+        ],
+        [
+          "感动",
+          "be moved; touch emotionally"
+        ],
+        [
+          "感觉",
+          "feel; become aware of; feeling"
+        ],
+        [
+          "感情",
+          "feeling; emotion; sensation"
+        ],
+        [
+          "感谢",
+          "thank; be grateful"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "干",
+          "dry; clean; to concern; shield"
+        ],
+        [
+          "刚",
+          "just; recently; firm"
+        ],
+        [
+          "高速公路",
+          "highway; expressway"
+        ],
+        [
+          "胳膊",
+          "arm"
+        ],
+        [
+          "各",
+          "each; every"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "工资",
+          "wages; pay; earnings; salary"
+        ],
+        [
+          "公里",
+          "kilometer"
+        ],
+        [
+          "功夫",
+          "kung fu; skill; art; labor"
+        ],
+        [
+          "共同",
+          "together; common; joint"
+        ],
+        [
+          "购物",
+          "go shopping; buy goods"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "够",
+          "enough; to reach; be sufficient"
+        ],
+        [
+          "估计",
+          "estimate; appraise"
+        ],
+        [
+          "鼓励",
+          "encourage; inspire"
+        ],
+        [
+          "故意",
+          "deliberately; intentionally; on purpose"
+        ],
+        [
+          "顾客",
+          "customer; client"
+        ]
+      ],
+      "why": "Match each HSK 4 word with its English meaning.",
       "level": 4
     }],
   "reorder": [
@@ -22771,6 +23981,127 @@ const quizBank={
       ],
       "answer": "我们来练习一段对话",
       "why": "Let's practise a dialogue.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我家",
+        "就在",
+        "学校",
+        "对面",
+        "。"
+      ],
+      "answer": "我家就在学校对面。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "对于",
+        "学生",
+        "来说",
+        "练习",
+        "很重要",
+        "。"
+      ],
+      "answer": "对于学生来说，练习很重要。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "昨天",
+        "发生了",
+        "一件",
+        "奇怪的事",
+        "。"
+      ],
+      "answer": "昨天发生了一件奇怪的事。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "这个",
+        "城市",
+        "发展得",
+        "很快",
+        "。"
+      ],
+      "answer": "这个城市发展得很快。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "帮我",
+        "翻译",
+        "这句话",
+        "。"
+      ],
+      "answer": "请帮我翻译这句话。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "遇到困难",
+        "也",
+        "不要",
+        "放弃",
+        "。"
+      ],
+      "answer": "遇到困难也不要放弃。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "听音乐",
+        "可以",
+        "让人",
+        "放松",
+        "。"
+      ],
+      "answer": "听音乐可以让人放松。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "每个人",
+        "都应该",
+        "遵守",
+        "法律",
+        "。"
+      ],
+      "answer": "每个人都应该遵守法律。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "老师",
+        "鼓励我们",
+        "多说",
+        "中文",
+        "。"
+      ],
+      "answer": "老师鼓励我们多说中文。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我",
+        "不是",
+        "故意",
+        "迟到的",
+        "。"
+      ],
+      "answer": "我不是故意迟到的。",
+      "why": "Arrange the words into a natural Chinese sentence.",
       "level": 4
     }]
 }
