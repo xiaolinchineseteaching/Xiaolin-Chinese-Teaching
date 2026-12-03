@@ -28403,201 +28403,476 @@ const vocabulary=[
     "word": "传统",
     "pinyin": "chuántǒng",
     "english": "tradition; traditional",
-    "burmese": "",
+    "burmese": "အစဉ်အလာ; ရိုးရာ",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "中国有很多传统节日。",
+        "pinyin": "Zhōngguó yǒu hěn duō chuántǒng jiérì.",
+        "english": "China has many traditional festivals.",
+        "burmese": "တရုတ်နိုင်ငံမှာ ရိုးရာပွဲတော်တွေ အများကြီးရှိတယ်။"
+      }
+    ],
+    "example": "中国有很多传统节日。",
+    "examplePinyin": "Zhōngguó yǒu hěn duō chuántǒng jiérì.",
+    "exampleEnglish": "China has many traditional festivals.",
+    "exampleBurmese": "တရုတ်နိုင်ငံမှာ ရိုးရာပွဲတော်တွေ အများကြီးရှိတယ်။"
   },
   {
     "word": "窗帘",
     "pinyin": "chuānglián",
     "english": "window curtain",
-    "burmese": "",
+    "burmese": "ပြတင်းပေါက်ခန်းဆီး",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "请把窗帘拉开，房间里太暗了。",
+        "pinyin": "Qǐng bǎ chuānglián lā kāi, fángjiān lǐ tài àn le.",
+        "english": "Please open the curtains; the room is too dark.",
+        "burmese": "ခန်းဆီးကို ဖွင့်ပေးပါ၊ အခန်းထဲမှာ အရမ်းမှောင်နေတယ်။"
+      }
+    ],
+    "example": "请把窗帘拉开，房间里太暗了。",
+    "examplePinyin": "Qǐng bǎ chuānglián lā kāi, fángjiān lǐ tài àn le.",
+    "exampleEnglish": "Please open the curtains; the room is too dark.",
+    "exampleBurmese": "ခန်းဆီးကို ဖွင့်ပေးပါ၊ အခန်းထဲမှာ အရမ်းမှောင်နေတယ်။"
   },
   {
     "word": "闯",
     "pinyin": "chuǎng",
-    "english": "rush; break through; to temper oneself (by battling difficulties)",
-    "burmese": "",
+    "english": "rush; break through; temper oneself through difficulties",
+    "burmese": "အတင်းဝင်သည်; ထိုးဖောက်ကျော်ဖြတ်သည်; အခက်အခဲများကို ရင်ဆိုင်ရင်း စိတ်ဓာတ်ခိုင်မာလာသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "他一个人闯进了办公室。",
+        "pinyin": "Tā yí ge rén chuǎng jìn le bàngōngshì.",
+        "english": "He rushed into the office alone.",
+        "burmese": "သူတစ်ယောက်တည်း ရုံးခန်းထဲကို အတင်းဝင်သွားတယ်။"
+      }
+    ],
+    "example": "他一个人闯进了办公室。",
+    "examplePinyin": "Tā yí ge rén chuǎng jìn le bàngōngshì.",
+    "exampleEnglish": "He rushed into the office alone.",
+    "exampleBurmese": "သူတစ်ယောက်တည်း ရုံးခန်းထဲကို အတင်းဝင်သွားတယ်။"
   },
   {
     "word": "创造",
     "pinyin": "chuàngzào",
     "english": "create; bring about; creativity",
-    "burmese": "",
+    "burmese": "ဖန်တီးသည်; ဖြစ်ပေါ်စေသည်; တီထွင်ဖန်တီးနိုင်စွမ်း",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "每个人都有机会创造美好的未来。",
+        "pinyin": "Měi ge rén dōu yǒu jīhuì chuàngzào měihǎo de wèilái.",
+        "english": "Everyone has the opportunity to create a better future.",
+        "burmese": "လူတိုင်းမှာ ပိုကောင်းတဲ့ အနာဂတ်ကို ဖန်တီးဖို့ အခွင့်အရေးရှိတယ်။"
+      }
+    ],
+    "example": "每个人都有机会创造美好的未来。",
+    "examplePinyin": "Měi ge rén dōu yǒu jīhuì chuàngzào měihǎo de wèilái.",
+    "exampleEnglish": "Everyone has the opportunity to create a better future.",
+    "exampleBurmese": "လူတိုင်းမှာ ပိုကောင်းတဲ့ အနာဂတ်ကို ဖန်တီးဖို့ အခွင့်အရေးရှိတယ်။"
   },
   {
     "word": "吹",
     "pinyin": "chuī",
-    "english": "to blow; to blast; to puff",
-    "burmese": "",
+    "english": "blow; blast; puff",
+    "burmese": "မှုတ်သည်; လေတိုက်သည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "外面风很大，别让冷风吹进来。",
+        "pinyin": "Wàimiàn fēng hěn dà, bié ràng lěngfēng chuī jìnlái.",
+        "english": "It's very windy outside; don't let the cold wind blow in.",
+        "burmese": "အပြင်မှာ လေပြင်းနေတယ်၊ လေအေးတွေ အထဲကို မဝင်လာစေနဲ့။"
+      }
+    ],
+    "example": "外面风很大，别让冷风吹进来。",
+    "examplePinyin": "Wàimiàn fēng hěn dà, bié ràng lěngfēng chuī jìnlái.",
+    "exampleEnglish": "It's very windy outside; don't let the cold wind blow in.",
+    "exampleBurmese": "အပြင်မှာ လေပြင်းနေတယ်၊ လေအေးတွေ အထဲကို မဝင်လာစေနဲ့။"
   },
   {
     "word": "词汇",
     "pinyin": "cíhuì",
     "english": "vocabulary",
-    "burmese": "",
+    "burmese": "ဝေါဟာရ; စကားလုံးစု",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "这本书帮助学生学习新的词汇。",
+        "pinyin": "Zhè běn shū bāngzhù xuésheng xuéxí xīn de cíhuì.",
+        "english": "This book helps students learn new vocabulary.",
+        "burmese": "ဒီစာအုပ်က ကျောင်းသားတွေကို ဝေါဟာရအသစ်တွေ သင်ယူဖို့ ကူညီပေးတယ်။"
+      }
+    ],
+    "example": "这本书帮助学生学习新的词汇。",
+    "examplePinyin": "Zhè běn shū bāngzhù xuésheng xuéxí xīn de cíhuì.",
+    "exampleEnglish": "This book helps students learn new vocabulary.",
+    "exampleBurmese": "ဒီစာအုပ်က ကျောင်းသားတွေကို ဝေါဟာရအသစ်တွေ သင်ယူဖို့ ကူညီပေးတယ်။"
   },
   {
     "word": "辞职",
     "pinyin": "cízhí",
     "english": "resign from a position",
-    "burmese": "",
+    "burmese": "ရာထူးမှ နုတ်ထွက်သည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "他决定辞职，去国外继续学习。",
+        "pinyin": "Tā juédìng cízhí, qù guówài jìxù xuéxí.",
+        "english": "He decided to resign and continue studying abroad.",
+        "burmese": "သူက အလုပ်မှနုတ်ထွက်ပြီး နိုင်ငံခြားမှာ ဆက်လက်ပညာသင်ဖို့ ဆုံးဖြတ်ခဲ့တယ်။"
+      }
+    ],
+    "example": "他决定辞职，去国外继续学习。",
+    "examplePinyin": "Tā juédìng cízhí, qù guówài jìxù xuéxí.",
+    "exampleEnglish": "He decided to resign and continue studying abroad.",
+    "exampleBurmese": "သူက အလုပ်မှနုတ်ထွက်ပြီး နိုင်ငံခြားမှာ ဆက်လက်ပညာသင်ဖို့ ဆုံးဖြတ်ခဲ့တယ်။"
   },
   {
     "word": "此外",
     "pinyin": "cǐwài",
     "english": "besides; in addition; moreover",
-    "burmese": "",
+    "burmese": "ထို့အပြင်; ဒါ့အပြင်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "此外，我们还需要准备一些材料。",
+        "pinyin": "Cǐwài, wǒmen hái xūyào zhǔnbèi yìxiē cáiliào.",
+        "english": "In addition, we also need to prepare some materials.",
+        "burmese": "ဒါ့အပြင် ကျွန်တော်တို့ ပစ္စည်းအချို့ကိုလည်း ပြင်ဆင်ဖို့ လိုသေးတယ်။"
+      }
+    ],
+    "example": "此外，我们还需要准备一些材料。",
+    "examplePinyin": "Cǐwài, wǒmen hái xūyào zhǔnbèi yìxiē cáiliào.",
+    "exampleEnglish": "In addition, we also need to prepare some materials.",
+    "exampleBurmese": "ဒါ့အပြင် ကျွန်တော်တို့ ပစ္စည်းအချို့ကိုလည်း ပြင်ဆင်ဖို့ လိုသေးတယ်။"
   },
   {
     "word": "次要",
     "pinyin": "cìyào",
     "english": "secondary; less important",
-    "burmese": "",
+    "burmese": "ဒုတိယအဆင့်ဖြစ်သော; အရေးမကြီးလှသော",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "现在最重要的是安全，其他事情都是次要的。",
+        "pinyin": "Xiànzài zuì zhòngyào de shì ānquán, qítā shìqing dōu shì cìyào de.",
+        "english": "Safety is most important now; everything else is secondary.",
+        "burmese": "အခုအချိန်မှာ လုံခြုံရေးက အရေးအကြီးဆုံးပဲ၊ တခြားကိစ္စတွေက ဒုတိယအရေးပါမှုသာ ဖြစ်တယ်။"
+      }
+    ],
+    "example": "现在最重要的是安全，其他事情都是次要的。",
+    "examplePinyin": "Xiànzài zuì zhòngyào de shì ānquán, qítā shìqing dōu shì cìyào de.",
+    "exampleEnglish": "Safety is most important now; everything else is secondary.",
+    "exampleBurmese": "အခုအချိန်မှာ လုံခြုံရေးက အရေးအကြီးဆုံးပဲ၊ တခြားကိစ္စတွေက ဒုတိယအရေးပါမှုသာ ဖြစ်တယ်။"
   },
   {
     "word": "刺激",
     "pinyin": "cìjī",
     "english": "exciting; provoke; irritate",
-    "burmese": "",
+    "burmese": "စိတ်လှုပ်ရှားစေသည်; လှုံ့ဆော်သည်; ယားယံစေသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "这种游戏很刺激，但是也有点儿危险。",
+        "pinyin": "Zhè zhǒng yóuxì hěn cìjī, dànshì yě yǒudiǎnr wēixiǎn.",
+        "english": "This kind of game is exciting, but also a little dangerous.",
+        "burmese": "ဒီဂိမ်းမျိုးက စိတ်လှုပ်ရှားစရာကောင်းပေမဲ့ နည်းနည်းလည်း အန္တရာယ်ရှိတယ်။"
+      }
+    ],
+    "example": "这种游戏很刺激，但是也有点儿危险。",
+    "examplePinyin": "Zhè zhǒng yóuxì hěn cìjī, dànshì yě yǒudiǎnr wēixiǎn.",
+    "exampleEnglish": "This kind of game is exciting, but also a little dangerous.",
+    "exampleBurmese": "ဒီဂိမ်းမျိုးက စိတ်လှုပ်ရှားစရာကောင်းပေမဲ့ နည်းနည်းလည်း အန္တရာယ်ရှိတယ်။"
   },
   {
     "word": "匆忙",
     "pinyin": "cōngmáng",
     "english": "hasty; hurried",
-    "burmese": "",
+    "burmese": "အလျင်စလိုဖြစ်သော; ကမန်းကတန်း",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "因为快迟到了，他匆忙地出了门。",
+        "pinyin": "Yīnwèi kuài chídào le, tā cōngmáng de chū le mén.",
+        "english": "Because he was almost late, he hurried out of the door.",
+        "burmese": "နောက်ကျတော့မလို့ သူက ကမန်းကတန်း အိမ်ကနေ ထွက်သွားတယ်။"
+      }
+    ],
+    "example": "因为快迟到了，他匆忙地出了门。",
+    "examplePinyin": "Yīnwèi kuài chídào le, tā cōngmáng de chū le mén.",
+    "exampleEnglish": "Because he was almost late, he hurried out of the door.",
+    "exampleBurmese": "နောက်ကျတော့မလို့ သူက ကမန်းကတန်း အိမ်ကနေ ထွက်သွားတယ်။"
   },
   {
     "word": "从此",
     "pinyin": "cóngcǐ",
     "english": "from now on; since then",
-    "burmese": "",
+    "burmese": "ထိုအချိန်မှစ၍; အဲဒီနောက်ပိုင်းမှစပြီး",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "从此以后，我们成了好朋友。",
+        "pinyin": "Cóngcǐ yǐhòu, wǒmen chéng le hǎo péngyou.",
+        "english": "From then on, we became good friends.",
+        "burmese": "အဲဒီအချိန်ကစပြီး ကျွန်တော်တို့ သူငယ်ချင်းကောင်းတွေ ဖြစ်လာခဲ့တယ်။"
+      }
+    ],
+    "example": "从此以后，我们成了好朋友。",
+    "examplePinyin": "Cóngcǐ yǐhòu, wǒmen chéng le hǎo péngyou.",
+    "exampleEnglish": "From then on, we became good friends.",
+    "exampleBurmese": "အဲဒီအချိန်ကစပြီး ကျွန်တော်တို့ သူငယ်ချင်းကောင်းတွေ ဖြစ်လာခဲ့တယ်။"
   },
   {
     "word": "从而",
     "pinyin": "cóng'ér",
     "english": "thus; thereby; as a result",
-    "burmese": "",
+    "burmese": "ထို့ကြောင့်; အဲဒီနည်းဖြင့်; ရလဒ်အနေဖြင့်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "我们应该多练习，从而提高中文水平。",
+        "pinyin": "Wǒmen yīnggāi duō liànxí, cóng'ér tígāo Zhōngwén shuǐpíng.",
+        "english": "We should practise more, thereby improving our Chinese.",
+        "burmese": "ကျွန်တော်တို့ တရုတ်စာအဆင့် တိုးတက်လာစေဖို့ လေ့ကျင့်မှု ပိုလုပ်သင့်တယ်။"
+      }
+    ],
+    "example": "我们应该多练习，从而提高中文水平。",
+    "examplePinyin": "Wǒmen yīnggāi duō liànxí, cóng'ér tígāo Zhōngwén shuǐpíng.",
+    "exampleEnglish": "We should practise more, thereby improving our Chinese.",
+    "exampleBurmese": "ကျွန်တော်တို့ တရုတ်စာအဆင့် တိုးတက်လာစေဖို့ လေ့ကျင့်မှု ပိုလုပ်သင့်တယ်။"
   },
   {
     "word": "从前",
     "pinyin": "cóngqián",
     "english": "previously; formerly; in the past",
-    "burmese": "",
+    "burmese": "အရင်တုန်းက; ရှေးအခါက",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "从前，这里是一片森林。",
+        "pinyin": "Cóngqián, zhèlǐ shì yí piàn sēnlín.",
+        "english": "In the past, this place was a forest.",
+        "burmese": "အရင်တုန်းက ဒီနေရာဟာ သစ်တောတစ်ခု ဖြစ်ခဲ့တယ်။"
+      }
+    ],
+    "example": "从前，这里是一片森林。",
+    "examplePinyin": "Cóngqián, zhèlǐ shì yí piàn sēnlín.",
+    "exampleEnglish": "In the past, this place was a forest.",
+    "exampleBurmese": "အရင်တုန်းက ဒီနေရာဟာ သစ်တောတစ်ခု ဖြစ်ခဲ့တယ်။"
   },
   {
     "word": "从事",
     "pinyin": "cóngshì",
-    "english": "go for; engage in; deal with",
-    "burmese": "",
+    "english": "engage in; be engaged in; deal with",
+    "burmese": "လုပ်ကိုင်ဆောင်ရွက်သည်; အသက်မွေးဝမ်းကျောင်းပြုသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "她从事教育工作已经十年了。",
+        "pinyin": "Tā cóngshì jiàoyù gōngzuò yǐjīng shí nián le.",
+        "english": "She has been working in education for ten years.",
+        "burmese": "သူမ ပညာရေးလုပ်ငန်းမှာ လုပ်ကိုင်လာတာ ဆယ်နှစ်ရှိပြီ။"
+      }
+    ],
+    "example": "她从事教育工作已经十年了。",
+    "examplePinyin": "Tā cóngshì jiàoyù gōngzuò yǐjīng shí nián le.",
+    "exampleEnglish": "She has been working in education for ten years.",
+    "exampleBurmese": "သူမ ပညာရေးလုပ်ငန်းမှာ လုပ်ကိုင်လာတာ ဆယ်နှစ်ရှိပြီ။"
   },
   {
     "word": "粗糙",
     "pinyin": "cūcāo",
-    "english": "coarse",
-    "burmese": "",
+    "english": "coarse; rough",
+    "burmese": "ကြမ်းတမ်းသော; မချောမွေ့သော",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "这张纸摸起来很粗糙。",
+        "pinyin": "Zhè zhāng zhǐ mō qǐlái hěn cūcāo.",
+        "english": "This paper feels rough to the touch.",
+        "burmese": "ဒီစက္ကူကို ကိုင်ကြည့်ရင် ကြမ်းတမ်းတယ်။"
+      }
+    ],
+    "example": "这张纸摸起来很粗糙。",
+    "examplePinyin": "Zhè zhāng zhǐ mō qǐlái hěn cūcāo.",
+    "exampleEnglish": "This paper feels rough to the touch.",
+    "exampleBurmese": "ဒီစက္ကူကို ကိုင်ကြည့်ရင် ကြမ်းတမ်းတယ်။"
   },
   {
     "word": "促进",
     "pinyin": "cùjìn",
-    "english": "promote (an idea or cause); to advance",
-    "burmese": "",
+    "english": "promote; advance",
+    "burmese": "မြှင့်တင်သည်; တိုးတက်စေသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "运动可以促进身体健康。",
+        "pinyin": "Yùndòng kěyǐ cùjìn shēntǐ jiànkāng.",
+        "english": "Exercise can promote good health.",
+        "burmese": "လေ့ကျင့်ခန်းလုပ်ခြင်းက ကိုယ်ခန္ဓာကျန်းမာရေးကို မြှင့်တင်ပေးနိုင်တယ်။"
+      }
+    ],
+    "example": "运动可以促进身体健康。",
+    "examplePinyin": "Yùndòng kěyǐ cùjìn shēntǐ jiànkāng.",
+    "exampleEnglish": "Exercise can promote good health.",
+    "exampleBurmese": "လေ့ကျင့်ခန်းလုပ်ခြင်းက ကိုယ်ခန္ဓာကျန်းမာရေးကို မြှင့်တင်ပေးနိုင်တယ်။"
   },
   {
     "word": "促使",
     "pinyin": "cùshǐ",
-    "english": "to urge; impel; to cause; to push",
-    "burmese": "",
+    "english": "urge; impel; cause; push",
+    "burmese": "တွန်းအားပေးသည်; ဖြစ်စေသည်; လှုံ့ဆော်သည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "这次经历促使他改变了想法。",
+        "pinyin": "Zhè cì jīnglì cùshǐ tā gǎibiàn le xiǎngfǎ.",
+        "english": "This experience prompted him to change his way of thinking.",
+        "burmese": "ဒီအတွေ့အကြုံက သူ့အတွေးအမြင်ကို ပြောင်းလဲဖို့ တွန်းအားပေးခဲ့တယ်။"
+      }
+    ],
+    "example": "这次经历促使他改变了想法。",
+    "examplePinyin": "Zhè cì jīnglì cùshǐ tā gǎibiàn le xiǎngfǎ.",
+    "exampleEnglish": "This experience prompted him to change his way of thinking.",
+    "exampleBurmese": "ဒီအတွေ့အကြုံက သူ့အတွေးအမြင်ကို ပြောင်းလဲဖို့ တွန်းအားပေးခဲ့တယ်။"
   },
   {
     "word": "醋",
     "pinyin": "cù",
     "english": "vinegar",
-    "burmese": "",
+    "burmese": "ရှာလကာရည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "做凉拌菜的时候，可以加一点儿醋。",
+        "pinyin": "Zuò liángbàn cài de shíhou, kěyǐ jiā yìdiǎnr cù.",
+        "english": "You can add a little vinegar when making a cold dish.",
+        "burmese": "အအေးသုပ်လုပ်တဲ့အခါ ရှာလကာရည် နည်းနည်း ထည့်လို့ရတယ်။"
+      }
+    ],
+    "example": "做凉拌菜的时候，可以加一点儿醋。",
+    "examplePinyin": "Zuò liángbàn cài de shíhou, kěyǐ jiā yìdiǎnr cù.",
+    "exampleEnglish": "You can add a little vinegar when making a cold dish.",
+    "exampleBurmese": "အအေးသုပ်လုပ်တဲ့အခါ ရှာလကာရည် နည်းနည်း ထည့်လို့ရတယ်။"
   },
   {
     "word": "催",
     "pinyin": "cuī",
-    "english": "to press; to urge; to hurry",
-    "burmese": "",
+    "english": "press; urge; hurry",
+    "burmese": "အလျင်လိုစေသည်; တိုက်တွန်းသည်; အမြန်လုပ်ရန် ဖိအားပေးသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "老师催我们快点儿交作业。",
+        "pinyin": "Lǎoshī cuī wǒmen kuài diǎnr jiāo zuòyè.",
+        "english": "The teacher urged us to hand in our homework quickly.",
+        "burmese": "ဆရာက အိမ်စာကို မြန်မြန်တင်ဖို့ ကျွန်တော်တို့ကို တိုက်တွန်းတယ်။"
+      }
+    ],
+    "example": "老师催我们快点儿交作业。",
+    "examplePinyin": "Lǎoshī cuī wǒmen kuài diǎnr jiāo zuòyè.",
+    "exampleEnglish": "The teacher urged us to hand in our homework quickly.",
+    "exampleBurmese": "ဆရာက အိမ်စာကို မြန်မြန်တင်ဖို့ ကျွန်တော်တို့ကို တိုက်တွန်းတယ်။"
   },
   {
     "word": "存在",
     "pinyin": "cúnzài",
-    "english": "to exist; to be",
-    "burmese": "",
+    "english": "exist; be",
+    "burmese": "တည်ရှိသည်; ရှိနေသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "这个问题还存在，我们需要继续讨论。",
+        "pinyin": "Zhège wèntí hái cúnzài, wǒmen xūyào jìxù tǎolùn.",
+        "english": "This problem still exists, and we need to keep discussing it.",
+        "burmese": "ဒီပြဿနာက ရှိနေသေးလို့ ဆက်လက်ဆွေးနွေးဖို့ လိုတယ်။"
+      }
+    ],
+    "example": "这个问题还存在，我们需要继续讨论。",
+    "examplePinyin": "Zhège wèntí hái cúnzài, wǒmen xūyào jìxù tǎolùn.",
+    "exampleEnglish": "This problem still exists, and we need to keep discussing it.",
+    "exampleBurmese": "ဒီပြဿနာက ရှိနေသေးလို့ ဆက်လက်ဆွေးနွေးဖို့ လိုတယ်။"
   },
   {
     "word": "措施",
     "pinyin": "cuòshī",
-    "english": "measure; step (to be taken)",
-    "burmese": "",
+    "english": "measure; step to be taken",
+    "burmese": "ဆောင်ရွက်ချက်; လုပ်ဆောင်ရမည့် အစီအမံ",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "学校采取了措施来保护学生的安全。",
+        "pinyin": "Xuéxiào cǎiqǔ le cuòshī lái bǎohù xuésheng de ānquán.",
+        "english": "The school took measures to protect students' safety.",
+        "burmese": "ကျောင်းက ကျောင်းသားတွေရဲ့ လုံခြုံရေးကို ကာကွယ်ဖို့ အစီအမံတွေ ချမှတ်ခဲ့တယ်။"
+      }
+    ],
+    "example": "学校采取了措施来保护学生的安全。",
+    "examplePinyin": "Xuéxiào cǎiqǔ le cuòshī lái bǎohù xuésheng de ānquán.",
+    "exampleEnglish": "The school took measures to protect students' safety.",
+    "exampleBurmese": "ကျောင်းက ကျောင်းသားတွေရဲ့ လုံခြုံရေးကို ကာကွယ်ဖို့ အစီအမံတွေ ချမှတ်ခဲ့တယ်။"
   },
   {
     "word": "答应",
     "pinyin": "dāying",
-    "english": "to respond; to promise; to answer; agree",
-    "burmese": "",
+    "english": "respond; promise; answer; agree",
+    "burmese": "သဘောတူသည်; ကတိပေးသည်; အဖြေပေးသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "他答应周末帮我搬家。",
+        "pinyin": "Tā dāying zhōumò bāng wǒ bānjiā.",
+        "english": "He agreed to help me move house this weekend.",
+        "burmese": "ဒီအပတ်ကုန်မှာ အိမ်ပြောင်းဖို့ ကူညီပေးမယ်လို့ သူ သဘောတူခဲ့တယ်။"
+      }
+    ],
+    "example": "他答应周末帮我搬家。",
+    "examplePinyin": "Tā dāying zhōumò bāng wǒ bānjiā.",
+    "exampleEnglish": "He agreed to help me move house this weekend.",
+    "exampleBurmese": "ဒီအပတ်ကုန်မှာ အိမ်ပြောင်းဖို့ ကူညီပေးမယ်လို့ သူ သဘောတူခဲ့တယ်။"
   },
   {
     "word": "达到",
     "pinyin": "dádào",
-    "english": "achieve; attain; to reach",
-    "burmese": "",
+    "english": "achieve; attain; reach",
+    "burmese": "ရောက်ရှိသည်; ပြည့်မီသည်; အောင်မြင်ရရှိသည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "经过努力，他终于达到了自己的目标。",
+        "pinyin": "Jīngguò nǔlì, tā zhōngyú dádào le zìjǐ de mùbiāo.",
+        "english": "Through hard work, he finally achieved his goal.",
+        "burmese": "ကြိုးစားအားထုတ်ပြီးနောက် သူ့ရဲ့ရည်မှန်းချက်ကို နောက်ဆုံးမှာ အောင်မြင်ရောက်ရှိခဲ့တယ်။"
+      }
+    ],
+    "example": "经过努力，他终于达到了自己的目标。",
+    "examplePinyin": "Jīngguò nǔlì, tā zhōngyú dádào le zìjǐ de mùbiāo.",
+    "exampleEnglish": "Through hard work, he finally achieved his goal.",
+    "exampleBurmese": "ကြိုးစားအားထုတ်ပြီးနောက် သူ့ရဲ့ရည်မှန်းချက်ကို နောက်ဆုံးမှာ အောင်မြင်ရောက်ရှိခဲ့တယ်။"
   },
   {
     "word": "打工",
     "pinyin": "dǎgōng",
-    "english": "work a part time job; (regional) do manual labor; do odd jobs",
-    "burmese": "",
+    "english": "work part-time; do manual or odd jobs",
+    "burmese": "အချိန်ပိုင်းအလုပ်လုပ်သည်; လက်လုပ်လက်စားအလုပ်လုပ်သည်",
     "level": 5,
-    "examples": []
+    "examples": [
+      {
+        "chinese": "他在大学期间常常去咖啡店打工。",
+        "pinyin": "Tā zài dàxué qījiān chángcháng qù kāfēidiàn dǎgōng.",
+        "english": "He often worked part-time at a café while at university.",
+        "burmese": "တက္ကသိုလ်တက်နေစဉ် သူ ကော်ဖီဆိုင်မှာ မကြာခဏ အချိန်ပိုင်းအလုပ်လုပ်ခဲ့တယ်。"
+      }
+    ],
+    "example": "他在大学期间常常去咖啡店打工。",
+    "examplePinyin": "Tā zài dàxué qījiān chángcháng qù kāfēidiàn dǎgōng.",
+    "exampleEnglish": "He often worked part-time at a café while at university.",
+    "exampleBurmese": "တက္ကသိုလ်တက်နေစဉ် သူ ကော်ဖီဆိုင်မှာ မကြာခဏ အချိန်ပိုင်းအလုပ်လုပ်ခဲ့တယ်。"
   }
 ];
 
