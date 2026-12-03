@@ -4279,7 +4279,333 @@ const quizBank={
     "example": "他不但会说中文，还会说英文。",
     "level": 3
   }
-]],
+],
+  {
+    "q": "What does 而且 (érqiě) mean?",
+    "options": [
+      "moreover; in addition; as well as",
+      "supermarket",
+      "spring (season); joyful",
+      "to worry; feel anxious"
+    ],
+    "answer": 0,
+    "why": "而且 (érqiě) means moreover; in addition; as well as.",
+    "example": "他会说中文，而且会说英文。",
+    "level": 3
+  },
+  {
+    "q": "What does 菜单 (càidān) mean?",
+    "options": [
+      "shirt; blouse",
+      "dictionary",
+      "cake",
+      "menu"
+    ],
+    "answer": 3,
+    "why": "菜单 (càidān) means menu.",
+    "example": "请给我看一下菜单。",
+    "level": 3
+  },
+  {
+    "q": "What does 参加 (cānjiā) mean?",
+    "options": [
+      "intelligent; clever; bright; smart",
+      "of course; naturally",
+      "participate; join; take part in",
+      "achievement; success; results (of work or study)"
+    ],
+    "answer": 2,
+    "why": "参加 (cānjiā) means participate; join; take part in.",
+    "example": "我想参加学校的活动。",
+    "level": 3
+  },
+  {
+    "q": "What does 草 (cǎo) mean?",
+    "options": [
+      "earth; ground | (adverbial particle)",
+      "grass; straw; draft (of a document)",
+      "city or town",
+      "to clean; to sweep"
+    ],
+    "answer": 1,
+    "why": "草 (cǎo) means grass; straw; draft (of a document).",
+    "example": "公园里的草很绿。",
+    "level": 3
+  },
+  {
+    "q": "What does 层 (céng) mean?",
+    "options": [
+      "(measure word for layers, floors of buildings)",
+      "arrive late",
+      "to plan; intend",
+      "lamp; light"
+    ],
+    "answer": 0,
+    "why": "层 (céng) means (measure word for layers, floors of buildings).",
+    "example": "我住在五层。",
+    "level": 3
+  },
+  {
+    "q": "What does 差 (chà) mean?",
+    "options": [
+      "besides; except for; aside from; in addition to",
+      "band; belt; ribbon; carry; bring; take along; bring up (kids)",
+      "place; space; room; part (fāng: local; regional)",
+      "differ from; fall short of; poor; inferior"
+    ],
+    "answer": 3,
+    "why": "差 (chà) means differ from; fall short of; poor; inferior.",
+    "example": "我的成绩比他差一点儿。",
+    "level": 3
+  },
+  {
+    "q": "What does 超市 (chāoshì) mean?",
+    "options": [
+      "to worry; feel anxious",
+      "moreover; in addition; as well as",
+      "supermarket",
+      "a boat; vessel; ship"
+    ],
+    "answer": 2,
+    "why": "超市 (chāoshì) means supermarket.",
+    "example": "我妈妈去超市买菜。",
+    "level": 3
+  },
+  {
+    "q": "What does 衬衫 (chènshān) mean?",
+    "options": [
+      "menu",
+      "shirt; blouse",
+      "spring (season); joyful",
+      "cake"
+    ],
+    "answer": 1,
+    "why": "衬衫 (chènshān) means shirt; blouse.",
+    "example": "他今天穿了一件白衬衫。",
+    "level": 3
+  },
+  {
+    "q": "What does 成绩 (chéngjì) mean?",
+    "options": [
+      "achievement; success; results (of work or study)",
+      "dictionary",
+      "of course; naturally",
+      "participate; join; take part in"
+    ],
+    "answer": 0,
+    "why": "成绩 (chéngjì) means achievement; success; results (of work or study).",
+    "example": "她的考试成绩很好。",
+    "level": 3
+  },
+  {
+    "q": "What does 城市 (chéngshì) mean?",
+    "options": [
+      "intelligent; clever; bright; smart",
+      "earth; ground | (adverbial particle)",
+      "grass; straw; draft (of a document)",
+      "city or town"
+    ],
+    "answer": 3,
+    "why": "城市 (chéngshì) means city or town.",
+    "example": "上海是一个很大的城市。",
+    "level": 3
+  },
+  {
+    "q": "What does 迟到 (chídào) mean?",
+    "options": [
+      "lamp; light",
+      "(measure word for layers, floors of buildings)",
+      "arrive late",
+      "to clean; to sweep"
+    ],
+    "answer": 2,
+    "why": "迟到 (chídào) means arrive late.",
+    "example": "今天上课我没有迟到。",
+    "level": 3
+  },
+  {
+    "q": "What does 除了 (chúle) mean?",
+    "options": [
+      "differ from; fall short of; poor; inferior",
+      "besides; except for; aside from; in addition to",
+      "to plan; intend",
+      "place; space; room; part (fāng: local; regional)"
+    ],
+    "answer": 1,
+    "why": "除了 (chúle) means besides; except for; aside from; in addition to.",
+    "example": "除了星期天，我每天都学习中文。",
+    "level": 3
+  },
+  {
+    "q": "What does 船 (chuán) mean?",
+    "options": [
+      "a boat; vessel; ship",
+      "band; belt; ribbon; carry; bring; take along; bring up (kids)",
+      "moreover; in addition; as well as",
+      "supermarket"
+    ],
+    "answer": 0,
+    "why": "船 (chuán) means a boat; vessel; ship.",
+    "example": "我们坐船去那个小岛。",
+    "level": 3
+  },
+  {
+    "q": "What does 春 (chūn) mean?",
+    "options": [
+      "to worry; feel anxious",
+      "menu",
+      "shirt; blouse",
+      "spring (season); joyful"
+    ],
+    "answer": 3,
+    "why": "春 (chūn) means spring (season); joyful.",
+    "example": "春天来了，草绿了。",
+    "level": 3
+  },
+  {
+    "q": "What does 词典 (cídiǎn) mean?",
+    "options": [
+      "participate; join; take part in",
+      "achievement; success; results (of work or study)",
+      "dictionary",
+      "cake"
+    ],
+    "answer": 2,
+    "why": "词典 (cídiǎn) means dictionary.",
+    "example": "这个词我在词典里找到了。",
+    "level": 3
+  },
+  {
+    "q": "What does 聪明 (cōngming) mean?",
+    "options": [
+      "city or town",
+      "intelligent; clever; bright; smart",
+      "of course; naturally",
+      "grass; straw; draft (of a document)"
+    ],
+    "answer": 1,
+    "why": "聪明 (cōngming) means intelligent; clever; bright; smart.",
+    "example": "这个孩子很聪明。",
+    "level": 3
+  },
+  {
+    "q": "What does 打扫 (dǎsǎo) mean?",
+    "options": [
+      "to clean; to sweep",
+      "earth; ground | (adverbial particle)",
+      "(measure word for layers, floors of buildings)",
+      "arrive late"
+    ],
+    "answer": 0,
+    "why": "打扫 (dǎsǎo) means to clean; to sweep.",
+    "example": "我们每周打扫教室。",
+    "level": 3
+  },
+  {
+    "q": "What does 打算 (dǎsuàn) mean?",
+    "options": [
+      "lamp; light",
+      "differ from; fall short of; poor; inferior",
+      "besides; except for; aside from; in addition to",
+      "to plan; intend"
+    ],
+    "answer": 3,
+    "why": "打算 (dǎsuàn) means to plan; intend.",
+    "example": "你周末打算做什么？",
+    "level": 3
+  },
+  {
+    "q": "What does 带 (dài) mean?",
+    "options": [
+      "supermarket",
+      "a boat; vessel; ship",
+      "band; belt; ribbon; carry; bring; take along; bring up (kids)",
+      "place; space; room; part (fāng: local; regional)"
+    ],
+    "answer": 2,
+    "why": "带 (dài) means band; belt; ribbon; carry; bring; take along; bring up (kids).",
+    "example": "出门的时候别忘了带手机。",
+    "level": 3
+  },
+  {
+    "q": "What does 担心 (dānxīn) mean?",
+    "options": [
+      "spring (season); joyful",
+      "to worry; feel anxious",
+      "moreover; in addition; as well as",
+      "shirt; blouse"
+    ],
+    "answer": 1,
+    "why": "担心 (dānxīn) means to worry; feel anxious.",
+    "example": "妈妈很担心我的身体。",
+    "level": 3
+  },
+  {
+    "q": "What does 蛋糕 (dàngāo) mean?",
+    "options": [
+      "cake",
+      "menu",
+      "achievement; success; results (of work or study)",
+      "dictionary"
+    ],
+    "answer": 0,
+    "why": "蛋糕 (dàngāo) means cake.",
+    "example": "生日的时候我们吃蛋糕。",
+    "level": 3
+  },
+  {
+    "q": "What does 当然 (dāngrán) mean?",
+    "options": [
+      "participate; join; take part in",
+      "city or town",
+      "intelligent; clever; bright; smart",
+      "of course; naturally"
+    ],
+    "answer": 3,
+    "why": "当然 (dāngrán) means of course; naturally.",
+    "example": "你可以参加吗？当然可以！",
+    "level": 3
+  },
+  {
+    "q": "What does 地 (dì, de) mean?",
+    "options": [
+      "arrive late",
+      "to clean; to sweep",
+      "earth; ground | (adverbial particle)",
+      "grass; straw; draft (of a document)"
+    ],
+    "answer": 2,
+    "why": "地 (dì, de) means earth; ground | (adverbial particle).",
+    "example": "地上有一本词典。",
+    "level": 3
+  },
+  {
+    "q": "What does 灯 (dēng) mean?",
+    "options": [
+      "to plan; intend",
+      "lamp; light",
+      "(measure word for layers, floors of buildings)",
+      "besides; except for; aside from; in addition to"
+    ],
+    "answer": 1,
+    "why": "灯 (dēng) means lamp; light.",
+    "example": "请把灯打开。",
+    "level": 3
+  },
+  {
+    "q": "What does 地方 (dìfang) mean?",
+    "options": [
+      "place; space; room; part (fāng: local; regional)",
+      "differ from; fall short of; poor; inferior",
+      "a boat; vessel; ship",
+      "band; belt; ribbon; carry; bring; take along; bring up (kids)"
+    ],
+    "answer": 0,
+    "why": "地方 (dìfang) means place; space; room; part (fāng: local; regional).",
+    "example": "这个地方很安静。",
+    "level": 3
+  }
+],
   "tf": [
     {
       "q": "“爱” (ài) means “love”.",
@@ -6257,7 +6583,158 @@ const quizBank={
     "why": "不但 means not only.",
     "level": 3
   }
-]],
+],
+  {
+    "q": "“而且” (érqiě) means “moreover; in addition; as well as”.",
+    "answer": 0,
+    "why": "而且 means moreover; in addition; as well as.",
+    "level": 3
+  },
+  {
+    "q": "“菜单” (càidān) means “arrive late”.",
+    "answer": 1,
+    "why": "菜单 means menu, not arrive late.",
+    "level": 3
+  },
+  {
+    "q": "“参加” (cānjiā) means “participate; join; take part in”.",
+    "answer": 0,
+    "why": "参加 means participate; join; take part in.",
+    "level": 3
+  },
+  {
+    "q": "“草” (cǎo) means “a boat; vessel; ship”.",
+    "answer": 1,
+    "why": "草 means grass; straw; draft (of a document), not a boat; vessel; ship.",
+    "level": 3
+  },
+  {
+    "q": "“层” (céng) means “(measure word for layers, floors of buildings)”.",
+    "answer": 0,
+    "why": "层 means (measure word for layers, floors of buildings).",
+    "level": 3
+  },
+  {
+    "q": "“差” (chà) means “dictionary”.",
+    "answer": 1,
+    "why": "差 means differ from; fall short of; poor; inferior, not dictionary.",
+    "level": 3
+  },
+  {
+    "q": "“超市” (chāoshì) means “supermarket”.",
+    "answer": 0,
+    "why": "超市 means supermarket.",
+    "level": 3
+  },
+  {
+    "q": "“衬衫” (chènshān) means “to clean; to sweep”.",
+    "answer": 1,
+    "why": "衬衫 means shirt; blouse, not to clean; to sweep.",
+    "level": 3
+  },
+  {
+    "q": "“成绩” (chéngjì) means “achievement; success; results (of work or study)”.",
+    "answer": 0,
+    "why": "成绩 means achievement; success; results (of work or study).",
+    "level": 3
+  },
+  {
+    "q": "“城市” (chéngshì) means “band; belt; ribbon; carry; bring; take along; bring up (kids)”.",
+    "answer": 1,
+    "why": "城市 means city or town, not band; belt; ribbon; carry; bring; take along; bring up (kids).",
+    "level": 3
+  },
+  {
+    "q": "“迟到” (chídào) means “arrive late”.",
+    "answer": 0,
+    "why": "迟到 means arrive late.",
+    "level": 3
+  },
+  {
+    "q": "“除了” (chúle) means “cake”.",
+    "answer": 1,
+    "why": "除了 means besides; except for; aside from; in addition to, not cake.",
+    "level": 3
+  },
+  {
+    "q": "“船” (chuán) means “a boat; vessel; ship”.",
+    "answer": 0,
+    "why": "船 means a boat; vessel; ship.",
+    "level": 3
+  },
+  {
+    "q": "“春” (chūn) means “earth; ground | (adverbial particle)”.",
+    "answer": 1,
+    "why": "春 means spring (season); joyful, not earth; ground | (adverbial particle).",
+    "level": 3
+  },
+  {
+    "q": "“词典” (cídiǎn) means “dictionary”.",
+    "answer": 0,
+    "why": "词典 means dictionary.",
+    "level": 3
+  },
+  {
+    "q": "“聪明” (cōngming) means “place; space; room; part (fāng: local; regional)”.",
+    "answer": 1,
+    "why": "聪明 means intelligent; clever; bright; smart, not place; space; room; part (fāng: local; regional).",
+    "level": 3
+  },
+  {
+    "q": "“打扫” (dǎsǎo) means “to clean; to sweep”.",
+    "answer": 0,
+    "why": "打扫 means to clean; to sweep.",
+    "level": 3
+  },
+  {
+    "q": "“打算” (dǎsuàn) means “menu”.",
+    "answer": 1,
+    "why": "打算 means to plan; intend, not menu.",
+    "level": 3
+  },
+  {
+    "q": "“带” (dài) means “band; belt; ribbon; carry; bring; take along; bring up (kids)”.",
+    "answer": 0,
+    "why": "带 means band; belt; ribbon; carry; bring; take along; bring up (kids).",
+    "level": 3
+  },
+  {
+    "q": "“担心” (dānxīn) means “grass; straw; draft (of a document)”.",
+    "answer": 1,
+    "why": "担心 means to worry; feel anxious, not grass; straw; draft (of a document).",
+    "level": 3
+  },
+  {
+    "q": "“蛋糕” (dàngāo) means “cake”.",
+    "answer": 0,
+    "why": "蛋糕 means cake.",
+    "level": 3
+  },
+  {
+    "q": "“当然” (dāngrán) means “differ from; fall short of; poor; inferior”.",
+    "answer": 1,
+    "why": "当然 means of course; naturally, not differ from; fall short of; poor; inferior.",
+    "level": 3
+  },
+  {
+    "q": "“地” (dì, de) means “earth; ground | (adverbial particle)”.",
+    "answer": 0,
+    "why": "地 means earth; ground | (adverbial particle).",
+    "level": 3
+  },
+  {
+    "q": "“灯” (dēng) means “shirt; blouse”.",
+    "answer": 1,
+    "why": "灯 means lamp; light, not shirt; blouse.",
+    "level": 3
+  },
+  {
+    "q": "“地方” (dìfang) means “place; space; room; part (fāng: local; regional)”.",
+    "answer": 0,
+    "why": "地方 means place; space; room; part (fāng: local; regional).",
+    "level": 3
+  }
+],
   "matching": [
     {
       "pairs": [
@@ -8209,7 +8686,138 @@ const quizBank={
     "why": "必须 = must; have to; 变化 = change; 别人 = other people; others; 冰箱 = refrigerator; 不但 = not only.",
     "level": 3
   }
-]],
+],
+  {
+    "pairs": [
+      [
+        "而且",
+        "moreover; in addition; as well as"
+      ],
+      [
+        "菜单",
+        "menu"
+      ],
+      [
+        "参加",
+        "participate; join; take part in"
+      ],
+      [
+        "草",
+        "grass; straw; draft (of a document)"
+      ],
+      [
+        "层",
+        "(measure word for layers, floors of buildings)"
+      ]
+    ],
+    "why": "而且 = moreover; in addition; as well as; 菜单 = menu; 参加 = participate; join; take part in; 草 = grass; straw; draft (of a document); 层 = (measure word for layers, floors of buildings).",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "差",
+        "differ from; fall short of; poor; inferior"
+      ],
+      [
+        "超市",
+        "supermarket"
+      ],
+      [
+        "衬衫",
+        "shirt; blouse"
+      ],
+      [
+        "成绩",
+        "achievement; success; results (of work or study)"
+      ],
+      [
+        "城市",
+        "city or town"
+      ]
+    ],
+    "why": "差 = differ from; fall short of; poor; inferior; 超市 = supermarket; 衬衫 = shirt; blouse; 成绩 = achievement; success; results (of work or study); 城市 = city or town.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "迟到",
+        "arrive late"
+      ],
+      [
+        "除了",
+        "besides; except for; aside from; in addition to"
+      ],
+      [
+        "船",
+        "a boat; vessel; ship"
+      ],
+      [
+        "春",
+        "spring (season); joyful"
+      ],
+      [
+        "词典",
+        "dictionary"
+      ]
+    ],
+    "why": "迟到 = arrive late; 除了 = besides; except for; aside from; in addition to; 船 = a boat; vessel; ship; 春 = spring (season); joyful; 词典 = dictionary.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "聪明",
+        "intelligent; clever; bright; smart"
+      ],
+      [
+        "打扫",
+        "to clean; to sweep"
+      ],
+      [
+        "打算",
+        "to plan; intend"
+      ],
+      [
+        "带",
+        "band; belt; ribbon; carry; bring; take along; bring up (kids)"
+      ],
+      [
+        "担心",
+        "to worry; feel anxious"
+      ]
+    ],
+    "why": "聪明 = intelligent; clever; bright; smart; 打扫 = to clean; to sweep; 打算 = to plan; intend; 带 = band; belt; ribbon; carry; bring; take along; bring up (kids); 担心 = to worry; feel anxious.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "蛋糕",
+        "cake"
+      ],
+      [
+        "当然",
+        "of course; naturally"
+      ],
+      [
+        "地",
+        "earth; ground | (adverbial particle)"
+      ],
+      [
+        "灯",
+        "lamp; light"
+      ],
+      [
+        "地方",
+        "place; space; room; part (fāng: local; regional)"
+      ]
+    ],
+    "why": "蛋糕 = cake; 当然 = of course; naturally; 地 = earth; ground | (adverbial particle); 灯 = lamp; light; 地方 = place; space; room; part (fāng: local; regional).",
+    "level": 3
+  }
+],
   "reorder": [
     {
       "words": [
@@ -12195,7 +12803,68 @@ const quizBank={
     "why": "他不但会说中文，还会说英文。 — He can speak not only Chinese but also English.",
     "level": 3
   }
-]]
+],
+  {
+    "words": [
+      "他",
+      "会说中文",
+      "而且",
+      "会说英文",
+      "。"
+    ],
+    "answer": "他会说中文，而且会说英文。",
+    "why": "He can speak Chinese, and he can also speak English.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "打算",
+      "明年",
+      "去中国",
+      "。"
+    ],
+    "answer": "我打算明年去中国。",
+    "why": "I plan to go to China next year.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "把",
+      "灯",
+      "打开",
+      "。"
+    ],
+    "answer": "请把灯打开。",
+    "why": "Please turn on the light.",
+    "level": 3
+  },
+  {
+    "words": [
+      "除了",
+      "星期天",
+      "我",
+      "每天",
+      "都学习中文",
+      "。"
+    ],
+    "answer": "除了星期天，我每天都学习中文。",
+    "why": "Except for Sunday, I study Chinese every day.",
+    "level": 3
+  },
+  {
+    "words": [
+      "这个地方",
+      "很",
+      "安静",
+      "。"
+    ],
+    "answer": "这个地方很安静。",
+    "why": "This place is very quiet.",
+    "level": 3
+  }
+]
 }
 const languageText={
  en:{home:'Home',courses:'Courses',vocabulary:'Vocabulary',practice:'Practice',membership:'Membership',login:'Student login',explore:'Explore courses',eyebrow:'CHINESE PRACTICE',headline:'Build confidence through practice.',lead:'Choose a question format, answer at your own pace, and check your understanding.',progress:'PRACTICE MAKES PROGRESS',learn:'Learn it.<br>Test it.',intro:'Try different question formats and get instant feedback on your answers.',mcqType:'Multiple choice',tfType:'True / False',matchingType:'Matching',reorderType:'Sentence ordering',boxHead:'HSK LEVEL PRACTICE',instruction:'Please select an HSK level and a question type to begin.',selectLevel:'Select HSK level',selectType:'Select question type',start:'START',check:'Check answer',next:'Next',tryAgain:'Try again',hint:'Hint',question:'Question',chooseLevel:'Choose level',empty:'Please select an HSK level and a question type, then press START.',selectBegin:'Please select an HSK level and a question type to begin the quiz.',matchPrompt:'Match each Chinese word with its English meaning.',chooseMeaning:'Choose meaning',tapWords:'Tap the words in the correct order',reset:'Reset sentence',coming:'HSK {n} practice is coming soon',levelInfo:'The current Vocabulary Corner contains HSK 1 and HSK 2 entries. HSK {n} questions will appear here when that level’s vocabulary and examples are added.',chooseAvailable:'Please choose HSK 1 or HSK 2 to practise the available questions.',preparing:'Questions for this selection are being prepared.',correct:['Well done!','Great job!','Amazing!','Perfect!','Excellent!','Fantastic!','Brilliant!','You got it!'],wrong:['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'],hintMcq:'Read the example sentence carefully. Think about how the Chinese word is used in that situation.',hintTf:'Check the meaning of the Chinese word, then compare it carefully with the statement.',hintMatching:'Look at each Chinese word one by one. Match the meanings you are most sure about first, then review the remaining pairs.',hintReorder:'Start by finding the subject, then place the time or place phrase and verb in a natural Chinese word order.',hintFallback:'Read the question again and look for clues in the words provided.',footer:'Making Chinese learning clear, simple and enjoyable.'},
