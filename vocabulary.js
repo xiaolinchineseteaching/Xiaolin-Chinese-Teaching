@@ -31723,6 +31723,481 @@ const vocabulary=[
         "burmese": "ကျွန်တော့်အဖေက ကားစက်ရုံတစ်ရုံမှာ အလုပ်လုပ်တယ်။"
       }
     ]
+  },
+  {
+    "word": "工程师",
+    "pinyin": "gōngchéngshī",
+    "english": "engineer",
+    "burmese": "အင်ဂျင်နီယာ",
+    "level": 5,
+    "example": "我哥哥是一名工程师。",
+    "examplePinyin": "Wǒ gēge shì yì míng gōngchéngshī.",
+    "exampleEnglish": "My older brother is an engineer.",
+    "exampleBurmese": "ကျွန်တော့်အစ်ကိုက အင်ဂျင်နီယာတစ်ယောက်ပါ။",
+    "examples": [
+      {
+        "chinese": "我哥哥是一名工程师。",
+        "pinyin": "Wǒ gēge shì yì míng gōngchéngshī.",
+        "english": "My older brother is an engineer.",
+        "burmese": "ကျွန်တော့်အစ်ကိုက အင်ဂျင်နီယာတစ်ယောက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "工具",
+    "pinyin": "gōngjù",
+    "english": "tool; instrument; utensil",
+    "burmese": "ကိရိယာ; အသုံးအဆောင်",
+    "level": 5,
+    "example": "修理自行车需要一些工具。",
+    "examplePinyin": "Xiūlǐ zìxíngchē xūyào yìxiē gōngjù.",
+    "exampleEnglish": "Repairing a bicycle requires some tools.",
+    "exampleBurmese": "စက်ဘီးပြင်ဖို့ ကိရိယာတချို့ လိုတယ်။",
+    "examples": [
+      {
+        "chinese": "修理自行车需要一些工具。",
+        "pinyin": "Xiūlǐ zìxíngchē xūyào yìxiē gōngjù.",
+        "english": "Repairing a bicycle requires some tools.",
+        "burmese": "စက်ဘီးပြင်ဖို့ ကိရိယာတချို့ လိုတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "工人",
+    "pinyin": "gōngrén",
+    "english": "worker; laborer",
+    "burmese": "အလုပ်သမား",
+    "level": 5,
+    "example": "工人们正在工厂里工作。",
+    "examplePinyin": "Gōngrénmen zhèngzài gōngchǎng lǐ gōngzuò.",
+    "exampleEnglish": "The workers are working in the factory.",
+    "exampleBurmese": "အလုပ်သမားတွေက စက်ရုံထဲမှာ အလုပ်လုပ်နေကြတယ်။",
+    "examples": [
+      {
+        "chinese": "工人们正在工厂里工作。",
+        "pinyin": "Gōngrénmen zhèngzài gōngchǎng lǐ gōngzuò.",
+        "english": "The workers are working in the factory.",
+        "burmese": "အလုပ်သမားတွေက စက်ရုံထဲမှာ အလုပ်လုပ်နေကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "工业",
+    "pinyin": "gōngyè",
+    "english": "industry; industrial",
+    "burmese": "စက်မှုလုပ်ငန်း; စက်မှု",
+    "level": 5,
+    "example": "这个城市的工业发展得很快。",
+    "examplePinyin": "Zhège chéngshì de gōngyè fāzhǎn de hěn kuài.",
+    "exampleEnglish": "The industry in this city is developing rapidly.",
+    "exampleBurmese": "ဒီမြို့ရဲ့ စက်မှုလုပ်ငန်းတွေက အလျင်အမြန် ဖွံ့ဖြိုးတိုးတက်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "这个城市的工业发展得很快。",
+        "pinyin": "Zhège chéngshì de gōngyè fāzhǎn de hěn kuài.",
+        "english": "The industry in this city is developing rapidly.",
+        "burmese": "ဒီမြို့ရဲ့ စက်မှုလုပ်ငန်းတွေက အလျင်အမြန် ဖွံ့ဖြိုးတိုးတက်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公布",
+    "pinyin": "gōngbù",
+    "english": "announce; make public; publish",
+    "burmese": "ကြေညာသည်; လူသိရှင်ကြား ထုတ်ပြန်သည်",
+    "level": 5,
+    "example": "学校明天公布考试成绩。",
+    "examplePinyin": "Xuéxiào míngtiān gōngbù kǎoshì chéngjì.",
+    "exampleEnglish": "The school will announce the exam results tomorrow.",
+    "exampleBurmese": "ကျောင်းက မနက်ဖြန် စာမေးပွဲရလဒ်တွေကို ကြေညာမယ်။",
+    "examples": [
+      {
+        "chinese": "学校明天公布考试成绩。",
+        "pinyin": "Xuéxiào míngtiān gōngbù kǎoshì chéngjì.",
+        "english": "The school will announce the exam results tomorrow.",
+        "burmese": "ကျောင်းက မနက်ဖြန် စာမေးပွဲရလဒ်တွေကို ကြေညာမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公开",
+    "pinyin": "gōngkāi",
+    "english": "public; open; make public",
+    "burmese": "အများပြည်သူဆိုင်ရာ; လူသိရှင်ကြား ဖော်ပြသည်",
+    "level": 5,
+    "example": "他公开表达了自己的意见。",
+    "examplePinyin": "Tā gōngkāi biǎodá le zìjǐ de yìjiàn.",
+    "exampleEnglish": "He openly expressed his opinion.",
+    "exampleBurmese": "သူက သူ့ရဲ့အမြင်ကို လူသိရှင်ကြား ဖော်ပြခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "他公开表达了自己的意见。",
+        "pinyin": "Tā gōngkāi biǎodá le zìjǐ de yìjiàn.",
+        "english": "He openly expressed his opinion.",
+        "burmese": "သူက သူ့ရဲ့အမြင်ကို လူသိရှင်ကြား ဖော်ပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公平",
+    "pinyin": "gōngpíng",
+    "english": "fair; impartial; just",
+    "burmese": "တရားမျှတသော; ဘက်မလိုက်သော",
+    "level": 5,
+    "example": "老师应该公平地对待每一个学生。",
+    "examplePinyin": "Lǎoshī yīnggāi gōngpíng de duìdài měi yí ge xuésheng.",
+    "exampleEnglish": "Teachers should treat every student fairly.",
+    "exampleBurmese": "ဆရာတွေက ကျောင်းသားတိုင်းကို တရားမျှတစွာ ဆက်ဆံသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "老师应该公平地对待每一个学生。",
+        "pinyin": "Lǎoshī yīnggāi gōngpíng de duìdài měi yí ge xuésheng.",
+        "english": "Teachers should treat every student fairly.",
+        "burmese": "ဆရာတွေက ကျောင်းသားတိုင်းကို တရားမျှတစွာ ဆက်ဆံသင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公寓",
+    "pinyin": "gōngyù",
+    "english": "apartment; apartment building",
+    "burmese": "တိုက်ခန်း; တိုက်ခန်းအဆောက်အအုံ",
+    "level": 5,
+    "example": "他们住在市中心的一栋公寓里。",
+    "examplePinyin": "Tāmen zhù zài shì zhōngxīn de yí dòng gōngyù lǐ.",
+    "exampleEnglish": "They live in an apartment building in the city center.",
+    "exampleBurmese": "သူတို့က မြို့လယ်ခေါင်က တိုက်ခန်းအဆောက်အအုံတစ်ခုမှာ နေကြတယ်။",
+    "examples": [
+      {
+        "chinese": "他们住在市中心的一栋公寓里。",
+        "pinyin": "Tāmen zhù zài shì zhōngxīn de yí dòng gōngyù lǐ.",
+        "english": "They live in an apartment building in the city center.",
+        "burmese": "သူတို့က မြို့လယ်ခေါင်က တိုက်ခန်းအဆောက်အအုံတစ်ခုမှာ နေကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公元",
+    "pinyin": "gōngyuán",
+    "english": "AD; CE; Common Era",
+    "burmese": "ခရစ်နှစ်; စီအီး",
+    "level": 5,
+    "example": "这座建筑建于公元八世纪。",
+    "examplePinyin": "Zhè zuò jiànzhù jiàn yú gōngyuán bā shìjì.",
+    "exampleEnglish": "This building was built in the eighth century CE.",
+    "exampleBurmese": "ဒီအဆောက်အအုံကို ခရစ်နှစ် ရှစ်ရာစုမှာ တည်ဆောက်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "这座建筑建于公元八世纪。",
+        "pinyin": "Zhè zuò jiànzhù jiàn yú gōngyuán bā shìjì.",
+        "english": "This building was built in the eighth century CE.",
+        "burmese": "ဒီအဆောက်အအုံကို ခရစ်နှစ် ရှစ်ရာစုမှာ တည်ဆောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "公主",
+    "pinyin": "gōngzhǔ",
+    "english": "princess",
+    "burmese": "မင်းသမီး",
+    "level": 5,
+    "example": "故事里的公主住在城堡里。",
+    "examplePinyin": "Gùshi lǐ de gōngzhǔ zhù zài chéngbǎo lǐ.",
+    "exampleEnglish": "The princess in the story lives in a castle.",
+    "exampleBurmese": "ပုံပြင်ထဲက မင်းသမီးက ရဲတိုက်ထဲမှာ နေတယ်။",
+    "examples": [
+      {
+        "chinese": "故事里的公主住在城堡里。",
+        "pinyin": "Gùshi lǐ de gōngzhǔ zhù zài chéngbǎo lǐ.",
+        "english": "The princess in the story lives in a castle.",
+        "burmese": "ပုံပြင်ထဲက မင်းသမီးက ရဲတိုက်ထဲမှာ နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "功能",
+    "pinyin": "gōngnéng",
+    "english": "function; feature",
+    "burmese": "လုပ်ဆောင်ချက်; အင်္ဂါရပ်",
+    "level": 5,
+    "example": "这部手机有很多实用功能。",
+    "examplePinyin": "Zhè bù shǒujī yǒu hěn duō shíyòng gōngnéng.",
+    "exampleEnglish": "This phone has many useful features.",
+    "exampleBurmese": "ဒီဖုန်းမှာ အသုံးဝင်တဲ့ လုပ်ဆောင်ချက်တွေ အများကြီးရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "这部手机有很多实用功能。",
+        "pinyin": "Zhè bù shǒujī yǒu hěn duō shíyòng gōngnéng.",
+        "english": "This phone has many useful features.",
+        "burmese": "ဒီဖုန်းမှာ အသုံးဝင်တဲ့ လုပ်ဆောင်ချက်တွေ အများကြီးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "恭喜",
+    "pinyin": "gōngxǐ",
+    "english": "congratulate; congratulations",
+    "burmese": "ဂုဏ်ယူဝမ်းမြောက်သည်; ဂုဏ်ပြုပါတယ်",
+    "level": 5,
+    "example": "恭喜你通过了考试！",
+    "examplePinyin": "Gōngxǐ nǐ tōngguò le kǎoshì!",
+    "exampleEnglish": "Congratulations on passing the exam!",
+    "exampleBurmese": "စာမေးပွဲအောင်မြင်သွားတာ ဂုဏ်ယူပါတယ်။",
+    "examples": [
+      {
+        "chinese": "恭喜你通过了考试！",
+        "pinyin": "Gōngxǐ nǐ tōngguò le kǎoshì!",
+        "english": "Congratulations on passing the exam!",
+        "burmese": "စာမေးပွဲအောင်မြင်သွားတာ ဂုဏ်ယူပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "贡献",
+    "pinyin": "gòngxiàn",
+    "english": "contribute; contribution; dedicate",
+    "burmese": "ပံ့ပိုးကူညီသည်; အကျိုးပြုမှု",
+    "level": 5,
+    "example": "每个人都可以为社会做贡献。",
+    "examplePinyin": "Měi ge rén dōu kěyǐ wèi shèhuì zuò gòngxiàn.",
+    "exampleEnglish": "Everyone can make a contribution to society.",
+    "exampleBurmese": "လူတိုင်း လူ့အဖွဲ့အစည်းအတွက် အကျိုးပြုနိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "每个人都可以为社会做贡献。",
+        "pinyin": "Měi ge rén dōu kěyǐ wèi shèhuì zuò gòngxiàn.",
+        "english": "Everyone can make a contribution to society.",
+        "burmese": "လူတိုင်း လူ့အဖွဲ့အစည်းအတွက် အကျိုးပြုနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "沟通",
+    "pinyin": "gōutōng",
+    "english": "communicate; communication; connect",
+    "burmese": "ဆက်သွယ်ပြောဆိုသည်; အပြန်အလှန် ဆွေးနွေးသည်",
+    "level": 5,
+    "example": "有问题时，我们应该及时沟通。",
+    "examplePinyin": "Yǒu wèntí shí, wǒmen yīnggāi jíshí gōutōng.",
+    "exampleEnglish": "When there is a problem, we should communicate promptly.",
+    "exampleBurmese": "ပြဿနာရှိတဲ့အခါ အချိန်မီ ဆက်သွယ်ဆွေးနွေးသင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "有问题时，我们应该及时沟通。",
+        "pinyin": "Yǒu wèntí shí, wǒmen yīnggāi jíshí gōutōng.",
+        "english": "When there is a problem, we should communicate promptly.",
+        "burmese": "ပြဿနာရှိတဲ့အခါ အချိန်မီ ဆက်သွယ်ဆွေးနွေးသင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "构成",
+    "pinyin": "gòuchéng",
+    "english": "constitute; compose; make up",
+    "burmese": "ဖွဲ့စည်းသည်; ပါဝင်ဖွဲ့စည်းသည်",
+    "level": 5,
+    "example": "水和空气构成了我们生活的环境。",
+    "examplePinyin": "Shuǐ hé kōngqì gòuchéng le wǒmen shēnghuó de huánjìng.",
+    "exampleEnglish": "Water and air make up the environment we live in.",
+    "exampleBurmese": "ရေနဲ့ လေထုက ကျွန်တော်တို့ နေထိုင်တဲ့ ပတ်ဝန်းကျင်ကို ဖွဲ့စည်းထားတယ်။",
+    "examples": [
+      {
+        "chinese": "水和空气构成了我们生活的环境。",
+        "pinyin": "Shuǐ hé kōngqì gòuchéng le wǒmen shēnghuó de huánjìng.",
+        "english": "Water and air make up the environment we live in.",
+        "burmese": "ရေနဲ့ လေထုက ကျွန်တော်တို့ နေထိုင်တဲ့ ပတ်ဝန်းကျင်ကို ဖွဲ့စည်းထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "姑姑",
+    "pinyin": "gūgu",
+    "english": "paternal aunt; father's sister",
+    "burmese": "အဒေါ် (အဖေ၏ညီမ/အစ်မ)",
+    "level": 5,
+    "example": "我姑姑每年春节都来看我们。",
+    "examplePinyin": "Wǒ gūgu měinián Chūnjié dōu lái kàn wǒmen.",
+    "exampleEnglish": "My paternal aunt visits us every Spring Festival.",
+    "exampleBurmese": "ကျွန်တော့်အဖေရဲ့အစ်မက နှစ်တိုင်း တရုတ်နှစ်သစ်ကူးမှာ ကျွန်တော်တို့ဆီ လာလည်တယ်။",
+    "examples": [
+      {
+        "chinese": "我姑姑每年春节都来看我们。",
+        "pinyin": "Wǒ gūgu měinián Chūnjié dōu lái kàn wǒmen.",
+        "english": "My paternal aunt visits us every Spring Festival.",
+        "burmese": "ကျွန်တော့်အဖေရဲ့အစ်မက နှစ်တိုင်း တရုတ်နှစ်သစ်ကူးမှာ ကျွန်တော်တို့ဆီ လာလည်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "姑娘",
+    "pinyin": "gūniang",
+    "english": "young woman; girl",
+    "burmese": "မိန်းကလေး; အမျိုးသမီးငယ်",
+    "level": 5,
+    "example": "那个姑娘正在图书馆看书。",
+    "examplePinyin": "Nà ge gūniang zhèngzài túshūguǎn kàn shū.",
+    "exampleEnglish": "That young woman is reading in the library.",
+    "exampleBurmese": "အဲဒီမိန်းကလေးက စာကြည့်တိုက်မှာ စာဖတ်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "那个姑娘正在图书馆看书。",
+        "pinyin": "Nà ge gūniang zhèngzài túshūguǎn kàn shū.",
+        "english": "That young woman is reading in the library.",
+        "burmese": "အဲဒီမိန်းကလေးက စာကြည့်တိုက်မှာ စာဖတ်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "古代",
+    "pinyin": "gǔdài",
+    "english": "ancient times; ancient",
+    "burmese": "ရှေးခေတ်; ရှေးဟောင်း",
+    "level": 5,
+    "example": "古代的人没有现在这么方便的交通工具。",
+    "examplePinyin": "Gǔdài de rén méiyǒu xiànzài zhème fāngbiàn de jiāotōng gōngjù.",
+    "exampleEnglish": "People in ancient times did not have transportation as convenient as today.",
+    "exampleBurmese": "ရှေးခေတ်လူတွေမှာ ယနေ့ခေတ်လို အဆင်ပြေတဲ့ သယ်ယူပို့ဆောင်ရေးကိရိယာတွေ မရှိခဲ့ဘူး။",
+    "examples": [
+      {
+        "chinese": "古代的人没有现在这么方便的交通工具。",
+        "pinyin": "Gǔdài de rén méiyǒu xiànzài zhème fāngbiàn de jiāotōng gōngjù.",
+        "english": "People in ancient times did not have transportation as convenient as today.",
+        "burmese": "ရှေးခေတ်လူတွေမှာ ယနေ့ခေတ်လို အဆင်ပြေတဲ့ သယ်ယူပို့ဆောင်ရေးကိရိယာတွေ မရှိခဲ့ဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "古典",
+    "pinyin": "gǔdiǎn",
+    "english": "classical; traditional",
+    "burmese": "ဂန္ထဝင်; ရှေးရိုးရာ",
+    "level": 5,
+    "example": "她喜欢听古典音乐。",
+    "examplePinyin": "Tā xǐhuan tīng gǔdiǎn yīnyuè.",
+    "exampleEnglish": "She likes listening to classical music.",
+    "exampleBurmese": "သူမက ဂန္ထဝင်ဂီတကို နားထောင်ရတာ ကြိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "她喜欢听古典音乐。",
+        "pinyin": "Tā xǐhuan tīng gǔdiǎn yīnyuè.",
+        "english": "She likes listening to classical music.",
+        "burmese": "သူမက ဂန္ထဝင်ဂီတကို နားထောင်ရတာ ကြိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "股票",
+    "pinyin": "gǔpiào",
+    "english": "stock; share; stocks",
+    "burmese": "ရှယ်ယာ; စတော့ရှယ်ယာ",
+    "level": 5,
+    "example": "他开始学习如何投资股票。",
+    "examplePinyin": "Tā kāishǐ xuéxí rúhé tóuzī gǔpiào.",
+    "exampleEnglish": "He has started learning how to invest in stocks.",
+    "exampleBurmese": "သူက စတော့ရှယ်ယာတွေမှာ ဘယ်လိုရင်းနှီးမြှုပ်နှံရမလဲဆိုတာ စလေ့လာနေတယ်။",
+    "examples": [
+      {
+        "chinese": "他开始学习如何投资股票。",
+        "pinyin": "Tā kāishǐ xuéxí rúhé tóuzī gǔpiào.",
+        "english": "He has started learning how to invest in stocks.",
+        "burmese": "သူက စတော့ရှယ်ယာတွေမှာ ဘယ်လိုရင်းနှီးမြှုပ်နှံရမလဲဆိုတာ စလေ့လာနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "骨头",
+    "pinyin": "gǔtou",
+    "english": "bone; backbone; moral character",
+    "burmese": "အရိုး; စိတ်ဓာတ်ခိုင်မာမှု",
+    "level": 5,
+    "example": "小狗正在啃一根骨头。",
+    "examplePinyin": "Xiǎo gǒu zhèngzài kěn yì gēn gǔtou.",
+    "exampleEnglish": "The puppy is chewing on a bone.",
+    "exampleBurmese": "ခွေးလေးက အရိုးတစ်ချောင်းကို ကိုက်စားနေတယ်။",
+    "examples": [
+      {
+        "chinese": "小狗正在啃一根骨头。",
+        "pinyin": "Xiǎo gǒu zhèngzài kěn yì gēn gǔtou.",
+        "english": "The puppy is chewing on a bone.",
+        "burmese": "ခွေးလေးက အရိုးတစ်ချောင်းကို ကိုက်စားနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "鼓舞",
+    "pinyin": "gǔwǔ",
+    "english": "inspire; encourage; hearten",
+    "burmese": "အားပေးလှုံ့ဆော်သည်; စိတ်ဓာတ်တက်ကြွစေသည်",
+    "level": 5,
+    "example": "老师的话给了我们很大的鼓舞。",
+    "examplePinyin": "Lǎoshī de huà gěi le wǒmen hěn dà de gǔwǔ.",
+    "exampleEnglish": "The teacher's words gave us great encouragement.",
+    "exampleBurmese": "ဆရာ့စကားတွေက ကျွန်တော်တို့ကို အားအင်အများကြီး ပေးခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "老师的话给了我们很大的鼓舞。",
+        "pinyin": "Lǎoshī de huà gěi le wǒmen hěn dà de gǔwǔ.",
+        "english": "The teacher's words gave us great encouragement.",
+        "burmese": "ဆရာ့စကားတွေက ကျွန်တော်တို့ကို အားအင်အများကြီး ပေးခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "鼓掌",
+    "pinyin": "gǔzhǎng",
+    "english": "applaud; clap one's hands",
+    "burmese": "လက်ခုပ်တီးသည်",
+    "level": 5,
+    "example": "演出结束后，观众热烈鼓掌。",
+    "examplePinyin": "Yǎnchū jiéshù hòu, guānzhòng rèliè gǔzhǎng.",
+    "exampleEnglish": "After the performance, the audience applauded enthusiastically.",
+    "exampleBurmese": "ဖျော်ဖြေပွဲပြီးသွားတဲ့နောက် ပရိသတ်တွေက စိတ်အားထက်သန်စွာ လက်ခုပ်တီးကြတယ်။",
+    "examples": [
+      {
+        "chinese": "演出结束后，观众热烈鼓掌。",
+        "pinyin": "Yǎnchū jiéshù hòu, guānzhòng rèliè gǔzhǎng.",
+        "english": "After the performance, the audience applauded enthusiastically.",
+        "burmese": "ဖျော်ဖြေပွဲပြီးသွားတဲ့နောက် ပရိသတ်တွေက စိတ်အားထက်သန်စွာ လက်ခုပ်တီးကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "固定",
+    "pinyin": "gùdìng",
+    "english": "fixed; regular; stable",
+    "burmese": "ပုံသေ; တည်ငြိမ်သော; ပုံမှန်",
+    "level": 5,
+    "example": "我每天有固定的时间学习汉语。",
+    "examplePinyin": "Wǒ měitiān yǒu gùdìng de shíjiān xuéxí Hànyǔ.",
+    "exampleEnglish": "I have a fixed time to study Chinese every day.",
+    "exampleBurmese": "ကျွန်တော် နေ့တိုင်း တရုတ်စာလေ့လာဖို့ သတ်မှတ်ထားတဲ့ အချိန်ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天有固定的时间学习汉语。",
+        "pinyin": "Wǒ měitiān yǒu gùdìng de shíjiān xuéxí Hànyǔ.",
+        "english": "I have a fixed time to study Chinese every day.",
+        "burmese": "ကျွန်တော် နေ့တိုင်း တရုတ်စာလေ့လာဖို့ သတ်မှတ်ထားတဲ့ အချိန်ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "挂号",
+    "pinyin": "guàhào",
+    "english": "register; check in at a hospital; send by registered mail",
+    "burmese": "ဆေးရုံတွင် လူနာစာရင်းသွင်းသည်; မှတ်ပုံတင်စာပို့သည်",
+    "level": 5,
+    "example": "看病以前要先挂号。",
+    "examplePinyin": "Kànbìng yǐqián yào xiān guàhào.",
+    "exampleEnglish": "You need to register before seeing the doctor.",
+    "exampleBurmese": "ဆရာဝန်နဲ့ မပြခင် လူနာစာရင်း အရင်သွင်းရမယ်။",
+    "examples": [
+      {
+        "chinese": "看病以前要先挂号。",
+        "pinyin": "Kànbìng yǐqián yào xiān guàhào.",
+        "english": "You need to register before seeing the doctor.",
+        "burmese": "ဆရာဝန်နဲ့ မပြခင် လူနာစာရင်း အရင်သွင်းရမယ်။"
+      }
+    ]
   }
 ];
 
