@@ -5256,6 +5256,657 @@ const quizBank={
     "example": "欢迎你来我们学校。",
     "level": 3
   }
+,
+  {
+    "q": "What does 还 (hái) mean?",
+    "options": [
+      "still; yet; in addition; even",
+      "extreme; pole; very",
+      "street",
+      "quarter hour; short time interval; carve; cut"
+    ],
+    "answer": 0,
+    "why": "还 (hái) means still; yet; in addition; even.",
+    "example": "他还在家里。",
+    "level": 3
+  },
+  {
+    "q": "What does 环境 (huánjìng) mean?",
+    "options": [
+      "remember",
+      "program; item on a program",
+      "guest; customer",
+      "environment; surroundings"
+    ],
+    "answer": 3,
+    "why": "环境 (huánjìng) means environment; surroundings.",
+    "example": "我们应该保护环境。",
+    "level": 3
+  },
+  {
+    "q": "What does 换 (huàn) mean?",
+    "options": [
+      "holiday; festival",
+      "air conditioning",
+      "change; exchange; trade; barter",
+      "season; time; period"
+    ],
+    "answer": 2,
+    "why": "换 (huàn) means change; exchange; trade; barter.",
+    "example": "我想换一件衬衫。",
+    "level": 3
+  },
+  {
+    "q": "What does 黄河 (huánghé) mean?",
+    "options": [
+      "mouth; Kangxi radical 30",
+      "Yellow River",
+      "check; examine; inspect",
+      "get married"
+    ],
+    "answer": 1,
+    "why": "黄河 (huánghé) means Yellow River.",
+    "example": "黄河是中国的一条大河。",
+    "level": 3
+  },
+  {
+    "q": "What does 回答 (huídá) mean?",
+    "options": [
+      "reply; answer",
+      "simple; not complicated",
+      "end; finish; conclude",
+      "cry; weep"
+    ],
+    "answer": 0,
+    "why": "回答 (huídá) means reply; answer.",
+    "example": "请回答这个问题。",
+    "level": 3
+  },
+  {
+    "q": "What does 会议 (huìyì) mean?",
+    "options": [
+      "meet; see somebody",
+      "settle; resolve; solve",
+      "pants; trousers",
+      "meeting; conference"
+    ],
+    "answer": 3,
+    "why": "会议 (huìyì) means meeting; conference.",
+    "example": "下午三点有一个会议。",
+    "level": 3
+  },
+  {
+    "q": "What does 或者 (huòzhě) mean?",
+    "options": [
+      "lend; borrow; excuse",
+      "chopsticks",
+      "or; perhaps; maybe",
+      "health; healthy"
+    ],
+    "answer": 2,
+    "why": "或者 (huòzhě) means or; perhaps; maybe.",
+    "example": "你可以坐公共汽车或者地铁。",
+    "level": 3
+  },
+  {
+    "q": "What does 几乎 (jīhū) mean?",
+    "options": [
+      "blue",
+      "almost",
+      "talk; lecture; explain; speech",
+      "often; frequently; daily"
+    ],
+    "answer": 1,
+    "why": "几乎 (jīhū) means almost.",
+    "example": "我几乎每天都锻炼。",
+    "level": 3
+  },
+  {
+    "q": "What does 机会 (jīhuì) mean?",
+    "options": [
+      "opportunity; chance; occasion",
+      "teach; instruct | religion; teaching",
+      "pass; go through; as a result of",
+      "old; aged; tough; often; Kangxi radical 125"
+    ],
+    "answer": 0,
+    "why": "机会 (jīhuì) means opportunity; chance; occasion.",
+    "example": "这是一个学习中文的好机会。",
+    "level": 3
+  },
+  {
+    "q": "What does 极 (jí) mean?",
+    "options": [
+      "horn; angle; 1/10 yuan; corner | role (theater)",
+      "manager; director",
+      "leave; depart",
+      "extreme; pole; very"
+    ],
+    "answer": 3,
+    "why": "极 (jí) means extreme; pole; very.",
+    "example": "今天热极了。",
+    "level": 3
+  },
+  {
+    "q": "What does 记得 (jìde) mean?",
+    "options": [
+      "long (time)",
+      "gift; present",
+      "remember",
+      "foot"
+    ],
+    "answer": 2,
+    "why": "记得 (jìde) means remember.",
+    "example": "记得明天带护照。",
+    "level": 3
+  },
+  {
+    "q": "What does 季节 (jìjié) mean?",
+    "options": [
+      "history",
+      "season; time; period",
+      "connect; meet; pick up; receive",
+      "old; past; used"
+    ],
+    "answer": 1,
+    "why": "季节 (jìjié) means season; time; period.",
+    "example": "春天是我最喜欢的季节。",
+    "level": 3
+  },
+  {
+    "q": "What does 检查 (jiǎnchá) mean?",
+    "options": [
+      "check; examine; inspect",
+      "street",
+      "sentence",
+      "face"
+    ],
+    "answer": 0,
+    "why": "检查 (jiǎnchá) means check; examine; inspect.",
+    "example": "医生要检查我的身体。",
+    "level": 3
+  },
+  {
+    "q": "What does 简单 (jiǎndān) mean?",
+    "options": [
+      "program; item on a program",
+      "decide; resolve; decision",
+      "still; yet; in addition; even",
+      "simple; not complicated"
+    ],
+    "answer": 3,
+    "why": "简单 (jiǎndān) means simple; not complicated.",
+    "example": "这个问题很简单。",
+    "level": 3
+  },
+  {
+    "q": "What does 见面 (jiànmiàn) mean?",
+    "options": [
+      "cute; lovely",
+      "environment; surroundings",
+      "meet; see somebody",
+      "holiday; festival"
+    ],
+    "answer": 2,
+    "why": "见面 (jiànmiàn) means meet; see somebody.",
+    "example": "我们明天在公园见面。",
+    "level": 3
+  },
+  {
+    "q": "What does 健康 (jiànkāng) mean?",
+    "options": [
+      "change; exchange; trade; barter",
+      "health; healthy",
+      "get married",
+      "thirsty"
+    ],
+    "answer": 1,
+    "why": "健康 (jiànkāng) means health; healthy.",
+    "example": "健康比什么都重要。",
+    "level": 3
+  },
+  {
+    "q": "What does 讲 (jiǎng) mean?",
+    "options": [
+      "talk; lecture; explain; speech",
+      "end; finish; conclude",
+      "quarter hour; short time interval; carve; cut",
+      "Yellow River"
+    ],
+    "answer": 0,
+    "why": "讲 (jiǎng) means talk; lecture; explain; speech.",
+    "example": "老师正在讲一个有趣的故事。",
+    "level": 3
+  },
+  {
+    "q": "What does 教 (jiāo, jiào) mean?",
+    "options": [
+      "settle; resolve; solve",
+      "guest; customer",
+      "reply; answer",
+      "teach; instruct | religion; teaching"
+    ],
+    "answer": 3,
+    "why": "教 (jiāo, jiào) means teach; instruct | religion; teaching.",
+    "example": "我姐姐教中文。",
+    "level": 3
+  },
+  {
+    "q": "What does 角 (jiǎo, jué) mean?",
+    "options": [
+      "air conditioning",
+      "meeting; conference",
+      "horn; angle; 1/10 yuan; corner | role (theater)",
+      "lend; borrow; excuse"
+    ],
+    "answer": 2,
+    "why": "角 (jiǎo, jué) means horn; angle; 1/10 yuan; corner | role (theater).",
+    "example": "这个苹果两块五角钱。",
+    "level": 3
+  },
+  {
+    "q": "What does 脚 (jiǎo) mean?",
+    "options": [
+      "or; perhaps; maybe",
+      "foot",
+      "often; frequently; daily",
+      "mouth; Kangxi radical 30"
+    ],
+    "answer": 1,
+    "why": "脚 (jiǎo) means foot.",
+    "example": "我的脚有点儿疼。",
+    "level": 3
+  },
+  {
+    "q": "What does 接 (jiē) mean?",
+    "options": [
+      "connect; meet; pick up; receive",
+      "pass; go through; as a result of",
+      "cry; weep",
+      "almost"
+    ],
+    "answer": 0,
+    "why": "接 (jiē) means connect; meet; pick up; receive.",
+    "example": "我下班后去学校接孩子。",
+    "level": 3
+  },
+  {
+    "q": "What does 街道 (jiēdào) mean?",
+    "options": [
+      "manager; director",
+      "pants; trousers",
+      "opportunity; chance; occasion",
+      "street"
+    ],
+    "answer": 3,
+    "why": "街道 (jiēdào) means street.",
+    "example": "这条街道很干净。",
+    "level": 3
+  },
+  {
+    "q": "What does 节目 (jiémù) mean?",
+    "options": [
+      "chopsticks",
+      "extreme; pole; very",
+      "program; item on a program",
+      "long (time)"
+    ],
+    "answer": 2,
+    "why": "节目 (jiémù) means program; item on a program.",
+    "example": "这个电视节目很有意思。",
+    "level": 3
+  },
+  {
+    "q": "What does 节日 (jiérì) mean?",
+    "options": [
+      "remember",
+      "holiday; festival",
+      "old; past; used",
+      "blue"
+    ],
+    "answer": 1,
+    "why": "节日 (jiérì) means holiday; festival.",
+    "example": "春节是中国最重要的节日之一。",
+    "level": 3
+  },
+  {
+    "q": "What does 结婚 (jiéhūn) mean?",
+    "options": [
+      "get married",
+      "sentence",
+      "old; aged; tough; often; Kangxi radical 125",
+      "season; time; period"
+    ],
+    "answer": 0,
+    "why": "结婚 (jiéhūn) means get married.",
+    "example": "他们明年结婚。",
+    "level": 3
+  },
+  {
+    "q": "What does 结束 (jiéshù) mean?",
+    "options": [
+      "decide; resolve; decision",
+      "leave; depart",
+      "check; examine; inspect",
+      "end; finish; conclude"
+    ],
+    "answer": 3,
+    "why": "结束 (jiéshù) means end; finish; conclude.",
+    "example": "会议六点结束。",
+    "level": 3
+  },
+  {
+    "q": "What does 解决 (jiějué) mean?",
+    "options": [
+      "gift; present",
+      "simple; not complicated",
+      "settle; resolve; solve",
+      "cute; lovely"
+    ],
+    "answer": 2,
+    "why": "解决 (jiějué) means settle; resolve; solve.",
+    "example": "我们一起解决这个问题。",
+    "level": 3
+  },
+  {
+    "q": "What does 借 (jiè) mean?",
+    "options": [
+      "meet; see somebody",
+      "lend; borrow; excuse",
+      "thirsty",
+      "history"
+    ],
+    "answer": 1,
+    "why": "借 (jiè) means lend; borrow; excuse.",
+    "example": "我可以借你的词典吗？",
+    "level": 3
+  },
+  {
+    "q": "What does 经常 (jīngcháng) mean?",
+    "options": [
+      "often; frequently; daily",
+      "quarter hour; short time interval; carve; cut",
+      "face",
+      "health; healthy"
+    ],
+    "answer": 0,
+    "why": "经常 (jīngcháng) means often; frequently; daily.",
+    "example": "我经常坐地铁上班。",
+    "level": 3
+  },
+  {
+    "q": "What does 经过 (jīngguò) mean?",
+    "options": [
+      "guest; customer",
+      "still; yet; in addition; even",
+      "talk; lecture; explain; speech",
+      "pass; go through; as a result of"
+    ],
+    "answer": 3,
+    "why": "经过 (jīngguò) means pass; go through; as a result of.",
+    "example": "我每天经过这家超市。",
+    "level": 3
+  },
+  {
+    "q": "What does 经理 (jīnglǐ) mean?",
+    "options": [
+      "environment; surroundings",
+      "teach; instruct | religion; teaching",
+      "manager; director",
+      "air conditioning"
+    ],
+    "answer": 2,
+    "why": "经理 (jīnglǐ) means manager; director.",
+    "example": "经理今天不在办公室。",
+    "level": 3
+  },
+  {
+    "q": "What does 久 (jiǔ) mean?",
+    "options": [
+      "horn; angle; 1/10 yuan; corner | role (theater)",
+      "long (time)",
+      "mouth; Kangxi radical 30",
+      "change; exchange; trade; barter"
+    ],
+    "answer": 1,
+    "why": "久 (jiǔ) means long (time).",
+    "example": "我们很久没见面了。",
+    "level": 3
+  },
+  {
+    "q": "What does 旧 (jiù) mean?",
+    "options": [
+      "old; past; used",
+      "cry; weep",
+      "Yellow River",
+      "foot"
+    ],
+    "answer": 0,
+    "why": "旧 (jiù) means old; past; used.",
+    "example": "这件衣服有点儿旧。",
+    "level": 3
+  },
+  {
+    "q": "What does 句子 (jùzi) mean?",
+    "options": [
+      "pants; trousers",
+      "reply; answer",
+      "connect; meet; pick up; receive",
+      "sentence"
+    ],
+    "answer": 3,
+    "why": "句子 (jùzi) means sentence.",
+    "example": "请用这个词写一个句子。",
+    "level": 3
+  },
+  {
+    "q": "What does 决定 (juédìng) mean?",
+    "options": [
+      "meeting; conference",
+      "street",
+      "decide; resolve; decision",
+      "chopsticks"
+    ],
+    "answer": 2,
+    "why": "决定 (juédìng) means decide; resolve; decision.",
+    "example": "我决定每天学习中文。",
+    "level": 3
+  },
+  {
+    "q": "What does 可爱 (kě'ài) mean?",
+    "options": [
+      "program; item on a program",
+      "cute; lovely",
+      "blue",
+      "or; perhaps; maybe"
+    ],
+    "answer": 1,
+    "why": "可爱 (kě'ài) means cute; lovely.",
+    "example": "这只小猫很可爱。",
+    "level": 3
+  },
+  {
+    "q": "What does 渴 (kě) mean?",
+    "options": [
+      "thirsty",
+      "old; aged; tough; often; Kangxi radical 125",
+      "almost",
+      "holiday; festival"
+    ],
+    "answer": 0,
+    "why": "渴 (kě) means thirsty.",
+    "example": "我运动以后很渴。",
+    "level": 3
+  },
+  {
+    "q": "What does 刻 (kè) mean?",
+    "options": [
+      "leave; depart",
+      "opportunity; chance; occasion",
+      "get married",
+      "quarter hour; short time interval; carve; cut"
+    ],
+    "answer": 3,
+    "why": "刻 (kè) means quarter hour; short time interval; carve; cut.",
+    "example": "现在三点一刻。",
+    "level": 3
+  },
+  {
+    "q": "What does 客人 (kèrén) mean?",
+    "options": [
+      "extreme; pole; very",
+      "end; finish; conclude",
+      "guest; customer",
+      "gift; present"
+    ],
+    "answer": 2,
+    "why": "客人 (kèrén) means guest; customer.",
+    "example": "今天家里来了很多客人。",
+    "level": 3
+  },
+  {
+    "q": "What does 空调 (kōngtiáo) mean?",
+    "options": [
+      "settle; resolve; solve",
+      "air conditioning",
+      "history",
+      "remember"
+    ],
+    "answer": 1,
+    "why": "空调 (kōngtiáo) means air conditioning.",
+    "example": "天气太热了，请打开空调。",
+    "level": 3
+  },
+  {
+    "q": "What does 口 (kǒu) mean?",
+    "options": [
+      "mouth; Kangxi radical 30",
+      "face",
+      "season; time; period",
+      "lend; borrow; excuse"
+    ],
+    "answer": 0,
+    "why": "口 (kǒu) means mouth; Kangxi radical 30.",
+    "example": "请张开口。",
+    "level": 3
+  },
+  {
+    "q": "What does 哭 (kū) mean?",
+    "options": [
+      "still; yet; in addition; even",
+      "check; examine; inspect",
+      "often; frequently; daily",
+      "cry; weep"
+    ],
+    "answer": 3,
+    "why": "哭 (kū) means cry; weep.",
+    "example": "小孩子找不到妈妈，哭了。",
+    "level": 3
+  },
+  {
+    "q": "What does 裤子 (kùzi) mean?",
+    "options": [
+      "simple; not complicated",
+      "pass; go through; as a result of",
+      "pants; trousers",
+      "environment; surroundings"
+    ],
+    "answer": 2,
+    "why": "裤子 (kùzi) means pants; trousers.",
+    "example": "这条裤子太长了。",
+    "level": 3
+  },
+  {
+    "q": "What does 筷子 (kuàizi) mean?",
+    "options": [
+      "manager; director",
+      "chopsticks",
+      "change; exchange; trade; barter",
+      "meet; see somebody"
+    ],
+    "answer": 1,
+    "why": "筷子 (kuàizi) means chopsticks.",
+    "example": "我会用筷子吃饭。",
+    "level": 3
+  },
+  {
+    "q": "What does 蓝 (lán) mean?",
+    "options": [
+      "blue",
+      "Yellow River",
+      "health; healthy",
+      "long (time)"
+    ],
+    "answer": 0,
+    "why": "蓝 (lán) means blue.",
+    "example": "天空是蓝色的。",
+    "level": 3
+  },
+  {
+    "q": "What does 老 (lǎo) mean?",
+    "options": [
+      "reply; answer",
+      "talk; lecture; explain; speech",
+      "old; past; used",
+      "old; aged; tough; often; Kangxi radical 125"
+    ],
+    "answer": 3,
+    "why": "老 (lǎo) means old; aged; tough; often; Kangxi radical 125.",
+    "example": "我爷爷年纪很老了。",
+    "level": 3
+  },
+  {
+    "q": "What does 离开 (líkāi) mean?",
+    "options": [
+      "teach; instruct | religion; teaching",
+      "sentence",
+      "leave; depart",
+      "meeting; conference"
+    ],
+    "answer": 2,
+    "why": "离开 (líkāi) means leave; depart.",
+    "example": "他明天离开新加坡。",
+    "level": 3
+  },
+  {
+    "q": "What does 礼物 (lǐwù) mean?",
+    "options": [
+      "decide; resolve; decision",
+      "gift; present",
+      "or; perhaps; maybe",
+      "horn; angle; 1/10 yuan; corner | role (theater)"
+    ],
+    "answer": 1,
+    "why": "礼物 (lǐwù) means gift; present.",
+    "example": "这是我送给你的生日礼物。",
+    "level": 3
+  },
+  {
+    "q": "What does 历史 (lìshǐ) mean?",
+    "options": [
+      "history",
+      "almost",
+      "foot",
+      "cute; lovely"
+    ],
+    "answer": 0,
+    "why": "历史 (lìshǐ) means history.",
+    "example": "我对中国历史很感兴趣。",
+    "level": 3
+  },
+  {
+    "q": "What does 脸 (liǎn) mean?",
+    "options": [
+      "opportunity; chance; occasion",
+      "connect; meet; pick up; receive",
+      "thirsty",
+      "face"
+    ],
+    "answer": 3,
+    "why": "脸 (liǎn) means face.",
+    "example": "她的脸红了。",
+    "level": 3
+  }
 ],
   "tf": [
     {
@@ -7686,6 +8337,307 @@ const quizBank={
     "why": "欢迎 means welcome; greet, not how (wonderful, etc.); what (a great idea).",
     "level": 3
   }
+,
+  {
+    "q": "“还” (hái) means “still; yet; in addition; even”.",
+    "answer": 0,
+    "why": "还 means still; yet; in addition; even.",
+    "level": 3
+  },
+  {
+    "q": "“环境” (huánjìng) means “meet; see somebody”.",
+    "answer": 1,
+    "why": "环境 means environment; surroundings, not meet; see somebody.",
+    "level": 3
+  },
+  {
+    "q": "“换” (huàn) means “change; exchange; trade; barter”.",
+    "answer": 0,
+    "why": "换 means change; exchange; trade; barter.",
+    "level": 3
+  },
+  {
+    "q": "“黄河” (huánghé) means “talk; lecture; explain; speech”.",
+    "answer": 1,
+    "why": "黄河 means Yellow River, not talk; lecture; explain; speech.",
+    "level": 3
+  },
+  {
+    "q": "“回答” (huídá) means “reply; answer”.",
+    "answer": 0,
+    "why": "回答 means reply; answer.",
+    "level": 3
+  },
+  {
+    "q": "“会议” (huìyì) means “horn; angle; 1/10 yuan; corner | role (theater)”.",
+    "answer": 1,
+    "why": "会议 means meeting; conference, not horn; angle; 1/10 yuan; corner | role (theater).",
+    "level": 3
+  },
+  {
+    "q": "“或者” (huòzhě) means “or; perhaps; maybe”.",
+    "answer": 0,
+    "why": "或者 means or; perhaps; maybe.",
+    "level": 3
+  },
+  {
+    "q": "“几乎” (jīhū) means “connect; meet; pick up; receive”.",
+    "answer": 1,
+    "why": "几乎 means almost, not connect; meet; pick up; receive.",
+    "level": 3
+  },
+  {
+    "q": "“机会” (jīhuì) means “opportunity; chance; occasion”.",
+    "answer": 0,
+    "why": "机会 means opportunity; chance; occasion.",
+    "level": 3
+  },
+  {
+    "q": "“极” (jí) means “program; item on a program”.",
+    "answer": 1,
+    "why": "极 means extreme; pole; very, not program; item on a program.",
+    "level": 3
+  },
+  {
+    "q": "“记得” (jìde) means “remember”.",
+    "answer": 0,
+    "why": "记得 means remember.",
+    "level": 3
+  },
+  {
+    "q": "“季节” (jìjié) means “get married”.",
+    "answer": 1,
+    "why": "季节 means season; time; period, not get married.",
+    "level": 3
+  },
+  {
+    "q": "“检查” (jiǎnchá) means “check; examine; inspect”.",
+    "answer": 0,
+    "why": "检查 means check; examine; inspect.",
+    "level": 3
+  },
+  {
+    "q": "“简单” (jiǎndān) means “settle; resolve; solve”.",
+    "answer": 1,
+    "why": "简单 means simple; not complicated, not settle; resolve; solve.",
+    "level": 3
+  },
+  {
+    "q": "“见面” (jiànmiàn) means “meet; see somebody”.",
+    "answer": 0,
+    "why": "见面 means meet; see somebody.",
+    "level": 3
+  },
+  {
+    "q": "“健康” (jiànkāng) means “often; frequently; daily”.",
+    "answer": 1,
+    "why": "健康 means health; healthy, not often; frequently; daily.",
+    "level": 3
+  },
+  {
+    "q": "“讲” (jiǎng) means “talk; lecture; explain; speech”.",
+    "answer": 0,
+    "why": "讲 means talk; lecture; explain; speech.",
+    "level": 3
+  },
+  {
+    "q": "“教” (jiāo, jiào) means “manager; director”.",
+    "answer": 1,
+    "why": "教 means teach; instruct | religion; teaching, not manager; director.",
+    "level": 3
+  },
+  {
+    "q": "“角” (jiǎo, jué) means “horn; angle; 1/10 yuan; corner | role (theater)”.",
+    "answer": 0,
+    "why": "角 means horn; angle; 1/10 yuan; corner | role (theater).",
+    "level": 3
+  },
+  {
+    "q": "“脚” (jiǎo) means “old; past; used”.",
+    "answer": 1,
+    "why": "脚 means foot, not old; past; used.",
+    "level": 3
+  },
+  {
+    "q": "“接” (jiē) means “connect; meet; pick up; receive”.",
+    "answer": 0,
+    "why": "接 means connect; meet; pick up; receive.",
+    "level": 3
+  },
+  {
+    "q": "“街道” (jiēdào) means “decide; resolve; decision”.",
+    "answer": 1,
+    "why": "街道 means street, not decide; resolve; decision.",
+    "level": 3
+  },
+  {
+    "q": "“节目” (jiémù) means “program; item on a program”.",
+    "answer": 0,
+    "why": "节目 means program; item on a program.",
+    "level": 3
+  },
+  {
+    "q": "“节日” (jiérì) means “thirsty”.",
+    "answer": 1,
+    "why": "节日 means holiday; festival, not thirsty.",
+    "level": 3
+  },
+  {
+    "q": "“结婚” (jiéhūn) means “get married”.",
+    "answer": 0,
+    "why": "结婚 means get married.",
+    "level": 3
+  },
+  {
+    "q": "“结束” (jiéshù) means “guest; customer”.",
+    "answer": 1,
+    "why": "结束 means end; finish; conclude, not guest; customer.",
+    "level": 3
+  },
+  {
+    "q": "“解决” (jiějué) means “settle; resolve; solve”.",
+    "answer": 0,
+    "why": "解决 means settle; resolve; solve.",
+    "level": 3
+  },
+  {
+    "q": "“借” (jiè) means “mouth; Kangxi radical 30”.",
+    "answer": 1,
+    "why": "借 means lend; borrow; excuse, not mouth; Kangxi radical 30.",
+    "level": 3
+  },
+  {
+    "q": "“经常” (jīngcháng) means “often; frequently; daily”.",
+    "answer": 0,
+    "why": "经常 means often; frequently; daily.",
+    "level": 3
+  },
+  {
+    "q": "“经过” (jīngguò) means “pants; trousers”.",
+    "answer": 1,
+    "why": "经过 means pass; go through; as a result of, not pants; trousers.",
+    "level": 3
+  },
+  {
+    "q": "“经理” (jīnglǐ) means “manager; director”.",
+    "answer": 0,
+    "why": "经理 means manager; director.",
+    "level": 3
+  },
+  {
+    "q": "“久” (jiǔ) means “blue”.",
+    "answer": 1,
+    "why": "久 means long (time), not blue.",
+    "level": 3
+  },
+  {
+    "q": "“旧” (jiù) means “old; past; used”.",
+    "answer": 0,
+    "why": "旧 means old; past; used.",
+    "level": 3
+  },
+  {
+    "q": "“句子” (jùzi) means “leave; depart”.",
+    "answer": 1,
+    "why": "句子 means sentence, not leave; depart.",
+    "level": 3
+  },
+  {
+    "q": "“决定” (juédìng) means “decide; resolve; decision”.",
+    "answer": 0,
+    "why": "决定 means decide; resolve; decision.",
+    "level": 3
+  },
+  {
+    "q": "“可爱” (kě'ài) means “history”.",
+    "answer": 1,
+    "why": "可爱 means cute; lovely, not history.",
+    "level": 3
+  },
+  {
+    "q": "“渴” (kě) means “thirsty”.",
+    "answer": 0,
+    "why": "渴 means thirsty.",
+    "level": 3
+  },
+  {
+    "q": "“刻” (kè) means “still; yet; in addition; even”.",
+    "answer": 1,
+    "why": "刻 means quarter hour; short time interval; carve; cut, not still; yet; in addition; even.",
+    "level": 3
+  },
+  {
+    "q": "“客人” (kèrén) means “guest; customer”.",
+    "answer": 0,
+    "why": "客人 means guest; customer.",
+    "level": 3
+  },
+  {
+    "q": "“空调” (kōngtiáo) means “change; exchange; trade; barter”.",
+    "answer": 1,
+    "why": "空调 means air conditioning, not change; exchange; trade; barter.",
+    "level": 3
+  },
+  {
+    "q": "“口” (kǒu) means “mouth; Kangxi radical 30”.",
+    "answer": 0,
+    "why": "口 means mouth; Kangxi radical 30.",
+    "level": 3
+  },
+  {
+    "q": "“哭” (kū) means “reply; answer”.",
+    "answer": 1,
+    "why": "哭 means cry; weep, not reply; answer.",
+    "level": 3
+  },
+  {
+    "q": "“裤子” (kùzi) means “pants; trousers”.",
+    "answer": 0,
+    "why": "裤子 means pants; trousers.",
+    "level": 3
+  },
+  {
+    "q": "“筷子” (kuàizi) means “or; perhaps; maybe”.",
+    "answer": 1,
+    "why": "筷子 means chopsticks, not or; perhaps; maybe.",
+    "level": 3
+  },
+  {
+    "q": "“蓝” (lán) means “blue”.",
+    "answer": 0,
+    "why": "蓝 means blue.",
+    "level": 3
+  },
+  {
+    "q": "“老” (lǎo) means “opportunity; chance; occasion”.",
+    "answer": 1,
+    "why": "老 means old; aged; tough; often; Kangxi radical 125, not opportunity; chance; occasion.",
+    "level": 3
+  },
+  {
+    "q": "“离开” (líkāi) means “leave; depart”.",
+    "answer": 0,
+    "why": "离开 means leave; depart.",
+    "level": 3
+  },
+  {
+    "q": "“礼物” (lǐwù) means “remember”.",
+    "answer": 1,
+    "why": "礼物 means gift; present, not remember.",
+    "level": 3
+  },
+  {
+    "q": "“历史” (lìshǐ) means “history”.",
+    "answer": 0,
+    "why": "历史 means history.",
+    "level": 3
+  },
+  {
+    "q": "“脸” (liǎn) means “check; examine; inspect”.",
+    "answer": 1,
+    "why": "脸 means face, not check; examine; inspect.",
+    "level": 3
+  }
 ],
   "matching": [
     {
@@ -10028,6 +10980,267 @@ const quizBank={
       ]
     ],
     "why": "护照 = passport; 花 = flower; blossom; spend money; cost; 画 = draw; picture; painting; 坏 = bad; broken; 欢迎 = welcome; greet.",
+    "level": 3
+  }
+,
+  {
+    "pairs": [
+      [
+        "还",
+        "still; yet; in addition; even"
+      ],
+      [
+        "环境",
+        "environment; surroundings"
+      ],
+      [
+        "换",
+        "change; exchange; trade; barter"
+      ],
+      [
+        "黄河",
+        "Yellow River"
+      ],
+      [
+        "回答",
+        "reply; answer"
+      ]
+    ],
+    "why": "还 = still; yet; in addition; even; 环境 = environment; surroundings; 换 = change; exchange; trade; barter; 黄河 = Yellow River; 回答 = reply; answer.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "会议",
+        "meeting; conference"
+      ],
+      [
+        "或者",
+        "or; perhaps; maybe"
+      ],
+      [
+        "几乎",
+        "almost"
+      ],
+      [
+        "机会",
+        "opportunity; chance; occasion"
+      ],
+      [
+        "极",
+        "extreme; pole; very"
+      ]
+    ],
+    "why": "会议 = meeting; conference; 或者 = or; perhaps; maybe; 几乎 = almost; 机会 = opportunity; chance; occasion; 极 = extreme; pole; very.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "记得",
+        "remember"
+      ],
+      [
+        "季节",
+        "season; time; period"
+      ],
+      [
+        "检查",
+        "check; examine; inspect"
+      ],
+      [
+        "简单",
+        "simple; not complicated"
+      ],
+      [
+        "见面",
+        "meet; see somebody"
+      ]
+    ],
+    "why": "记得 = remember; 季节 = season; time; period; 检查 = check; examine; inspect; 简单 = simple; not complicated; 见面 = meet; see somebody.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "健康",
+        "health; healthy"
+      ],
+      [
+        "讲",
+        "talk; lecture; explain; speech"
+      ],
+      [
+        "教",
+        "teach; instruct | religion; teaching"
+      ],
+      [
+        "角",
+        "horn; angle; 1/10 yuan; corner | role (theater)"
+      ],
+      [
+        "脚",
+        "foot"
+      ]
+    ],
+    "why": "健康 = health; healthy; 讲 = talk; lecture; explain; speech; 教 = teach; instruct | religion; teaching; 角 = horn; angle; 1/10 yuan; corner | role (theater); 脚 = foot.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "接",
+        "connect; meet; pick up; receive"
+      ],
+      [
+        "街道",
+        "street"
+      ],
+      [
+        "节目",
+        "program; item on a program"
+      ],
+      [
+        "节日",
+        "holiday; festival"
+      ],
+      [
+        "结婚",
+        "get married"
+      ]
+    ],
+    "why": "接 = connect; meet; pick up; receive; 街道 = street; 节目 = program; item on a program; 节日 = holiday; festival; 结婚 = get married.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "结束",
+        "end; finish; conclude"
+      ],
+      [
+        "解决",
+        "settle; resolve; solve"
+      ],
+      [
+        "借",
+        "lend; borrow; excuse"
+      ],
+      [
+        "经常",
+        "often; frequently; daily"
+      ],
+      [
+        "经过",
+        "pass; go through; as a result of"
+      ]
+    ],
+    "why": "结束 = end; finish; conclude; 解决 = settle; resolve; solve; 借 = lend; borrow; excuse; 经常 = often; frequently; daily; 经过 = pass; go through; as a result of.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "经理",
+        "manager; director"
+      ],
+      [
+        "久",
+        "long (time)"
+      ],
+      [
+        "旧",
+        "old; past; used"
+      ],
+      [
+        "句子",
+        "sentence"
+      ],
+      [
+        "决定",
+        "decide; resolve; decision"
+      ]
+    ],
+    "why": "经理 = manager; director; 久 = long (time); 旧 = old; past; used; 句子 = sentence; 决定 = decide; resolve; decision.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "可爱",
+        "cute; lovely"
+      ],
+      [
+        "渴",
+        "thirsty"
+      ],
+      [
+        "刻",
+        "quarter hour; short time interval; carve; cut"
+      ],
+      [
+        "客人",
+        "guest; customer"
+      ],
+      [
+        "空调",
+        "air conditioning"
+      ]
+    ],
+    "why": "可爱 = cute; lovely; 渴 = thirsty; 刻 = quarter hour; short time interval; carve; cut; 客人 = guest; customer; 空调 = air conditioning.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "口",
+        "mouth; Kangxi radical 30"
+      ],
+      [
+        "哭",
+        "cry; weep"
+      ],
+      [
+        "裤子",
+        "pants; trousers"
+      ],
+      [
+        "筷子",
+        "chopsticks"
+      ],
+      [
+        "蓝",
+        "blue"
+      ]
+    ],
+    "why": "口 = mouth; Kangxi radical 30; 哭 = cry; weep; 裤子 = pants; trousers; 筷子 = chopsticks; 蓝 = blue.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "老",
+        "old; aged; tough; often; Kangxi radical 125"
+      ],
+      [
+        "离开",
+        "leave; depart"
+      ],
+      [
+        "礼物",
+        "gift; present"
+      ],
+      [
+        "历史",
+        "history"
+      ],
+      [
+        "脸",
+        "face"
+      ]
+    ],
+    "why": "老 = old; aged; tough; often; Kangxi radical 125; 离开 = leave; depart; 礼物 = gift; present; 历史 = history; 脸 = face.",
     "level": 3
   }
 ],
@@ -14190,6 +15403,121 @@ const quizBank={
     ],
     "answer": "欢迎你来我们学校。",
     "why": "Welcome to our school.",
+    "level": 3
+  }
+,
+  {
+    "words": [
+      "他",
+      "还",
+      "在家里",
+      "。"
+    ],
+    "answer": "他还在家里。",
+    "why": "He is still at home.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我们",
+      "应该",
+      "保护环境",
+      "。"
+    ],
+    "answer": "我们应该保护环境。",
+    "why": "We should protect the environment.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "回答",
+      "这个问题",
+      "。"
+    ],
+    "answer": "请回答这个问题。",
+    "why": "Please answer this question.",
+    "level": 3
+  },
+  {
+    "words": [
+      "这是",
+      "一个",
+      "学习中文的",
+      "好机会",
+      "。"
+    ],
+    "answer": "这是一个学习中文的好机会。",
+    "why": "This is a good opportunity to learn Chinese.",
+    "level": 3
+  },
+  {
+    "words": [
+      "一年",
+      "有",
+      "四个季节",
+      "。"
+    ],
+    "answer": "一年有四个季节。",
+    "why": "There are four seasons in a year.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我们",
+      "明天",
+      "在公园",
+      "见面",
+      "。"
+    ],
+    "answer": "我们明天在公园见面。",
+    "why": "We will meet at the park tomorrow.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我姐姐",
+      "教",
+      "中文",
+      "。"
+    ],
+    "answer": "我姐姐教中文。",
+    "why": "My older sister teaches Chinese.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我们",
+      "一起",
+      "解决",
+      "这个问题",
+      "。"
+    ],
+    "answer": "我们一起解决这个问题。",
+    "why": "Let’s solve this problem together.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "经常",
+      "坐地铁",
+      "上班",
+      "。"
+    ],
+    "answer": "我经常坐地铁上班。",
+    "why": "I often take the subway to work.",
+    "level": 3
+  },
+  {
+    "words": [
+      "这是",
+      "我送给你",
+      "的生日礼物",
+      "。"
+    ],
+    "answer": "这是我送给你的生日礼物。",
+    "why": "This is the birthday present I’m giving you.",
     "level": 3
   }
 ]
