@@ -16949,6 +16949,1206 @@ const vocabulary=[
         "burmese": "မှားသွားရင် ကျွန်တော်တို့ အစကနေ ပြန်စနိုင်တယ်။"
       }
     ]
+  },
+  {
+    "word": "抽烟",
+    "pinyin": "chōuyān",
+    "english": "to smoke a cigarette, pipe, etc.",
+    "burmese": "ဆေးလိပ်သောက်သည်",
+    "level": 4,
+    "example": "请解释“抽烟”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chōuyān” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “抽烟”.",
+    "exampleBurmese": "“抽烟” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“抽烟”的意思。",
+        "pinyin": "Qǐng jiěshì “chōuyān” de yìsi.",
+        "english": "Please explain the meaning of “抽烟”.",
+        "burmese": "“抽烟” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“抽烟”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chōuyān”.",
+        "english": "I learned “抽烟” today.",
+        "burmese": "ဒီနေ့ “抽烟” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "出差",
+    "pinyin": "chūchāi",
+    "english": "go on a business trip",
+    "burmese": "အလုပ်ကိစ္စဖြင့် ခရီးသွားသည်",
+    "level": 4,
+    "example": "请解释“出差”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chūchāi” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “出差”.",
+    "exampleBurmese": "“出差” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“出差”的意思。",
+        "pinyin": "Qǐng jiěshì “chūchāi” de yìsi.",
+        "english": "Please explain the meaning of “出差”.",
+        "burmese": "“出差” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“出差”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chūchāi”.",
+        "english": "I learned “出差” today.",
+        "burmese": "ဒီနေ့ “出差” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "出发",
+    "pinyin": "chūfā",
+    "english": "start out; set off",
+    "burmese": "ထွက်ခွာသည်",
+    "level": 4,
+    "example": "请解释“出发”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chūfā” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “出发”.",
+    "exampleBurmese": "“出发” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“出发”的意思。",
+        "pinyin": "Qǐng jiěshì “chūfā” de yìsi.",
+        "english": "Please explain the meaning of “出发”.",
+        "burmese": "“出发” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“出发”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chūfā”.",
+        "english": "I learned “出发” today.",
+        "burmese": "ဒီနေ့ “出发” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "出生",
+    "pinyin": "chūshēng",
+    "english": "be born",
+    "burmese": "မွေးဖွားသည်",
+    "level": 4,
+    "example": "请解释“出生”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chūshēng” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “出生”.",
+    "exampleBurmese": "“出生” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“出生”的意思。",
+        "pinyin": "Qǐng jiěshì “chūshēng” de yìsi.",
+        "english": "Please explain the meaning of “出生”.",
+        "burmese": "“出生” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“出生”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chūshēng”.",
+        "english": "I learned “出生” today.",
+        "burmese": "ဒီနေ့ “出生” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "出现",
+    "pinyin": "chūxiàn",
+    "english": "appear; arise; emerge",
+    "burmese": "ပေါ်လာသည်; ဖြစ်ပေါ်လာသည်",
+    "level": 4,
+    "example": "请解释“出现”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chūxiàn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “出现”.",
+    "exampleBurmese": "“出现” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“出现”的意思。",
+        "pinyin": "Qǐng jiěshì “chūxiàn” de yìsi.",
+        "english": "Please explain the meaning of “出现”.",
+        "burmese": "“出现” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“出现”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chūxiàn”.",
+        "english": "I learned “出现” today.",
+        "burmese": "ဒီနေ့ “出现” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "厨房",
+    "pinyin": "chúfáng",
+    "english": "kitchen",
+    "burmese": "မီးဖိုချောင်",
+    "level": 4,
+    "example": "请解释“厨房”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chúfáng” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “厨房”.",
+    "exampleBurmese": "“厨房” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“厨房”的意思。",
+        "pinyin": "Qǐng jiěshì “chúfáng” de yìsi.",
+        "english": "Please explain the meaning of “厨房”.",
+        "burmese": "“厨房” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“厨房”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chúfáng”.",
+        "english": "I learned “厨房” today.",
+        "burmese": "ဒီနေ့ “厨房” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "传真",
+    "pinyin": "chuánzhēn",
+    "english": "fax; facsimile",
+    "burmese": "ဖက်စ်; ဖက်စ်ပို့သည်",
+    "level": 4,
+    "example": "请解释“传真”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chuánzhēn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “传真”.",
+    "exampleBurmese": "“传真” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“传真”的意思。",
+        "pinyin": "Qǐng jiěshì “chuánzhēn” de yìsi.",
+        "english": "Please explain the meaning of “传真”.",
+        "burmese": "“传真” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“传真”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chuánzhēn”.",
+        "english": "I learned “传真” today.",
+        "burmese": "ဒီနေ့ “传真” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "窗户",
+    "pinyin": "chuānghu",
+    "english": "window",
+    "burmese": "ပြတင်းပေါက်",
+    "level": 4,
+    "example": "请解释“窗户”的意思。",
+    "examplePinyin": "Qǐng jiěshì “chuānghu” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “窗户”.",
+    "exampleBurmese": "“窗户” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“窗户”的意思。",
+        "pinyin": "Qǐng jiěshì “chuānghu” de yìsi.",
+        "english": "Please explain the meaning of “窗户”.",
+        "burmese": "“窗户” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“窗户”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “chuānghu”.",
+        "english": "I learned “窗户” today.",
+        "burmese": "ဒီနေ့ “窗户” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "词语",
+    "pinyin": "cíyǔ",
+    "english": "words and expressions; terms",
+    "burmese": "စကားလုံးများနှင့် အသုံးအနှုန်းများ",
+    "level": 4,
+    "example": "请解释“词语”的意思。",
+    "examplePinyin": "Qǐng jiěshì “cíyǔ” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “词语”.",
+    "exampleBurmese": "“词语” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“词语”的意思。",
+        "pinyin": "Qǐng jiěshì “cíyǔ” de yìsi.",
+        "english": "Please explain the meaning of “词语”.",
+        "burmese": "“词语” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“词语”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “cíyǔ”.",
+        "english": "I learned “词语” today.",
+        "burmese": "ဒီနေ့ “词语” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "从来",
+    "pinyin": "cónglái",
+    "english": "always; at all times; ever (with negation)",
+    "burmese": "အမြဲတမ်း; တစ်ခါမှ (မ...)",
+    "level": 4,
+    "example": "请解释“从来”的意思。",
+    "examplePinyin": "Qǐng jiěshì “cónglái” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “从来”.",
+    "exampleBurmese": "“从来” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“从来”的意思。",
+        "pinyin": "Qǐng jiěshì “cónglái” de yìsi.",
+        "english": "Please explain the meaning of “从来”.",
+        "burmese": "“从来” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“从来”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “cónglái”.",
+        "english": "I learned “从来” today.",
+        "burmese": "ဒီနေ့ “从来” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "粗心",
+    "pinyin": "cūxīn",
+    "english": "careless; inadvertent; negligent",
+    "burmese": "ပေါ့ဆသော; သတိမထားသော",
+    "level": 4,
+    "example": "请解释“粗心”的意思。",
+    "examplePinyin": "Qǐng jiěshì “cūxīn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “粗心”.",
+    "exampleBurmese": "“粗心” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“粗心”的意思。",
+        "pinyin": "Qǐng jiěshì “cūxīn” de yìsi.",
+        "english": "Please explain the meaning of “粗心”.",
+        "burmese": "“粗心” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“粗心”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “cūxīn”.",
+        "english": "I learned “粗心” today.",
+        "burmese": "ဒီနေ့ “粗心” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "存",
+    "pinyin": "cún",
+    "english": "exist; deposit; store",
+    "burmese": "သိမ်းဆည်းသည်; ငွေအပ်သည်; ရှိနေသည်",
+    "level": 4,
+    "example": "请解释“存”的意思。",
+    "examplePinyin": "Qǐng jiěshì “cún” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “存”.",
+    "exampleBurmese": "“存” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“存”的意思。",
+        "pinyin": "Qǐng jiěshì “cún” de yìsi.",
+        "english": "Please explain the meaning of “存”.",
+        "burmese": "“存” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“存”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “cún”.",
+        "english": "I learned “存” today.",
+        "burmese": "ဒီနေ့ “存” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "错误",
+    "pinyin": "cuòwù",
+    "english": "error; mistake; mistaken",
+    "burmese": "အမှား; မှားယွင်းသော",
+    "level": 4,
+    "example": "请解释“错误”的意思。",
+    "examplePinyin": "Qǐng jiěshì “cuòwù” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “错误”.",
+    "exampleBurmese": "“错误” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“错误”的意思。",
+        "pinyin": "Qǐng jiěshì “cuòwù” de yìsi.",
+        "english": "Please explain the meaning of “错误”.",
+        "burmese": "“错误” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“错误”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “cuòwù”.",
+        "english": "I learned “错误” today.",
+        "burmese": "ဒီနေ့ “错误” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "答案",
+    "pinyin": "dá'àn",
+    "english": "answer; solution",
+    "burmese": "အဖြေ; ဖြေရှင်းချက်",
+    "level": 4,
+    "example": "请解释“答案”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dá'àn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “答案”.",
+    "exampleBurmese": "“答案” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“答案”的意思。",
+        "pinyin": "Qǐng jiěshì “dá'àn” de yìsi.",
+        "english": "Please explain the meaning of “答案”.",
+        "burmese": "“答案” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“答案”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dá'àn”.",
+        "english": "I learned “答案” today.",
+        "burmese": "ဒီနေ့ “答案” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打扮",
+    "pinyin": "dǎban",
+    "english": "dress up; put on makeup",
+    "burmese": "အလှပြင်သည်; ဝတ်စားဆင်ယင်သည်",
+    "level": 4,
+    "example": "请解释“打扮”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎban” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打扮”.",
+    "exampleBurmese": "“打扮” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打扮”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎban” de yìsi.",
+        "english": "Please explain the meaning of “打扮”.",
+        "burmese": "“打扮” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打扮”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎban”.",
+        "english": "I learned “打扮” today.",
+        "burmese": "ဒီနေ့ “打扮” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打扰",
+    "pinyin": "dǎrǎo",
+    "english": "disturb; bother",
+    "burmese": "အနှောင့်အယှက်ပေးသည်",
+    "level": 4,
+    "example": "请解释“打扰”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎrǎo” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打扰”.",
+    "exampleBurmese": "“打扰” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打扰”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎrǎo” de yìsi.",
+        "english": "Please explain the meaning of “打扰”.",
+        "burmese": "“打扰” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打扰”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎrǎo”.",
+        "english": "I learned “打扰” today.",
+        "burmese": "ဒီနေ့ “打扰” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打印",
+    "pinyin": "dǎyìn",
+    "english": "print",
+    "burmese": "ပရင့်ထုတ်သည်",
+    "level": 4,
+    "example": "请解释“打印”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎyìn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打印”.",
+    "exampleBurmese": "“打印” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打印”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎyìn” de yìsi.",
+        "english": "Please explain the meaning of “打印”.",
+        "burmese": "“打印” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打印”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎyìn”.",
+        "english": "I learned “打印” today.",
+        "burmese": "ဒီနေ့ “打印” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打招呼",
+    "pinyin": "dǎzhāohu",
+    "english": "greet; say hello; notify",
+    "burmese": "နှုတ်ဆက်သည်; အသိပေးသည်",
+    "level": 4,
+    "example": "请解释“打招呼”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎzhāohu” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打招呼”.",
+    "exampleBurmese": "“打招呼” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打招呼”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎzhāohu” de yìsi.",
+        "english": "Please explain the meaning of “打招呼”.",
+        "burmese": "“打招呼” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打招呼”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎzhāohu”.",
+        "english": "I learned “打招呼” today.",
+        "burmese": "ဒီနေ့ “打招呼” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打折",
+    "pinyin": "dǎzhé",
+    "english": "sell at a discount; discount",
+    "burmese": "လျှော့ဈေးပေးသည်",
+    "level": 4,
+    "example": "请解释“打折”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎzhé” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打折”.",
+    "exampleBurmese": "“打折” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打折”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎzhé” de yìsi.",
+        "english": "Please explain the meaning of “打折”.",
+        "burmese": "“打折” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打折”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎzhé”.",
+        "english": "I learned “打折” today.",
+        "burmese": "ဒီနေ့ “打折” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打针",
+    "pinyin": "dǎzhēn",
+    "english": "give/get an injection; get a shot",
+    "burmese": "ဆေးထိုးသည်",
+    "level": 4,
+    "example": "请解释“打针”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎzhēn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “打针”.",
+    "exampleBurmese": "“打针” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“打针”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎzhēn” de yìsi.",
+        "english": "Please explain the meaning of “打针”.",
+        "burmese": "“打针” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“打针”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎzhēn”.",
+        "english": "I learned “打针” today.",
+        "burmese": "ဒီနေ့ “打针” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大概",
+    "pinyin": "dàgài",
+    "english": "probably; roughly; approximate",
+    "burmese": "ခန့်မှန်းခြေ; ဖြစ်နိုင်သည်",
+    "level": 4,
+    "example": "请解释“大概”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàgài” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “大概”.",
+    "exampleBurmese": "“大概” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“大概”的意思。",
+        "pinyin": "Qǐng jiěshì “dàgài” de yìsi.",
+        "english": "Please explain the meaning of “大概”.",
+        "burmese": "“大概” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“大概”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàgài”.",
+        "english": "I learned “大概” today.",
+        "burmese": "ဒီနေ့ “大概” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大使馆",
+    "pinyin": "dàshǐguǎn",
+    "english": "embassy",
+    "burmese": "သံရုံး",
+    "level": 4,
+    "example": "请解释“大使馆”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàshǐguǎn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “大使馆”.",
+    "exampleBurmese": "“大使馆” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“大使馆”的意思。",
+        "pinyin": "Qǐng jiěshì “dàshǐguǎn” de yìsi.",
+        "english": "Please explain the meaning of “大使馆”.",
+        "burmese": "“大使馆” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“大使馆”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàshǐguǎn”.",
+        "english": "I learned “大使馆” today.",
+        "burmese": "ဒီနေ့ “大使馆” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大约",
+    "pinyin": "dàyuē",
+    "english": "approximately; about",
+    "burmese": "ခန့်မှန်းခြေ; လောက်",
+    "level": 4,
+    "example": "请解释“大约”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàyuē” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “大约”.",
+    "exampleBurmese": "“大约” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“大约”的意思。",
+        "pinyin": "Qǐng jiěshì “dàyuē” de yìsi.",
+        "english": "Please explain the meaning of “大约”.",
+        "burmese": "“大约” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“大约”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàyuē”.",
+        "english": "I learned “大约” today.",
+        "burmese": "ဒီနေ့ “大约” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大夫",
+    "pinyin": "dàifu",
+    "english": "doctor; physician",
+    "burmese": "ဆရာဝန်",
+    "level": 4,
+    "example": "请解释“大夫”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàifu” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “大夫”.",
+    "exampleBurmese": "“大夫” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“大夫”的意思。",
+        "pinyin": "Qǐng jiěshì “dàifu” de yìsi.",
+        "english": "Please explain the meaning of “大夫”.",
+        "burmese": "“大夫” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“大夫”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàifu”.",
+        "english": "I learned “大夫” today.",
+        "burmese": "ဒီနေ့ “大夫” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "戴",
+    "pinyin": "dài",
+    "english": "put on; wear; respect",
+    "burmese": "ဝတ်ဆင်သည်; တပ်ဆင်သည်",
+    "level": 4,
+    "example": "请解释“戴”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dài” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “戴”.",
+    "exampleBurmese": "“戴” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“戴”的意思。",
+        "pinyin": "Qǐng jiěshì “dài” de yìsi.",
+        "english": "Please explain the meaning of “戴”.",
+        "burmese": "“戴” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“戴”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dài”.",
+        "english": "I learned “戴” today.",
+        "burmese": "ဒီနေ့ “戴” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "当",
+    "pinyin": "dāng",
+    "english": "should; act as; work as; manage; match",
+    "burmese": "အဖြစ် ဆောင်ရွက်သည်; ဖြစ်သည်; သင့်သည်",
+    "level": 4,
+    "example": "请解释“当”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dāng” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “当”.",
+    "exampleBurmese": "“当” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“当”的意思。",
+        "pinyin": "Qǐng jiěshì “dāng” de yìsi.",
+        "english": "Please explain the meaning of “当”.",
+        "burmese": "“当” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“当”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dāng”.",
+        "english": "I learned “当” today.",
+        "burmese": "ဒီနေ့ “当” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "当时",
+    "pinyin": "dāngshí",
+    "english": "then; at that time",
+    "burmese": "အဲဒီအချိန်တုန်းက",
+    "level": 4,
+    "example": "请解释“当时”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dāngshí” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “当时”.",
+    "exampleBurmese": "“当时” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“当时”的意思。",
+        "pinyin": "Qǐng jiěshì “dāngshí” de yìsi.",
+        "english": "Please explain the meaning of “当时”.",
+        "burmese": "“当时” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“当时”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dāngshí”.",
+        "english": "I learned “当时” today.",
+        "burmese": "ဒီနေ့ “当时” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "刀",
+    "pinyin": "dāo",
+    "english": "knife; blade",
+    "burmese": "ဓား",
+    "level": 4,
+    "example": "请解释“刀”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dāo” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “刀”.",
+    "exampleBurmese": "“刀” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“刀”的意思。",
+        "pinyin": "Qǐng jiěshì “dāo” de yìsi.",
+        "english": "Please explain the meaning of “刀”.",
+        "burmese": "“刀” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“刀”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dāo”.",
+        "english": "I learned “刀” today.",
+        "burmese": "ဒီနေ့ “刀” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "导游",
+    "pinyin": "dǎoyóu",
+    "english": "tour guide",
+    "burmese": "ဧည့်လမ်းညွှန်",
+    "level": 4,
+    "example": "请解释“导游”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎoyóu” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “导游”.",
+    "exampleBurmese": "“导游” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“导游”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎoyóu” de yìsi.",
+        "english": "Please explain the meaning of “导游”.",
+        "burmese": "“导游” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“导游”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎoyóu”.",
+        "english": "I learned “导游” today.",
+        "burmese": "ဒီနေ့ “导游” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "到处",
+    "pinyin": "dàochù",
+    "english": "everywhere; in all places; all over",
+    "burmese": "နေရာတိုင်း; အနှံ့အပြား",
+    "level": 4,
+    "example": "请解释“到处”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàochù” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “到处”.",
+    "exampleBurmese": "“到处” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“到处”的意思。",
+        "pinyin": "Qǐng jiěshì “dàochù” de yìsi.",
+        "english": "Please explain the meaning of “到处”.",
+        "burmese": "“到处” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“到处”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàochù”.",
+        "english": "I learned “到处” today.",
+        "burmese": "ဒီနေ့ “到处” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "到底",
+    "pinyin": "dàodǐ",
+    "english": "after all; in the end; used in questions",
+    "burmese": "တကယ်တော့; နောက်ဆုံးတွင်; မေးခွန်းတွင် အလေးပေး",
+    "level": 4,
+    "example": "请解释“到底”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàodǐ” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “到底”.",
+    "exampleBurmese": "“到底” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“到底”的意思。",
+        "pinyin": "Qǐng jiěshì “dàodǐ” de yìsi.",
+        "english": "Please explain the meaning of “到底”.",
+        "burmese": "“到底” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“到底”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàodǐ”.",
+        "english": "I learned “到底” today.",
+        "burmese": "ဒီနေ့ “到底” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "倒",
+    "pinyin": "dǎo, dào",
+    "english": "fall/collapse; exchange; pour; contrary to expectations",
+    "burmese": "လဲကျသည်; လောင်းထည့်သည်; ပြောင်းလဲသည်",
+    "level": 4,
+    "example": "请解释“倒”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǎo, dào” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “倒”.",
+    "exampleBurmese": "“倒” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“倒”的意思。",
+        "pinyin": "Qǐng jiěshì “dǎo, dào” de yìsi.",
+        "english": "Please explain the meaning of “倒”.",
+        "burmese": "“倒” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“倒”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǎo, dào”.",
+        "english": "I learned “倒” today.",
+        "burmese": "ဒီနေ့ “倒” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "道歉",
+    "pinyin": "dàoqiàn",
+    "english": "apologize; make an apology",
+    "burmese": "တောင်းပန်သည်",
+    "level": 4,
+    "example": "请解释“道歉”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dàoqiàn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “道歉”.",
+    "exampleBurmese": "“道歉” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“道歉”的意思。",
+        "pinyin": "Qǐng jiěshì “dàoqiàn” de yìsi.",
+        "english": "Please explain the meaning of “道歉”.",
+        "burmese": "“道歉” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“道歉”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dàoqiàn”.",
+        "english": "I learned “道歉” today.",
+        "burmese": "ဒီနေ့ “道歉” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "得意",
+    "pinyin": "déyì",
+    "english": "proud of oneself; complacent",
+    "burmese": "ဂုဏ်ယူဝင့်ကြွားသော; ကျေနပ်ပီတိဖြစ်သော",
+    "level": 4,
+    "example": "请解释“得意”的意思。",
+    "examplePinyin": "Qǐng jiěshì “déyì” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “得意”.",
+    "exampleBurmese": "“得意” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“得意”的意思。",
+        "pinyin": "Qǐng jiěshì “déyì” de yìsi.",
+        "english": "Please explain the meaning of “得意”.",
+        "burmese": "“得意” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“得意”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “déyì”.",
+        "english": "I learned “得意” today.",
+        "burmese": "ဒီနေ့ “得意” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "登机牌",
+    "pinyin": "dēngjīpái",
+    "english": "boarding pass",
+    "burmese": "လေယာဉ်တက်ခွင့်လက်မှတ်",
+    "level": 4,
+    "example": "请解释“登机牌”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dēngjīpái” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “登机牌”.",
+    "exampleBurmese": "“登机牌” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“登机牌”的意思。",
+        "pinyin": "Qǐng jiěshì “dēngjīpái” de yìsi.",
+        "english": "Please explain the meaning of “登机牌”.",
+        "burmese": "“登机牌” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“登机牌”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dēngjīpái”.",
+        "english": "I learned “登机牌” today.",
+        "burmese": "ဒီနေ့ “登机牌” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "低",
+    "pinyin": "dī",
+    "english": "low; lower one's head; droop",
+    "burmese": "နိမ့်သော; ခေါင်းငုံ့သည်",
+    "level": 4,
+    "example": "请解释“低”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dī” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “低”.",
+    "exampleBurmese": "“低” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“低”的意思。",
+        "pinyin": "Qǐng jiěshì “dī” de yìsi.",
+        "english": "Please explain the meaning of “低”.",
+        "burmese": "“低” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“低”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dī”.",
+        "english": "I learned “低” today.",
+        "burmese": "ဒီနေ့ “低” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "底",
+    "pinyin": "dǐ",
+    "english": "bottom; background; base",
+    "burmese": "အောက်ခြေ; နောက်ခံ; အခြေခံ",
+    "level": 4,
+    "example": "请解释“底”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǐ” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “底”.",
+    "exampleBurmese": "“底” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“底”的意思。",
+        "pinyin": "Qǐng jiěshì “dǐ” de yìsi.",
+        "english": "Please explain the meaning of “底”.",
+        "burmese": "“底” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“底”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǐ”.",
+        "english": "I learned “底” today.",
+        "burmese": "ဒီနေ့ “底” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "地点",
+    "pinyin": "dìdiǎn",
+    "english": "place; site; location",
+    "burmese": "နေရာ; တည်နေရာ",
+    "level": 4,
+    "example": "请解释“地点”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dìdiǎn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “地点”.",
+    "exampleBurmese": "“地点” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“地点”的意思。",
+        "pinyin": "Qǐng jiěshì “dìdiǎn” de yìsi.",
+        "english": "Please explain the meaning of “地点”.",
+        "burmese": "“地点” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“地点”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dìdiǎn”.",
+        "english": "I learned “地点” today.",
+        "burmese": "ဒီနေ့ “地点” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "地球",
+    "pinyin": "dìqiú",
+    "english": "the Earth; planet",
+    "burmese": "ကမ္ဘာဂြိုဟ်",
+    "level": 4,
+    "example": "请解释“地球”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dìqiú” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “地球”.",
+    "exampleBurmese": "“地球” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“地球”的意思。",
+        "pinyin": "Qǐng jiěshì “dìqiú” de yìsi.",
+        "english": "Please explain the meaning of “地球”.",
+        "burmese": "“地球” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“地球”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dìqiú”.",
+        "english": "I learned “地球” today.",
+        "burmese": "ဒီနေ့ “地球” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "地址",
+    "pinyin": "dìzhǐ",
+    "english": "address",
+    "burmese": "လိပ်စာ",
+    "level": 4,
+    "example": "请解释“地址”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dìzhǐ” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “地址”.",
+    "exampleBurmese": "“地址” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“地址”的意思。",
+        "pinyin": "Qǐng jiěshì “dìzhǐ” de yìsi.",
+        "english": "Please explain the meaning of “地址”.",
+        "burmese": "“地址” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“地址”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dìzhǐ”.",
+        "english": "I learned “地址” today.",
+        "burmese": "ဒီနေ့ “地址” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "调查",
+    "pinyin": "diàochá",
+    "english": "investigate; survey; inquiry",
+    "burmese": "စုံစမ်းစစ်ဆေးသည်; စစ်တမ်းကောက်ယူသည်",
+    "level": 4,
+    "example": "请解释“调查”的意思。",
+    "examplePinyin": "Qǐng jiěshì “diàochá” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “调查”.",
+    "exampleBurmese": "“调查” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“调查”的意思。",
+        "pinyin": "Qǐng jiěshì “diàochá” de yìsi.",
+        "english": "Please explain the meaning of “调查”.",
+        "burmese": "“调查” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“调查”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “diàochá”.",
+        "english": "I learned “调查” today.",
+        "burmese": "ဒီနေ့ “调查” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "掉",
+    "pinyin": "diào",
+    "english": "drop; fall",
+    "burmese": "ကျသည်; ပြုတ်ကျသည်",
+    "level": 4,
+    "example": "请解释“掉”的意思。",
+    "examplePinyin": "Qǐng jiěshì “diào” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “掉”.",
+    "exampleBurmese": "“掉” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“掉”的意思。",
+        "pinyin": "Qǐng jiěshì “diào” de yìsi.",
+        "english": "Please explain the meaning of “掉”.",
+        "burmese": "“掉” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“掉”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “diào”.",
+        "english": "I learned “掉” today.",
+        "burmese": "ဒီနေ့ “掉” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "丢",
+    "pinyin": "diū",
+    "english": "lose something; throw; put aside",
+    "burmese": "ပျောက်ဆုံးသည်; ပစ်ချသည်",
+    "level": 4,
+    "example": "请解释“丢”的意思。",
+    "examplePinyin": "Qǐng jiěshì “diū” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “丢”.",
+    "exampleBurmese": "“丢” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“丢”的意思。",
+        "pinyin": "Qǐng jiěshì “diū” de yìsi.",
+        "english": "Please explain the meaning of “丢”.",
+        "burmese": "“丢” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“丢”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “diū”.",
+        "english": "I learned “丢” today.",
+        "burmese": "ဒီနေ့ “丢” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "动作",
+    "pinyin": "dòngzuò",
+    "english": "movement; motion; action",
+    "burmese": "လှုပ်ရှားမှု; ကိုယ်ဟန်အမူအရာ",
+    "level": 4,
+    "example": "请解释“动作”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dòngzuò” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “动作”.",
+    "exampleBurmese": "“动作” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“动作”的意思。",
+        "pinyin": "Qǐng jiěshì “dòngzuò” de yìsi.",
+        "english": "Please explain the meaning of “动作”.",
+        "burmese": "“动作” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“动作”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dòngzuò”.",
+        "english": "I learned “动作” today.",
+        "burmese": "ဒီနေ့ “动作” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "堵车",
+    "pinyin": "dǔchē",
+    "english": "traffic jam; traffic is congested",
+    "burmese": "ယာဉ်ကြောပိတ်ဆို့မှု",
+    "level": 4,
+    "example": "请解释“堵车”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dǔchē” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “堵车”.",
+    "exampleBurmese": "“堵车” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“堵车”的意思。",
+        "pinyin": "Qǐng jiěshì “dǔchē” de yìsi.",
+        "english": "Please explain the meaning of “堵车”.",
+        "burmese": "“堵车” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“堵车”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dǔchē”.",
+        "english": "I learned “堵车” today.",
+        "burmese": "ဒီနေ့ “堵车” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "肚子",
+    "pinyin": "dùzi",
+    "english": "belly; abdomen; stomach",
+    "burmese": "ဗိုက်; ဝမ်းဗိုက်",
+    "level": 4,
+    "example": "请解释“肚子”的意思。",
+    "examplePinyin": "Qǐng jiěshì “dùzi” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “肚子”.",
+    "exampleBurmese": "“肚子” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“肚子”的意思。",
+        "pinyin": "Qǐng jiěshì “dùzi” de yìsi.",
+        "english": "Please explain the meaning of “肚子”.",
+        "burmese": "“肚子” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“肚子”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “dùzi”.",
+        "english": "I learned “肚子” today.",
+        "burmese": "ဒီနေ့ “肚子” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "短信",
+    "pinyin": "duǎnxìn",
+    "english": "text message; SMS",
+    "burmese": "စာတို; SMS",
+    "level": 4,
+    "example": "请解释“短信”的意思。",
+    "examplePinyin": "Qǐng jiěshì “duǎnxìn” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “短信”.",
+    "exampleBurmese": "“短信” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“短信”的意思。",
+        "pinyin": "Qǐng jiěshì “duǎnxìn” de yìsi.",
+        "english": "Please explain the meaning of “短信”.",
+        "burmese": "“短信” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“短信”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “duǎnxìn”.",
+        "english": "I learned “短信” today.",
+        "burmese": "ဒီနေ့ “短信” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "对话",
+    "pinyin": "duìhuà",
+    "english": "dialogue; conversation",
+    "burmese": "အပြန်အလှန်စကားပြောခြင်း; ဆွေးနွေးမှု",
+    "level": 4,
+    "example": "请解释“对话”的意思。",
+    "examplePinyin": "Qǐng jiěshì “duìhuà” de yìsi.",
+    "exampleEnglish": "Please explain the meaning of “对话”.",
+    "exampleBurmese": "“对话” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请解释“对话”的意思。",
+        "pinyin": "Qǐng jiěshì “duìhuà” de yìsi.",
+        "english": "Please explain the meaning of “对话”.",
+        "burmese": "“对话” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      },
+      {
+        "chinese": "我今天学会了“对话”。",
+        "pinyin": "Wǒ jīntiān xuéhuì le “duìhuà”.",
+        "english": "I learned “对话” today.",
+        "burmese": "ဒီနေ့ “对话” ကို ကျွန်တော် သင်ယူတတ်မြောက်ခဲ့တယ်။"
+      }
+    ]
   }];
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
