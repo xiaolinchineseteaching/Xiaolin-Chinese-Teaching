@@ -7534,7 +7534,644 @@ const quizBank={
     "example": "我每天都在学习需要。",
     "level": 3
   }
-],
+,
+    {
+      "q": "What does 选择 (xuǎnzé) mean?",
+      "options": [
+        "select; choose",
+        "a while; a moment",
+        "again; also; both",
+        "only; merely; measure word for animals"
+      ],
+      "answer": 0,
+      "why": "选择 (xuǎnzé) means select; choose.",
+      "example": "我会用选择。",
+      "level": 3
+    },
+    {
+      "q": "What does 要求 (yāoqiú) mean?",
+      "options": [
+        "request; demand; requirement",
+        "same; alike",
+        "meet; run into; come across",
+        "only; have only"
+      ],
+      "answer": 0,
+      "why": "要求 (yāoqiú) means request; demand; requirement.",
+      "example": "我会用要求。",
+      "level": 3
+    },
+    {
+      "q": "What does 爷爷 (yéye) mean?",
+      "options": [
+        "paternal grandfather",
+        "always; all along; continuously",
+        "Chinese monetary unit; yuan",
+        "only then; not until; talent"
+      ],
+      "answer": 0,
+      "why": "爷爷 (yéye) means paternal grandfather.",
+      "example": "我会用爷爷。",
+      "level": 3
+    },
+    {
+      "q": "What does 一般 (yìbān) mean?",
+      "options": [
+        "general; ordinary; usually",
+        "before; formerly",
+        "be willing; want to",
+        "middle; center; between"
+      ],
+      "answer": 0,
+      "why": "一般 (yìbān) means general; ordinary; usually.",
+      "example": "我会用一般。",
+      "level": 3
+    },
+    {
+      "q": "What does 一边 (yìbiān) mean?",
+      "options": [
+        "one side; while; at the same time",
+        "music",
+        "moon",
+        "Chinese language"
+      ],
+      "answer": 0,
+      "why": "一边 (yìbiān) means one side; while; at the same time.",
+      "example": "我会用一边。",
+      "level": 3
+    },
+    {
+      "q": "What does 一定 (yídìng) mean?",
+      "options": [
+        "surely; certainly; must",
+        "bank",
+        "more; increasingly; exceed",
+        "finally; at last"
+      ],
+      "answer": 0,
+      "why": "一定 (yídìng) means surely; certainly; must.",
+      "example": "我会用一定。",
+      "level": 3
+    },
+    {
+      "q": "What does 一共 (yígòng) mean?",
+      "options": [
+        "altogether; in total",
+        "beverage; drink",
+        "stand; station",
+        "kind; type; seed"
+      ],
+      "answer": 0,
+      "why": "一共 (yígòng) means altogether; in total.",
+      "example": "我会用一共。",
+      "level": 3
+    },
+    {
+      "q": "What does 一会儿 (yíhuìr) mean?",
+      "options": [
+        "a while; a moment",
+        "should; ought to",
+        "measure word for flat objects; spread",
+        "important; significant"
+      ],
+      "answer": 0,
+      "why": "一会儿 (yíhuìr) means a while; a moment.",
+      "example": "我会用一会儿。",
+      "level": 3
+    },
+    {
+      "q": "What does 一样 (yíyàng) mean?",
+      "options": [
+        "same; alike",
+        "influence; affect; effect",
+        "worry; feel anxious",
+        "weekend"
+      ],
+      "answer": 0,
+      "why": "一样 (yíyàng) means same; alike.",
+      "example": "我会用一样。",
+      "level": 3
+    },
+    {
+      "q": "What does 一直 (yìzhí) mean?",
+      "options": [
+        "always; all along; continuously",
+        "use; employ",
+        "take care of; look after",
+        "main; principal"
+      ],
+      "answer": 0,
+      "why": "一直 (yìzhí) means always; all along; continuously.",
+      "example": "我会用一直。",
+      "level": 3
+    },
+    {
+      "q": "What does 以前 (yǐqián) mean?",
+      "options": [
+        "before; formerly",
+        "game; play",
+        "photo; photograph",
+        "pay attention; take notice"
+      ],
+      "answer": 0,
+      "why": "以前 (yǐqián) means before; formerly.",
+      "example": "我会用以前。",
+      "level": 3
+    },
+    {
+      "q": "What does 音乐 (yīnyuè) mean?",
+      "options": [
+        "music",
+        "famous; well-known",
+        "camera",
+        "oneself; self"
+      ],
+      "answer": 0,
+      "why": "音乐 (yīnyuè) means music.",
+      "example": "我会用音乐。",
+      "level": 3
+    },
+    {
+      "q": "What does 银行 (yínháng) mean?",
+      "options": [
+        "bank",
+        "again; also; both",
+        "only; merely; measure word for animals",
+        "bicycle; bike"
+      ],
+      "answer": 0,
+      "why": "银行 (yínháng) means bank.",
+      "example": "我会用银行。",
+      "level": 3
+    },
+    {
+      "q": "What does 饮料 (yǐnliào) mean?",
+      "options": [
+        "beverage; drink",
+        "meet; run into; come across",
+        "only; have only",
+        "always"
+      ],
+      "answer": 0,
+      "why": "饮料 (yǐnliào) means beverage; drink.",
+      "example": "我会用饮料。",
+      "level": 3
+    },
+    {
+      "q": "What does 应该 (yīnggāi) mean?",
+      "options": [
+        "should; ought to",
+        "Chinese monetary unit; yuan",
+        "only then; not until; talent",
+        "mouth"
+      ],
+      "answer": 0,
+      "why": "应该 (yīnggāi) means should; ought to.",
+      "example": "我会用应该。",
+      "level": 3
+    },
+    {
+      "q": "What does 影响 (yǐngxiǎng) mean?",
+      "options": [
+        "influence; affect; effect",
+        "be willing; want to",
+        "middle; center; between",
+        "last; final; ultimately"
+      ],
+      "answer": 0,
+      "why": "影响 (yǐngxiǎng) means influence; affect; effect.",
+      "example": "我会用影响。",
+      "level": 3
+    },
+    {
+      "q": "What does 用 (yòng) mean?",
+      "options": [
+        "use; employ",
+        "moon",
+        "Chinese language",
+        "recently; lately"
+      ],
+      "answer": 0,
+      "why": "用 (yòng) means use; employ.",
+      "example": "我会用用。",
+      "level": 3
+    },
+    {
+      "q": "What does 游戏 (yóuxì) mean?",
+      "options": [
+        "game; play",
+        "more; increasingly; exceed",
+        "finally; at last",
+        "homework; assignment; task"
+      ],
+      "answer": 0,
+      "why": "游戏 (yóuxì) means game; play.",
+      "example": "我会用游戏。",
+      "level": 3
+    },
+    {
+      "q": "What does 有名 (yǒumíng) mean?",
+      "options": [
+        "famous; well-known",
+        "stand; station",
+        "kind; type; seed",
+        "select; choose"
+      ],
+      "answer": 0,
+      "why": "有名 (yǒumíng) means famous; well-known.",
+      "example": "我会用有名。",
+      "level": 3
+    },
+    {
+      "q": "What does 又 (yòu) mean?",
+      "options": [
+        "again; also; both",
+        "measure word for flat objects; spread",
+        "important; significant",
+        "request; demand; requirement"
+      ],
+      "answer": 0,
+      "why": "又 (yòu) means again; also; both.",
+      "example": "我会用又。",
+      "level": 3
+    },
+    {
+      "q": "What does 遇到 (yùdào) mean?",
+      "options": [
+        "meet; run into; come across",
+        "worry; feel anxious",
+        "weekend",
+        "paternal grandfather"
+      ],
+      "answer": 0,
+      "why": "遇到 (yùdào) means meet; run into; come across.",
+      "example": "我会用遇到。",
+      "level": 3
+    },
+    {
+      "q": "What does 元 (yuán) mean?",
+      "options": [
+        "Chinese monetary unit; yuan",
+        "take care of; look after",
+        "main; principal",
+        "general; ordinary; usually"
+      ],
+      "answer": 0,
+      "why": "元 (yuán) means Chinese monetary unit; yuan.",
+      "example": "我会用元。",
+      "level": 3
+    },
+    {
+      "q": "What does 愿意 (yuànyì) mean?",
+      "options": [
+        "be willing; want to",
+        "photo; photograph",
+        "pay attention; take notice",
+        "one side; while; at the same time"
+      ],
+      "answer": 0,
+      "why": "愿意 (yuànyì) means be willing; want to.",
+      "example": "我会用愿意。",
+      "level": 3
+    },
+    {
+      "q": "What does 月亮 (yuèliang) mean?",
+      "options": [
+        "moon",
+        "camera",
+        "oneself; self",
+        "surely; certainly; must"
+      ],
+      "answer": 0,
+      "why": "月亮 (yuèliang) means moon.",
+      "example": "我会用月亮。",
+      "level": 3
+    },
+    {
+      "q": "What does 越 (yuè) mean?",
+      "options": [
+        "more; increasingly; exceed",
+        "only; merely; measure word for animals",
+        "bicycle; bike",
+        "altogether; in total"
+      ],
+      "answer": 0,
+      "why": "越 (yuè) means more; increasingly; exceed.",
+      "example": "我会用越。",
+      "level": 3
+    },
+    {
+      "q": "What does 站 (zhàn) mean?",
+      "options": [
+        "stand; station",
+        "only; have only",
+        "always",
+        "a while; a moment"
+      ],
+      "answer": 0,
+      "why": "站 (zhàn) means stand; station.",
+      "example": "我会用站。",
+      "level": 3
+    },
+    {
+      "q": "What does 张 (zhāng) mean?",
+      "options": [
+        "measure word for flat objects; spread",
+        "only then; not until; talent",
+        "mouth",
+        "same; alike"
+      ],
+      "answer": 0,
+      "why": "张 (zhāng) means measure word for flat objects; spread.",
+      "example": "我会用张。",
+      "level": 3
+    },
+    {
+      "q": "What does 着急 (zháojí) mean?",
+      "options": [
+        "worry; feel anxious",
+        "middle; center; between",
+        "last; final; ultimately",
+        "always; all along; continuously"
+      ],
+      "answer": 0,
+      "why": "着急 (zháojí) means worry; feel anxious.",
+      "example": "我会用着急。",
+      "level": 3
+    },
+    {
+      "q": "What does 照顾 (zhàogu) mean?",
+      "options": [
+        "take care of; look after",
+        "Chinese language",
+        "recently; lately",
+        "before; formerly"
+      ],
+      "answer": 0,
+      "why": "照顾 (zhàogu) means take care of; look after.",
+      "example": "我会用照顾。",
+      "level": 3
+    },
+    {
+      "q": "What does 照片 (zhàopiàn) mean?",
+      "options": [
+        "photo; photograph",
+        "finally; at last",
+        "homework; assignment; task",
+        "music"
+      ],
+      "answer": 0,
+      "why": "照片 (zhàopiàn) means photo; photograph.",
+      "example": "我会用照片。",
+      "level": 3
+    },
+    {
+      "q": "What does 照相机 (zhàoxiàngjī) mean?",
+      "options": [
+        "camera",
+        "kind; type; seed",
+        "select; choose",
+        "bank"
+      ],
+      "answer": 0,
+      "why": "照相机 (zhàoxiàngjī) means camera.",
+      "example": "我会用照相机。",
+      "level": 3
+    },
+    {
+      "q": "What does 只 (zhī, zhǐ) mean?",
+      "options": [
+        "only; merely; measure word for animals",
+        "important; significant",
+        "request; demand; requirement",
+        "beverage; drink"
+      ],
+      "answer": 0,
+      "why": "只 (zhī, zhǐ) means only; merely; measure word for animals.",
+      "example": "我会用只。",
+      "level": 3
+    },
+    {
+      "q": "What does 只有 (zhǐyǒu) mean?",
+      "options": [
+        "only; have only",
+        "weekend",
+        "paternal grandfather",
+        "should; ought to"
+      ],
+      "answer": 0,
+      "why": "只有 (zhǐyǒu) means only; have only.",
+      "example": "我会用只有。",
+      "level": 3
+    },
+    {
+      "q": "What does 才 (cái) mean?",
+      "options": [
+        "only then; not until; talent",
+        "main; principal",
+        "general; ordinary; usually",
+        "influence; affect; effect"
+      ],
+      "answer": 0,
+      "why": "才 (cái) means only then; not until; talent.",
+      "example": "我会用才。",
+      "level": 3
+    },
+    {
+      "q": "What does 中间 (zhōngjiān) mean?",
+      "options": [
+        "middle; center; between",
+        "pay attention; take notice",
+        "one side; while; at the same time",
+        "use; employ"
+      ],
+      "answer": 0,
+      "why": "中间 (zhōngjiān) means middle; center; between.",
+      "example": "我会用中间。",
+      "level": 3
+    },
+    {
+      "q": "What does 中文 (Zhōngwén) mean?",
+      "options": [
+        "Chinese language",
+        "oneself; self",
+        "surely; certainly; must",
+        "game; play"
+      ],
+      "answer": 0,
+      "why": "中文 (Zhōngwén) means Chinese language.",
+      "example": "我会用中文。",
+      "level": 3
+    },
+    {
+      "q": "What does 终于 (zhōngyú) mean?",
+      "options": [
+        "finally; at last",
+        "bicycle; bike",
+        "altogether; in total",
+        "famous; well-known"
+      ],
+      "answer": 0,
+      "why": "终于 (zhōngyú) means finally; at last.",
+      "example": "我会用终于。",
+      "level": 3
+    },
+    {
+      "q": "What does 种 (zhǒng) mean?",
+      "options": [
+        "kind; type; seed",
+        "always",
+        "a while; a moment",
+        "again; also; both"
+      ],
+      "answer": 0,
+      "why": "种 (zhǒng) means kind; type; seed.",
+      "example": "我会用种。",
+      "level": 3
+    },
+    {
+      "q": "What does 重要 (zhòngyào) mean?",
+      "options": [
+        "important; significant",
+        "mouth",
+        "same; alike",
+        "meet; run into; come across"
+      ],
+      "answer": 0,
+      "why": "重要 (zhòngyào) means important; significant.",
+      "example": "我会用重要。",
+      "level": 3
+    },
+    {
+      "q": "What does 周末 (zhōumò) mean?",
+      "options": [
+        "weekend",
+        "last; final; ultimately",
+        "always; all along; continuously",
+        "Chinese monetary unit; yuan"
+      ],
+      "answer": 0,
+      "why": "周末 (zhōumò) means weekend.",
+      "example": "我会用周末。",
+      "level": 3
+    },
+    {
+      "q": "What does 主要 (zhǔyào) mean?",
+      "options": [
+        "main; principal",
+        "recently; lately",
+        "before; formerly",
+        "be willing; want to"
+      ],
+      "answer": 0,
+      "why": "主要 (zhǔyào) means main; principal.",
+      "example": "我会用主要。",
+      "level": 3
+    },
+    {
+      "q": "What does 注意 (zhùyì) mean?",
+      "options": [
+        "pay attention; take notice",
+        "homework; assignment; task",
+        "music",
+        "moon"
+      ],
+      "answer": 0,
+      "why": "注意 (zhùyì) means pay attention; take notice.",
+      "example": "我会用注意。",
+      "level": 3
+    },
+    {
+      "q": "What does 自己 (zìjǐ) mean?",
+      "options": [
+        "oneself; self",
+        "select; choose",
+        "bank",
+        "more; increasingly; exceed"
+      ],
+      "answer": 0,
+      "why": "自己 (zìjǐ) means oneself; self.",
+      "example": "我会用自己。",
+      "level": 3
+    },
+    {
+      "q": "What does 自行车 (zìxíngchē) mean?",
+      "options": [
+        "bicycle; bike",
+        "request; demand; requirement",
+        "beverage; drink",
+        "stand; station"
+      ],
+      "answer": 0,
+      "why": "自行车 (zìxíngchē) means bicycle; bike.",
+      "example": "我会用自行车。",
+      "level": 3
+    },
+    {
+      "q": "What does 总是 (zǒngshì) mean?",
+      "options": [
+        "always",
+        "paternal grandfather",
+        "should; ought to",
+        "measure word for flat objects; spread"
+      ],
+      "answer": 0,
+      "why": "总是 (zǒngshì) means always.",
+      "example": "我会用总是。",
+      "level": 3
+    },
+    {
+      "q": "What does 嘴 (zuǐ) mean?",
+      "options": [
+        "mouth",
+        "general; ordinary; usually",
+        "influence; affect; effect",
+        "worry; feel anxious"
+      ],
+      "answer": 0,
+      "why": "嘴 (zuǐ) means mouth.",
+      "example": "我会用嘴。",
+      "level": 3
+    },
+    {
+      "q": "What does 最后 (zuìhòu) mean?",
+      "options": [
+        "last; final; ultimately",
+        "one side; while; at the same time",
+        "use; employ",
+        "take care of; look after"
+      ],
+      "answer": 0,
+      "why": "最后 (zuìhòu) means last; final; ultimately.",
+      "example": "我会用最后。",
+      "level": 3
+    },
+    {
+      "q": "What does 最近 (zuìjìn) mean?",
+      "options": [
+        "recently; lately",
+        "surely; certainly; must",
+        "game; play",
+        "photo; photograph"
+      ],
+      "answer": 0,
+      "why": "最近 (zuìjìn) means recently; lately.",
+      "example": "我会用最近。",
+      "level": 3
+    },
+    {
+      "q": "What does 作业 (zuòyè) mean?",
+      "options": [
+        "homework; assignment; task",
+        "altogether; in total",
+        "famous; well-known",
+        "camera"
+      ],
+      "answer": 0,
+      "why": "作业 (zuòyè) means homework; assignment; task.",
+      "example": "我会用作业。",
+      "level": 3
+    }],
   "tf": [
     {
       "q": "“爱” (ài) means “love”.",
@@ -11017,7 +11654,301 @@ const quizBank={
     "why": "需要 means need; want; demand, not sweet.",
     "level": 3
   }
-],
+,
+    {
+      "q": "选择 (xuǎnzé) means “select; choose”.",
+      "answer": 1,
+      "why": "选择 means select; choose.",
+      "level": 3
+    },
+    {
+      "q": "要求 (yāoqiú) means “bank”.",
+      "answer": 0,
+      "why": "要求 means request; demand; requirement.",
+      "level": 3
+    },
+    {
+      "q": "爷爷 (yéye) means “beverage; drink”.",
+      "answer": 0,
+      "why": "爷爷 means paternal grandfather.",
+      "level": 3
+    },
+    {
+      "q": "一般 (yìbān) means “general; ordinary; usually”.",
+      "answer": 1,
+      "why": "一般 means general; ordinary; usually.",
+      "level": 3
+    },
+    {
+      "q": "一边 (yìbiān) means “influence; affect; effect”.",
+      "answer": 0,
+      "why": "一边 means one side; while; at the same time.",
+      "level": 3
+    },
+    {
+      "q": "一定 (yídìng) means “use; employ”.",
+      "answer": 0,
+      "why": "一定 means surely; certainly; must.",
+      "level": 3
+    },
+    {
+      "q": "一共 (yígòng) means “altogether; in total”.",
+      "answer": 1,
+      "why": "一共 means altogether; in total.",
+      "level": 3
+    },
+    {
+      "q": "一会儿 (yíhuìr) means “famous; well-known”.",
+      "answer": 0,
+      "why": "一会儿 means a while; a moment.",
+      "level": 3
+    },
+    {
+      "q": "一样 (yíyàng) means “again; also; both”.",
+      "answer": 0,
+      "why": "一样 means same; alike.",
+      "level": 3
+    },
+    {
+      "q": "一直 (yìzhí) means “always; all along; continuously”.",
+      "answer": 1,
+      "why": "一直 means always; all along; continuously.",
+      "level": 3
+    },
+    {
+      "q": "以前 (yǐqián) means “Chinese monetary unit; yuan”.",
+      "answer": 0,
+      "why": "以前 means before; formerly.",
+      "level": 3
+    },
+    {
+      "q": "音乐 (yīnyuè) means “be willing; want to”.",
+      "answer": 0,
+      "why": "音乐 means music.",
+      "level": 3
+    },
+    {
+      "q": "银行 (yínháng) means “bank”.",
+      "answer": 1,
+      "why": "银行 means bank.",
+      "level": 3
+    },
+    {
+      "q": "饮料 (yǐnliào) means “more; increasingly; exceed”.",
+      "answer": 0,
+      "why": "饮料 means beverage; drink.",
+      "level": 3
+    },
+    {
+      "q": "应该 (yīnggāi) means “stand; station”.",
+      "answer": 0,
+      "why": "应该 means should; ought to.",
+      "level": 3
+    },
+    {
+      "q": "影响 (yǐngxiǎng) means “influence; affect; effect”.",
+      "answer": 1,
+      "why": "影响 means influence; affect; effect.",
+      "level": 3
+    },
+    {
+      "q": "用 (yòng) means “worry; feel anxious”.",
+      "answer": 0,
+      "why": "用 means use; employ.",
+      "level": 3
+    },
+    {
+      "q": "游戏 (yóuxì) means “take care of; look after”.",
+      "answer": 0,
+      "why": "游戏 means game; play.",
+      "level": 3
+    },
+    {
+      "q": "有名 (yǒumíng) means “famous; well-known”.",
+      "answer": 1,
+      "why": "有名 means famous; well-known.",
+      "level": 3
+    },
+    {
+      "q": "又 (yòu) means “camera”.",
+      "answer": 0,
+      "why": "又 means again; also; both.",
+      "level": 3
+    },
+    {
+      "q": "遇到 (yùdào) means “only; merely; measure word for animals”.",
+      "answer": 0,
+      "why": "遇到 means meet; run into; come across.",
+      "level": 3
+    },
+    {
+      "q": "元 (yuán) means “Chinese monetary unit; yuan”.",
+      "answer": 1,
+      "why": "元 means Chinese monetary unit; yuan.",
+      "level": 3
+    },
+    {
+      "q": "愿意 (yuànyì) means “only then; not until; talent”.",
+      "answer": 0,
+      "why": "愿意 means be willing; want to.",
+      "level": 3
+    },
+    {
+      "q": "月亮 (yuèliang) means “middle; center; between”.",
+      "answer": 0,
+      "why": "月亮 means moon.",
+      "level": 3
+    },
+    {
+      "q": "越 (yuè) means “more; increasingly; exceed”.",
+      "answer": 1,
+      "why": "越 means more; increasingly; exceed.",
+      "level": 3
+    },
+    {
+      "q": "站 (zhàn) means “finally; at last”.",
+      "answer": 0,
+      "why": "站 means stand; station.",
+      "level": 3
+    },
+    {
+      "q": "张 (zhāng) means “kind; type; seed”.",
+      "answer": 0,
+      "why": "张 means measure word for flat objects; spread.",
+      "level": 3
+    },
+    {
+      "q": "着急 (zháojí) means “worry; feel anxious”.",
+      "answer": 1,
+      "why": "着急 means worry; feel anxious.",
+      "level": 3
+    },
+    {
+      "q": "照顾 (zhàogu) means “weekend”.",
+      "answer": 0,
+      "why": "照顾 means take care of; look after.",
+      "level": 3
+    },
+    {
+      "q": "照片 (zhàopiàn) means “main; principal”.",
+      "answer": 0,
+      "why": "照片 means photo; photograph.",
+      "level": 3
+    },
+    {
+      "q": "照相机 (zhàoxiàngjī) means “camera”.",
+      "answer": 1,
+      "why": "照相机 means camera.",
+      "level": 3
+    },
+    {
+      "q": "只 (zhī, zhǐ) means “oneself; self”.",
+      "answer": 0,
+      "why": "只 means only; merely; measure word for animals.",
+      "level": 3
+    },
+    {
+      "q": "只有 (zhǐyǒu) means “bicycle; bike”.",
+      "answer": 0,
+      "why": "只有 means only; have only.",
+      "level": 3
+    },
+    {
+      "q": "才 (cái) means “only then; not until; talent”.",
+      "answer": 1,
+      "why": "才 means only then; not until; talent.",
+      "level": 3
+    },
+    {
+      "q": "中间 (zhōngjiān) means “mouth”.",
+      "answer": 0,
+      "why": "中间 means middle; center; between.",
+      "level": 3
+    },
+    {
+      "q": "中文 (Zhōngwén) means “last; final; ultimately”.",
+      "answer": 0,
+      "why": "中文 means Chinese language.",
+      "level": 3
+    },
+    {
+      "q": "终于 (zhōngyú) means “finally; at last”.",
+      "answer": 1,
+      "why": "终于 means finally; at last.",
+      "level": 3
+    },
+    {
+      "q": "种 (zhǒng) means “homework; assignment; task”.",
+      "answer": 0,
+      "why": "种 means kind; type; seed.",
+      "level": 3
+    },
+    {
+      "q": "重要 (zhòngyào) means “select; choose”.",
+      "answer": 0,
+      "why": "重要 means important; significant.",
+      "level": 3
+    },
+    {
+      "q": "周末 (zhōumò) means “weekend”.",
+      "answer": 1,
+      "why": "周末 means weekend.",
+      "level": 3
+    },
+    {
+      "q": "主要 (zhǔyào) means “paternal grandfather”.",
+      "answer": 0,
+      "why": "主要 means main; principal.",
+      "level": 3
+    },
+    {
+      "q": "注意 (zhùyì) means “general; ordinary; usually”.",
+      "answer": 0,
+      "why": "注意 means pay attention; take notice.",
+      "level": 3
+    },
+    {
+      "q": "自己 (zìjǐ) means “oneself; self”.",
+      "answer": 1,
+      "why": "自己 means oneself; self.",
+      "level": 3
+    },
+    {
+      "q": "自行车 (zìxíngchē) means “surely; certainly; must”.",
+      "answer": 0,
+      "why": "自行车 means bicycle; bike.",
+      "level": 3
+    },
+    {
+      "q": "总是 (zǒngshì) means “altogether; in total”.",
+      "answer": 0,
+      "why": "总是 means always.",
+      "level": 3
+    },
+    {
+      "q": "嘴 (zuǐ) means “mouth”.",
+      "answer": 1,
+      "why": "嘴 means mouth.",
+      "level": 3
+    },
+    {
+      "q": "最后 (zuìhòu) means “same; alike”.",
+      "answer": 0,
+      "why": "最后 means last; final; ultimately.",
+      "level": 3
+    },
+    {
+      "q": "最近 (zuìjìn) means “always; all along; continuously”.",
+      "answer": 0,
+      "why": "最近 means recently; lately.",
+      "level": 3
+    },
+    {
+      "q": "作业 (zuòyè) means “homework; assignment; task”.",
+      "answer": 1,
+      "why": "作业 means homework; assignment; task.",
+      "level": 3
+    }],
   "matching": [
     {
       "pairs": [
@@ -14274,7 +15205,263 @@ const quizBank={
     "why": "新鲜 = fresh; new; novel; 信用卡 = credit card; 行李箱 = suitcase; trunk; 熊猫 = panda; 需要 = need; want; demand.",
     "level": 3
   }
-],
+,
+    {
+      "pairs": [
+        [
+          "选择",
+          "select; choose"
+        ],
+        [
+          "要求",
+          "request; demand; requirement"
+        ],
+        [
+          "爷爷",
+          "paternal grandfather"
+        ],
+        [
+          "一般",
+          "general; ordinary; usually"
+        ],
+        [
+          "一边",
+          "one side; while; at the same time"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "一定",
+          "surely; certainly; must"
+        ],
+        [
+          "一共",
+          "altogether; in total"
+        ],
+        [
+          "一会儿",
+          "a while; a moment"
+        ],
+        [
+          "一样",
+          "same; alike"
+        ],
+        [
+          "一直",
+          "always; all along; continuously"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "以前",
+          "before; formerly"
+        ],
+        [
+          "音乐",
+          "music"
+        ],
+        [
+          "银行",
+          "bank"
+        ],
+        [
+          "饮料",
+          "beverage; drink"
+        ],
+        [
+          "应该",
+          "should; ought to"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "影响",
+          "influence; affect; effect"
+        ],
+        [
+          "用",
+          "use; employ"
+        ],
+        [
+          "游戏",
+          "game; play"
+        ],
+        [
+          "有名",
+          "famous; well-known"
+        ],
+        [
+          "又",
+          "again; also; both"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "遇到",
+          "meet; run into; come across"
+        ],
+        [
+          "元",
+          "Chinese monetary unit; yuan"
+        ],
+        [
+          "愿意",
+          "be willing; want to"
+        ],
+        [
+          "月亮",
+          "moon"
+        ],
+        [
+          "越",
+          "more; increasingly; exceed"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "站",
+          "stand; station"
+        ],
+        [
+          "张",
+          "measure word for flat objects; spread"
+        ],
+        [
+          "着急",
+          "worry; feel anxious"
+        ],
+        [
+          "照顾",
+          "take care of; look after"
+        ],
+        [
+          "照片",
+          "photo; photograph"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "照相机",
+          "camera"
+        ],
+        [
+          "只",
+          "only; merely; measure word for animals"
+        ],
+        [
+          "只有",
+          "only; have only"
+        ],
+        [
+          "才",
+          "only then; not until; talent"
+        ],
+        [
+          "中间",
+          "middle; center; between"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "中文",
+          "Chinese language"
+        ],
+        [
+          "终于",
+          "finally; at last"
+        ],
+        [
+          "种",
+          "kind; type; seed"
+        ],
+        [
+          "重要",
+          "important; significant"
+        ],
+        [
+          "周末",
+          "weekend"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "主要",
+          "main; principal"
+        ],
+        [
+          "注意",
+          "pay attention; take notice"
+        ],
+        [
+          "自己",
+          "oneself; self"
+        ],
+        [
+          "自行车",
+          "bicycle; bike"
+        ],
+        [
+          "总是",
+          "always"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    },
+    {
+      "pairs": [
+        [
+          "嘴",
+          "mouth"
+        ],
+        [
+          "最后",
+          "last; final; ultimately"
+        ],
+        [
+          "最近",
+          "recently; lately"
+        ],
+        [
+          "作业",
+          "homework; assignment; task"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 3
+    }],
   "reorder": [
     {
       "words": [
@@ -18848,7 +20035,130 @@ const quizBank={
     "why": "This problem needs special attention.",
     "level": 3
   }
-]
+,
+    {
+      "words": [
+        "我",
+        "想",
+        "选择",
+        "这本书",
+        "。"
+      ],
+      "answer": "我想选择这本书。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "爷爷",
+        "每天",
+        "听",
+        "音乐",
+        "。"
+      ],
+      "answer": "爷爷每天听音乐。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "我",
+        "应该",
+        "注意",
+        "身体",
+        "。"
+      ],
+      "answer": "我应该注意身体。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "周末",
+        "我们",
+        "一起",
+        "玩",
+        "游戏",
+        "。"
+      ],
+      "answer": "周末我们一起玩游戏。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "请",
+        "照顾",
+        "好",
+        "自己",
+        "。"
+      ],
+      "answer": "请照顾好自己。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "我",
+        "最近",
+        "很",
+        "忙",
+        "。"
+      ],
+      "answer": "我最近很忙。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "他",
+        "终于",
+        "完成",
+        "作业",
+        "了",
+        "。"
+      ],
+      "answer": "他终于完成作业了。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "银行",
+        "在",
+        "学校",
+        "中间",
+        "。"
+      ],
+      "answer": "银行在学校中间。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "我",
+        "愿意",
+        "帮助",
+        "你",
+        "。"
+      ],
+      "answer": "我愿意帮助你。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    },
+    {
+      "words": [
+        "请",
+        "注意",
+        "听",
+        "老师",
+        "说话",
+        "。"
+      ],
+      "answer": "请注意听老师说话。",
+      "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 3
+    }]
 }
 const languageText={
  en:{home:'Home',courses:'Courses',vocabulary:'Vocabulary',practice:'Practice',membership:'Membership',login:'Student login',explore:'Explore courses',eyebrow:'CHINESE PRACTICE',headline:'Build confidence through practice.',lead:'Choose a question format, answer at your own pace, and check your understanding.',progress:'PRACTICE MAKES PROGRESS',learn:'Learn it.<br>Test it.',intro:'Try different question formats and get instant feedback on your answers.',mcqType:'Multiple choice',tfType:'True / False',matchingType:'Matching',reorderType:'Sentence ordering',boxHead:'HSK LEVEL PRACTICE',instruction:'Please select an HSK level and a question type to begin.',selectLevel:'Select HSK level',selectType:'Select question type',start:'START',check:'Check answer',next:'Next',tryAgain:'Try again',hint:'Hint',question:'Question',chooseLevel:'Choose level',empty:'Please select an HSK level and a question type, then press START.',selectBegin:'Please select an HSK level and a question type to begin the quiz.',matchPrompt:'Match each Chinese word with its English meaning.',chooseMeaning:'Choose meaning',tapWords:'Tap the words in the correct order',reset:'Reset sentence',coming:'HSK {n} practice is coming soon',levelInfo:'The current Vocabulary Corner contains HSK 1 and HSK 2 entries. HSK {n} questions will appear here when that level’s vocabulary and examples are added.',chooseAvailable:'Please choose HSK 1 or HSK 2 to practise the available questions.',preparing:'Questions for this selection are being prepared.',correct:['Well done!','Great job!','Amazing!','Perfect!','Excellent!','Fantastic!','Brilliant!','You got it!'],wrong:['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'],hintMcq:'Read the example sentence carefully. Think about how the Chinese word is used in that situation.',hintTf:'Check the meaning of the Chinese word, then compare it carefully with the statement.',hintMatching:'Look at each Chinese word one by one. Match the meanings you are most sure about first, then review the remaining pairs.',hintReorder:'Start by finding the subject, then place the time or place phrase and verb in a natural Chinese word order.',hintFallback:'Read the question again and look for clues in the words provided.',footer:'Making Chinese learning clear, simple and enjoyable.'},
