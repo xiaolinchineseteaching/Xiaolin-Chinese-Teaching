@@ -28873,6 +28873,481 @@ const vocabulary=[
     "examplePinyin": "Tā zài dàxué qījiān chángcháng qù kāfēidiàn dǎgōng.",
     "exampleEnglish": "He often worked part-time at a café while at university.",
     "exampleBurmese": "တက္ကသိုလ်တက်နေစဉ် သူ ကော်ဖီဆိုင်မှာ မကြာခဏ အချိန်ပိုင်းအလုပ်လုပ်ခဲ့တယ်。"
+  },
+  {
+    "word": "打交道",
+    "pinyin": "dǎ jiāodao",
+    "english": "come into contact with; deal with",
+    "burmese": "ဆက်ဆံသည်၊ အပြန်အလှန်ဆက်သွယ်သည်",
+    "level": 5,
+    "example": "我喜欢和不同的人打交道。",
+    "examplePinyin": "Wǒ xǐhuan hé bùtóng de rén dǎ jiāodao.",
+    "exampleEnglish": "I like dealing with different people.",
+    "exampleBurmese": "မတူညီတဲ့ လူတွေနဲ့ ဆက်ဆံရတာကို ကျွန်တော်/ကျွန်မ ကြိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "我喜欢和不同的人打交道。",
+        "pinyin": "Wǒ xǐhuan hé bùtóng de rén dǎ jiāodao.",
+        "english": "I like dealing with different people.",
+        "burmese": "မတူညီတဲ့ လူတွေနဲ့ ဆက်ဆံရတာကို ကျွန်တော်/ကျွန်မ ကြိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打喷嚏",
+    "pinyin": "dǎpēntì",
+    "english": "to sneeze",
+    "burmese": "နှာချေသည်",
+    "level": 5,
+    "example": "他感冒了，一直打喷嚏。",
+    "examplePinyin": "Tā gǎnmào le, yìzhí dǎ pēntì.",
+    "exampleEnglish": "He has a cold and keeps sneezing.",
+    "exampleBurmese": "သူ အအေးမိပြီး အဆက်မပြတ် နှာချေနေတယ်။",
+    "examples": [
+      {
+        "chinese": "他感冒了，一直打喷嚏。",
+        "pinyin": "Tā gǎnmào le, yìzhí dǎ pēntì.",
+        "english": "He has a cold and keeps sneezing.",
+        "burmese": "သူ အအေးမိပြီး အဆက်မပြတ် နှာချေနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "打听",
+    "pinyin": "dǎting",
+    "english": "ask about; inquire about",
+    "burmese": "စုံစမ်းမေးမြန်းသည်",
+    "level": 5,
+    "example": "我想打听一下去机场怎么走。",
+    "examplePinyin": "Wǒ xiǎng dǎting yíxià qù jīchǎng zěnme zǒu.",
+    "exampleEnglish": "I'd like to ask how to get to the airport.",
+    "exampleBurmese": "လေဆိပ်ကို ဘယ်လိုသွားရမလဲဆိုတာ စုံစမ်းမေးချင်ပါတယ်။",
+    "examples": [
+      {
+        "chinese": "我想打听一下去机场怎么走。",
+        "pinyin": "Wǒ xiǎng dǎting yíxià qù jīchǎng zěnme zǒu.",
+        "english": "I'd like to ask how to get to the airport.",
+        "burmese": "လေဆိပ်ကို ဘယ်လိုသွားရမလဲဆိုတာ စုံစမ်းမေးချင်ပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大方",
+    "pinyin": "dàfang",
+    "english": "generous; poised; natural and unrestrained",
+    "burmese": "ရက်ရောသော၊ တည်ငြိမ်ပြေပြစ်သော",
+    "level": 5,
+    "example": "她很大方，经常帮助别人。",
+    "examplePinyin": "Tā hěn dàfang, jīngcháng bāngzhù biérén.",
+    "exampleEnglish": "She is generous and often helps others.",
+    "exampleBurmese": "သူမက အလွန်ရက်ရောပြီး တခြားသူတွေကို မကြာခဏ ကူညီတတ်တယ်။",
+    "examples": [
+      {
+        "chinese": "她很大方，经常帮助别人。",
+        "pinyin": "Tā hěn dàfang, jīngcháng bāngzhù biérén.",
+        "english": "She is generous and often helps others.",
+        "burmese": "သူမက အလွန်ရက်ရောပြီး တခြားသူတွေကို မကြာခဏ ကူညီတတ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大厦",
+    "pinyin": "dàshà",
+    "english": "large building; edifice; mansion",
+    "burmese": "အဆောက်အအုံကြီး၊ တိုက်တာကြီး",
+    "level": 5,
+    "example": "这座大厦有三十层。",
+    "examplePinyin": "Zhè zuò dàshà yǒu sānshí céng.",
+    "exampleEnglish": "This building has thirty floors.",
+    "exampleBurmese": "ဒီအဆောက်အအုံကြီးမှာ အထပ်သုံးဆယ် ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "这座大厦有三十层。",
+        "pinyin": "Zhè zuò dàshà yǒu sānshí céng.",
+        "english": "This building has thirty floors.",
+        "burmese": "ဒီအဆောက်အအုံကြီးမှာ အထပ်သုံးဆယ် ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大象",
+    "pinyin": "dàxiàng",
+    "english": "elephant",
+    "burmese": "ဆင်",
+    "level": 5,
+    "example": "大象的鼻子很长。",
+    "examplePinyin": "Dàxiàng de bízi hěn cháng.",
+    "exampleEnglish": "An elephant's trunk is very long.",
+    "exampleBurmese": "ဆင်ရဲ့ နှာမောင်းက အလွန်ရှည်တယ်။",
+    "examples": [
+      {
+        "chinese": "大象的鼻子很长。",
+        "pinyin": "Dàxiàng de bízi hěn cháng.",
+        "english": "An elephant's trunk is very long.",
+        "burmese": "ဆင်ရဲ့ နှာမောင်းက အလွန်ရှည်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "大型",
+    "pinyin": "dàxíng",
+    "english": "large-scale; large-sized",
+    "burmese": "အကြီးစား၊ အရွယ်အစားကြီးသော",
+    "level": 5,
+    "example": "学校下个月要举办大型活动。",
+    "examplePinyin": "Xuéxiào xià ge yuè yào jǔbàn dàxíng huódòng.",
+    "exampleEnglish": "The school will hold a large-scale event next month.",
+    "exampleBurmese": "ကျောင်းက နောက်လမှာ အကြီးစားပွဲတစ်ခု ကျင်းပမယ်။",
+    "examples": [
+      {
+        "chinese": "学校下个月要举办大型活动。",
+        "pinyin": "Xuéxiào xià ge yuè yào jǔbàn dàxíng huódòng.",
+        "english": "The school will hold a large-scale event next month.",
+        "burmese": "ကျောင်းက နောက်လမှာ အကြီးစားပွဲတစ်ခု ကျင်းပမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "呆",
+    "pinyin": "dāi",
+    "english": "stupid; foolish; dumbstruck; to stay",
+    "burmese": "မိုက်မဲသော၊ အံ့အားသင့်ပြီး ကြောင်အသော၊ နေထိုင်သည်",
+    "level": 5,
+    "example": "我打算在家呆一天。",
+    "examplePinyin": "Wǒ dǎsuàn zài jiā dāi yì tiān.",
+    "exampleEnglish": "I plan to stay at home for a day.",
+    "exampleBurmese": "အိမ်မှာ တစ်ရက်လောက် နေဖို့ စီစဉ်ထားတယ်။",
+    "examples": [
+      {
+        "chinese": "我打算在家呆一天。",
+        "pinyin": "Wǒ dǎsuàn zài jiā dāi yì tiān.",
+        "english": "I plan to stay at home for a day.",
+        "burmese": "အိမ်မှာ တစ်ရက်လောက် နေဖို့ စီစဉ်ထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "代表",
+    "pinyin": "dàibiǎo",
+    "english": "represent; representative; delegate",
+    "burmese": "ကိုယ်စားပြုသည်၊ ကိုယ်စားလှယ်",
+    "level": 5,
+    "example": "她代表我们班参加比赛。",
+    "examplePinyin": "Tā dàibiǎo wǒmen bān cānjiā bǐsài.",
+    "exampleEnglish": "She represents our class in the competition.",
+    "exampleBurmese": "သူမက ကျွန်တော်တို့အတန်းကို ကိုယ်စားပြုပြီး ပြိုင်ပွဲမှာ ဝင်ပြိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "她代表我们班参加比赛。",
+        "pinyin": "Tā dàibiǎo wǒmen bān cānjiā bǐsài.",
+        "english": "She represents our class in the competition.",
+        "burmese": "သူမက ကျွန်တော်တို့အတန်းကို ကိုယ်စားပြုပြီး ပြိုင်ပွဲမှာ ဝင်ပြိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "代替",
+    "pinyin": "dàitì",
+    "english": "replace; take the place of",
+    "burmese": "အစားထိုးသည်",
+    "level": 5,
+    "example": "我可以代替你去开会。",
+    "examplePinyin": "Wǒ kěyǐ dàitì nǐ qù kāihuì.",
+    "exampleEnglish": "I can go to the meeting in your place.",
+    "exampleBurmese": "မင်းအစား အစည်းအဝေးကို ငါ သွားနိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "我可以代替你去开会。",
+        "pinyin": "Wǒ kěyǐ dàitì nǐ qù kāihuì.",
+        "english": "I can go to the meeting in your place.",
+        "burmese": "မင်းအစား အစည်းအဝေးကို ငါ သွားနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "贷款",
+    "pinyin": "dàikuǎn",
+    "english": "loan; provide a loan",
+    "burmese": "ချေးငွေ၊ ငွေချေးပေးသည်",
+    "level": 5,
+    "example": "他们打算向银行申请贷款。",
+    "examplePinyin": "Tāmen dǎsuàn xiàng yínháng shēnqǐng dàikuǎn.",
+    "exampleEnglish": "They plan to apply for a loan from the bank.",
+    "exampleBurmese": "သူတို့က ဘဏ်မှာ ချေးငွေလျှောက်ဖို့ စီစဉ်ထားတယ်။",
+    "examples": [
+      {
+        "chinese": "他们打算向银行申请贷款。",
+        "pinyin": "Tāmen dǎsuàn xiàng yínháng shēnqǐng dàikuǎn.",
+        "english": "They plan to apply for a loan from the bank.",
+        "burmese": "သူတို့က ဘဏ်မှာ ချေးငွေလျှောက်ဖို့ စီစဉ်ထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "待遇",
+    "pinyin": "dàiyù",
+    "english": "treatment; pay; salary; benefits",
+    "burmese": "ဆက်ဆံပုံ၊ လစာနှင့် အကျိုးခံစားခွင့်",
+    "level": 5,
+    "example": "这家公司给员工的待遇很好。",
+    "examplePinyin": "Zhè jiā gōngsī gěi yuángōng de dàiyù hěn hǎo.",
+    "exampleEnglish": "This company offers its employees good pay and benefits.",
+    "exampleBurmese": "ဒီကုမ္ပဏီက ဝန်ထမ်းတွေကို လစာနဲ့ အကျိုးခံစားခွင့် ကောင်းကောင်းပေးတယ်။",
+    "examples": [
+      {
+        "chinese": "这家公司给员工的待遇很好。",
+        "pinyin": "Zhè jiā gōngsī gěi yuángōng de dàiyù hěn hǎo.",
+        "english": "This company offers its employees good pay and benefits.",
+        "burmese": "ဒီကုမ္ပဏီက ဝန်ထမ်းတွေကို လစာနဲ့ အကျိုးခံစားခွင့် ကောင်းကောင်းပေးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "担任",
+    "pinyin": "dānrèn",
+    "english": "hold the post of; serve as",
+    "burmese": "ရာထူးတာဝန်ယူသည်၊ အဖြစ် တာဝန်ထမ်းဆောင်သည်",
+    "level": 5,
+    "example": "他担任学校的中文老师。",
+    "examplePinyin": "Tā dānrèn xuéxiào de Zhōngwén lǎoshī.",
+    "exampleEnglish": "He serves as a Chinese teacher at the school.",
+    "exampleBurmese": "သူက ကျောင်းမှာ တရုတ်စာဆရာအဖြစ် တာဝန်ထမ်းဆောင်တယ်။",
+    "examples": [
+      {
+        "chinese": "他担任学校的中文老师。",
+        "pinyin": "Tā dānrèn xuéxiào de Zhōngwén lǎoshī.",
+        "english": "He serves as a Chinese teacher at the school.",
+        "burmese": "သူက ကျောင်းမှာ တရုတ်စာဆရာအဖြစ် တာဝန်ထမ်းဆောင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "单纯",
+    "pinyin": "dānchún",
+    "english": "simple; pure; merely",
+    "burmese": "ရိုးရှင်းသော၊ ဖြူစင်သော",
+    "level": 5,
+    "example": "她的想法很单纯。",
+    "examplePinyin": "Tā de xiǎngfǎ hěn dānchún.",
+    "exampleEnglish": "Her way of thinking is very simple and innocent.",
+    "exampleBurmese": "သူမရဲ့ အတွေးအခေါ်က ရိုးရှင်းပြီး ဖြူစင်တယ်။",
+    "examples": [
+      {
+        "chinese": "她的想法很单纯。",
+        "pinyin": "Tā de xiǎngfǎ hěn dānchún.",
+        "english": "Her way of thinking is very simple and innocent.",
+        "burmese": "သူမရဲ့ အတွေးအခေါ်က ရိုးရှင်းပြီး ဖြူစင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "单调",
+    "pinyin": "dāndiào",
+    "english": "monotonous; dull",
+    "burmese": "တစ်ပုံစံတည်းဖြစ်သော၊ ငြီးငွေ့ဖွယ်ကောင်းသော",
+    "level": 5,
+    "example": "每天做同样的工作很单调。",
+    "examplePinyin": "Měitiān zuò tóngyàng de gōngzuò hěn dāndiào.",
+    "exampleEnglish": "Doing the same work every day is monotonous.",
+    "exampleBurmese": "နေ့တိုင်း အလုပ်တစ်မျိုးတည်း လုပ်ရတာ ငြီးငွေ့ဖွယ်ကောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "每天做同样的工作很单调。",
+        "pinyin": "Měitiān zuò tóngyàng de gōngzuò hěn dāndiào.",
+        "english": "Doing the same work every day is monotonous.",
+        "burmese": "နေ့တိုင်း အလုပ်တစ်မျိုးတည်း လုပ်ရတာ ငြီးငွေ့ဖွယ်ကောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "单独",
+    "pinyin": "dāndú",
+    "english": "alone; separately",
+    "burmese": "တစ်ယောက်တည်း၊ သီးခြား",
+    "level": 5,
+    "example": "我想单独跟你谈谈。",
+    "examplePinyin": "Wǒ xiǎng dāndú gēn nǐ tántan.",
+    "exampleEnglish": "I want to talk with you privately.",
+    "exampleBurmese": "မင်းနဲ့ သီးသန့် စကားပြောချင်တယ်။",
+    "examples": [
+      {
+        "chinese": "我想单独跟你谈谈。",
+        "pinyin": "Wǒ xiǎng dāndú gēn nǐ tántan.",
+        "english": "I want to talk with you privately.",
+        "burmese": "မင်းနဲ့ သီးသန့် စကားပြောချင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "单位",
+    "pinyin": "dānwèi",
+    "english": "unit; work unit; employer",
+    "burmese": "ယူနစ်၊ အလုပ်ဌာန",
+    "level": 5,
+    "example": "我在一家政府单位工作。",
+    "examplePinyin": "Wǒ zài yì jiā zhèngfǔ dānwèi gōngzuò.",
+    "exampleEnglish": "I work at a government agency.",
+    "exampleBurmese": "ကျွန်တော်/ကျွန်မက အစိုးရဌာနတစ်ခုမှာ အလုပ်လုပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "我在一家政府单位工作。",
+        "pinyin": "Wǒ zài yì jiā zhèngfǔ dānwèi gōngzuò.",
+        "english": "I work at a government agency.",
+        "burmese": "ကျွန်တော်/ကျွန်မက အစိုးရဌာနတစ်ခုမှာ အလုပ်လုပ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "单元",
+    "pinyin": "dānyuán",
+    "english": "unit; section; residential building entrance",
+    "burmese": "အပိုင်း၊ ယူနစ်၊ လူနေတိုက်၏ ဝင်ပေါက်အပိုင်း",
+    "level": 5,
+    "example": "我们住在三号楼的第二单元。",
+    "examplePinyin": "Wǒmen zhù zài sān hào lóu de dì èr dānyuán.",
+    "exampleEnglish": "We live in the second unit of Building 3.",
+    "exampleBurmese": "ကျွန်တော်တို့က အဆောက်အအုံအမှတ် ၃ ရဲ့ ဒုတိယဝင်ပေါက်အပိုင်းမှာ နေတယ်။",
+    "examples": [
+      {
+        "chinese": "我们住在三号楼的第二单元。",
+        "pinyin": "Wǒmen zhù zài sān hào lóu de dì èr dānyuán.",
+        "english": "We live in the second unit of Building 3.",
+        "burmese": "ကျွန်တော်တို့က အဆောက်အအုံအမှတ် ၃ ရဲ့ ဒုတိယဝင်ပေါက်အပိုင်းမှာ နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "耽误",
+    "pinyin": "dānwu",
+    "english": "delay; waste time; hold up",
+    "burmese": "နှောင့်နှေးစေသည်၊ အချိန်ဖြုန်းသည်",
+    "level": 5,
+    "example": "路上堵车，耽误了我们的时间。",
+    "examplePinyin": "Lùshang dǔchē, dānwu le wǒmen de shíjiān.",
+    "exampleEnglish": "Traffic delayed us and wasted our time.",
+    "exampleBurmese": "လမ်းမှာ ကားပိတ်လို့ ကျွန်တော်တို့ရဲ့ အချိန်တွေ နှောင့်နှေးသွားတယ်။",
+    "examples": [
+      {
+        "chinese": "路上堵车，耽误了我们的时间。",
+        "pinyin": "Lùshang dǔchē, dānwu le wǒmen de shíjiān.",
+        "english": "Traffic delayed us and wasted our time.",
+        "burmese": "လမ်းမှာ ကားပိတ်လို့ ကျွန်တော်တို့ရဲ့ အချိန်တွေ နှောင့်နှေးသွားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "胆小鬼",
+    "pinyin": "dǎnxiǎoguǐ",
+    "english": "coward",
+    "burmese": "သူရဲဘောကြောင်သူ",
+    "level": 5,
+    "example": "别做胆小鬼，勇敢一点！",
+    "examplePinyin": "Bié zuò dǎnxiǎoguǐ, yǒnggǎn yìdiǎn!",
+    "exampleEnglish": "Don't be a coward; be a little braver!",
+    "exampleBurmese": "သူရဲဘောမကြောင်နဲ့၊ နည်းနည်း သတ္တိရှိပါ။",
+    "examples": [
+      {
+        "chinese": "别做胆小鬼，勇敢一点！",
+        "pinyin": "Bié zuò dǎnxiǎoguǐ, yǒnggǎn yìdiǎn!",
+        "english": "Don't be a coward; be a little braver!",
+        "burmese": "သူရဲဘောမကြောင်နဲ့၊ နည်းနည်း သတ္တိရှိပါ။"
+      }
+    ]
+  },
+  {
+    "word": "淡",
+    "pinyin": "dàn",
+    "english": "diluted; weak; light; bland",
+    "burmese": "ဖျော့သော၊ ပေါ့သော၊ အရသာပေါ့သော",
+    "level": 5,
+    "example": "这杯茶太淡了，我想再加一点茶叶。",
+    "examplePinyin": "Zhè bēi chá tài dàn le, wǒ xiǎng zài jiā yìdiǎn cháyè.",
+    "exampleEnglish": "This tea is too weak; I'd like to add a little more tea leaves.",
+    "exampleBurmese": "ဒီလက်ဖက်ရည်က အရသာအရမ်းပေါ့နေတယ်၊ လက်ဖက်ခြောက် နည်းနည်း ထပ်ထည့်ချင်တယ်။",
+    "examples": [
+      {
+        "chinese": "这杯茶太淡了，我想再加一点茶叶。",
+        "pinyin": "Zhè bēi chá tài dàn le, wǒ xiǎng zài jiā yìdiǎn cháyè.",
+        "english": "This tea is too weak; I'd like to add a little more tea leaves.",
+        "burmese": "ဒီလက်ဖက်ရည်က အရသာအရမ်းပေါ့နေတယ်၊ လက်ဖက်ခြောက် နည်းနည်း ထပ်ထည့်ချင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "当地",
+    "pinyin": "dāngdì",
+    "english": "local; in the local area",
+    "burmese": "ဒေသခံ၊ အဲဒီဒေသရှိ",
+    "level": 5,
+    "example": "我们想了解当地的文化。",
+    "examplePinyin": "Wǒmen xiǎng liǎojiě dāngdì de wénhuà.",
+    "exampleEnglish": "We want to learn about the local culture.",
+    "exampleBurmese": "ဒေသခံယဉ်ကျေးမှုကို ကျွန်တော်တို့ သိချင်တယ်။",
+    "examples": [
+      {
+        "chinese": "我们想了解当地的文化。",
+        "pinyin": "Wǒmen xiǎng liǎojiě dāngdì de wénhuà.",
+        "english": "We want to learn about the local culture.",
+        "burmese": "ဒေသခံယဉ်ကျေးမှုကို ကျွန်တော်တို့ သိချင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "当心",
+    "pinyin": "dāngxīn",
+    "english": "take care; watch out; be careful",
+    "burmese": "သတိထားသည်၊ ဂရုစိုက်သည်",
+    "level": 5,
+    "example": "路很滑，走路时要当心。",
+    "examplePinyin": "Lù hěn huá, zǒulù shí yào dāngxīn.",
+    "exampleEnglish": "The road is slippery, so be careful when walking.",
+    "exampleBurmese": "လမ်းက ချော်နေတယ်၊ လမ်းလျှောက်တဲ့အခါ သတိထားပါ။",
+    "examples": [
+      {
+        "chinese": "路很滑，走路时要当心。",
+        "pinyin": "Lù hěn huá, zǒulù shí yào dāngxīn.",
+        "english": "The road is slippery, so be careful when walking.",
+        "burmese": "လမ်းက ချော်နေတယ်၊ လမ်းလျှောက်တဲ့အခါ သတိထားပါ။"
+      }
+    ]
+  },
+  {
+    "word": "挡",
+    "pinyin": "dǎng",
+    "english": "block; stop; hinder",
+    "burmese": "တားဆီးသည်၊ ကာကွယ်ပိတ်ဆို့သည်",
+    "level": 5,
+    "example": "请不要挡住门口。",
+    "examplePinyin": "Qǐng bú yào dǎng zhù ménkǒu.",
+    "exampleEnglish": "Please don't block the doorway.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး တံခါးဝကို မပိတ်ဆို့ပါနဲ့။",
+    "examples": [
+      {
+        "chinese": "请不要挡住门口。",
+        "pinyin": "Qǐng bú yào dǎng zhù ménkǒu.",
+        "english": "Please don't block the doorway.",
+        "burmese": "ကျေးဇူးပြုပြီး တံခါးဝကို မပိတ်ဆို့ပါနဲ့။"
+      }
+    ]
+  },
+  {
+    "word": "导演",
+    "pinyin": "dǎoyǎn",
+    "english": "direct; director",
+    "burmese": "ဒါရိုက်တာ၊ ရုပ်ရှင်/ပြဇာတ်ကို ညွှန်ကြားသည်",
+    "level": 5,
+    "example": "这部电影是由一位年轻导演拍摄的。",
+    "examplePinyin": "Zhè bù diànyǐng shì yóu yí wèi niánqīng dǎoyǎn pāishè de.",
+    "exampleEnglish": "This film was made by a young director.",
+    "exampleBurmese": "ဒီရုပ်ရှင်ကို ဒါရိုက်တာငယ်တစ်ဦးက ရိုက်ကူးထားတာပါ။",
+    "examples": [
+      {
+        "chinese": "这部电影是由一位年轻导演拍摄的。",
+        "pinyin": "Zhè bù diànyǐng shì yóu yí wèi niánqīng dǎoyǎn pāishè de.",
+        "english": "This film was made by a young director.",
+        "burmese": "ဒီရုပ်ရှင်ကို ဒါရိုက်တာငယ်တစ်ဦးက ရိုက်ကူးထားတာပါ။"
+      }
+    ]
   }
 ];
 
