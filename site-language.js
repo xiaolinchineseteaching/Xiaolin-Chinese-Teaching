@@ -22,30 +22,32 @@ function apply(lang){
  const select=document.getElementById('pageLanguage');if(select&&select.value!==lang)select.value=lang;
 }
 document.addEventListener('DOMContentLoaded',()=>{
- const courseMenu=document.querySelector('.nav-course-menu');
- const courseTrigger=document.querySelector('.nav-course-trigger');
- if(courseMenu&&courseTrigger){
-  courseTrigger.setAttribute('aria-haspopup','true');
-  courseTrigger.setAttribute('aria-expanded','false');
-  courseTrigger.addEventListener('click',event=>{
-   event.preventDefault();
-   const opened=courseMenu.classList.toggle('is-open');
-   courseTrigger.setAttribute('aria-expanded',String(opened));
+ document.querySelectorAll('.nav-course-menu').forEach(menu=>{
+  const trigger=menu.querySelector('.nav-course-trigger');
+  if(!trigger)return;
+  trigger.setAttribute('aria-haspopup','true');
+  trigger.setAttribute('aria-expanded','false');
+  trigger.addEventListener('click',event=>{
+   if(menu.querySelector('.nav-course-dropdown')){
+    event.preventDefault();
+    const opened=menu.classList.toggle('is-open');
+    trigger.setAttribute('aria-expanded',String(opened));
+   }
   });
   document.addEventListener('click',event=>{
-   if(!courseMenu.contains(event.target)){
-    courseMenu.classList.remove('is-open');
-    courseTrigger.setAttribute('aria-expanded','false');
+   if(!menu.contains(event.target)){
+    menu.classList.remove('is-open');
+    trigger.setAttribute('aria-expanded','false');
    }
   });
   document.addEventListener('keydown',event=>{
    if(event.key==='Escape'){
-    courseMenu.classList.remove('is-open');
-    courseTrigger.setAttribute('aria-expanded','false');
-    courseTrigger.focus();
+    menu.classList.remove('is-open');
+    trigger.setAttribute('aria-expanded','false');
+    trigger.focus();
    }
   });
- }
+ });
  apply(localStorage.getItem('xiaolinSiteLanguage')||'en');
  const select=document.getElementById('pageLanguage');if(select)select.addEventListener('change',()=>apply(select.value));
 });
