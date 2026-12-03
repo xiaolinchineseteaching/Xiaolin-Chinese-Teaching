@@ -18149,7 +18149,1257 @@ const vocabulary=[
       }
     ]
   }
-];
+],
+  {
+    "word": "对面",
+    "pinyin": "duìmiàn",
+    "english": "opposite; across from; the other side",
+    "burmese": "မျက်နှာချင်းဆိုင်; ဟိုဘက်ခြမ်း",
+    "level": 4,
+    "example": "请用“对面”造一个句子。",
+    "examplePinyin": "Qǐng yòng “duìmiàn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “对面” to make a sentence.",
+    "exampleBurmese": "“对面” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“对面”造一个句子。",
+        "pinyin": "Qǐng yòng “duìmiàn” zào yí ge jùzi.",
+        "english": "Please use “对面” to make a sentence.",
+        "burmese": "“对面” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“对面”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “duìmiàn” shì shénme yìsi ma?",
+        "english": "Do you know what “对面” means?",
+        "burmese": "“对面” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "对于",
+    "pinyin": "duìyú",
+    "english": "regarding; as far as something is concerned; for",
+    "burmese": "နှင့်ပတ်သက်၍; အတွက်",
+    "level": 4,
+    "example": "请用“对于”造一个句子。",
+    "examplePinyin": "Qǐng yòng “duìyú” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “对于” to make a sentence.",
+    "exampleBurmese": "“对于” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“对于”造一个句子。",
+        "pinyin": "Qǐng yòng “duìyú” zào yí ge jùzi.",
+        "english": "Please use “对于” to make a sentence.",
+        "burmese": "“对于” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“对于”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “duìyú” shì shénme yìsi ma?",
+        "english": "Do you know what “对于” means?",
+        "burmese": "“对于” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "儿童",
+    "pinyin": "értóng",
+    "english": "child; children",
+    "burmese": "ကလေး; ကလေးများ",
+    "level": 4,
+    "example": "请用“儿童”造一个句子。",
+    "examplePinyin": "Qǐng yòng “értóng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “儿童” to make a sentence.",
+    "exampleBurmese": "“儿童” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“儿童”造一个句子。",
+        "pinyin": "Qǐng yòng “értóng” zào yí ge jùzi.",
+        "english": "Please use “儿童” to make a sentence.",
+        "burmese": "“儿童” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“儿童”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “értóng” shì shénme yìsi ma?",
+        "english": "Do you know what “儿童” means?",
+        "burmese": "“儿童” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "而",
+    "pinyin": "ér",
+    "english": "and; but; yet; while",
+    "burmese": "နှင့်; သို့သော်; တစ်ဖက်တွင်",
+    "level": 4,
+    "example": "请用“而”造一个句子。",
+    "examplePinyin": "Qǐng yòng “ér” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “而” to make a sentence.",
+    "exampleBurmese": "“而” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“而”造一个句子。",
+        "pinyin": "Qǐng yòng “ér” zào yí ge jùzi.",
+        "english": "Please use “而” to make a sentence.",
+        "burmese": "“而” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“而”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “ér” shì shénme yìsi ma?",
+        "english": "Do you know what “而” means?",
+        "burmese": "“而” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "发生",
+    "pinyin": "fāshēng",
+    "english": "happen; occur; take place",
+    "burmese": "ဖြစ်ပွားသည်; ဖြစ်ပေါ်သည်",
+    "level": 4,
+    "example": "请用“发生”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fāshēng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “发生” to make a sentence.",
+    "exampleBurmese": "“发生” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“发生”造一个句子。",
+        "pinyin": "Qǐng yòng “fāshēng” zào yí ge jùzi.",
+        "english": "Please use “发生” to make a sentence.",
+        "burmese": "“发生” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“发生”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fāshēng” shì shénme yìsi ma?",
+        "english": "Do you know what “发生” means?",
+        "burmese": "“发生” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "发展",
+    "pinyin": "fāzhǎn",
+    "english": "develop; development; growth",
+    "burmese": "ဖွံ့ဖြိုးတိုးတက်သည်; ဖွံ့ဖြိုးတိုးတက်မှု",
+    "level": 4,
+    "example": "请用“发展”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fāzhǎn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “发展” to make a sentence.",
+    "exampleBurmese": "“发展” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“发展”造一个句子。",
+        "pinyin": "Qǐng yòng “fāzhǎn” zào yí ge jùzi.",
+        "english": "Please use “发展” to make a sentence.",
+        "burmese": "“发展” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“发展”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fāzhǎn” shì shénme yìsi ma?",
+        "english": "Do you know what “发展” means?",
+        "burmese": "“发展” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "法律",
+    "pinyin": "fǎlǜ",
+    "english": "law; statute",
+    "burmese": "ဥပဒေ",
+    "level": 4,
+    "example": "请用“法律”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fǎlǜ” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “法律” to make a sentence.",
+    "exampleBurmese": "“法律” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“法律”造一个句子。",
+        "pinyin": "Qǐng yòng “fǎlǜ” zào yí ge jùzi.",
+        "english": "Please use “法律” to make a sentence.",
+        "burmese": "“法律” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“法律”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fǎlǜ” shì shénme yìsi ma?",
+        "english": "Do you know what “法律” means?",
+        "burmese": "“法律” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "翻译",
+    "pinyin": "fānyì",
+    "english": "translate; translation; interpret",
+    "burmese": "ဘာသာပြန်သည်; ဘာသာပြန်ခြင်း",
+    "level": 4,
+    "example": "请用“翻译”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fānyì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “翻译” to make a sentence.",
+    "exampleBurmese": "“翻译” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“翻译”造一个句子。",
+        "pinyin": "Qǐng yòng “fānyì” zào yí ge jùzi.",
+        "english": "Please use “翻译” to make a sentence.",
+        "burmese": "“翻译” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“翻译”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fānyì” shì shénme yìsi ma?",
+        "english": "Do you know what “翻译” means?",
+        "burmese": "“翻译” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "烦恼",
+    "pinyin": "fánnǎo",
+    "english": "worried; vexed",
+    "burmese": "စိတ်ညစ်သည်; စိတ်ပူပန်မှု",
+    "level": 4,
+    "example": "请用“烦恼”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fánnǎo” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “烦恼” to make a sentence.",
+    "exampleBurmese": "“烦恼” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“烦恼”造一个句子。",
+        "pinyin": "Qǐng yòng “fánnǎo” zào yí ge jùzi.",
+        "english": "Please use “烦恼” to make a sentence.",
+        "burmese": "“烦恼” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“烦恼”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fánnǎo” shì shénme yìsi ma?",
+        "english": "Do you know what “烦恼” means?",
+        "burmese": "“烦恼” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "反对",
+    "pinyin": "fǎnduì",
+    "english": "oppose; fight against",
+    "burmese": "ဆန့်ကျင်သည်",
+    "level": 4,
+    "example": "请用“反对”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fǎnduì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “反对” to make a sentence.",
+    "exampleBurmese": "“反对” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“反对”造一个句子。",
+        "pinyin": "Qǐng yòng “fǎnduì” zào yí ge jùzi.",
+        "english": "Please use “反对” to make a sentence.",
+        "burmese": "“反对” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“反对”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fǎnduì” shì shénme yìsi ma?",
+        "english": "Do you know what “反对” means?",
+        "burmese": "“反对” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "方法",
+    "pinyin": "fāngfǎ",
+    "english": "method; way; means",
+    "burmese": "နည်းလမ်း",
+    "level": 4,
+    "example": "请用“方法”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fāngfǎ” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “方法” to make a sentence.",
+    "exampleBurmese": "“方法” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“方法”造一个句子。",
+        "pinyin": "Qǐng yòng “fāngfǎ” zào yí ge jùzi.",
+        "english": "Please use “方法” to make a sentence.",
+        "burmese": "“方法” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“方法”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fāngfǎ” shì shénme yìsi ma?",
+        "english": "Do you know what “方法” means?",
+        "burmese": "“方法” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "方面",
+    "pinyin": "fāngmiàn",
+    "english": "aspect; field; side",
+    "burmese": "ဘက်; ရှုထောင့်",
+    "level": 4,
+    "example": "请用“方面”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fāngmiàn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “方面” to make a sentence.",
+    "exampleBurmese": "“方面” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“方面”造一个句子。",
+        "pinyin": "Qǐng yòng “fāngmiàn” zào yí ge jùzi.",
+        "english": "Please use “方面” to make a sentence.",
+        "burmese": "“方面” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“方面”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fāngmiàn” shì shénme yìsi ma?",
+        "english": "Do you know what “方面” means?",
+        "burmese": "“方面” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "方向",
+    "pinyin": "fāngxiàng",
+    "english": "direction; orientation",
+    "burmese": "ဦးတည်ရာ; လမ်းကြောင်း",
+    "level": 4,
+    "example": "请用“方向”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fāngxiàng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “方向” to make a sentence.",
+    "exampleBurmese": "“方向” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“方向”造一个句子。",
+        "pinyin": "Qǐng yòng “fāngxiàng” zào yí ge jùzi.",
+        "english": "Please use “方向” to make a sentence.",
+        "burmese": "“方向” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“方向”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fāngxiàng” shì shénme yìsi ma?",
+        "english": "Do you know what “方向” means?",
+        "burmese": "“方向” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "房东",
+    "pinyin": "fángdōng",
+    "english": "landlord",
+    "burmese": "အိမ်ရှင်; အိမ်ငှားပေးသူ",
+    "level": 4,
+    "example": "请用“房东”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fángdōng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “房东” to make a sentence.",
+    "exampleBurmese": "“房东” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“房东”造一个句子。",
+        "pinyin": "Qǐng yòng “fángdōng” zào yí ge jùzi.",
+        "english": "Please use “房东” to make a sentence.",
+        "burmese": "“房东” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“房东”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fángdōng” shì shénme yìsi ma?",
+        "english": "Do you know what “房东” means?",
+        "burmese": "“房东” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "放弃",
+    "pinyin": "fàngqì",
+    "english": "abandon; renounce; give up",
+    "burmese": "လက်လျှော့သည်; စွန့်လွှတ်သည်",
+    "level": 4,
+    "example": "请用“放弃”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fàngqì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “放弃” to make a sentence.",
+    "exampleBurmese": "“放弃” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“放弃”造一个句子。",
+        "pinyin": "Qǐng yòng “fàngqì” zào yí ge jùzi.",
+        "english": "Please use “放弃” to make a sentence.",
+        "burmese": "“放弃” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“放弃”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fàngqì” shì shénme yìsi ma?",
+        "english": "Do you know what “放弃” means?",
+        "burmese": "“放弃” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "放暑假",
+    "pinyin": "fàng shǔjià",
+    "english": "have summer vacation",
+    "burmese": "နွေရာသီကျောင်းပိတ်ရက် ရသည်",
+    "level": 4,
+    "example": "请用“放暑假”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fàng shǔjià” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “放暑假” to make a sentence.",
+    "exampleBurmese": "“放暑假” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“放暑假”造一个句子。",
+        "pinyin": "Qǐng yòng “fàng shǔjià” zào yí ge jùzi.",
+        "english": "Please use “放暑假” to make a sentence.",
+        "burmese": "“放暑假” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“放暑假”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fàng shǔjià” shì shénme yìsi ma?",
+        "english": "Do you know what “放暑假” means?",
+        "burmese": "“放暑假” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "放松",
+    "pinyin": "fàngsōng",
+    "english": "relax; loosen; slacken",
+    "burmese": "အနားယူသည်; စိတ်လျှော့သည်",
+    "level": 4,
+    "example": "请用“放松”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fàngsōng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “放松” to make a sentence.",
+    "exampleBurmese": "“放松” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“放松”造一个句子。",
+        "pinyin": "Qǐng yòng “fàngsōng” zào yí ge jùzi.",
+        "english": "Please use “放松” to make a sentence.",
+        "burmese": "“放松” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“放松”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fàngsōng” shì shénme yìsi ma?",
+        "english": "Do you know what “放松” means?",
+        "burmese": "“放松” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "份",
+    "pinyin": "fèn",
+    "english": "part; portion; measure word for documents, papers, jobs, etc.",
+    "burmese": "အပိုင်း; စာရွက်စာတမ်း၊ အလုပ် စသည်တို့အတွက် ရေတွက်စကားလုံး",
+    "level": 4,
+    "example": "请用“份”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fèn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “份” to make a sentence.",
+    "exampleBurmese": "“份” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“份”造一个句子。",
+        "pinyin": "Qǐng yòng “fèn” zào yí ge jùzi.",
+        "english": "Please use “份” to make a sentence.",
+        "burmese": "“份” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“份”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fèn” shì shénme yìsi ma?",
+        "english": "Do you know what “份” means?",
+        "burmese": "“份” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "丰富",
+    "pinyin": "fēngfù",
+    "english": "rich; enrich; abundant; plentiful",
+    "burmese": "ကြွယ်ဝသော; ဖြည့်ဆည်းကြွယ်ဝစေသည်",
+    "level": 4,
+    "example": "请用“丰富”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fēngfù” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “丰富” to make a sentence.",
+    "exampleBurmese": "“丰富” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“丰富”造一个句子。",
+        "pinyin": "Qǐng yòng “fēngfù” zào yí ge jùzi.",
+        "english": "Please use “丰富” to make a sentence.",
+        "burmese": "“丰富” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“丰富”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fēngfù” shì shénme yìsi ma?",
+        "english": "Do you know what “丰富” means?",
+        "burmese": "“丰富” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "否则",
+    "pinyin": "fǒuzé",
+    "english": "if not; otherwise; or else",
+    "burmese": "မဟုတ်လျှင်; သို့မဟုတ်ပါက",
+    "level": 4,
+    "example": "请用“否则”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fǒuzé” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “否则” to make a sentence.",
+    "exampleBurmese": "“否则” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“否则”造一个句子。",
+        "pinyin": "Qǐng yòng “fǒuzé” zào yí ge jùzi.",
+        "english": "Please use “否则” to make a sentence.",
+        "burmese": "“否则” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“否则”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fǒuzé” shì shénme yìsi ma?",
+        "english": "Do you know what “否则” means?",
+        "burmese": "“否则” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "符合",
+    "pinyin": "fúhé",
+    "english": "be in keeping with; in accordance with; conform",
+    "burmese": "ကိုက်ညီသည်; နှင့်အညီဖြစ်သည်",
+    "level": 4,
+    "example": "请用“符合”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fúhé” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “符合” to make a sentence.",
+    "exampleBurmese": "“符合” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“符合”造一个句子。",
+        "pinyin": "Qǐng yòng “fúhé” zào yí ge jùzi.",
+        "english": "Please use “符合” to make a sentence.",
+        "burmese": "“符合” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“符合”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fúhé” shì shénme yìsi ma?",
+        "english": "Do you know what “符合” means?",
+        "burmese": "“符合” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "父亲",
+    "pinyin": "fùqin",
+    "english": "father",
+    "burmese": "ဖခင်; အဖေ",
+    "level": 4,
+    "example": "请用“父亲”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fùqin” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “父亲” to make a sentence.",
+    "exampleBurmese": "“父亲” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“父亲”造一个句子。",
+        "pinyin": "Qǐng yòng “fùqin” zào yí ge jùzi.",
+        "english": "Please use “父亲” to make a sentence.",
+        "burmese": "“父亲” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“父亲”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fùqin” shì shénme yìsi ma?",
+        "english": "Do you know what “父亲” means?",
+        "burmese": "“父亲” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "付款",
+    "pinyin": "fùkuǎn",
+    "english": "pay; make a payment",
+    "burmese": "ငွေပေးချေသည်",
+    "level": 4,
+    "example": "请用“付款”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fùkuǎn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “付款” to make a sentence.",
+    "exampleBurmese": "“付款” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“付款”造一个句子。",
+        "pinyin": "Qǐng yòng “fùkuǎn” zào yí ge jùzi.",
+        "english": "Please use “付款” to make a sentence.",
+        "burmese": "“付款” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“付款”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fùkuǎn” shì shénme yìsi ma?",
+        "english": "Do you know what “付款” means?",
+        "burmese": "“付款” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "负责",
+    "pinyin": "fùzé",
+    "english": "be responsible for; be in charge of",
+    "burmese": "တာဝန်ယူသည်; တာဝန်ခံသည်",
+    "level": 4,
+    "example": "请用“负责”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fùzé” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “负责” to make a sentence.",
+    "exampleBurmese": "“负责” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“负责”造一个句子。",
+        "pinyin": "Qǐng yòng “fùzé” zào yí ge jùzi.",
+        "english": "Please use “负责” to make a sentence.",
+        "burmese": "“负责” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“负责”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fùzé” shì shénme yìsi ma?",
+        "english": "Do you know what “负责” means?",
+        "burmese": "“负责” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "复印",
+    "pinyin": "fùyìn",
+    "english": "photocopy; duplicate",
+    "burmese": "မိတ္တူကူးသည်",
+    "level": 4,
+    "example": "请用“复印”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fùyìn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “复印” to make a sentence.",
+    "exampleBurmese": "“复印” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“复印”造一个句子。",
+        "pinyin": "Qǐng yòng “fùyìn” zào yí ge jùzi.",
+        "english": "Please use “复印” to make a sentence.",
+        "burmese": "“复印” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“复印”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fùyìn” shì shénme yìsi ma?",
+        "english": "Do you know what “复印” means?",
+        "burmese": "“复印” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "复杂",
+    "pinyin": "fùzá",
+    "english": "complicated; complex",
+    "burmese": "ရှုပ်ထွေးသော",
+    "level": 4,
+    "example": "请用“复杂”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fùzá” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “复杂” to make a sentence.",
+    "exampleBurmese": "“复杂” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“复杂”造一个句子。",
+        "pinyin": "Qǐng yòng “fùzá” zào yí ge jùzi.",
+        "english": "Please use “复杂” to make a sentence.",
+        "burmese": "“复杂” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“复杂”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fùzá” shì shénme yìsi ma?",
+        "english": "Do you know what “复杂” means?",
+        "burmese": "“复杂” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "富",
+    "pinyin": "fù",
+    "english": "wealthy; rich",
+    "burmese": "ချမ်းသာသော; ကြွယ်ဝသော",
+    "level": 4,
+    "example": "请用“富”造一个句子。",
+    "examplePinyin": "Qǐng yòng “fù” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “富” to make a sentence.",
+    "exampleBurmese": "“富” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“富”造一个句子。",
+        "pinyin": "Qǐng yòng “fù” zào yí ge jùzi.",
+        "english": "Please use “富” to make a sentence.",
+        "burmese": "“富” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“富”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “fù” shì shénme yìsi ma?",
+        "english": "Do you know what “富” means?",
+        "burmese": "“富” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "改变",
+    "pinyin": "gǎibiàn",
+    "english": "change; alter; transform",
+    "burmese": "ပြောင်းလဲသည်; ပြုပြင်ပြောင်းလဲသည်",
+    "level": 4,
+    "example": "请用“改变”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎibiàn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “改变” to make a sentence.",
+    "exampleBurmese": "“改变” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“改变”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎibiàn” zào yí ge jùzi.",
+        "english": "Please use “改变” to make a sentence.",
+        "burmese": "“改变” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“改变”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎibiàn” shì shénme yìsi ma?",
+        "english": "Do you know what “改变” means?",
+        "burmese": "“改变” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "干杯",
+    "pinyin": "gān bēi",
+    "english": "make a toast; cheers; bottoms up",
+    "burmese": "ချီးမြှောက်သောက်သည်; ချီးယားစ်",
+    "level": 4,
+    "example": "请用“干杯”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gān bēi” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “干杯” to make a sentence.",
+    "exampleBurmese": "“干杯” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“干杯”造一个句子。",
+        "pinyin": "Qǐng yòng “gān bēi” zào yí ge jùzi.",
+        "english": "Please use “干杯” to make a sentence.",
+        "burmese": "“干杯” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“干杯”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gān bēi” shì shénme yìsi ma?",
+        "english": "Do you know what “干杯” means?",
+        "burmese": "“干杯” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "赶",
+    "pinyin": "gǎn",
+    "english": "catch up; overtake; drive away",
+    "burmese": "လိုက်မီသည်; အမီလိုက်သည်; မောင်းထုတ်သည်",
+    "level": 4,
+    "example": "请用“赶”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “赶” to make a sentence.",
+    "exampleBurmese": "“赶” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“赶”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎn” zào yí ge jùzi.",
+        "english": "Please use “赶” to make a sentence.",
+        "burmese": "“赶” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“赶”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎn” shì shénme yìsi ma?",
+        "english": "Do you know what “赶” means?",
+        "burmese": "“赶” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "敢",
+    "pinyin": "gǎn",
+    "english": "dare; have the courage to",
+    "burmese": "ရဲသည်; သတ္တိရှိသည်",
+    "level": 4,
+    "example": "请用“敢”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎn” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “敢” to make a sentence.",
+    "exampleBurmese": "“敢” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“敢”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎn” zào yí ge jùzi.",
+        "english": "Please use “敢” to make a sentence.",
+        "burmese": "“敢” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“敢”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎn” shì shénme yìsi ma?",
+        "english": "Do you know what “敢” means?",
+        "burmese": "“敢” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "感动",
+    "pinyin": "gǎndòng",
+    "english": "be moved; touch emotionally",
+    "burmese": "စိတ်ထိခိုက်ကြည်နူးသည်; စိတ်လှုပ်ရှားစေသည်",
+    "level": 4,
+    "example": "请用“感动”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎndòng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “感动” to make a sentence.",
+    "exampleBurmese": "“感动” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“感动”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎndòng” zào yí ge jùzi.",
+        "english": "Please use “感动” to make a sentence.",
+        "burmese": "“感动” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“感动”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎndòng” shì shénme yìsi ma?",
+        "english": "Do you know what “感动” means?",
+        "burmese": "“感动” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "感觉",
+    "pinyin": "gǎnjué",
+    "english": "feel; become aware of; feeling",
+    "burmese": "ခံစားသည်; ခံစားချက်",
+    "level": 4,
+    "example": "请用“感觉”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎnjué” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “感觉” to make a sentence.",
+    "exampleBurmese": "“感觉” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“感觉”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎnjué” zào yí ge jùzi.",
+        "english": "Please use “感觉” to make a sentence.",
+        "burmese": "“感觉” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“感觉”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎnjué” shì shénme yìsi ma?",
+        "english": "Do you know what “感觉” means?",
+        "burmese": "“感觉” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "感情",
+    "pinyin": "gǎnqíng",
+    "english": "feeling; emotion; sensation",
+    "burmese": "ခံစားချက်; စိတ်ခံစားမှု; သံယောဇဉ်",
+    "level": 4,
+    "example": "请用“感情”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎnqíng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “感情” to make a sentence.",
+    "exampleBurmese": "“感情” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“感情”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎnqíng” zào yí ge jùzi.",
+        "english": "Please use “感情” to make a sentence.",
+        "burmese": "“感情” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“感情”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎnqíng” shì shénme yìsi ma?",
+        "english": "Do you know what “感情” means?",
+        "burmese": "“感情” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "感谢",
+    "pinyin": "gǎnxiè",
+    "english": "thank; be grateful",
+    "burmese": "ကျေးဇူးတင်သည်",
+    "level": 4,
+    "example": "请用“感谢”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǎnxiè” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “感谢” to make a sentence.",
+    "exampleBurmese": "“感谢” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“感谢”造一个句子。",
+        "pinyin": "Qǐng yòng “gǎnxiè” zào yí ge jùzi.",
+        "english": "Please use “感谢” to make a sentence.",
+        "burmese": "“感谢” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“感谢”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǎnxiè” shì shénme yìsi ma?",
+        "english": "Do you know what “感谢” means?",
+        "burmese": "“感谢” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "干",
+    "pinyin": "gān",
+    "english": "dry; clean; to concern; shield",
+    "burmese": "ခြောက်သွေ့သည်; သန့်ရှင်းသည်",
+    "level": 4,
+    "example": "请用“干”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gān” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “干” to make a sentence.",
+    "exampleBurmese": "“干” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“干”造一个句子。",
+        "pinyin": "Qǐng yòng “gān” zào yí ge jùzi.",
+        "english": "Please use “干” to make a sentence.",
+        "burmese": "“干” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“干”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gān” shì shénme yìsi ma?",
+        "english": "Do you know what “干” means?",
+        "burmese": "“干” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "刚",
+    "pinyin": "gāng",
+    "english": "just; recently; firm",
+    "burmese": "ခုလေးတင်; မကြာသေးမီက; ခိုင်မာသော",
+    "level": 4,
+    "example": "请用“刚”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gāng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “刚” to make a sentence.",
+    "exampleBurmese": "“刚” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“刚”造一个句子。",
+        "pinyin": "Qǐng yòng “gāng” zào yí ge jùzi.",
+        "english": "Please use “刚” to make a sentence.",
+        "burmese": "“刚” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“刚”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gāng” shì shénme yìsi ma?",
+        "english": "Do you know what “刚” means?",
+        "burmese": "“刚” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "高速公路",
+    "pinyin": "gāosù gōnglù",
+    "english": "highway; expressway",
+    "burmese": "အမြန်လမ်းမကြီး",
+    "level": 4,
+    "example": "请用“高速公路”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gāosù gōnglù” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “高速公路” to make a sentence.",
+    "exampleBurmese": "“高速公路” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“高速公路”造一个句子。",
+        "pinyin": "Qǐng yòng “gāosù gōnglù” zào yí ge jùzi.",
+        "english": "Please use “高速公路” to make a sentence.",
+        "burmese": "“高速公路” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“高速公路”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gāosù gōnglù” shì shénme yìsi ma?",
+        "english": "Do you know what “高速公路” means?",
+        "burmese": "“高速公路” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "胳膊",
+    "pinyin": "gēbo",
+    "english": "arm",
+    "burmese": "လက်မောင်း",
+    "level": 4,
+    "example": "请用“胳膊”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gēbo” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “胳膊” to make a sentence.",
+    "exampleBurmese": "“胳膊” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“胳膊”造一个句子。",
+        "pinyin": "Qǐng yòng “gēbo” zào yí ge jùzi.",
+        "english": "Please use “胳膊” to make a sentence.",
+        "burmese": "“胳膊” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“胳膊”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gēbo” shì shénme yìsi ma?",
+        "english": "Do you know what “胳膊” means?",
+        "burmese": "“胳膊” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "各",
+    "pinyin": "gè",
+    "english": "each; every",
+    "burmese": "အသီးသီး; တစ်ခုစီ",
+    "level": 4,
+    "example": "请用“各”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gè” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “各” to make a sentence.",
+    "exampleBurmese": "“各” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“各”造一个句子。",
+        "pinyin": "Qǐng yòng “gè” zào yí ge jùzi.",
+        "english": "Please use “各” to make a sentence.",
+        "burmese": "“各” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“各”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gè” shì shénme yìsi ma?",
+        "english": "Do you know what “各” means?",
+        "burmese": "“各” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "工资",
+    "pinyin": "gōngzī",
+    "english": "wages; pay; earnings; salary",
+    "burmese": "လုပ်ခ; လစာ",
+    "level": 4,
+    "example": "请用“工资”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gōngzī” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “工资” to make a sentence.",
+    "exampleBurmese": "“工资” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“工资”造一个句子。",
+        "pinyin": "Qǐng yòng “gōngzī” zào yí ge jùzi.",
+        "english": "Please use “工资” to make a sentence.",
+        "burmese": "“工资” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“工资”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gōngzī” shì shénme yìsi ma?",
+        "english": "Do you know what “工资” means?",
+        "burmese": "“工资” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "公里",
+    "pinyin": "gōnglǐ",
+    "english": "kilometer",
+    "burmese": "ကီလိုမီတာ",
+    "level": 4,
+    "example": "请用“公里”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gōnglǐ” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “公里” to make a sentence.",
+    "exampleBurmese": "“公里” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“公里”造一个句子。",
+        "pinyin": "Qǐng yòng “gōnglǐ” zào yí ge jùzi.",
+        "english": "Please use “公里” to make a sentence.",
+        "burmese": "“公里” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“公里”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gōnglǐ” shì shénme yìsi ma?",
+        "english": "Do you know what “公里” means?",
+        "burmese": "“公里” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "功夫",
+    "pinyin": "gōngfu",
+    "english": "kung fu; skill; art; labor",
+    "burmese": "ကွန်ဖူး; ကျွမ်းကျင်မှု; အချိန်နှင့်အားထုတ်မှု",
+    "level": 4,
+    "example": "请用“功夫”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gōngfu” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “功夫” to make a sentence.",
+    "exampleBurmese": "“功夫” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“功夫”造一个句子。",
+        "pinyin": "Qǐng yòng “gōngfu” zào yí ge jùzi.",
+        "english": "Please use “功夫” to make a sentence.",
+        "burmese": "“功夫” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“功夫”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gōngfu” shì shénme yìsi ma?",
+        "english": "Do you know what “功夫” means?",
+        "burmese": "“功夫” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "共同",
+    "pinyin": "gòngtóng",
+    "english": "together; common; joint",
+    "burmese": "အတူတကွ; ဘုံ",
+    "level": 4,
+    "example": "请用“共同”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gòngtóng” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “共同” to make a sentence.",
+    "exampleBurmese": "“共同” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“共同”造一个句子。",
+        "pinyin": "Qǐng yòng “gòngtóng” zào yí ge jùzi.",
+        "english": "Please use “共同” to make a sentence.",
+        "burmese": "“共同” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“共同”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gòngtóng” shì shénme yìsi ma?",
+        "english": "Do you know what “共同” means?",
+        "burmese": "“共同” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "购物",
+    "pinyin": "gòuwù",
+    "english": "go shopping; buy goods",
+    "burmese": "ဈေးဝယ်သည်; ကုန်ပစ္စည်းဝယ်ယူခြင်း",
+    "level": 4,
+    "example": "请用“购物”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gòuwù” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “购物” to make a sentence.",
+    "exampleBurmese": "“购物” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“购物”造一个句子。",
+        "pinyin": "Qǐng yòng “gòuwù” zào yí ge jùzi.",
+        "english": "Please use “购物” to make a sentence.",
+        "burmese": "“购物” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“购物”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gòuwù” shì shénme yìsi ma?",
+        "english": "Do you know what “购物” means?",
+        "burmese": "“购物” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "够",
+    "pinyin": "gòu",
+    "english": "enough; to reach; be sufficient",
+    "burmese": "လုံလောက်သည်; ရောက်သည်",
+    "level": 4,
+    "example": "请用“够”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gòu” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “够” to make a sentence.",
+    "exampleBurmese": "“够” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“够”造一个句子。",
+        "pinyin": "Qǐng yòng “gòu” zào yí ge jùzi.",
+        "english": "Please use “够” to make a sentence.",
+        "burmese": "“够” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“够”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gòu” shì shénme yìsi ma?",
+        "english": "Do you know what “够” means?",
+        "burmese": "“够” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "估计",
+    "pinyin": "gūjì",
+    "english": "estimate; appraise",
+    "burmese": "ခန့်မှန်းသည်; တန်ဖိုးဖြတ်သည်",
+    "level": 4,
+    "example": "请用“估计”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gūjì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “估计” to make a sentence.",
+    "exampleBurmese": "“估计” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“估计”造一个句子。",
+        "pinyin": "Qǐng yòng “gūjì” zào yí ge jùzi.",
+        "english": "Please use “估计” to make a sentence.",
+        "burmese": "“估计” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“估计”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gūjì” shì shénme yìsi ma?",
+        "english": "Do you know what “估计” means?",
+        "burmese": "“估计” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "鼓励",
+    "pinyin": "gǔlì",
+    "english": "encourage; inspire",
+    "burmese": "အားပေးသည်; တိုက်တွန်းသည်",
+    "level": 4,
+    "example": "请用“鼓励”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gǔlì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “鼓励” to make a sentence.",
+    "exampleBurmese": "“鼓励” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“鼓励”造一个句子。",
+        "pinyin": "Qǐng yòng “gǔlì” zào yí ge jùzi.",
+        "english": "Please use “鼓励” to make a sentence.",
+        "burmese": "“鼓励” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“鼓励”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gǔlì” shì shénme yìsi ma?",
+        "english": "Do you know what “鼓励” means?",
+        "burmese": "“鼓励” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "故意",
+    "pinyin": "gùyì",
+    "english": "deliberately; intentionally; on purpose",
+    "burmese": "တမင်တကာ; ရည်ရွယ်ချက်ရှိရှိ",
+    "level": 4,
+    "example": "请用“故意”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gùyì” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “故意” to make a sentence.",
+    "exampleBurmese": "“故意” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“故意”造一个句子。",
+        "pinyin": "Qǐng yòng “gùyì” zào yí ge jùzi.",
+        "english": "Please use “故意” to make a sentence.",
+        "burmese": "“故意” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“故意”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gùyì” shì shénme yìsi ma?",
+        "english": "Do you know what “故意” means?",
+        "burmese": "“故意” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  },
+  {
+    "word": "顾客",
+    "pinyin": "gùkè",
+    "english": "customer; client",
+    "burmese": "ဖောက်သည်; ဧည့်သည်",
+    "level": 4,
+    "example": "请用“顾客”造一个句子。",
+    "examplePinyin": "Qǐng yòng “gùkè” zào yí ge jùzi.",
+    "exampleEnglish": "Please use “顾客” to make a sentence.",
+    "exampleBurmese": "“顾客” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။",
+    "examples": [
+      {
+        "chinese": "请用“顾客”造一个句子。",
+        "pinyin": "Qǐng yòng “gùkè” zào yí ge jùzi.",
+        "english": "Please use “顾客” to make a sentence.",
+        "burmese": "“顾客” ကို သုံးပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      },
+      {
+        "chinese": "你知道“顾客”是什么意思吗？",
+        "pinyin": "Nǐ zhīdào “gùkè” shì shénme yìsi ma?",
+        "english": "Do you know what “顾客” means?",
+        "burmese": "“顾客” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
+      }
+    ]
+  };
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
 const rows=document.getElementById('vocabRows');
