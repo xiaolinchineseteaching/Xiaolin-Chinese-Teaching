@@ -5907,6 +5907,982 @@ const quizBank={
     "example": "她的脸红了。",
     "level": 3
   }
+,
+  {
+    "q": "What does 而且 (érqiě) mean?",
+    "options": [
+      "moreover; in addition; as well as",
+      "spring; joyful",
+      "floor; story; multi-story building",
+      "mountain climbing; hike"
+    ],
+    "answer": 0,
+    "why": "而且 (érqiě) means moreover; in addition; as well as.",
+    "example": "他会说中文，而且会说英文。",
+    "level": 3
+  },
+  {
+    "q": "What does 菜单 (càidān) mean?",
+    "options": [
+      "dictionary",
+      "green",
+      "plate; dish; tray",
+      "menu"
+    ],
+    "answer": 3,
+    "why": "菜单 (càidān) means menu.",
+    "example": "请给我看一下菜单。",
+    "level": 3
+  },
+  {
+    "q": "What does 参加 (cānjiā) mean?",
+    "options": [
+      "horse; Kangxi radical 187",
+      "fat; plump",
+      "participate; join; take part in",
+      "intelligent; clever; smart"
+    ],
+    "answer": 2,
+    "why": "参加 (cānjiā) means participate; join; take part in.",
+    "example": "我想参加中文比赛。",
+    "level": 3
+  },
+  {
+    "q": "What does 草 (cǎo) mean?",
+    "options": [
+      "leather shoes",
+      "grass; straw; draft",
+      "clean; sweep",
+      "at once; immediately; right away"
+    ],
+    "answer": 1,
+    "why": "草 (cǎo) means grass; straw; draft.",
+    "example": "我正在学习“草”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 层 (céng) mean?",
+    "options": [
+      "measure word for layers and floors",
+      "plan; intend",
+      "satisfied; pleased",
+      "beer"
+    ],
+    "answer": 0,
+    "why": "层 (céng) means measure word for layers and floors.",
+    "example": "我正在学习“层”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 差 (chà) mean?",
+    "options": [
+      "carry; bring; take along; band; belt; ribbon",
+      "hat; cap",
+      "bottle",
+      "differ from; fall short; poor; inferior"
+    ],
+    "answer": 3,
+    "why": "差 (chà) means differ from; fall short; poor; inferior.",
+    "example": "我正在学习“差”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 超市 (chāoshì) mean?",
+    "options": [
+      "rice; meter; Kangxi radical 119",
+      "actually; in fact",
+      "supermarket",
+      "worry; feel anxious"
+    ],
+    "answer": 2,
+    "why": "超市 (chāoshì) means supermarket.",
+    "example": "我去超市买水果。",
+    "level": 3
+  },
+  {
+    "q": "What does 衬衫 (chènshān) mean?",
+    "options": [
+      "other; else",
+      "shirt; blouse",
+      "cake",
+      "bread"
+    ],
+    "answer": 1,
+    "why": "衬衫 (chènshān) means shirt; blouse.",
+    "example": "我正在学习“衬衫”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 成绩 (chéngjì) mean?",
+    "options": [
+      "achievement; results; grades",
+      "of course; naturally",
+      "clear; obvious; understand; explicit",
+      "strange; odd"
+    ],
+    "answer": 0,
+    "why": "成绩 (chéngjì) means achievement; results; grades.",
+    "example": "我正在学习“成绩”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 城市 (chéngshì) mean?",
+    "options": [
+      "earth; ground | adverbial particle",
+      "carry in your hand; take; seize; catch",
+      "ride; sit astride",
+      "city; town"
+    ],
+    "answer": 3,
+    "why": "城市 (chéngshì) means city; town.",
+    "example": "我正在学习“城市”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 迟到 (chídào) mean?",
+    "options": [
+      "grandma; paternal grandmother",
+      "take off; liftoff",
+      "arrive late",
+      "lamp; light"
+    ],
+    "answer": 2,
+    "why": "迟到 (chídào) means arrive late.",
+    "example": "我正在学习“迟到”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 除了 (chúle) mean?",
+    "options": [
+      "begin/continue an action; rise; get up",
+      "besides; except for; aside from",
+      "place; space; room; part; local; regional",
+      "south"
+    ],
+    "answer": 1,
+    "why": "除了 (chúle) means besides; except for; aside from.",
+    "example": "我正在学习“除了”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 船 (chuán) mean?",
+    "options": [
+      "boat; vessel; ship",
+      "practice; exercise",
+      "difficult; hard",
+      "clear; distinct; understand clearly"
+    ],
+    "answer": 0,
+    "why": "船 (chuán) means boat; vessel; ship.",
+    "example": "我正在学习“船”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 春 (chūn) mean?",
+    "options": [
+      "measure word for vehicles",
+      "sad; grieved; have a hard time",
+      "ask for time off; request leave",
+      "spring; joyful"
+    ],
+    "answer": 3,
+    "why": "春 (chūn) means spring; joyful.",
+    "example": "我正在学习“春”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 词典 (cídiǎn) mean?",
+    "options": [
+      "grade; school year",
+      "autumn; fall; harvest time",
+      "dictionary",
+      "chat; have a conversation"
+    ],
+    "answer": 2,
+    "why": "词典 (cídiǎn) means dictionary.",
+    "example": "我正在学习“词典”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 聪明 (cōngming) mean?",
+    "options": [
+      "skirt",
+      "intelligent; clever; smart",
+      "understand; comprehend; know; find out",
+      "young"
+    ],
+    "answer": 1,
+    "why": "聪明 (cōngming) means intelligent; clever; smart.",
+    "example": "我正在学习“聪明”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 打扫 (dǎsǎo) mean?",
+    "options": [
+      "clean; sweep",
+      "neighbor",
+      "bird; Kangxi radical 196",
+      "then; afterwards"
+    ],
+    "answer": 0,
+    "why": "打扫 (dǎsǎo) means clean; sweep.",
+    "example": "我正在学习“打扫”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 打算 (dǎsuàn) mean?",
+    "options": [
+      "study abroad",
+      "work hard; strive",
+      "warm; cordial; enthusiastic",
+      "plan; intend"
+    ],
+    "answer": 3,
+    "why": "打算 (dǎsuàn) means plan; intend.",
+    "example": "我正在学习“打算”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 带 (dài) mean?",
+    "options": [
+      "mountain climbing; hike",
+      "believe; think that",
+      "carry; bring; take along; band; belt; ribbon",
+      "floor; story; multi-story building"
+    ],
+    "answer": 2,
+    "why": "带 (dài) means carry; bring; take along; band; belt; ribbon.",
+    "example": "我正在学习“带”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 担心 (dānxīn) mean?",
+    "options": [
+      "serious; earnest; take seriously",
+      "worry; feel anxious",
+      "green",
+      "plate; dish; tray"
+    ],
+    "answer": 1,
+    "why": "担心 (dānxīn) means worry; feel anxious.",
+    "example": "我正在学习“担心”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 蛋糕 (dàngāo) mean?",
+    "options": [
+      "cake",
+      "horse; Kangxi radical 187",
+      "fat; plump",
+      "easy; likely; liable to"
+    ],
+    "answer": 0,
+    "why": "蛋糕 (dàngāo) means cake.",
+    "example": "我正在学习“蛋糕”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 当然 (dāngrán) mean?",
+    "options": [
+      "at once; immediately; right away",
+      "leather shoes",
+      "if; in the event that",
+      "of course; naturally"
+    ],
+    "answer": 3,
+    "why": "当然 (dāngrán) means of course; naturally.",
+    "example": "我正在学习“当然”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 地 (dì, de) mean?",
+    "options": [
+      "beer",
+      "umbrella; parasol",
+      "earth; ground | adverbial particle",
+      "satisfied; pleased"
+    ],
+    "answer": 2,
+    "why": "地 (dì, de) means earth; ground | adverbial particle.",
+    "example": "我正在学习“地”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 灯 (dēng) mean?",
+    "options": [
+      "go online; surf the web",
+      "lamp; light",
+      "hat; cap",
+      "bottle"
+    ],
+    "answer": 1,
+    "why": "灯 (dēng) means lamp; light.",
+    "example": "我正在学习“灯”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 地方 (dìfang) mean?",
+    "options": [
+      "place; space; room; part; local; regional",
+      "rice; meter; Kangxi radical 119",
+      "actually; in fact",
+      "angry; mad"
+    ],
+    "answer": 0,
+    "why": "地方 (dìfang) means place; space; room; part; local; regional.",
+    "example": "我正在学习“地方”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 练习 (liànxí) mean?",
+    "options": [
+      "bread",
+      "other; else",
+      "sound; voice",
+      "practice; exercise"
+    ],
+    "answer": 3,
+    "why": "练习 (liànxí) means practice; exercise.",
+    "example": "我每天练习说中文。",
+    "level": 3
+  },
+  {
+    "q": "What does 辆 (liàng) mean?",
+    "options": [
+      "strange; odd",
+      "moreover; in addition; as well as",
+      "measure word for vehicles",
+      "clear; obvious; understand; explicit"
+    ],
+    "answer": 2,
+    "why": "辆 (liàng) means measure word for vehicles.",
+    "example": "我正在学习“辆”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 聊天 (liáotiān) mean?",
+    "options": [
+      "menu",
+      "chat; have a conversation",
+      "carry in your hand; take; seize; catch",
+      "ride; sit astride"
+    ],
+    "answer": 1,
+    "why": "聊天 (liáotiān) means chat; have a conversation.",
+    "example": "我喜欢和朋友聊天。",
+    "level": 3
+  },
+  {
+    "q": "What does 了解 (liǎojiě) mean?",
+    "options": [
+      "understand; comprehend; know; find out",
+      "grandma; paternal grandmother",
+      "take off; liftoff",
+      "participate; join; take part in"
+    ],
+    "answer": 0,
+    "why": "了解 (liǎojiě) means understand; comprehend; know; find out.",
+    "example": "我想了解中国文化。",
+    "level": 3
+  },
+  {
+    "q": "What does 邻居 (línjū) mean?",
+    "options": [
+      "south",
+      "begin/continue an action; rise; get up",
+      "grass; straw; draft",
+      "neighbor"
+    ],
+    "answer": 3,
+    "why": "邻居 (línjū) means neighbor.",
+    "example": "我的邻居很友好。",
+    "level": 3
+  },
+  {
+    "q": "What does 留学 (liúxué) mean?",
+    "options": [
+      "clear; distinct; understand clearly",
+      "measure word for layers and floors",
+      "study abroad",
+      "difficult; hard"
+    ],
+    "answer": 2,
+    "why": "留学 (liúxué) means study abroad.",
+    "example": "我正在学习“留学”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 楼 (lóu) mean?",
+    "options": [
+      "differ from; fall short; poor; inferior",
+      "floor; story; multi-story building",
+      "sad; grieved; have a hard time",
+      "ask for time off; request leave"
+    ],
+    "answer": 1,
+    "why": "楼 (lóu) means floor; story; multi-story building.",
+    "example": "我正在学习“楼”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 绿 (lǜ) mean?",
+    "options": [
+      "green",
+      "grade; school year",
+      "autumn; fall; harvest time",
+      "supermarket"
+    ],
+    "answer": 0,
+    "why": "绿 (lǜ) means green.",
+    "example": "我正在学习“绿”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 马 (mǎ) mean?",
+    "options": [
+      "young",
+      "skirt",
+      "shirt; blouse",
+      "horse; Kangxi radical 187"
+    ],
+    "answer": 3,
+    "why": "马 (mǎ) means horse; Kangxi radical 187.",
+    "example": "我正在学习“马”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 马上 (mǎshàng) mean?",
+    "options": [
+      "then; afterwards",
+      "achievement; results; grades",
+      "at once; immediately; right away",
+      "bird; Kangxi radical 196"
+    ],
+    "answer": 2,
+    "why": "马上 (mǎshàng) means at once; immediately; right away.",
+    "example": "我马上回来。",
+    "level": 3
+  },
+  {
+    "q": "What does 满意 (mǎnyì) mean?",
+    "options": [
+      "city; town",
+      "satisfied; pleased",
+      "work hard; strive",
+      "warm; cordial; enthusiastic"
+    ],
+    "answer": 1,
+    "why": "满意 (mǎnyì) means satisfied; pleased.",
+    "example": "我正在学习“满意”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 帽子 (màozi) mean?",
+    "options": [
+      "hat; cap",
+      "mountain climbing; hike",
+      "believe; think that",
+      "arrive late"
+    ],
+    "answer": 0,
+    "why": "帽子 (màozi) means hat; cap.",
+    "example": "我正在学习“帽子”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 米 (mǐ) mean?",
+    "options": [
+      "plate; dish; tray",
+      "serious; earnest; take seriously",
+      "besides; except for; aside from",
+      "rice; meter; Kangxi radical 119"
+    ],
+    "answer": 3,
+    "why": "米 (mǐ) means rice; meter; Kangxi radical 119.",
+    "example": "我正在学习“米”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 面包 (miànbāo) mean?",
+    "options": [
+      "easy; likely; liable to",
+      "boat; vessel; ship",
+      "bread",
+      "fat; plump"
+    ],
+    "answer": 2,
+    "why": "面包 (miànbāo) means bread.",
+    "example": "我正在学习“面包”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 明白 (míngbai) mean?",
+    "options": [
+      "spring; joyful",
+      "clear; obvious; understand; explicit",
+      "leather shoes",
+      "if; in the event that"
+    ],
+    "answer": 1,
+    "why": "明白 (míngbai) means clear; obvious; understand; explicit.",
+    "example": "我明白你的意思了。",
+    "level": 3
+  },
+  {
+    "q": "What does 拿 (ná) mean?",
+    "options": [
+      "carry in your hand; take; seize; catch",
+      "beer",
+      "umbrella; parasol",
+      "dictionary"
+    ],
+    "answer": 0,
+    "why": "拿 (ná) means carry in your hand; take; seize; catch.",
+    "example": "我正在学习“拿”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 奶奶 (nǎinai) mean?",
+    "options": [
+      "bottle",
+      "go online; surf the web",
+      "intelligent; clever; smart",
+      "grandma; paternal grandmother"
+    ],
+    "answer": 3,
+    "why": "奶奶 (nǎinai) means grandma; paternal grandmother.",
+    "example": "我正在学习“奶奶”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 南 (nán) mean?",
+    "options": [
+      "angry; mad",
+      "clean; sweep",
+      "south",
+      "actually; in fact"
+    ],
+    "answer": 2,
+    "why": "南 (nán) means south.",
+    "example": "我正在学习“南”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 难 (nán) mean?",
+    "options": [
+      "plan; intend",
+      "difficult; hard",
+      "other; else",
+      "sound; voice"
+    ],
+    "answer": 1,
+    "why": "难 (nán) means difficult; hard.",
+    "example": "我正在学习“难”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 难过 (nánguò) mean?",
+    "options": [
+      "sad; grieved; have a hard time",
+      "strange; odd",
+      "moreover; in addition; as well as",
+      "carry; bring; take along; band; belt; ribbon"
+    ],
+    "answer": 0,
+    "why": "难过 (nánguò) means sad; grieved; have a hard time.",
+    "example": "我正在学习“难过”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 年级 (niánjí) mean?",
+    "options": [
+      "ride; sit astride",
+      "menu",
+      "worry; feel anxious",
+      "grade; school year"
+    ],
+    "answer": 3,
+    "why": "年级 (niánjí) means grade; school year.",
+    "example": "我正在学习“年级”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 年轻 (niánqīng) mean?",
+    "options": [
+      "participate; join; take part in",
+      "cake",
+      "young",
+      "take off; liftoff"
+    ],
+    "answer": 2,
+    "why": "年轻 (niánqīng) means young.",
+    "example": "我正在学习“年轻”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 鸟 (niǎo) mean?",
+    "options": [
+      "of course; naturally",
+      "bird; Kangxi radical 196",
+      "begin/continue an action; rise; get up",
+      "grass; straw; draft"
+    ],
+    "answer": 1,
+    "why": "鸟 (niǎo) means bird; Kangxi radical 196.",
+    "example": "我正在学习“鸟”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 努力 (nǔlì) mean?",
+    "options": [
+      "work hard; strive",
+      "clear; distinct; understand clearly",
+      "measure word for layers and floors",
+      "earth; ground | adverbial particle"
+    ],
+    "answer": 0,
+    "why": "努力 (nǔlì) means work hard; strive.",
+    "example": "我正在学习“努力”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 爬山 (páshān) mean?",
+    "options": [
+      "ask for time off; request leave",
+      "differ from; fall short; poor; inferior",
+      "lamp; light",
+      "mountain climbing; hike"
+    ],
+    "answer": 3,
+    "why": "爬山 (páshān) means mountain climbing; hike.",
+    "example": "我正在学习“爬山”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 盘子 (pánzi) mean?",
+    "options": [
+      "supermarket",
+      "place; space; room; part; local; regional",
+      "plate; dish; tray",
+      "autumn; fall; harvest time"
+    ],
+    "answer": 2,
+    "why": "盘子 (pánzi) means plate; dish; tray.",
+    "example": "我正在学习“盘子”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 胖 (pàng) mean?",
+    "options": [
+      "practice; exercise",
+      "fat; plump",
+      "skirt",
+      "shirt; blouse"
+    ],
+    "answer": 1,
+    "why": "胖 (pàng) means fat; plump.",
+    "example": "我正在学习“胖”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 皮鞋 (píxié) mean?",
+    "options": [
+      "leather shoes",
+      "then; afterwards",
+      "achievement; results; grades",
+      "measure word for vehicles"
+    ],
+    "answer": 0,
+    "why": "皮鞋 (píxié) means leather shoes.",
+    "example": "我正在学习“皮鞋”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 啤酒 (píjiǔ) mean?",
+    "options": [
+      "warm; cordial; enthusiastic",
+      "city; town",
+      "chat; have a conversation",
+      "beer"
+    ],
+    "answer": 3,
+    "why": "啤酒 (píjiǔ) means beer.",
+    "example": "我正在学习“啤酒”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 瓶子 (píngzi) mean?",
+    "options": [
+      "arrive late",
+      "understand; comprehend; know; find out",
+      "bottle",
+      "believe; think that"
+    ],
+    "answer": 2,
+    "why": "瓶子 (píngzi) means bottle.",
+    "example": "我正在学习“瓶子”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 其实 (qíshí) mean?",
+    "options": [
+      "neighbor",
+      "actually; in fact",
+      "serious; earnest; take seriously",
+      "besides; except for; aside from"
+    ],
+    "answer": 1,
+    "why": "其实 (qíshí) means actually; in fact.",
+    "example": "我正在学习“其实”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 其他 (qítā) mean?",
+    "options": [
+      "other; else",
+      "easy; likely; liable to",
+      "boat; vessel; ship",
+      "study abroad"
+    ],
+    "answer": 0,
+    "why": "其他 (qítā) means other; else.",
+    "example": "我正在学习“其他”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 奇怪 (qíguài) mean?",
+    "options": [
+      "if; in the event that",
+      "spring; joyful",
+      "floor; story; multi-story building",
+      "strange; odd"
+    ],
+    "answer": 3,
+    "why": "奇怪 (qíguài) means strange; odd.",
+    "example": "我正在学习“奇怪”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 骑 (qí) mean?",
+    "options": [
+      "dictionary",
+      "green",
+      "ride; sit astride",
+      "umbrella; parasol"
+    ],
+    "answer": 2,
+    "why": "骑 (qí) means ride; sit astride.",
+    "example": "我正在学习“骑”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 起飞 (qǐfēi) mean?",
+    "options": [
+      "horse; Kangxi radical 187",
+      "take off; liftoff",
+      "go online; surf the web",
+      "intelligent; clever; smart"
+    ],
+    "answer": 1,
+    "why": "起飞 (qǐfēi) means take off; liftoff.",
+    "example": "我正在学习“起飞”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 起来 (qǐlai) mean?",
+    "options": [
+      "begin/continue an action; rise; get up",
+      "angry; mad",
+      "clean; sweep",
+      "at once; immediately; right away"
+    ],
+    "answer": 0,
+    "why": "起来 (qǐlai) means begin/continue an action; rise; get up.",
+    "example": "我正在学习“起来”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 清楚 (qīngchu) mean?",
+    "options": [
+      "sound; voice",
+      "plan; intend",
+      "satisfied; pleased",
+      "clear; distinct; understand clearly"
+    ],
+    "answer": 3,
+    "why": "清楚 (qīngchu) means clear; distinct; understand clearly.",
+    "example": "我正在学习“清楚”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 请假 (qǐngjià) mean?",
+    "options": [
+      "carry; bring; take along; band; belt; ribbon",
+      "hat; cap",
+      "ask for time off; request leave",
+      "moreover; in addition; as well as"
+    ],
+    "answer": 2,
+    "why": "请假 (qǐngjià) means ask for time off; request leave.",
+    "example": "我正在学习“请假”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 秋 (qiū) mean?",
+    "options": [
+      "rice; meter; Kangxi radical 119",
+      "autumn; fall; harvest time",
+      "menu",
+      "worry; feel anxious"
+    ],
+    "answer": 1,
+    "why": "秋 (qiū) means autumn; fall; harvest time.",
+    "example": "我正在学习“秋”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 裙子 (qúnzi) mean?",
+    "options": [
+      "skirt",
+      "participate; join; take part in",
+      "cake",
+      "bread"
+    ],
+    "answer": 0,
+    "why": "裙子 (qúnzi) means skirt.",
+    "example": "我正在学习“裙子”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 然后 (ránhòu) mean?",
+    "options": [
+      "grass; straw; draft",
+      "of course; naturally",
+      "clear; obvious; understand; explicit",
+      "then; afterwards"
+    ],
+    "answer": 3,
+    "why": "然后 (ránhòu) means then; afterwards.",
+    "example": "我正在学习“然后”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 热情 (rèqíng) mean?",
+    "options": [
+      "earth; ground | adverbial particle",
+      "carry in your hand; take; seize; catch",
+      "warm; cordial; enthusiastic",
+      "measure word for layers and floors"
+    ],
+    "answer": 2,
+    "why": "热情 (rèqíng) means warm; cordial; enthusiastic.",
+    "example": "我正在学习“热情”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 认为 (rènwéi) mean?",
+    "options": [
+      "grandma; paternal grandmother",
+      "believe; think that",
+      "differ from; fall short; poor; inferior",
+      "lamp; light"
+    ],
+    "answer": 1,
+    "why": "认为 (rènwéi) means believe; think that.",
+    "example": "我正在学习“认为”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 认真 (rènzhēn) mean?",
+    "options": [
+      "serious; earnest; take seriously",
+      "supermarket",
+      "place; space; room; part; local; regional",
+      "south"
+    ],
+    "answer": 0,
+    "why": "认真 (rènzhēn) means serious; earnest; take seriously.",
+    "example": "我正在学习“认真”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 容易 (róngyì) mean?",
+    "options": [
+      "shirt; blouse",
+      "practice; exercise",
+      "difficult; hard",
+      "easy; likely; liable to"
+    ],
+    "answer": 3,
+    "why": "容易 (róngyì) means easy; likely; liable to.",
+    "example": "我正在学习“容易”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 如果 (rúguǒ) mean?",
+    "options": [
+      "measure word for vehicles",
+      "sad; grieved; have a hard time",
+      "if; in the event that",
+      "achievement; results; grades"
+    ],
+    "answer": 2,
+    "why": "如果 (rúguǒ) means if; in the event that.",
+    "example": "如果明天下雨，我们就在家。",
+    "level": 3
+  },
+  {
+    "q": "What does 伞 (sǎn) mean?",
+    "options": [
+      "grade; school year",
+      "umbrella; parasol",
+      "city; town",
+      "chat; have a conversation"
+    ],
+    "answer": 1,
+    "why": "伞 (sǎn) means umbrella; parasol.",
+    "example": "我正在学习“伞”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 上网 (shàngwǎng) mean?",
+    "options": [
+      "go online; surf the web",
+      "arrive late",
+      "understand; comprehend; know; find out",
+      "young"
+    ],
+    "answer": 0,
+    "why": "上网 (shàngwǎng) means go online; surf the web.",
+    "example": "我正在学习“上网”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 生气 (shēngqì) mean?",
+    "options": [
+      "besides; except for; aside from",
+      "neighbor",
+      "bird; Kangxi radical 196",
+      "angry; mad"
+    ],
+    "answer": 3,
+    "why": "生气 (shēngqì) means angry; mad.",
+    "example": "我正在学习“生气”这个词。",
+    "level": 3
+  },
+  {
+    "q": "What does 声音 (shēngyīn) mean?",
+    "options": [
+      "study abroad",
+      "work hard; strive",
+      "sound; voice",
+      "boat; vessel; ship"
+    ],
+    "answer": 2,
+    "why": "声音 (shēngyīn) means sound; voice.",
+    "example": "我正在学习“声音”这个词。",
+    "level": 3
+  }
 ],
   "tf": [
     {
@@ -8638,6 +9614,457 @@ const quizBank={
     "why": "脸 means face, not check; examine; inspect.",
     "level": 3
   }
+,
+  {
+    "q": "“而且” (érqiě) means “moreover; in addition; as well as”.",
+    "answer": 0,
+    "why": "而且 means moreover; in addition; as well as.",
+    "level": 3
+  },
+  {
+    "q": "“菜单” (càidān) means “cake”.",
+    "answer": 1,
+    "why": "菜单 means menu, not cake.",
+    "level": 3
+  },
+  {
+    "q": "“参加” (cānjiā) means “participate; join; take part in”.",
+    "answer": 0,
+    "why": "参加 means participate; join; take part in.",
+    "level": 3
+  },
+  {
+    "q": "“草” (cǎo) means “earth; ground | adverbial particle”.",
+    "answer": 1,
+    "why": "草 means grass; straw; draft, not earth; ground | adverbial particle.",
+    "level": 3
+  },
+  {
+    "q": "“层” (céng) means “measure word for layers and floors”.",
+    "answer": 0,
+    "why": "层 means measure word for layers and floors.",
+    "level": 3
+  },
+  {
+    "q": "“差” (chà) means “place; space; room; part; local; regional”.",
+    "answer": 1,
+    "why": "差 means differ from; fall short; poor; inferior, not place; space; room; part; local; regional.",
+    "level": 3
+  },
+  {
+    "q": "“超市” (chāoshì) means “supermarket”.",
+    "answer": 0,
+    "why": "超市 means supermarket.",
+    "level": 3
+  },
+  {
+    "q": "“衬衫” (chènshān) means “measure word for vehicles”.",
+    "answer": 1,
+    "why": "衬衫 means shirt; blouse, not measure word for vehicles.",
+    "level": 3
+  },
+  {
+    "q": "“成绩” (chéngjì) means “achievement; results; grades”.",
+    "answer": 0,
+    "why": "成绩 means achievement; results; grades.",
+    "level": 3
+  },
+  {
+    "q": "“城市” (chéngshì) means “understand; comprehend; know; find out”.",
+    "answer": 1,
+    "why": "城市 means city; town, not understand; comprehend; know; find out.",
+    "level": 3
+  },
+  {
+    "q": "“迟到” (chídào) means “arrive late”.",
+    "answer": 0,
+    "why": "迟到 means arrive late.",
+    "level": 3
+  },
+  {
+    "q": "“除了” (chúle) means “study abroad”.",
+    "answer": 1,
+    "why": "除了 means besides; except for; aside from, not study abroad.",
+    "level": 3
+  },
+  {
+    "q": "“船” (chuán) means “boat; vessel; ship”.",
+    "answer": 0,
+    "why": "船 means boat; vessel; ship.",
+    "level": 3
+  },
+  {
+    "q": "“春” (chūn) means “green”.",
+    "answer": 1,
+    "why": "春 means spring; joyful, not green.",
+    "level": 3
+  },
+  {
+    "q": "“词典” (cídiǎn) means “dictionary”.",
+    "answer": 0,
+    "why": "词典 means dictionary.",
+    "level": 3
+  },
+  {
+    "q": "“聪明” (cōngming) means “at once; immediately; right away”.",
+    "answer": 1,
+    "why": "聪明 means intelligent; clever; smart, not at once; immediately; right away.",
+    "level": 3
+  },
+  {
+    "q": "“打扫” (dǎsǎo) means “clean; sweep”.",
+    "answer": 0,
+    "why": "打扫 means clean; sweep.",
+    "level": 3
+  },
+  {
+    "q": "“打算” (dǎsuàn) means “hat; cap”.",
+    "answer": 1,
+    "why": "打算 means plan; intend, not hat; cap.",
+    "level": 3
+  },
+  {
+    "q": "“带” (dài) means “carry; bring; take along; band; belt; ribbon”.",
+    "answer": 0,
+    "why": "带 means carry; bring; take along; band; belt; ribbon.",
+    "level": 3
+  },
+  {
+    "q": "“担心” (dānxīn) means “bread”.",
+    "answer": 1,
+    "why": "担心 means worry; feel anxious, not bread.",
+    "level": 3
+  },
+  {
+    "q": "“蛋糕” (dàngāo) means “cake”.",
+    "answer": 0,
+    "why": "蛋糕 means cake.",
+    "level": 3
+  },
+  {
+    "q": "“当然” (dāngrán) means “carry in your hand; take; seize; catch”.",
+    "answer": 1,
+    "why": "当然 means of course; naturally, not carry in your hand; take; seize; catch.",
+    "level": 3
+  },
+  {
+    "q": "“地” (dì, de) means “earth; ground | adverbial particle”.",
+    "answer": 0,
+    "why": "地 means earth; ground | adverbial particle.",
+    "level": 3
+  },
+  {
+    "q": "“灯” (dēng) means “south”.",
+    "answer": 1,
+    "why": "灯 means lamp; light, not south.",
+    "level": 3
+  },
+  {
+    "q": "“地方” (dìfang) means “place; space; room; part; local; regional”.",
+    "answer": 0,
+    "why": "地方 means place; space; room; part; local; regional.",
+    "level": 3
+  },
+  {
+    "q": "“练习” (liànxí) means “sad; grieved; have a hard time”.",
+    "answer": 1,
+    "why": "练习 means practice; exercise, not sad; grieved; have a hard time.",
+    "level": 3
+  },
+  {
+    "q": "“辆” (liàng) means “measure word for vehicles”.",
+    "answer": 0,
+    "why": "辆 means measure word for vehicles.",
+    "level": 3
+  },
+  {
+    "q": "“聊天” (liáotiān) means “young”.",
+    "answer": 1,
+    "why": "聊天 means chat; have a conversation, not young.",
+    "level": 3
+  },
+  {
+    "q": "“了解” (liǎojiě) means “understand; comprehend; know; find out”.",
+    "answer": 0,
+    "why": "了解 means understand; comprehend; know; find out.",
+    "level": 3
+  },
+  {
+    "q": "“邻居” (línjū) means “work hard; strive”.",
+    "answer": 1,
+    "why": "邻居 means neighbor, not work hard; strive.",
+    "level": 3
+  },
+  {
+    "q": "“留学” (liúxué) means “study abroad”.",
+    "answer": 0,
+    "why": "留学 means study abroad.",
+    "level": 3
+  },
+  {
+    "q": "“楼” (lóu) means “plate; dish; tray”.",
+    "answer": 1,
+    "why": "楼 means floor; story; multi-story building, not plate; dish; tray.",
+    "level": 3
+  },
+  {
+    "q": "“绿” (lǜ) means “green”.",
+    "answer": 0,
+    "why": "绿 means green.",
+    "level": 3
+  },
+  {
+    "q": "“马” (mǎ) means “leather shoes”.",
+    "answer": 1,
+    "why": "马 means horse; Kangxi radical 187, not leather shoes.",
+    "level": 3
+  },
+  {
+    "q": "“马上” (mǎshàng) means “at once; immediately; right away”.",
+    "answer": 0,
+    "why": "马上 means at once; immediately; right away.",
+    "level": 3
+  },
+  {
+    "q": "“满意” (mǎnyì) means “bottle”.",
+    "answer": 1,
+    "why": "满意 means satisfied; pleased, not bottle.",
+    "level": 3
+  },
+  {
+    "q": "“帽子” (màozi) means “hat; cap”.",
+    "answer": 0,
+    "why": "帽子 means hat; cap.",
+    "level": 3
+  },
+  {
+    "q": "“米” (mǐ) means “other; else”.",
+    "answer": 1,
+    "why": "米 means rice; meter; Kangxi radical 119, not other; else.",
+    "level": 3
+  },
+  {
+    "q": "“面包” (miànbāo) means “bread”.",
+    "answer": 0,
+    "why": "面包 means bread.",
+    "level": 3
+  },
+  {
+    "q": "“明白” (míngbai) means “ride; sit astride”.",
+    "answer": 1,
+    "why": "明白 means clear; obvious; understand; explicit, not ride; sit astride.",
+    "level": 3
+  },
+  {
+    "q": "“拿” (ná) means “carry in your hand; take; seize; catch”.",
+    "answer": 0,
+    "why": "拿 means carry in your hand; take; seize; catch.",
+    "level": 3
+  },
+  {
+    "q": "“奶奶” (nǎinai) means “begin/continue an action; rise; get up”.",
+    "answer": 1,
+    "why": "奶奶 means grandma; paternal grandmother, not begin/continue an action; rise; get up.",
+    "level": 3
+  },
+  {
+    "q": "“南” (nán) means “south”.",
+    "answer": 0,
+    "why": "南 means south.",
+    "level": 3
+  },
+  {
+    "q": "“难” (nán) means “ask for time off; request leave”.",
+    "answer": 1,
+    "why": "难 means difficult; hard, not ask for time off; request leave.",
+    "level": 3
+  },
+  {
+    "q": "“难过” (nánguò) means “sad; grieved; have a hard time”.",
+    "answer": 0,
+    "why": "难过 means sad; grieved; have a hard time.",
+    "level": 3
+  },
+  {
+    "q": "“年级” (niánjí) means “skirt”.",
+    "answer": 1,
+    "why": "年级 means grade; school year, not skirt.",
+    "level": 3
+  },
+  {
+    "q": "“年轻” (niánqīng) means “young”.",
+    "answer": 0,
+    "why": "年轻 means young.",
+    "level": 3
+  },
+  {
+    "q": "“鸟” (niǎo) means “warm; cordial; enthusiastic”.",
+    "answer": 1,
+    "why": "鸟 means bird; Kangxi radical 196, not warm; cordial; enthusiastic.",
+    "level": 3
+  },
+  {
+    "q": "“努力” (nǔlì) means “work hard; strive”.",
+    "answer": 0,
+    "why": "努力 means work hard; strive.",
+    "level": 3
+  },
+  {
+    "q": "“爬山” (páshān) means “serious; earnest; take seriously”.",
+    "answer": 1,
+    "why": "爬山 means mountain climbing; hike, not serious; earnest; take seriously.",
+    "level": 3
+  },
+  {
+    "q": "“盘子” (pánzi) means “plate; dish; tray”.",
+    "answer": 0,
+    "why": "盘子 means plate; dish; tray.",
+    "level": 3
+  },
+  {
+    "q": "“胖” (pàng) means “if; in the event that”.",
+    "answer": 1,
+    "why": "胖 means fat; plump, not if; in the event that.",
+    "level": 3
+  },
+  {
+    "q": "“皮鞋” (píxié) means “leather shoes”.",
+    "answer": 0,
+    "why": "皮鞋 means leather shoes.",
+    "level": 3
+  },
+  {
+    "q": "“啤酒” (píjiǔ) means “go online; surf the web”.",
+    "answer": 1,
+    "why": "啤酒 means beer, not go online; surf the web.",
+    "level": 3
+  },
+  {
+    "q": "“瓶子” (píngzi) means “bottle”.",
+    "answer": 0,
+    "why": "瓶子 means bottle.",
+    "level": 3
+  },
+  {
+    "q": "“其实” (qíshí) means “sound; voice”.",
+    "answer": 1,
+    "why": "其实 means actually; in fact, not sound; voice.",
+    "level": 3
+  },
+  {
+    "q": "“其他” (qítā) means “other; else”.",
+    "answer": 0,
+    "why": "其他 means other; else.",
+    "level": 3
+  },
+  {
+    "q": "“奇怪” (qíguài) means “menu”.",
+    "answer": 1,
+    "why": "奇怪 means strange; odd, not menu.",
+    "level": 3
+  },
+  {
+    "q": "“骑” (qí) means “ride; sit astride”.",
+    "answer": 0,
+    "why": "骑 means ride; sit astride.",
+    "level": 3
+  },
+  {
+    "q": "“起飞” (qǐfēi) means “grass; straw; draft”.",
+    "answer": 1,
+    "why": "起飞 means take off; liftoff, not grass; straw; draft.",
+    "level": 3
+  },
+  {
+    "q": "“起来” (qǐlai) means “begin/continue an action; rise; get up”.",
+    "answer": 0,
+    "why": "起来 means begin/continue an action; rise; get up.",
+    "level": 3
+  },
+  {
+    "q": "“清楚” (qīngchu) means “differ from; fall short; poor; inferior”.",
+    "answer": 1,
+    "why": "清楚 means clear; distinct; understand clearly, not differ from; fall short; poor; inferior.",
+    "level": 3
+  },
+  {
+    "q": "“请假” (qǐngjià) means “ask for time off; request leave”.",
+    "answer": 0,
+    "why": "请假 means ask for time off; request leave.",
+    "level": 3
+  },
+  {
+    "q": "“秋” (qiū) means “shirt; blouse”.",
+    "answer": 1,
+    "why": "秋 means autumn; fall; harvest time, not shirt; blouse.",
+    "level": 3
+  },
+  {
+    "q": "“裙子” (qúnzi) means “skirt”.",
+    "answer": 0,
+    "why": "裙子 means skirt.",
+    "level": 3
+  },
+  {
+    "q": "“然后” (ránhòu) means “city; town”.",
+    "answer": 1,
+    "why": "然后 means then; afterwards, not city; town.",
+    "level": 3
+  },
+  {
+    "q": "“热情” (rèqíng) means “warm; cordial; enthusiastic”.",
+    "answer": 0,
+    "why": "热情 means warm; cordial; enthusiastic.",
+    "level": 3
+  },
+  {
+    "q": "“认为” (rènwéi) means “besides; except for; aside from”.",
+    "answer": 1,
+    "why": "认为 means believe; think that, not besides; except for; aside from.",
+    "level": 3
+  },
+  {
+    "q": "“认真” (rènzhēn) means “serious; earnest; take seriously”.",
+    "answer": 0,
+    "why": "认真 means serious; earnest; take seriously.",
+    "level": 3
+  },
+  {
+    "q": "“容易” (róngyì) means “spring; joyful”.",
+    "answer": 1,
+    "why": "容易 means easy; likely; liable to, not spring; joyful.",
+    "level": 3
+  },
+  {
+    "q": "“如果” (rúguǒ) means “if; in the event that”.",
+    "answer": 0,
+    "why": "如果 means if; in the event that.",
+    "level": 3
+  },
+  {
+    "q": "“伞” (sǎn) means “intelligent; clever; smart”.",
+    "answer": 1,
+    "why": "伞 means umbrella; parasol, not intelligent; clever; smart.",
+    "level": 3
+  },
+  {
+    "q": "“上网” (shàngwǎng) means “go online; surf the web”.",
+    "answer": 0,
+    "why": "上网 means go online; surf the web.",
+    "level": 3
+  },
+  {
+    "q": "“生气” (shēngqì) means “plan; intend”.",
+    "answer": 1,
+    "why": "生气 means angry; mad, not plan; intend.",
+    "level": 3
+  },
+  {
+    "q": "“声音” (shēngyīn) means “sound; voice”.",
+    "answer": 0,
+    "why": "声音 means sound; voice.",
+    "level": 3
+  }
 ],
   "matching": [
     {
@@ -11241,6 +12668,397 @@ const quizBank={
       ]
     ],
     "why": "老 = old; aged; tough; often; Kangxi radical 125; 离开 = leave; depart; 礼物 = gift; present; 历史 = history; 脸 = face.",
+    "level": 3
+  }
+,
+  {
+    "pairs": [
+      [
+        "而且",
+        "moreover; in addition; as well as"
+      ],
+      [
+        "菜单",
+        "menu"
+      ],
+      [
+        "参加",
+        "participate; join; take part in"
+      ],
+      [
+        "草",
+        "grass; straw; draft"
+      ],
+      [
+        "层",
+        "measure word for layers and floors"
+      ]
+    ],
+    "why": "而且 = moreover; in addition; as well as; 菜单 = menu; 参加 = participate; join; take part in; 草 = grass; straw; draft; 层 = measure word for layers and floors.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "差",
+        "differ from; fall short; poor; inferior"
+      ],
+      [
+        "超市",
+        "supermarket"
+      ],
+      [
+        "衬衫",
+        "shirt; blouse"
+      ],
+      [
+        "成绩",
+        "achievement; results; grades"
+      ],
+      [
+        "城市",
+        "city; town"
+      ]
+    ],
+    "why": "差 = differ from; fall short; poor; inferior; 超市 = supermarket; 衬衫 = shirt; blouse; 成绩 = achievement; results; grades; 城市 = city; town.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "迟到",
+        "arrive late"
+      ],
+      [
+        "除了",
+        "besides; except for; aside from"
+      ],
+      [
+        "船",
+        "boat; vessel; ship"
+      ],
+      [
+        "春",
+        "spring; joyful"
+      ],
+      [
+        "词典",
+        "dictionary"
+      ]
+    ],
+    "why": "迟到 = arrive late; 除了 = besides; except for; aside from; 船 = boat; vessel; ship; 春 = spring; joyful; 词典 = dictionary.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "聪明",
+        "intelligent; clever; smart"
+      ],
+      [
+        "打扫",
+        "clean; sweep"
+      ],
+      [
+        "打算",
+        "plan; intend"
+      ],
+      [
+        "带",
+        "carry; bring; take along; band; belt; ribbon"
+      ],
+      [
+        "担心",
+        "worry; feel anxious"
+      ]
+    ],
+    "why": "聪明 = intelligent; clever; smart; 打扫 = clean; sweep; 打算 = plan; intend; 带 = carry; bring; take along; band; belt; ribbon; 担心 = worry; feel anxious.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "蛋糕",
+        "cake"
+      ],
+      [
+        "当然",
+        "of course; naturally"
+      ],
+      [
+        "地",
+        "earth; ground | adverbial particle"
+      ],
+      [
+        "灯",
+        "lamp; light"
+      ],
+      [
+        "地方",
+        "place; space; room; part; local; regional"
+      ]
+    ],
+    "why": "蛋糕 = cake; 当然 = of course; naturally; 地 = earth; ground | adverbial particle; 灯 = lamp; light; 地方 = place; space; room; part; local; regional.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "练习",
+        "practice; exercise"
+      ],
+      [
+        "辆",
+        "measure word for vehicles"
+      ],
+      [
+        "聊天",
+        "chat; have a conversation"
+      ],
+      [
+        "了解",
+        "understand; comprehend; know; find out"
+      ],
+      [
+        "邻居",
+        "neighbor"
+      ]
+    ],
+    "why": "练习 = practice; exercise; 辆 = measure word for vehicles; 聊天 = chat; have a conversation; 了解 = understand; comprehend; know; find out; 邻居 = neighbor.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "留学",
+        "study abroad"
+      ],
+      [
+        "楼",
+        "floor; story; multi-story building"
+      ],
+      [
+        "绿",
+        "green"
+      ],
+      [
+        "马",
+        "horse; Kangxi radical 187"
+      ],
+      [
+        "马上",
+        "at once; immediately; right away"
+      ]
+    ],
+    "why": "留学 = study abroad; 楼 = floor; story; multi-story building; 绿 = green; 马 = horse; Kangxi radical 187; 马上 = at once; immediately; right away.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "满意",
+        "satisfied; pleased"
+      ],
+      [
+        "帽子",
+        "hat; cap"
+      ],
+      [
+        "米",
+        "rice; meter; Kangxi radical 119"
+      ],
+      [
+        "面包",
+        "bread"
+      ],
+      [
+        "明白",
+        "clear; obvious; understand; explicit"
+      ]
+    ],
+    "why": "满意 = satisfied; pleased; 帽子 = hat; cap; 米 = rice; meter; Kangxi radical 119; 面包 = bread; 明白 = clear; obvious; understand; explicit.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "拿",
+        "carry in your hand; take; seize; catch"
+      ],
+      [
+        "奶奶",
+        "grandma; paternal grandmother"
+      ],
+      [
+        "南",
+        "south"
+      ],
+      [
+        "难",
+        "difficult; hard"
+      ],
+      [
+        "难过",
+        "sad; grieved; have a hard time"
+      ]
+    ],
+    "why": "拿 = carry in your hand; take; seize; catch; 奶奶 = grandma; paternal grandmother; 南 = south; 难 = difficult; hard; 难过 = sad; grieved; have a hard time.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "年级",
+        "grade; school year"
+      ],
+      [
+        "年轻",
+        "young"
+      ],
+      [
+        "鸟",
+        "bird; Kangxi radical 196"
+      ],
+      [
+        "努力",
+        "work hard; strive"
+      ],
+      [
+        "爬山",
+        "mountain climbing; hike"
+      ]
+    ],
+    "why": "年级 = grade; school year; 年轻 = young; 鸟 = bird; Kangxi radical 196; 努力 = work hard; strive; 爬山 = mountain climbing; hike.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "盘子",
+        "plate; dish; tray"
+      ],
+      [
+        "胖",
+        "fat; plump"
+      ],
+      [
+        "皮鞋",
+        "leather shoes"
+      ],
+      [
+        "啤酒",
+        "beer"
+      ],
+      [
+        "瓶子",
+        "bottle"
+      ]
+    ],
+    "why": "盘子 = plate; dish; tray; 胖 = fat; plump; 皮鞋 = leather shoes; 啤酒 = beer; 瓶子 = bottle.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "其实",
+        "actually; in fact"
+      ],
+      [
+        "其他",
+        "other; else"
+      ],
+      [
+        "奇怪",
+        "strange; odd"
+      ],
+      [
+        "骑",
+        "ride; sit astride"
+      ],
+      [
+        "起飞",
+        "take off; liftoff"
+      ]
+    ],
+    "why": "其实 = actually; in fact; 其他 = other; else; 奇怪 = strange; odd; 骑 = ride; sit astride; 起飞 = take off; liftoff.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "起来",
+        "begin/continue an action; rise; get up"
+      ],
+      [
+        "清楚",
+        "clear; distinct; understand clearly"
+      ],
+      [
+        "请假",
+        "ask for time off; request leave"
+      ],
+      [
+        "秋",
+        "autumn; fall; harvest time"
+      ],
+      [
+        "裙子",
+        "skirt"
+      ]
+    ],
+    "why": "起来 = begin/continue an action; rise; get up; 清楚 = clear; distinct; understand clearly; 请假 = ask for time off; request leave; 秋 = autumn; fall; harvest time; 裙子 = skirt.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "然后",
+        "then; afterwards"
+      ],
+      [
+        "热情",
+        "warm; cordial; enthusiastic"
+      ],
+      [
+        "认为",
+        "believe; think that"
+      ],
+      [
+        "认真",
+        "serious; earnest; take seriously"
+      ],
+      [
+        "容易",
+        "easy; likely; liable to"
+      ]
+    ],
+    "why": "然后 = then; afterwards; 热情 = warm; cordial; enthusiastic; 认为 = believe; think that; 认真 = serious; earnest; take seriously; 容易 = easy; likely; liable to.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "如果",
+        "if; in the event that"
+      ],
+      [
+        "伞",
+        "umbrella; parasol"
+      ],
+      [
+        "上网",
+        "go online; surf the web"
+      ],
+      [
+        "生气",
+        "angry; mad"
+      ],
+      [
+        "声音",
+        "sound; voice"
+      ]
+    ],
+    "why": "如果 = if; in the event that; 伞 = umbrella; parasol; 上网 = go online; surf the web; 生气 = angry; mad; 声音 = sound; voice.",
     "level": 3
   }
 ],
@@ -15518,6 +17336,180 @@ const quizBank={
     ],
     "answer": "这是我送给你的生日礼物。",
     "why": "This is the birthday present I’m giving you.",
+    "level": 3
+  }
+,
+  {
+    "words": [
+      "我",
+      "每天",
+      "练习",
+      "说中文",
+      "。"
+    ],
+    "answer": "我每天练习说中文。",
+    "why": "I practice speaking Chinese every day.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "想",
+      "了解",
+      "中国文化",
+      "。"
+    ],
+    "answer": "我想了解中国文化。",
+    "why": "I want to learn about Chinese culture.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我的邻居",
+      "很",
+      "友好",
+      "。"
+    ],
+    "answer": "我的邻居很友好。",
+    "why": "My neighbor is very friendly.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "马上",
+      "回来",
+      "。"
+    ],
+    "answer": "我马上回来。",
+    "why": "I'll be right back.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "明白",
+      "你的意思",
+      "了",
+      "。"
+    ],
+    "answer": "我明白你的意思了。",
+    "why": "I understand what you mean now.",
+    "level": 3
+  },
+  {
+    "words": [
+      "只要",
+      "努力",
+      "就会",
+      "进步",
+      "。"
+    ],
+    "answer": "只要努力，就会进步。",
+    "why": "As long as you work hard, you will improve.",
+    "level": 3
+  },
+  {
+    "words": [
+      "周末",
+      "我们",
+      "去爬山",
+      "吧",
+      "。"
+    ],
+    "answer": "周末我们去爬山吧。",
+    "why": "Let's go hiking this weekend.",
+    "level": 3
+  },
+  {
+    "words": [
+      "先",
+      "吃饭",
+      "然后",
+      "去看电影",
+      "。"
+    ],
+    "answer": "先吃饭，然后去看电影。",
+    "why": "Eat first, then go to see a movie.",
+    "level": 3
+  },
+  {
+    "words": [
+      "如果",
+      "明天下雨",
+      "我们",
+      "就在家",
+      "。"
+    ],
+    "answer": "如果明天下雨，我们就在家。",
+    "why": "If it rains tomorrow, we'll stay home.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "每天晚上",
+      "上网",
+      "学习中文",
+      "。"
+    ],
+    "answer": "我每天晚上上网学习中文。",
+    "why": "I go online to study Chinese every evening.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "认真",
+      "听老师",
+      "说话",
+      "。"
+    ],
+    "answer": "请认真听老师说话。",
+    "why": "Please listen carefully to the teacher.",
+    "level": 3
+  },
+  {
+    "words": [
+      "你的声音",
+      "很好听",
+      "。"
+    ],
+    "answer": "你的声音很好听。",
+    "why": "Your voice sounds very nice.",
+    "level": 3
+  },
+  {
+    "words": [
+      "飞机",
+      "十点",
+      "起飞",
+      "。"
+    ],
+    "answer": "飞机十点起飞。",
+    "why": "The plane takes off at ten.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我",
+      "对这个结果",
+      "很满意",
+      "。"
+    ],
+    "answer": "我对这个结果很满意。",
+    "why": "I am very satisfied with this result.",
+    "level": 3
+  },
+  {
+    "words": [
+      "外面",
+      "下雨了",
+      "带上伞",
+      "。"
+    ],
+    "answer": "外面下雨了，带上伞。",
+    "why": "It is raining outside; take an umbrella.",
     "level": 3
   }
 ]
