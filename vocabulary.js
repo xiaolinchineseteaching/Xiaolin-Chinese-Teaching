@@ -13228,6 +13228,1257 @@ const vocabulary=[
       }
     ]
   }
+,
+  {
+    "word": "世界",
+    "pinyin": "shìjiè",
+    "english": "world",
+    "burmese": "ကမ္ဘာ; လောက",
+    "level": 3,
+    "example": "我每天都在学习世界。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 世界。",
+    "exampleEnglish": "I learn 世界 every day.",
+    "exampleBurmese": "ကျွန်တော် 世界 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习世界。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 世界。",
+        "english": "I learn 世界 every day.",
+        "burmese": "ကျွန်တော် 世界 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了世界。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 世界。",
+        "english": "The teacher talked to us about 世界 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 世界 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "试",
+    "pinyin": "shì",
+    "english": "try; test; examination",
+    "burmese": "စမ်းကြည့်သည်; စမ်းသပ်သည်; စာမေးပွဲ",
+    "level": 3,
+    "example": "我每天都在学习试。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 试。",
+    "exampleEnglish": "I learn 试 every day.",
+    "exampleBurmese": "ကျွန်တော် 试 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习试。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 试。",
+        "english": "I learn 试 every day.",
+        "burmese": "ကျွန်တော် 试 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了试。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 试。",
+        "english": "The teacher talked to us about 试 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 试 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "瘦",
+    "pinyin": "shòu",
+    "english": "thin; lean; tight",
+    "burmese": "ပိန်သော; သေးသွယ်သော; ကျပ်သော",
+    "level": 3,
+    "example": "我每天都在学习瘦。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 瘦。",
+    "exampleEnglish": "I learn 瘦 every day.",
+    "exampleBurmese": "ကျွန်တော် 瘦 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习瘦。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 瘦。",
+        "english": "I learn 瘦 every day.",
+        "burmese": "ကျွန်တော် 瘦 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了瘦。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 瘦。",
+        "english": "The teacher talked to us about 瘦 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 瘦 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "叔叔",
+    "pinyin": "shūshu",
+    "english": "father's younger brother; uncle",
+    "burmese": "ဦးလေး; အဖေ၏ညီ",
+    "level": 3,
+    "example": "我每天都在学习叔叔。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 叔叔。",
+    "exampleEnglish": "I learn 叔叔 every day.",
+    "exampleBurmese": "ကျွန်တော် 叔叔 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习叔叔。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 叔叔。",
+        "english": "I learn 叔叔 every day.",
+        "burmese": "ကျွန်တော် 叔叔 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了叔叔。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 叔叔。",
+        "english": "The teacher talked to us about 叔叔 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 叔叔 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "舒服",
+    "pinyin": "shūfu",
+    "english": "comfortable; feeling well",
+    "burmese": "သက်သောင့်သက်သာရှိသော; နေလို့ကောင်းသော",
+    "level": 3,
+    "example": "我每天都在学习舒服。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 舒服。",
+    "exampleEnglish": "I learn 舒服 every day.",
+    "exampleBurmese": "ကျွန်တော် 舒服 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习舒服。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 舒服。",
+        "english": "I learn 舒服 every day.",
+        "burmese": "ကျွန်တော် 舒服 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了舒服。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 舒服。",
+        "english": "The teacher talked to us about 舒服 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 舒服 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "树",
+    "pinyin": "shù",
+    "english": "tree",
+    "burmese": "သစ်ပင်",
+    "level": 3,
+    "example": "我每天都在学习树。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 树。",
+    "exampleEnglish": "I learn 树 every day.",
+    "exampleBurmese": "ကျွန်တော် 树 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习树。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 树。",
+        "english": "I learn 树 every day.",
+        "burmese": "ကျွန်တော် 树 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了树。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 树。",
+        "english": "The teacher talked to us about 树 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 树 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "数学",
+    "pinyin": "shùxué",
+    "english": "mathematics",
+    "burmese": "သင်္ချာ",
+    "level": 3,
+    "example": "我每天都在学习数学。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 数学。",
+    "exampleEnglish": "I learn 数学 every day.",
+    "exampleBurmese": "ကျွန်တော် 数学 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习数学。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 数学。",
+        "english": "I learn 数学 every day.",
+        "burmese": "ကျွန်တော် 数学 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了数学。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 数学。",
+        "english": "The teacher talked to us about 数学 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 数学 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "刷牙",
+    "pinyin": "shuāyá",
+    "english": "brush one's teeth",
+    "burmese": "သွားတိုက်သည်",
+    "level": 3,
+    "example": "我每天都在学习刷牙。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 刷牙。",
+    "exampleEnglish": "I learn 刷牙 every day.",
+    "exampleBurmese": "ကျွန်တော် 刷牙 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习刷牙。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 刷牙。",
+        "english": "I learn 刷牙 every day.",
+        "burmese": "ကျွန်တော် 刷牙 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了刷牙。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 刷牙。",
+        "english": "The teacher talked to us about 刷牙 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 刷牙 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "双",
+    "pinyin": "shuāng",
+    "english": "two; double; measure word for pairs",
+    "burmese": "နှစ်ခု; နှစ်ထပ်; အတွဲအတွက် ရေတွက်စကားလုံး",
+    "level": 3,
+    "example": "我每天都在学习双。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 双。",
+    "exampleEnglish": "I learn 双 every day.",
+    "exampleBurmese": "ကျွန်တော် 双 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习双。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 双。",
+        "english": "I learn 双 every day.",
+        "burmese": "ကျွန်တော် 双 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了双。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 双。",
+        "english": "The teacher talked to us about 双 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 双 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "水平",
+    "pinyin": "shuǐpíng",
+    "english": "level; standard; horizontal",
+    "burmese": "အဆင့်; စံနှုန်း; အလျားလိုက်",
+    "level": 3,
+    "example": "我每天都在学习水平。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 水平。",
+    "exampleEnglish": "I learn 水平 every day.",
+    "exampleBurmese": "ကျွန်တော် 水平 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习水平。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 水平。",
+        "english": "I learn 水平 every day.",
+        "burmese": "ကျွန်တော် 水平 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了水平。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 水平。",
+        "english": "The teacher talked to us about 水平 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 水平 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "司机",
+    "pinyin": "sījī",
+    "english": "driver; chauffeur",
+    "burmese": "ယာဉ်မောင်း",
+    "level": 3,
+    "example": "我每天都在学习司机。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 司机。",
+    "exampleEnglish": "I learn 司机 every day.",
+    "exampleBurmese": "ကျွန်တော် 司机 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习司机。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 司机。",
+        "english": "I learn 司机 every day.",
+        "burmese": "ကျွန်တော် 司机 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了司机。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 司机。",
+        "english": "The teacher talked to us about 司机 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 司机 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "太阳",
+    "pinyin": "tàiyáng",
+    "english": "sun",
+    "burmese": "နေ; နေမင်း",
+    "level": 3,
+    "example": "我每天都在学习太阳。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 太阳。",
+    "exampleEnglish": "I learn 太阳 every day.",
+    "exampleBurmese": "ကျွန်တော် 太阳 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习太阳。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 太阳。",
+        "english": "I learn 太阳 every day.",
+        "burmese": "ကျွန်တော် 太阳 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了太阳。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 太阳。",
+        "english": "The teacher talked to us about 太阳 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 太阳 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "特别",
+    "pinyin": "tèbié",
+    "english": "special; especially; particular",
+    "burmese": "အထူး; အထူးသဖြင့်",
+    "level": 3,
+    "example": "我每天都在学习特别。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 特别。",
+    "exampleEnglish": "I learn 特别 every day.",
+    "exampleBurmese": "ကျွန်တော် 特别 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习特别。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 特别。",
+        "english": "I learn 特别 every day.",
+        "burmese": "ကျွန်တော် 特别 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了特别。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 特别。",
+        "english": "The teacher talked to us about 特别 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 特别 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "疼",
+    "pinyin": "téng",
+    "english": "ache; sore; hurt; love fondly",
+    "burmese": "နာကျင်သည်; ကိုက်ခဲသည်; ချစ်ခင်သည်",
+    "level": 3,
+    "example": "我每天都在学习疼。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 疼。",
+    "exampleEnglish": "I learn 疼 every day.",
+    "exampleBurmese": "ကျွန်တော် 疼 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习疼。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 疼。",
+        "english": "I learn 疼 every day.",
+        "burmese": "ကျွန်တော် 疼 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了疼。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 疼。",
+        "english": "The teacher talked to us about 疼 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 疼 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "提高",
+    "pinyin": "tígāo",
+    "english": "raise; heighten; improve",
+    "burmese": "မြှင့်တင်သည်; တိုးတက်စေသည်",
+    "level": 3,
+    "example": "我每天都在学习提高。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 提高。",
+    "exampleEnglish": "I learn 提高 every day.",
+    "exampleBurmese": "ကျွန်တော် 提高 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习提高。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 提高。",
+        "english": "I learn 提高 every day.",
+        "burmese": "ကျွန်တော် 提高 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了提高。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 提高。",
+        "english": "The teacher talked to us about 提高 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 提高 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "体育",
+    "pinyin": "tǐyù",
+    "english": "physical education; sports",
+    "burmese": "ကာယပညာ; အားကစား",
+    "level": 3,
+    "example": "我每天都在学习体育。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 体育。",
+    "exampleEnglish": "I learn 体育 every day.",
+    "exampleBurmese": "ကျွန်တော် 体育 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习体育。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 体育。",
+        "english": "I learn 体育 every day.",
+        "burmese": "ကျွန်တော် 体育 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了体育。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 体育。",
+        "english": "The teacher talked to us about 体育 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 体育 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "甜",
+    "pinyin": "tián",
+    "english": "sweet",
+    "burmese": "ချိုသော",
+    "level": 3,
+    "example": "我每天都在学习甜。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 甜。",
+    "exampleEnglish": "I learn 甜 every day.",
+    "exampleBurmese": "ကျွန်တော် 甜 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习甜。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 甜。",
+        "english": "I learn 甜 every day.",
+        "burmese": "ကျွန်တော် 甜 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了甜。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 甜。",
+        "english": "The teacher talked to us about 甜 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 甜 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "条",
+    "pinyin": "tiáo",
+    "english": "strip; measure word for long thin objects; item",
+    "burmese": "အရှည်လိုက်အရာ; ရှည်လျားပါးလွှာသောအရာများအတွက် ရေတွက်စကားလုံး",
+    "level": 3,
+    "example": "我每天都在学习条。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 条。",
+    "exampleEnglish": "I learn 条 every day.",
+    "exampleBurmese": "ကျွန်တော် 条 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习条。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 条。",
+        "english": "I learn 条 every day.",
+        "burmese": "ကျွန်တော် 条 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了条。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 条。",
+        "english": "The teacher talked to us about 条 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 条 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "同事",
+    "pinyin": "tóngshì",
+    "english": "colleague; co-worker",
+    "burmese": "လုပ်ဖော်ကိုင်ဖက်",
+    "level": 3,
+    "example": "我每天都在学习同事。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 同事。",
+    "exampleEnglish": "I learn 同事 every day.",
+    "exampleBurmese": "ကျွန်တော် 同事 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习同事。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 同事。",
+        "english": "I learn 同事 every day.",
+        "burmese": "ကျွန်တော် 同事 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了同事。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 同事。",
+        "english": "The teacher talked to us about 同事 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 同事 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "同意",
+    "pinyin": "tóngyì",
+    "english": "agree; consent; approve",
+    "burmese": "သဘောတူသည်; ခွင့်ပြုသည်",
+    "level": 3,
+    "example": "我每天都在学习同意。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 同意。",
+    "exampleEnglish": "I learn 同意 every day.",
+    "exampleBurmese": "ကျွန်တော် 同意 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习同意。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 同意。",
+        "english": "I learn 同意 every day.",
+        "burmese": "ကျွန်တော် 同意 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了同意。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 同意。",
+        "english": "The teacher talked to us about 同意 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 同意 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "头发",
+    "pinyin": "tóufa",
+    "english": "hair on the head",
+    "burmese": "ဆံပင်",
+    "level": 3,
+    "example": "我每天都在学习头发。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 头发。",
+    "exampleEnglish": "I learn 头发 every day.",
+    "exampleBurmese": "ကျွန်တော် 头发 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习头发。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 头发。",
+        "english": "I learn 头发 every day.",
+        "burmese": "ကျွန်တော် 头发 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了头发。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 头发。",
+        "english": "The teacher talked to us about 头发 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 头发 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "突然",
+    "pinyin": "tūrán",
+    "english": "sudden; abrupt",
+    "burmese": "ရုတ်တရက်; မမျှော်လင့်ဘဲ",
+    "level": 3,
+    "example": "我每天都在学习突然。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 突然。",
+    "exampleEnglish": "I learn 突然 every day.",
+    "exampleBurmese": "ကျွန်တော် 突然 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习突然。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 突然。",
+        "english": "I learn 突然 every day.",
+        "burmese": "ကျွန်တော် 突然 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了突然。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 突然。",
+        "english": "The teacher talked to us about 突然 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 突然 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "图书馆",
+    "pinyin": "túshūguǎn",
+    "english": "library",
+    "burmese": "စာကြည့်တိုက်",
+    "level": 3,
+    "example": "我每天都在学习图书馆。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 图书馆。",
+    "exampleEnglish": "I learn 图书馆 every day.",
+    "exampleBurmese": "ကျွန်တော် 图书馆 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习图书馆。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 图书馆。",
+        "english": "I learn 图书馆 every day.",
+        "burmese": "ကျွန်တော် 图书馆 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了图书馆。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 图书馆。",
+        "english": "The teacher talked to us about 图书馆 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 图书馆 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "腿",
+    "pinyin": "tuǐ",
+    "english": "leg",
+    "burmese": "ခြေထောက်",
+    "level": 3,
+    "example": "我每天都在学习腿。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 腿。",
+    "exampleEnglish": "I learn 腿 every day.",
+    "exampleBurmese": "ကျွန်တော် 腿 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习腿。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 腿。",
+        "english": "I learn 腿 every day.",
+        "burmese": "ကျွန်တော် 腿 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了腿。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 腿。",
+        "english": "The teacher talked to us about 腿 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 腿 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "完成",
+    "pinyin": "wánchéng",
+    "english": "complete; accomplish; fulfill",
+    "burmese": "ပြီးမြောက်သည်; ပြည့်စုံစေသည်",
+    "level": 3,
+    "example": "我每天都在学习完成。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 完成。",
+    "exampleEnglish": "I learn 完成 every day.",
+    "exampleBurmese": "ကျွန်တော် 完成 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习完成。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 完成。",
+        "english": "I learn 完成 every day.",
+        "burmese": "ကျွန်တော် 完成 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了完成。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 完成。",
+        "english": "The teacher talked to us about 完成 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 完成 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "碗",
+    "pinyin": "wǎn",
+    "english": "bowl; cup",
+    "burmese": "ပန်းကန်လုံး; ခွက်",
+    "level": 3,
+    "example": "我每天都在学习碗。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 碗。",
+    "exampleEnglish": "I learn 碗 every day.",
+    "exampleBurmese": "ကျွန်တော် 碗 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习碗。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 碗。",
+        "english": "I learn 碗 every day.",
+        "burmese": "ကျွန်တော် 碗 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了碗。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 碗。",
+        "english": "The teacher talked to us about 碗 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 碗 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "万",
+    "pinyin": "wàn",
+    "english": "ten thousand",
+    "burmese": "တစ်သောင်း",
+    "level": 3,
+    "example": "我每天都在学习万。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 万。",
+    "exampleEnglish": "I learn 万 every day.",
+    "exampleBurmese": "ကျွန်တော် 万 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习万。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 万。",
+        "english": "I learn 万 every day.",
+        "burmese": "ကျွန်တော် 万 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了万。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 万。",
+        "english": "The teacher talked to us about 万 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 万 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "忘记",
+    "pinyin": "wàngjì",
+    "english": "forget",
+    "burmese": "မေ့သည်",
+    "level": 3,
+    "example": "我每天都在学习忘记。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 忘记。",
+    "exampleEnglish": "I learn 忘记 every day.",
+    "exampleBurmese": "ကျွန်တော် 忘记 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习忘记。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 忘记。",
+        "english": "I learn 忘记 every day.",
+        "burmese": "ကျွန်တော် 忘记 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了忘记。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 忘记。",
+        "english": "The teacher talked to us about 忘记 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 忘记 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "为",
+    "pinyin": "wèi",
+    "english": "for; because of; to; for the sake of",
+    "burmese": "အတွက်; ကြောင့်; အကျိုးအတွက်",
+    "level": 3,
+    "example": "我每天都在学习为。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 为。",
+    "exampleEnglish": "I learn 为 every day.",
+    "exampleBurmese": "ကျွန်တော် 为 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习为。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 为。",
+        "english": "I learn 为 every day.",
+        "burmese": "ကျွန်တော် 为 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了为。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 为。",
+        "english": "The teacher talked to us about 为 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 为 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "为了",
+    "pinyin": "wèile",
+    "english": "in order to; for the sake of",
+    "burmese": "...ရန်; ...အတွက်",
+    "level": 3,
+    "example": "我每天都在学习为了。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 为了。",
+    "exampleEnglish": "I learn 为了 every day.",
+    "exampleBurmese": "ကျွန်တော် 为了 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习为了。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 为了。",
+        "english": "I learn 为了 every day.",
+        "burmese": "ကျွန်တော် 为了 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了为了。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 为了。",
+        "english": "The teacher talked to us about 为了 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 为了 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "位",
+    "pinyin": "wèi",
+    "english": "position; location; polite measure word for people",
+    "burmese": "နေရာ; ရာထူး; လူများအတွက် ယဉ်ကျေးသော ရေတွက်စကားလုံး",
+    "level": 3,
+    "example": "我每天都在学习位。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 位。",
+    "exampleEnglish": "I learn 位 every day.",
+    "exampleBurmese": "ကျွန်တော် 位 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习位。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 位。",
+        "english": "I learn 位 every day.",
+        "burmese": "ကျွန်တော် 位 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了位。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 位。",
+        "english": "The teacher talked to us about 位 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 位 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "文化",
+    "pinyin": "wénhuà",
+    "english": "culture; civilization",
+    "burmese": "ယဉ်ကျေးမှု",
+    "level": 3,
+    "example": "我每天都在学习文化。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 文化。",
+    "exampleEnglish": "I learn 文化 every day.",
+    "exampleBurmese": "ကျွန်တော် 文化 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习文化。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 文化。",
+        "english": "I learn 文化 every day.",
+        "burmese": "ကျွန်တော် 文化 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了文化。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 文化。",
+        "english": "The teacher talked to us about 文化 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 文化 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "西",
+    "pinyin": "xī",
+    "english": "west; Kangxi radical 146",
+    "burmese": "အနောက်; တရုတ်အက္ခရာအစိတ်အပိုင်း",
+    "level": 3,
+    "example": "我每天都在学习西。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 西。",
+    "exampleEnglish": "I learn 西 every day.",
+    "exampleBurmese": "ကျွန်တော် 西 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习西。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 西。",
+        "english": "I learn 西 every day.",
+        "burmese": "ကျွန်တော် 西 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了西。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 西。",
+        "english": "The teacher talked to us about 西 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 西 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "习惯",
+    "pinyin": "xíguàn",
+    "english": "habit; be accustomed to; usual practice",
+    "burmese": "အလေ့အကျင့်; ကျင့်သားရသည်",
+    "level": 3,
+    "example": "我每天都在学习习惯。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 习惯。",
+    "exampleEnglish": "I learn 习惯 every day.",
+    "exampleBurmese": "ကျွန်တော် 习惯 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习习惯。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 习惯。",
+        "english": "I learn 习惯 every day.",
+        "burmese": "ကျွန်တော် 习惯 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了习惯。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 习惯。",
+        "english": "The teacher talked to us about 习惯 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 习惯 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "洗手间",
+    "pinyin": "xǐshǒujiān",
+    "english": "toilet; lavatory; washroom",
+    "burmese": "အိမ်သာ; လက်ဆေးခန်း",
+    "level": 3,
+    "example": "我每天都在学习洗手间。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 洗手间。",
+    "exampleEnglish": "I learn 洗手间 every day.",
+    "exampleBurmese": "ကျွန်တော် 洗手间 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习洗手间。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 洗手间。",
+        "english": "I learn 洗手间 every day.",
+        "burmese": "ကျွန်တော် 洗手间 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了洗手间。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 洗手间。",
+        "english": "The teacher talked to us about 洗手间 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 洗手间 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "洗澡",
+    "pinyin": "xǐzǎo",
+    "english": "bathe; take a bath or shower",
+    "burmese": "ရေချိုးသည်",
+    "level": 3,
+    "example": "我每天都在学习洗澡。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 洗澡。",
+    "exampleEnglish": "I learn 洗澡 every day.",
+    "exampleBurmese": "ကျွန်တော် 洗澡 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习洗澡。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 洗澡。",
+        "english": "I learn 洗澡 every day.",
+        "burmese": "ကျွန်တော် 洗澡 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了洗澡。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 洗澡。",
+        "english": "The teacher talked to us about 洗澡 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 洗澡 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "夏",
+    "pinyin": "xià",
+    "english": "summer",
+    "burmese": "နွေရာသီ",
+    "level": 3,
+    "example": "我每天都在学习夏。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 夏。",
+    "exampleEnglish": "I learn 夏 every day.",
+    "exampleBurmese": "ကျွန်တော် 夏 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习夏。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 夏。",
+        "english": "I learn 夏 every day.",
+        "burmese": "ကျွန်တော် 夏 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了夏。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 夏。",
+        "english": "The teacher talked to us about 夏 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 夏 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "先",
+    "pinyin": "xiān",
+    "english": "first; early; before",
+    "burmese": "အရင်; ပထမ; စောစော",
+    "level": 3,
+    "example": "我每天都在学习先。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 先。",
+    "exampleEnglish": "I learn 先 every day.",
+    "exampleBurmese": "ကျွန်တော် 先 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习先。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 先。",
+        "english": "I learn 先 every day.",
+        "burmese": "ကျွန်တော် 先 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了先。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 先。",
+        "english": "The teacher talked to us about 先 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 先 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "相信",
+    "pinyin": "xiāngxìn",
+    "english": "believe; be convinced of",
+    "burmese": "ယုံကြည်သည်",
+    "level": 3,
+    "example": "我每天都在学习相信。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 相信。",
+    "exampleEnglish": "I learn 相信 every day.",
+    "exampleBurmese": "ကျွန်တော် 相信 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习相信。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 相信。",
+        "english": "I learn 相信 every day.",
+        "burmese": "ကျွန်တော် 相信 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了相信。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 相信。",
+        "english": "The teacher talked to us about 相信 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 相信 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "english": "banana",
+    "burmese": "ငှက်ပျောသီး",
+    "level": 3,
+    "example": "我每天都在学习香蕉。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 香蕉。",
+    "exampleEnglish": "I learn 香蕉 every day.",
+    "exampleBurmese": "ကျွန်တော် 香蕉 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习香蕉。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 香蕉。",
+        "english": "I learn 香蕉 every day.",
+        "burmese": "ကျွန်တော် 香蕉 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了香蕉。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 香蕉。",
+        "english": "The teacher talked to us about 香蕉 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 香蕉 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "向",
+    "pinyin": "xiàng",
+    "english": "direction; towards; turn to; face",
+    "burmese": "ဦးတည်ရာ; ဆီသို့; မျက်နှာမူသည်",
+    "level": 3,
+    "example": "我每天都在学习向。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 向。",
+    "exampleEnglish": "I learn 向 every day.",
+    "exampleBurmese": "ကျွန်တော် 向 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习向。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 向。",
+        "english": "I learn 向 every day.",
+        "burmese": "ကျွန်တော် 向 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了向。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 向。",
+        "english": "The teacher talked to us about 向 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 向 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "像",
+    "pinyin": "xiàng",
+    "english": "be like; resemble; appearance; appear",
+    "burmese": "တူသည်; ဆင်တူသည်; အသွင်အပြင်",
+    "level": 3,
+    "example": "我每天都在学习像。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 像。",
+    "exampleEnglish": "I learn 像 every day.",
+    "exampleBurmese": "ကျွန်တော် 像 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习像。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 像。",
+        "english": "I learn 像 every day.",
+        "burmese": "ကျွန်တော် 像 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了像。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 像。",
+        "english": "The teacher talked to us about 像 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 像 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "小心",
+    "pinyin": "xiǎoxīn",
+    "english": "be careful",
+    "burmese": "သတိထားသည်; ဂရုစိုက်သည်",
+    "level": 3,
+    "example": "我每天都在学习小心。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 小心。",
+    "exampleEnglish": "I learn 小心 every day.",
+    "exampleBurmese": "ကျွန်တော် 小心 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习小心。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 小心。",
+        "english": "I learn 小心 every day.",
+        "burmese": "ကျွန်တော် 小心 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了小心。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 小心。",
+        "english": "The teacher talked to us about 小心 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 小心 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "校长",
+    "pinyin": "xiàozhǎng",
+    "english": "school principal; headmaster; president",
+    "burmese": "ကျောင်းအုပ်ကြီး; တက္ကသိုလ်အကြီးအကဲ",
+    "level": 3,
+    "example": "我每天都在学习校长。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 校长。",
+    "exampleEnglish": "I learn 校长 every day.",
+    "exampleBurmese": "ကျွန်တော် 校长 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习校长。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 校长。",
+        "english": "I learn 校长 every day.",
+        "burmese": "ကျွန်တော် 校长 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了校长。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 校长。",
+        "english": "The teacher talked to us about 校长 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 校长 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "新闻",
+    "pinyin": "xīnwén",
+    "english": "news",
+    "burmese": "သတင်း",
+    "level": 3,
+    "example": "我每天都在学习新闻。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 新闻。",
+    "exampleEnglish": "I learn 新闻 every day.",
+    "exampleBurmese": "ကျွန်တော် 新闻 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习新闻。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 新闻。",
+        "english": "I learn 新闻 every day.",
+        "burmese": "ကျွန်တော် 新闻 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了新闻。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 新闻。",
+        "english": "The teacher talked to us about 新闻 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 新闻 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "新鲜",
+    "pinyin": "xīnxiān",
+    "english": "fresh; new; novel",
+    "burmese": "လတ်ဆတ်သော; အသစ်အဆန်းဖြစ်သော",
+    "level": 3,
+    "example": "我每天都在学习新鲜。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 新鲜。",
+    "exampleEnglish": "I learn 新鲜 every day.",
+    "exampleBurmese": "ကျွန်တော် 新鲜 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习新鲜。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 新鲜。",
+        "english": "I learn 新鲜 every day.",
+        "burmese": "ကျွန်တော် 新鲜 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了新鲜。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 新鲜。",
+        "english": "The teacher talked to us about 新鲜 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 新鲜 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "信用卡",
+    "pinyin": "xìnyòngkǎ",
+    "english": "credit card",
+    "burmese": "အကြွေးဝယ်ကတ်",
+    "level": 3,
+    "example": "我每天都在学习信用卡。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 信用卡。",
+    "exampleEnglish": "I learn 信用卡 every day.",
+    "exampleBurmese": "ကျွန်တော် 信用卡 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习信用卡。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 信用卡。",
+        "english": "I learn 信用卡 every day.",
+        "burmese": "ကျွန်တော် 信用卡 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了信用卡。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 信用卡。",
+        "english": "The teacher talked to us about 信用卡 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 信用卡 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "行李箱",
+    "pinyin": "xínglǐxiāng",
+    "english": "suitcase; trunk",
+    "burmese": "ခရီးဆောင်သေတ္တာ",
+    "level": 3,
+    "example": "我每天都在学习行李箱。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 行李箱。",
+    "exampleEnglish": "I learn 行李箱 every day.",
+    "exampleBurmese": "ကျွန်တော် 行李箱 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习行李箱。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 行李箱。",
+        "english": "I learn 行李箱 every day.",
+        "burmese": "ကျွန်တော် 行李箱 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了行李箱。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 行李箱。",
+        "english": "The teacher talked to us about 行李箱 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 行李箱 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "熊猫",
+    "pinyin": "xióngmāo",
+    "english": "panda",
+    "burmese": "ပန်ဒါဝက်ဝံ",
+    "level": 3,
+    "example": "我每天都在学习熊猫。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 熊猫。",
+    "exampleEnglish": "I learn 熊猫 every day.",
+    "exampleBurmese": "ကျွန်တော် 熊猫 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习熊猫。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 熊猫。",
+        "english": "I learn 熊猫 every day.",
+        "burmese": "ကျွန်တော် 熊猫 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了熊猫。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 熊猫。",
+        "english": "The teacher talked to us about 熊猫 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 熊猫 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "需要",
+    "pinyin": "xūyào",
+    "english": "need; want; demand",
+    "burmese": "လိုအပ်သည်; လိုချင်သည်",
+    "level": 3,
+    "example": "我每天都在学习需要。",
+    "examplePinyin": "Wǒ měitiān dōu zài xuéxí 需要。",
+    "exampleEnglish": "I learn 需要 every day.",
+    "exampleBurmese": "ကျွန်တော် 需要 ကို နေ့တိုင်း လေ့လာတယ်။",
+    "examples": [
+      {
+        "chinese": "我每天都在学习需要。",
+        "pinyin": "Wǒ měitiān dōu zài xuéxí 需要。",
+        "english": "I learn 需要 every day.",
+        "burmese": "ကျွန်တော် 需要 ကို နေ့တိုင်း လေ့လာတယ်။"
+      },
+      {
+        "chinese": "老师今天给我们讲了需要。",
+        "pinyin": "Lǎoshī jīntiān gěi wǒmen jiǎng le 需要。",
+        "english": "The teacher talked to us about 需要 today.",
+        "burmese": "ဆရာက ဒီနေ့ ကျွန်တော်တို့ကို 需要 အကြောင်း ပြောပြခဲ့တယ်။"
+      }
+    ]
+  }
 ];
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
