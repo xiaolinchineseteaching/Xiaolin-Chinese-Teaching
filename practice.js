@@ -3952,7 +3952,334 @@ const quizBank={
       "example": "请坐在我的左边。",
       "level": 2
     }
-  ],
+  ,
+[
+  {
+    "q": "What does 阿姨 (āyí) mean?",
+    "options": [
+      "auntie; step-mother; mother's younger sister",
+      "(mw for things with handles); (pretransitive particle); to hold",
+      "to help",
+      "(sports) match; competition"
+    ],
+    "answer": 0,
+    "why": "阿姨 (āyí) means auntie; step-mother; mother's younger sister.",
+    "example": "阿姨，您好！",
+    "level": 3
+  },
+  {
+    "q": "What does 啊 (a) mean?",
+    "options": [
+      "ah; (particle showing elation, doubt, puzzled surprise, or approval)",
+      "team; class; squad",
+      "to cover; to wrap; to hold; include; (mw for containers, packages, etc.)",
+      "notebook"
+    ],
+    "answer": 0,
+    "why": "啊 (a) means ah; (particle showing elation, doubt, puzzled surprise, or approval).",
+    "example": "啊，原来是这样！",
+    "level": 3
+  },
+  {
+    "q": "What does 矮 (ǎi) mean?",
+    "options": [
+      "short; low",
+      "to move; to transport",
+      "eat until full; satisfied",
+      "must; have to"
+    ],
+    "answer": 0,
+    "why": "矮 (ǎi) means short; low.",
+    "example": "我弟弟比我矮。",
+    "level": 3
+  },
+  {
+    "q": "What does 爱好 (àihào) mean?",
+    "options": [
+      "hobby; fond of; to like; interest",
+      "method; way (of doing something)",
+      "north; the northern part of the country",
+      "change"
+    ],
+    "answer": 0,
+    "why": "爱好 (àihào) means hobby; fond of; to like; interest.",
+    "example": "我的爱好是看书。",
+    "level": 3
+  },
+  {
+    "q": "What does 安静 (ānjìng) mean?",
+    "options": [
+      "quiet; peaceful; calm",
+      "office",
+      "by (indicates passive voice sentences); a quilt/blanket",
+      "other people; others"
+    ],
+    "answer": 0,
+    "why": "安静 (ānjìng) means quiet; peaceful; calm.",
+    "example": "请安静一点儿。",
+    "level": 3
+  },
+  {
+    "q": "What does 把 (bǎ) mean?",
+    "options": [
+      "(mw for things with handles); (pretransitive particle); to hold",
+      "half; semi-; incomplete",
+      "nose",
+      "refrigerator"
+    ],
+    "answer": 0,
+    "why": "把 (bǎ) means (mw for things with handles); (pretransitive particle); to hold.",
+    "example": "请把门关上。",
+    "level": 3
+  },
+  {
+    "q": "What does 班 (bān) mean?",
+    "options": [
+      "team; class; squad",
+      "to help",
+      "compare; contrast; relatively",
+      "not only"
+    ],
+    "answer": 0,
+    "why": "班 (bān) means team; class; squad.",
+    "example": "我们班有二十个学生。",
+    "level": 3
+  },
+  {
+    "q": "What does 搬 (bān) mean?",
+    "options": [
+      "to move; to transport",
+      "to cover; to wrap; to hold; include; (mw for containers, packages, etc.)",
+      "(sports) match; competition",
+      "auntie; step-mother; mother's younger sister"
+    ],
+    "answer": 0,
+    "why": "搬 (bān) means to move; to transport.",
+    "example": "我们下个月搬家。",
+    "level": 3
+  },
+  {
+    "q": "What does 办法 (bànfǎ) mean?",
+    "options": [
+      "method; way (of doing something)",
+      "eat until full; satisfied",
+      "notebook",
+      "ah; (particle showing elation, doubt, puzzled surprise, or approval)"
+    ],
+    "answer": 0,
+    "why": "办法 (bànfǎ) means method; way (of doing something).",
+    "example": "你有什么好办法？",
+    "level": 3
+  },
+  {
+    "q": "What does 办公室 (bàngōngshì) mean?",
+    "options": [
+      "office",
+      "north; the northern part of the country",
+      "must; have to",
+      "short; low"
+    ],
+    "answer": 0,
+    "why": "办公室 (bàngōngshì) means office.",
+    "example": "他在办公室里工作。",
+    "level": 3
+  },
+  {
+    "q": "What does 半 (bàn) mean?",
+    "options": [
+      "half; semi-; incomplete",
+      "by (indicates passive voice sentences); a quilt/blanket",
+      "change",
+      "hobby; fond of; to like; interest"
+    ],
+    "answer": 0,
+    "why": "半 (bàn) means half; semi-; incomplete.",
+    "example": "现在八点半。",
+    "level": 3
+  },
+  {
+    "q": "What does 帮忙 (bāngmáng) mean?",
+    "options": [
+      "to help",
+      "nose",
+      "other people; others",
+      "quiet; peaceful; calm"
+    ],
+    "answer": 0,
+    "why": "帮忙 (bāngmáng) means to help.",
+    "example": "你能帮我一个忙吗？",
+    "level": 3
+  },
+  {
+    "q": "What does 包 (bāo) mean?",
+    "options": [
+      "to cover; to wrap; to hold; include; (mw for containers, packages, etc.)",
+      "compare; contrast; relatively",
+      "refrigerator",
+      "(mw for things with handles); (pretransitive particle); to hold"
+    ],
+    "answer": 0,
+    "why": "包 (bāo) means to cover; to wrap; to hold; include; (mw for containers, packages, etc.).",
+    "example": "请把书包放在这里。",
+    "level": 3
+  },
+  {
+    "q": "What does 饱 (bǎo) mean?",
+    "options": [
+      "eat until full; satisfied",
+      "(sports) match; competition",
+      "not only",
+      "team; class; squad"
+    ],
+    "answer": 0,
+    "why": "饱 (bǎo) means eat until full; satisfied.",
+    "example": "我已经吃饱了。",
+    "level": 3
+  },
+  {
+    "q": "What does 北方 (běifāng) mean?",
+    "options": [
+      "north; the northern part of the country",
+      "notebook",
+      "auntie; step-mother; mother's younger sister",
+      "to move; to transport"
+    ],
+    "answer": 0,
+    "why": "北方 (běifāng) means north; the northern part of the country.",
+    "example": "我来自中国北方。",
+    "level": 3
+  },
+  {
+    "q": "What does 被 (bèi) mean?",
+    "options": [
+      "by (indicates passive voice sentences); a quilt/blanket",
+      "must; have to",
+      "ah; (particle showing elation, doubt, puzzled surprise, or approval)",
+      "method; way (of doing something)"
+    ],
+    "answer": 0,
+    "why": "被 (bèi) means by (indicates passive voice sentences); a quilt/blanket.",
+    "example": "我的手机被弟弟拿走了。",
+    "level": 3
+  },
+  {
+    "q": "What does 鼻子 (bízi) mean?",
+    "options": [
+      "nose",
+      "change",
+      "short; low",
+      "office"
+    ],
+    "answer": 0,
+    "why": "鼻子 (bízi) means nose.",
+    "example": "我的鼻子有点儿不舒服。",
+    "level": 3
+  },
+  {
+    "q": "What does 比较 (bǐjiào) mean?",
+    "options": [
+      "compare; contrast; relatively",
+      "other people; others",
+      "hobby; fond of; to like; interest",
+      "half; semi-; incomplete"
+    ],
+    "answer": 0,
+    "why": "比较 (bǐjiào) means compare; contrast; relatively.",
+    "example": "这两件衣服，你比较喜欢哪一件？",
+    "level": 3
+  },
+  {
+    "q": "What does 比赛 (bǐsài) mean?",
+    "options": [
+      "(sports) match; competition",
+      "refrigerator",
+      "quiet; peaceful; calm",
+      "to help"
+    ],
+    "answer": 0,
+    "why": "比赛 (bǐsài) means (sports) match; competition.",
+    "example": "明天我们有一场足球比赛。",
+    "level": 3
+  },
+  {
+    "q": "What does 笔记本 (bǐjìběn) mean?",
+    "options": [
+      "notebook",
+      "not only",
+      "(mw for things with handles); (pretransitive particle); to hold",
+      "to cover; to wrap; to hold; include; (mw for containers, packages, etc.)"
+    ],
+    "answer": 0,
+    "why": "笔记本 (bǐjìběn) means notebook.",
+    "example": "我把生词写在笔记本上。",
+    "level": 3
+  },
+  {
+    "q": "What does 必须 (bìxū) mean?",
+    "options": [
+      "must; have to",
+      "auntie; step-mother; mother's younger sister",
+      "team; class; squad",
+      "eat until full; satisfied"
+    ],
+    "answer": 0,
+    "why": "必须 (bìxū) means must; have to.",
+    "example": "你必须按时到学校。",
+    "level": 3
+  },
+  {
+    "q": "What does 变化 (biànhuà) mean?",
+    "options": [
+      "change",
+      "ah; (particle showing elation, doubt, puzzled surprise, or approval)",
+      "to move; to transport",
+      "north; the northern part of the country"
+    ],
+    "answer": 0,
+    "why": "变化 (biànhuà) means change.",
+    "example": "这几年城市变化很大。",
+    "level": 3
+  },
+  {
+    "q": "What does 别人 (biéren) mean?",
+    "options": [
+      "other people; others",
+      "short; low",
+      "method; way (of doing something)",
+      "by (indicates passive voice sentences); a quilt/blanket"
+    ],
+    "answer": 0,
+    "why": "别人 (biéren) means other people; others.",
+    "example": "不要总是麻烦别人。",
+    "level": 3
+  },
+  {
+    "q": "What does 冰箱 (bīngxiāng) mean?",
+    "options": [
+      "refrigerator",
+      "hobby; fond of; to like; interest",
+      "office",
+      "nose"
+    ],
+    "answer": 0,
+    "why": "冰箱 (bīngxiāng) means refrigerator.",
+    "example": "牛奶在冰箱里。",
+    "level": 3
+  },
+  {
+    "q": "What does 不但 (búdàn) mean?",
+    "options": [
+      "not only",
+      "quiet; peaceful; calm",
+      "half; semi-; incomplete",
+      "compare; contrast; relatively"
+    ],
+    "answer": 0,
+    "why": "不但 (búdàn) means not only.",
+    "example": "他不但会说中文，还会说英文。",
+    "level": 3
+  }
+]],
   "tf": [
     {
       "q": "“爱” (ài) means “love”.",
@@ -5778,7 +6105,159 @@ const quizBank={
       "why": "左边 means the left side; the left, not side, beside.",
       "level": 2
     }
-  ],
+  ,
+[
+  {
+    "q": "“阿姨” (āyí) means “auntie; step-mother; mother's younger sister”.",
+    "answer": 0,
+    "why": "阿姨 means auntie; step-mother; mother's younger sister.",
+    "level": 3
+  },
+  {
+    "q": "“啊” (a) means “half; semi-; incomplete”.",
+    "answer": 1,
+    "why": "啊 means ah; (particle showing elation, doubt, puzzled surprise, or approval), not half; semi-; incomplete.",
+    "level": 3
+  },
+  {
+    "q": "“矮” (ǎi) means “short; low”.",
+    "answer": 0,
+    "why": "矮 means short; low.",
+    "level": 3
+  },
+  {
+    "q": "“爱好” (àihào) means “to cover; to wrap; to hold; include; (mw for containers, packages, etc.)”.",
+    "answer": 1,
+    "why": "爱好 means hobby; fond of; to like; interest, not to cover; to wrap; to hold; include; (mw for containers, packages, etc.).",
+    "level": 3
+  },
+  {
+    "q": "“安静” (ānjìng) means “quiet; peaceful; calm”.",
+    "answer": 0,
+    "why": "安静 means quiet; peaceful; calm.",
+    "level": 3
+  },
+  {
+    "q": "“把” (bǎ) means “north; the northern part of the country”.",
+    "answer": 1,
+    "why": "把 means (mw for things with handles); (pretransitive particle); to hold, not north; the northern part of the country.",
+    "level": 3
+  },
+  {
+    "q": "“班” (bān) means “team; class; squad”.",
+    "answer": 0,
+    "why": "班 means team; class; squad.",
+    "level": 3
+  },
+  {
+    "q": "“搬” (bān) means “nose”.",
+    "answer": 1,
+    "why": "搬 means to move; to transport, not nose.",
+    "level": 3
+  },
+  {
+    "q": "“办法” (bànfǎ) means “method; way (of doing something)”.",
+    "answer": 0,
+    "why": "办法 means method; way (of doing something).",
+    "level": 3
+  },
+  {
+    "q": "“办公室” (bàngōngshì) means “(sports) match; competition”.",
+    "answer": 1,
+    "why": "办公室 means office, not (sports) match; competition.",
+    "level": 3
+  },
+  {
+    "q": "“半” (bàn) means “half; semi-; incomplete”.",
+    "answer": 0,
+    "why": "半 means half; semi-; incomplete.",
+    "level": 3
+  },
+  {
+    "q": "“帮忙” (bāngmáng) means “must; have to”.",
+    "answer": 1,
+    "why": "帮忙 means to help, not must; have to.",
+    "level": 3
+  },
+  {
+    "q": "“包” (bāo) means “to cover; to wrap; to hold; include; (mw for containers, packages, etc.)”.",
+    "answer": 0,
+    "why": "包 means to cover; to wrap; to hold; include; (mw for containers, packages, etc.).",
+    "level": 3
+  },
+  {
+    "q": "“饱” (bǎo) means “other people; others”.",
+    "answer": 1,
+    "why": "饱 means eat until full; satisfied, not other people; others.",
+    "level": 3
+  },
+  {
+    "q": "“北方” (běifāng) means “north; the northern part of the country”.",
+    "answer": 0,
+    "why": "北方 means north; the northern part of the country.",
+    "level": 3
+  },
+  {
+    "q": "“被” (bèi) means “not only”.",
+    "answer": 1,
+    "why": "被 means by (indicates passive voice sentences); a quilt/blanket, not not only.",
+    "level": 3
+  },
+  {
+    "q": "“鼻子” (bízi) means “nose”.",
+    "answer": 0,
+    "why": "鼻子 means nose.",
+    "level": 3
+  },
+  {
+    "q": "“比较” (bǐjiào) means “ah; (particle showing elation, doubt, puzzled surprise, or approval)”.",
+    "answer": 1,
+    "why": "比较 means compare; contrast; relatively, not ah; (particle showing elation, doubt, puzzled surprise, or approval).",
+    "level": 3
+  },
+  {
+    "q": "“比赛” (bǐsài) means “(sports) match; competition”.",
+    "answer": 0,
+    "why": "比赛 means (sports) match; competition.",
+    "level": 3
+  },
+  {
+    "q": "“笔记本” (bǐjìběn) means “hobby; fond of; to like; interest”.",
+    "answer": 1,
+    "why": "笔记本 means notebook, not hobby; fond of; to like; interest.",
+    "level": 3
+  },
+  {
+    "q": "“必须” (bìxū) means “must; have to”.",
+    "answer": 0,
+    "why": "必须 means must; have to.",
+    "level": 3
+  },
+  {
+    "q": "“变化” (biànhuà) means “(mw for things with handles); (pretransitive particle); to hold”.",
+    "answer": 1,
+    "why": "变化 means change, not (mw for things with handles); (pretransitive particle); to hold.",
+    "level": 3
+  },
+  {
+    "q": "“别人” (biéren) means “other people; others”.",
+    "answer": 0,
+    "why": "别人 means other people; others.",
+    "level": 3
+  },
+  {
+    "q": "“冰箱” (bīngxiāng) means “to move; to transport”.",
+    "answer": 1,
+    "why": "冰箱 means refrigerator, not to move; to transport.",
+    "level": 3
+  },
+  {
+    "q": "“不但” (búdàn) means “not only”.",
+    "answer": 0,
+    "why": "不但 means not only.",
+    "level": 3
+  }
+]],
   "matching": [
     {
       "pairs": [
@@ -7598,7 +8077,139 @@ const quizBank={
       "why": "准备 = prepare; get ready; 走 = to walk; to go; to move (Kangxi radical 156); 最 = the most; -est; (indicator for superlative).",
       "level": 2
     }
-  ],
+  ,
+[
+  {
+    "pairs": [
+      [
+        "阿姨",
+        "auntie; step-mother; mother's younger sister"
+      ],
+      [
+        "啊",
+        "ah; (particle showing elation, doubt, puzzled surprise, or approval)"
+      ],
+      [
+        "矮",
+        "short; low"
+      ],
+      [
+        "爱好",
+        "hobby; fond of; to like; interest"
+      ],
+      [
+        "安静",
+        "quiet; peaceful; calm"
+      ]
+    ],
+    "why": "阿姨 = auntie; step-mother; mother's younger sister; 啊 = ah; (particle showing elation, doubt, puzzled surprise, or approval); 矮 = short; low; 爱好 = hobby; fond of; to like; interest; 安静 = quiet; peaceful; calm.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "把",
+        "(mw for things with handles); (pretransitive particle); to hold"
+      ],
+      [
+        "班",
+        "team; class; squad"
+      ],
+      [
+        "搬",
+        "to move; to transport"
+      ],
+      [
+        "办法",
+        "method; way (of doing something)"
+      ],
+      [
+        "办公室",
+        "office"
+      ]
+    ],
+    "why": "把 = (mw for things with handles); (pretransitive particle); to hold; 班 = team; class; squad; 搬 = to move; to transport; 办法 = method; way (of doing something); 办公室 = office.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "半",
+        "half; semi-; incomplete"
+      ],
+      [
+        "帮忙",
+        "to help"
+      ],
+      [
+        "包",
+        "to cover; to wrap; to hold; include; (mw for containers, packages, etc.)"
+      ],
+      [
+        "饱",
+        "eat until full; satisfied"
+      ],
+      [
+        "北方",
+        "north; the northern part of the country"
+      ]
+    ],
+    "why": "半 = half; semi-; incomplete; 帮忙 = to help; 包 = to cover; to wrap; to hold; include; (mw for containers, packages, etc.); 饱 = eat until full; satisfied; 北方 = north; the northern part of the country.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "被",
+        "by (indicates passive voice sentences); a quilt/blanket"
+      ],
+      [
+        "鼻子",
+        "nose"
+      ],
+      [
+        "比较",
+        "compare; contrast; relatively"
+      ],
+      [
+        "比赛",
+        "(sports) match; competition"
+      ],
+      [
+        "笔记本",
+        "notebook"
+      ]
+    ],
+    "why": "被 = by (indicates passive voice sentences); a quilt/blanket; 鼻子 = nose; 比较 = compare; contrast; relatively; 比赛 = (sports) match; competition; 笔记本 = notebook.",
+    "level": 3
+  },
+  {
+    "pairs": [
+      [
+        "必须",
+        "must; have to"
+      ],
+      [
+        "变化",
+        "change"
+      ],
+      [
+        "别人",
+        "other people; others"
+      ],
+      [
+        "冰箱",
+        "refrigerator"
+      ],
+      [
+        "不但",
+        "not only"
+      ]
+    ],
+    "why": "必须 = must; have to; 变化 = change; 别人 = other people; others; 冰箱 = refrigerator; 不但 = not only.",
+    "level": 3
+  }
+]],
   "reorder": [
     {
       "words": [
@@ -11523,12 +12134,73 @@ const quizBank={
       "why": "邮局在银行的左边。 — The post office is to the left of the bank.",
       "level": 2
     }
-  ]
+  ,
+[
+  {
+    "words": [
+      "我",
+      "阿姨",
+      "在医院",
+      "工作",
+      "。"
+    ],
+    "answer": "我阿姨在医院工作。",
+    "why": "我阿姨在医院工作。 — My aunt works at a hospital.",
+    "level": 3
+  },
+  {
+    "words": [
+      "请",
+      "把",
+      "门",
+      "关上",
+      "。"
+    ],
+    "answer": "请把门关上。",
+    "why": "请把门关上。 — Please close the door.",
+    "level": 3
+  },
+  {
+    "words": [
+      "我们",
+      "下个月",
+      "搬家",
+      "。"
+    ],
+    "answer": "我们下个月搬家。",
+    "why": "我们下个月搬家。 — We're moving house next month.",
+    "level": 3
+  },
+  {
+    "words": [
+      "图书馆",
+      "很",
+      "安静",
+      "。"
+    ],
+    "answer": "图书馆很安静。",
+    "why": "图书馆很安静。 — The library is very quiet.",
+    "level": 3
+  },
+  {
+    "words": [
+      "他",
+      "不但",
+      "会说中文",
+      "还",
+      "会说英文",
+      "。"
+    ],
+    "answer": "他不但会说中文，还会说英文。",
+    "why": "他不但会说中文，还会说英文。 — He can speak not only Chinese but also English.",
+    "level": 3
+  }
+]]
 }
 const languageText={
  en:{home:'Home',courses:'Courses',vocabulary:'Vocabulary',practice:'Practice',membership:'Membership',login:'Student login',explore:'Explore courses',eyebrow:'CHINESE PRACTICE',headline:'Build confidence through practice.',lead:'Choose a question format, answer at your own pace, and check your understanding.',progress:'PRACTICE MAKES PROGRESS',learn:'Learn it.<br>Test it.',intro:'Try different question formats and get instant feedback on your answers.',mcqType:'Multiple choice',tfType:'True / False',matchingType:'Matching',reorderType:'Sentence ordering',boxHead:'HSK LEVEL PRACTICE',instruction:'Please select an HSK level and a question type to begin.',selectLevel:'Select HSK level',selectType:'Select question type',start:'START',check:'Check answer',next:'Next',tryAgain:'Try again',hint:'Hint',question:'Question',chooseLevel:'Choose level',empty:'Please select an HSK level and a question type, then press START.',selectBegin:'Please select an HSK level and a question type to begin the quiz.',matchPrompt:'Match each Chinese word with its English meaning.',chooseMeaning:'Choose meaning',tapWords:'Tap the words in the correct order',reset:'Reset sentence',coming:'HSK {n} practice is coming soon',levelInfo:'The current Vocabulary Corner contains HSK 1 and HSK 2 entries. HSK {n} questions will appear here when that level’s vocabulary and examples are added.',chooseAvailable:'Please choose HSK 1 or HSK 2 to practise the available questions.',preparing:'Questions for this selection are being prepared.',correct:['Well done!','Great job!','Amazing!','Perfect!','Excellent!','Fantastic!','Brilliant!','You got it!'],wrong:['That’s okay! Keep going!','Good try! You can do it!','Don’t give up!','Keep practicing! You’re improving!','Almost there! Try again!','Every mistake helps you learn!','You’ve got this!'],hintMcq:'Read the example sentence carefully. Think about how the Chinese word is used in that situation.',hintTf:'Check the meaning of the Chinese word, then compare it carefully with the statement.',hintMatching:'Look at each Chinese word one by one. Match the meanings you are most sure about first, then review the remaining pairs.',hintReorder:'Start by finding the subject, then place the time or place phrase and verb in a natural Chinese word order.',hintFallback:'Read the question again and look for clues in the words provided.',footer:'Making Chinese learning clear, simple and enjoyable.'},
  my:{home:'ပင်မစာမျက်နှာ',courses:'သင်တန်းများ',vocabulary:'ဝေါဟာရ',practice:'လေ့ကျင့်ရန်',membership:'အသင်းဝင်',login:'ကျောင်းသားဝင်ရန်',explore:'သင်တန်းများကြည့်ရန်',eyebrow:'တရုတ်စာ လေ့ကျင့်ခန်း',headline:'လေ့ကျင့်ရင်း ယုံကြည်မှု တိုးတက်စေပါ။',lead:'မေးခွန်းအမျိုးအစားကို ရွေးချယ်ပြီး ကိုယ့်အရှိန်အဟုန်ဖြင့် ဖြေဆိုကာ နားလည်မှုကို စစ်ဆေးပါ။',progress:'လေ့ကျင့်ခြင်းဖြင့် တိုးတက်မှုရရှိသည်',learn:'လေ့လာပါ။<br>စမ်းသပ်ပါ။',intro:'မေးခွန်းအမျိုးအစားအမျိုးမျိုးကို လေ့ကျင့်ပြီး အဖြေအပေါ် ချက်ချင်းတုံ့ပြန်ချက် ရယူပါ။',mcqType:'ရွေးချယ်ဖြေဆိုရန်',tfType:'မှန် / မှား',matchingType:'တွဲဖက်ရန်',reorderType:'ဝါကျအစီအစဉ်ချရန်',boxHead:'HSK အဆင့် လေ့ကျင့်ခန်း',instruction:'စတင်ရန် HSK အဆင့်နှင့် မေးခွန်းအမျိုးအစားကို ရွေးချယ်ပါ။',selectLevel:'HSK အဆင့်ရွေးပါ',selectType:'မေးခွန်းအမျိုးအစားရွေးပါ',start:'စတင်ရန်',check:'အဖြေစစ်ရန်',next:'နောက်တစ်ခု',tryAgain:'ထပ်ကြိုးစားရန်',hint:'အရိပ်အမြွက်',question:'မေးခွန်း',chooseLevel:'အဆင့်ရွေးပါ',empty:'HSK အဆင့်နှင့် မေးခွန်းအမျိုးအစားကို ရွေးပြီး စတင်ရန်ကို နှိပ်ပါ။',selectBegin:'မေးခွန်းစတင်ရန် HSK အဆင့်နှင့် မေးခွန်းအမျိုးအစားကို ရွေးချယ်ပါ။',matchPrompt:'တရုတ်စကားလုံးတစ်လုံးစီကို အင်္ဂလိပ်အဓိပ္ပာယ်နှင့် တွဲပါ။',chooseMeaning:'အဓိပ္ပာယ်ရွေးပါ',tapWords:'မှန်ကန်သောအစီအစဉ်အတိုင်း စကားလုံးများကို နှိပ်ပါ',reset:'ဝါကျကို ပြန်စီရန်',coming:'HSK {n} လေ့ကျင့်ခန်းကို မကြာမီ ထည့်သွင်းပါမည်',levelInfo:'လက်ရှိ ဝေါဟာရကဏ္ဍတွင် HSK 1 နှင့် HSK 2 စကားလုံးများ ပါဝင်သည်။ ထိုအဆင့်၏ ဝေါဟာရနှင့် ဥပမာများ ထည့်သွင်းပြီးနောက် HSK {n} မေးခွန်းများကို ဤနေရာတွင် ရရှိနိုင်ပါမည်။',chooseAvailable:'လက်ရှိလေ့ကျင့်နိုင်သော မေးခွန်းများအတွက် HSK 1 သို့မဟုတ် HSK 2 ကို ရွေးပါ။',preparing:'ဤရွေးချယ်မှုအတွက် မေးခွန်းများကို ပြင်ဆင်နေပါသည်။',correct:['တော်ပါတယ်!','အလွန်ကောင်းပါတယ်!','အံ့မခန်းပါပဲ!','အပြည့်အဝ မှန်ပါတယ်!','အလွန်တော်ပါတယ်!','အရမ်းကောင်းပါတယ်!','ထူးချွန်ပါတယ်!','မှန်ကန်ပါတယ်!'],wrong:['ရပါတယ်။ ဆက်ကြိုးစားပါ။','ကြိုးစားမှုကောင်းပါတယ်။ လုပ်နိုင်ပါတယ်။','လက်မလျှော့ပါနဲ့။','ဆက်လေ့ကျင့်ပါ။ တိုးတက်နေပါတယ်။','နီးစပ်နေပါပြီ။ ထပ်ကြိုးစားပါ။','အမှားတိုင်းက သင်ယူမှုကို အထောက်အကူပြုပါတယ်။','သင်လုပ်နိုင်ပါတယ်။'],hintMcq:'ဥပမာဝါကျကို သေချာဖတ်ပါ။ ထိုအခြေအနေတွင် တရုတ်စကားလုံးကို မည်သို့အသုံးပြုထားသည်ကို စဉ်းစားပါ။',hintTf:'တရုတ်စကားလုံး၏ အဓိပ္ပာယ်ကို စစ်ဆေးပြီး ဖော်ပြချက်နှင့် နှိုင်းယှဉ်ပါ။',hintMatching:'တရုတ်စကားလုံးတစ်လုံးစီကို ကြည့်ပါ။ သေချာသိသော အဓိပ္ပာယ်များကို အရင်တွဲပြီး ကျန်တာများကို ပြန်စစ်ပါ။',hintReorder:'ဝါကျ၏ ပြုလုပ်သူကို အရင်ရှာပါ။ ထို့နောက် အချိန် သို့မဟုတ် နေရာပြစကားစုနှင့် ကြိယာကို သဘာဝကျသော တရုတ်ဝါကျအစီအစဉ်အတိုင်း စီပါ။',hintFallback:'မေးခွန်းကို ထပ်ဖတ်ပြီး ပေးထားသော စကားလုံးများထဲမှ အရိပ်အမြွက်များကို ရှာပါ။',footer:'တရုတ်ဘာသာစကားကို ရှင်းလင်းလွယ်ကူပြီး ပျော်ရွှင်စွာ သင်ယူနိုင်စေရန်။'},
- zh:{home:'首页',courses:'课程',vocabulary:'词汇',practice:'练习',membership:'会员',login:'学生登录',explore:'浏览课程',eyebrow:'中文练习',headline:'通过练习建立信心。',lead:'选择题型，按照自己的节奏答题，并检查理解程度。',progress:'熟能生巧',learn:'学习。<br>测试。',intro:'尝试不同题型，并即时获得答题反馈。',mcqType:'选择题',tfType:'判断题',matchingType:'配对题',reorderType:'句子排序',boxHead:'HSK级别练习',instruction:'请选择HSK级别和题目类型以开始。',selectLevel:'选择HSK级别',selectType:'选择题目类型',start:'开始',check:'检查答案',next:'下一题',tryAgain:'再试一次',hint:'提示',question:'第',chooseLevel:'选择级别',empty:'请选择HSK级别和题目类型，然后点击开始。',selectBegin:'请选择HSK级别和题目类型以开始练习。',matchPrompt:'将每个汉语词语与对应的英文释义配对。',chooseMeaning:'选择释义',tapWords:'按正确顺序点击词语',reset:'重排句子',coming:'HSK {n}练习即将推出',levelInfo:'当前词汇专区包含HSK 1和HSK 2词条。添加该级别的词汇和例句后，HSK {n}题目将在此显示。',chooseAvailable:'请选择HSK 1或HSK 2进行练习。',preparing:'正在准备此选项的题目。',correct:['做得好！','太棒了！','真厉害！','完全正确！','非常好！','太出色了！','真优秀！','答对了！'],wrong:['没关系，继续加油！','答得不错，再努力！','不要放弃！','继续练习，你正在进步！','快要答对了，再试一次！','每次错误都是学习的机会！','你一定可以！'],hintMcq:'仔细阅读例句，想一想这个汉语词语在句子中的用法。',hintTf:'先确认汉语词语的意思，再仔细比较题目中的说法。',hintMatching:'逐个查看汉语词语，先配对你最确定的释义，再检查剩下的选项。',hintReorder:'先找出句子的主语，再按照自然的汉语语序排列时间或地点短语和动词。',hintFallback:'请重新阅读题目，并从给出的词语中寻找线索。',footer:'让中文学习变得清晰、简单而有趣。'}
+ zh:{home:'首页',courses:'课程',vocabulary:'词汇',practice:'练习',membership:'会员',login:'学生登录',explore:'浏览课程',eyebrow:'中文练习',headline:'通过练习建立信心。',lead:'选择题型，按照自己的节奏答题，并检查理解程度。',progress:'熟能生巧',learn:'学习。<br>测试。',intro:'尝试不同题型，并即时获得答题反馈。',mcqType:'选择题',tfType:'判断题',matchingType:'配对题',reorderType:'句子排序',boxHead:'HSK级别练习',instruction:'请选择HSK级别和题目类型以开始。',selectLevel:'选择HSK级别',selectType:'选择题目类型',start:'开始',check:'检查答案',next:'下一题',tryAgain:'再试一次',hint:'提示',question:'第',chooseLevel:'选择级别',empty:'请选择HSK级别和题目类型，然后点击开始。',selectBegin:'请选择HSK级别和题目类型以开始练习。',matchPrompt:'将每个汉语词语与对应的英文释义配对。',chooseMeaning:'选择释义',tapWords:'按正确顺序点击词语',reset:'重排句子',coming:'HSK {n}练习即将推出',levelInfo:'当前词汇专区包含HSK 1、HSK 2和HSK 3词条。添加该级别的词汇和例句后，HSK {n}题目将在此显示。',chooseAvailable:'请选择HSK 1、HSK 2或HSK 3进行练习。',preparing:'正在准备此选项的题目。',correct:['做得好！','太棒了！','真厉害！','完全正确！','非常好！','太出色了！','真优秀！','答对了！'],wrong:['没关系，继续加油！','答得不错，再努力！','不要放弃！','继续练习，你正在进步！','快要答对了，再试一次！','每次错误都是学习的机会！','你一定可以！'],hintMcq:'仔细阅读例句，想一想这个汉语词语在句子中的用法。',hintTf:'先确认汉语词语的意思，再仔细比较题目中的说法。',hintMatching:'逐个查看汉语词语，先配对你最确定的释义，再检查剩下的选项。',hintReorder:'先找出句子的主语，再按照自然的汉语语序排列时间或地点短语和动词。',hintFallback:'请重新阅读题目，并从给出的词语中寻找线索。',footer:'让中文学习变得清晰、简单而有趣。'}
 };
 let currentLanguage=localStorage.getItem('xiaolinSiteLanguage')||'en';
 const tr=key=>((languageText[currentLanguage]||languageText.en)[key]??languageText.en[key]??key);
@@ -11568,7 +12240,7 @@ function renderQuiz(retryCurrent=false){
   el.innerHTML='<div class="practice-level-empty"><p>'+tr('selectBegin')+'</p></div>';
   document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('startQuiz').disabled=true;return;
  }
- if(selectedLevel!=='1'&&selectedLevel!=='2'){
+ if(selectedLevel!=='1'&&selectedLevel!=='2'&&selectedLevel!=='3'){
   currentQuestion=null;quizState={};
   el.innerHTML=`<div class="practice-level-empty"><h3>${tr('coming').replace('{n}',selectedLevel)}</h3><p>${tr('levelInfo').replaceAll('{n}',selectedLevel)}</p><p><strong>${tr('chooseAvailable')}</strong></p></div>`;
   feedback.textContent='';
