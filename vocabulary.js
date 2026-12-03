@@ -7598,8 +7598,7 @@ const vocabulary=[
         "burmese": "ကျေးဇူးပြုပြီး ကျွန်တော့်ဘယ်ဘက်မှာ ထိုင်ပါ။"
       }
     ]
-  },
-[
+  } ,
   {
     "word": "阿姨",
     "pinyin": "āyí",
@@ -8225,7 +8224,6 @@ const vocabulary=[
       }
     ]
   }
-]
 ];
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
@@ -8245,7 +8243,8 @@ function renderVocabulary(){
   return `<tr><td><strong class="vocab-word">${v.word}</strong><button class="speak-button" type="button" data-audio="word" data-index="${i}" aria-label="Listen to ${v.word}">🔊</button></td><td>${v.pinyin}</td><td>${v.english}</td><td>${v.burmese}</td><td><span class="level-pill">HSK ${v.level}</span></td></tr><tr class="vocab-example-row"><td colspan="5"><div class="vocab-example"><strong>例句 · EXAMPLE SENTENCES</strong>${examples.map((e,j)=>`<div class="vocab-example-item"><p class="example-chinese">${e.chinese}<button class="speak-button" type="button" data-audio="sentence" data-index="${i}" data-example="${j}">🔊 Listen</button></p><p class="example-pinyin">${e.pinyin}</p><p class="example-english">${e.english}</p><p class="example-burmese">${e.burmese}</p></div>`).join('')}</div></td></tr>`;
  }).join(''):'<tr><td colspan="5">No matching words. Try another search.</td></tr>';
  rows.querySelectorAll('[data-audio]').forEach(btn=>btn.addEventListener('click',()=>{
-  const v=vocabulary[Number(btn.dataset.index)],e=(v.examples||[])[Number(btn.dataset.example||0),  speakChinese(btn.dataset.audio==='sentence'?(e?e.chinese:v.example):v.word);
+  const v=vocabulary[Number(btn.dataset.index)],e=(v.examples||[])[Number(btn.dataset.example||0)];
+  speakChinese(btn.dataset.audio==='sentence'?(e?e.chinese:v.example):v.word);
  }));
 }
 search.addEventListener('input',renderVocabulary);filter.addEventListener('change',renderVocabulary);renderVocabulary();
