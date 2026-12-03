@@ -19748,8 +19748,359 @@ const vocabulary=[
     "english": "furniture",
     "burmese": "—",
     "level": 4
+  },
+  {
+    "word": "假",
+    "pinyin": "jiǎ, jià",
+    "english": "fake; if; borrow; vacation; holiday",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "价格",
+    "pinyin": "jiàgé",
+    "english": "price",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "坚持",
+    "pinyin": "jiānchí",
+    "english": "persist in; persevere",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "减肥",
+    "pinyin": "jiǎnféi",
+    "english": "go on a diet; lose weight",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "减少",
+    "pinyin": "jiǎnshǎo",
+    "english": "reduce; to decrease",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "建议",
+    "pinyin": "jiànyì",
+    "english": "to propose; to suggest; recommend",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "将来",
+    "pinyin": "jiānglái",
+    "english": "the future",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "奖金",
+    "pinyin": "jiǎngjīn",
+    "english": "bonus",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "降低",
+    "pinyin": "jiàngdī",
+    "english": "reduce; to lower; to drop",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "降落",
+    "pinyin": "jiàngluò",
+    "english": "descend; to land; put down",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "交",
+    "pinyin": "jiāo",
+    "english": "deliver; turn over; intersect; to pay (money); friendship",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "交流",
+    "pinyin": "jiāoliú",
+    "english": "communicate; exchange; give and take; interaction; to alternate",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "交通",
+    "pinyin": "jiāotōng",
+    "english": "traffic; transportation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "郊区",
+    "pinyin": "jiāoqū",
+    "english": "suburbs; outskirts",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "骄傲",
+    "pinyin": "jiāo'ào",
+    "english": "proud; arrogant; conceited; take pride in",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "饺子",
+    "pinyin": "jiǎozi",
+    "english": "dumpling; potsticker",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "教授",
+    "pinyin": "jiàoshòu",
+    "english": "professor; instruct; to lecture",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "教育",
+    "pinyin": "jiàoyù",
+    "english": "education",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "接受",
+    "pinyin": "jiēshòu",
+    "english": "accept; receive (honors, etc.)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "接着",
+    "pinyin": "jiēzhe",
+    "english": "continue; carry on; to catch; follow",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "节",
+    "pinyin": "jié",
+    "english": "section; part; festival; moral integrity; save; (mw for class periods)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "节约",
+    "pinyin": "jiéyuē",
+    "english": "frugal; to save",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "结果",
+    "pinyin": "jiéguǒ",
+    "english": "result; outcome; finally",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "解释",
+    "pinyin": "jiěshì",
+    "english": "to explain",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "尽管",
+    "pinyin": "jǐnguǎn",
+    "english": "despite; although; even though; freely; without hesitation",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "紧张",
+    "pinyin": "jǐnzhāng",
+    "english": "nervous; tension; strain",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "进行",
+    "pinyin": "jìnxíng",
+    "english": "carry on; carry out; undertake",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "禁止",
+    "pinyin": "jìnzhǐ",
+    "english": "to ban; prohibit",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "京剧",
+    "pinyin": "jīngjù",
+    "english": "Beijing Opera",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "经济",
+    "pinyin": "jīngjì",
+    "english": "economy; economic",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "经历",
+    "pinyin": "jīnglì",
+    "english": "undergo; to experience",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "经验",
+    "pinyin": "jīngyàn",
+    "english": "experience",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "精彩",
+    "pinyin": "jīngcǎi",
+    "english": "brilliant; spectacular; wonderful",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "景色",
+    "pinyin": "jǐngsè",
+    "english": "scenery; landscape; scene; view",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "警察",
+    "pinyin": "jǐngchá",
+    "english": "police",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "竞争",
+    "pinyin": "jìngzhēng",
+    "english": "compete",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "竟然",
+    "pinyin": "jìngrán",
+    "english": "unexpectedly; to one's surprise; go so far as to",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "镜子",
+    "pinyin": "jìngzi",
+    "english": "mirror",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "究竟",
+    "pinyin": "jiūjìng",
+    "english": "after all; when all is said and done; actually",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "举",
+    "pinyin": "jǔ",
+    "english": "lift; raise; cite",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "举办",
+    "pinyin": "jǔbàn",
+    "english": "to conduct; to hold",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "举行",
+    "pinyin": "jǔxíng",
+    "english": "convene; to hold (a meeting, ceremony, etc.)",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "拒绝",
+    "pinyin": "jùjué",
+    "english": "to refuse; to decline; to reject",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "距离",
+    "pinyin": "jùlí",
+    "english": "distance; be apart; away from",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "聚会",
+    "pinyin": "jùhuì",
+    "english": "hold a meeting; get together; a party",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "开玩笑",
+    "pinyin": "kāi wánxiào",
+    "english": "joke; play a joke; make fun of",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "开心",
+    "pinyin": "kāixīn",
+    "english": "feel happy; have a great time; make fun of somebody",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "看法",
+    "pinyin": "kànfǎ",
+    "english": "point of view; opinion",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "考虑",
+    "pinyin": "kǎolǜ",
+    "english": "think over; consider",
+    "burmese": "—",
+    "level": 4
+  },
+  {
+    "word": "烤鸭",
+    "pinyin": "kǎoyā",
+    "english": "roast duck",
+    "burmese": "—",
+    "level": 4
   }
 ];
+
 
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
