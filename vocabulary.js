@@ -18149,7 +18149,7 @@ const vocabulary=[
       }
     ]
   }
-],
+,
   {
     "word": "对面",
     "pinyin": "duìmiàn",
@@ -19399,7 +19399,8 @@ const vocabulary=[
         "burmese": "“顾客” ရဲ့ အဓိပ္ပာယ်ကို သိပါသလား။"
       }
     ]
-  };
+  }
+];
 const search=document.getElementById('vocabSearch');
 const filter=document.getElementById('levelFilter');
 const rows=document.getElementById('vocabRows');
