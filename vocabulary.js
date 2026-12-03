@@ -20153,351 +20153,751 @@ const vocabulary=[
     "word": "假",
     "pinyin": "jiǎ, jià",
     "english": "fake; if; borrow; vacation; holiday",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အတု; အားလပ်ရက်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "明天是假日。",
+        "pinyin": "Míngtiān shì jiàrì.",
+        "english": "Tomorrow is a holiday.",
+        "burmese": "မနက်ဖြန်က အားလပ်ရက်ပါ။"
+      }
+    ]
   },
   {
     "word": "价格",
     "pinyin": "jiàgé",
     "english": "price",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဈေးနှုန်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这家商店的价格很合理。",
+        "pinyin": "Zhè jiā shāngdiàn de jiàgé hěn hélǐ.",
+        "english": "The prices in this shop are reasonable.",
+        "burmese": "ဒီဆိုင်ရဲ့ ဈေးနှုန်းတွေက သင့်တင့်တယ်။"
+      }
+    ]
   },
   {
     "word": "坚持",
     "pinyin": "jiānchí",
     "english": "persist in; persevere",
-    "burmese": "—",
-    "level": 4
+    "burmese": "စွဲမြဲစွာလုပ်ဆောင်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "只要坚持，就会进步。",
+        "pinyin": "Zhǐyào jiānchí, jiù huì jìnbù.",
+        "english": "As long as you persevere, you will improve.",
+        "burmese": "စွဲမြဲစွာ ဆက်လုပ်ရင် တိုးတက်လာမယ်။"
+      }
+    ]
   },
   {
     "word": "减肥",
     "pinyin": "jiǎnféi",
     "english": "go on a diet; lose weight",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဝိတ်လျှော့သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "她每天跑步减肥。",
+        "pinyin": "Tā měitiān pǎobù jiǎnféi.",
+        "english": "She runs every day to lose weight.",
+        "burmese": "သူမက ဝိတ်လျှော့ဖို့ နေ့တိုင်း ပြေးတယ်။"
+      }
+    ]
   },
   {
     "word": "减少",
     "pinyin": "jiǎnshǎo",
     "english": "reduce; to decrease",
-    "burmese": "—",
-    "level": 4
+    "burmese": "လျှော့ချသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们应该减少浪费。",
+        "pinyin": "Wǒmen yīnggāi jiǎnshǎo làngfèi.",
+        "english": "We should reduce waste.",
+        "burmese": "ငါတို့ အလေအလွင့်ကို လျှော့ချသင့်တယ်။"
+      }
+    ]
   },
   {
     "word": "建议",
     "pinyin": "jiànyì",
     "english": "to propose; to suggest; recommend",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အကြံပြုသည်; အကြံဉာဏ်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "老师建议我多练习。",
+        "pinyin": "Lǎoshī jiànyì wǒ duō liànxí.",
+        "english": "The teacher suggested that I practice more.",
+        "burmese": "ဆရာက ကျွန်တော့်ကို လေ့ကျင့်ခန်း ပိုလုပ်ဖို့ အကြံပြုတယ်။"
+      }
+    ]
   },
   {
     "word": "将来",
     "pinyin": "jiānglái",
     "english": "the future",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အနာဂတ်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "将来我想当一名老师。",
+        "pinyin": "Jiānglái wǒ xiǎng dāng yì míng lǎoshī.",
+        "english": "I want to be a teacher in the future.",
+        "burmese": "အနာဂတ်မှာ ကျွန်တော် ဆရာတစ်ယောက် ဖြစ်ချင်တယ်။"
+      }
+    ]
   },
   {
     "word": "奖金",
     "pinyin": "jiǎngjīn",
     "english": "bonus",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အပိုဆုကြေး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他这个月得到了奖金。",
+        "pinyin": "Tā zhège yuè dédào le jiǎngjīn.",
+        "english": "He received a bonus this month.",
+        "burmese": "ဒီလမှာ သူ အပိုဆုကြေး ရခဲ့တယ်။"
+      }
+    ]
   },
   {
     "word": "降低",
     "pinyin": "jiàngdī",
     "english": "reduce; to lower; to drop",
-    "burmese": "—",
-    "level": 4
+    "burmese": "လျှော့ချသည်; ကျဆင်းစေသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们要降低成本。",
+        "pinyin": "Wǒmen yào jiàngdī chéngběn.",
+        "english": "We need to lower costs.",
+        "burmese": "ငါတို့ ကုန်ကျစရိတ်ကို လျှော့ချဖို့လိုတယ်။"
+      }
+    ]
   },
   {
     "word": "降落",
     "pinyin": "jiàngluò",
     "english": "descend; to land; put down",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဆင်းသက်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "飞机马上就要降落了。",
+        "pinyin": "Fēijī mǎshàng jiù yào jiàngluò le.",
+        "english": "The plane is about to land.",
+        "burmese": "လေယာဉ်က မကြာခင် ဆင်းသက်တော့မယ်။"
+      }
+    ]
   },
   {
     "word": "交",
     "pinyin": "jiāo",
     "english": "deliver; turn over; intersect; to pay (money); friendship",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ပေးအပ်သည်; ပေးချေသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请明天交作业。",
+        "pinyin": "Qǐng míngtiān jiāo zuòyè.",
+        "english": "Please hand in your homework tomorrow.",
+        "burmese": "မနက်ဖြန် အိမ်စာကို တင်ပေးပါ။"
+      }
+    ]
   },
   {
     "word": "交流",
     "pinyin": "jiāoliú",
     "english": "communicate; exchange; give and take; interaction; to alternate",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အပြန်အလှန်ဆွေးနွေးသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们常常用中文交流。",
+        "pinyin": "Wǒmen chángcháng yòng Zhōngwén jiāoliú.",
+        "english": "We often communicate in Chinese.",
+        "burmese": "ငါတို့ တရုတ်ဘာသာနဲ့ မကြာခဏ အပြန်အလှန် ပြောဆိုကြတယ်။"
+      }
+    ]
   },
   {
     "word": "交通",
     "pinyin": "jiāotōng",
     "english": "traffic; transportation",
-    "burmese": "—",
-    "level": 4
+    "burmese": "သယ်ယူပို့ဆောင်ရေး; ယာဉ်ကြော",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这里的交通很方便。",
+        "pinyin": "Zhèlǐ de jiāotōng hěn fāngbiàn.",
+        "english": "Transportation here is very convenient.",
+        "burmese": "ဒီနေရာမှာ သယ်ယူပို့ဆောင်ရေး အရမ်းအဆင်ပြေတယ်။"
+      }
+    ]
   },
   {
     "word": "郊区",
     "pinyin": "jiāoqū",
     "english": "suburbs; outskirts",
-    "burmese": "—",
-    "level": 4
+    "burmese": "မြို့ပြင်; ဆင်ခြေဖုံး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我住在城市郊区。",
+        "pinyin": "Wǒ zhù zài chéngshì jiāoqū.",
+        "english": "I live in the suburbs of the city.",
+        "burmese": "ကျွန်တော် မြို့ရဲ့ ဆင်ခြေဖုံးမှာ နေတယ်။"
+      }
+    ]
   },
   {
     "word": "骄傲",
     "pinyin": "jiāo'ào",
     "english": "proud; arrogant; conceited; take pride in",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဂုဏ်ယူသည်; မာနကြီးသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "父母为我的成绩感到骄傲。",
+        "pinyin": "Fùmǔ wèi wǒ de chéngjì gǎndào jiāo'ào.",
+        "english": "My parents are proud of my results.",
+        "burmese": "ကျွန်တော့်ရလဒ်အတွက် မိဘတွေ ဂုဏ်ယူကြတယ်။"
+      }
+    ]
   },
   {
     "word": "饺子",
     "pinyin": "jiǎozi",
     "english": "dumpling; potsticker",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဖက်ထုပ်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "过年时我们一起包饺子。",
+        "pinyin": "Guònián shí wǒmen yìqǐ bāo jiǎozi.",
+        "english": "We make dumplings together during the New Year.",
+        "burmese": "နှစ်သစ်ကူးအချိန်မှာ ငါတို့ အတူတူ ဖက်ထုပ်လုပ်ကြတယ်။"
+      }
+    ]
   },
   {
     "word": "教授",
     "pinyin": "jiàoshòu",
     "english": "professor; instruct; to lecture",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ပါမောက္ခ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这位教授教历史。",
+        "pinyin": "Zhè wèi jiàoshòu jiāo lìshǐ.",
+        "english": "This professor teaches history.",
+        "burmese": "ဒီပါမောက္ခက သမိုင်းဘာသာ သင်တယ်။"
+      }
+    ]
   },
   {
     "word": "教育",
     "pinyin": "jiàoyù",
     "english": "education",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ပညာရေး; ပညာပေးသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "教育对孩子很重要。",
+        "pinyin": "Jiàoyù duì háizi hěn zhòngyào.",
+        "english": "Education is very important for children.",
+        "burmese": "ပညာရေးက ကလေးတွေအတွက် အရမ်းအရေးကြီးတယ်။"
+      }
+    ]
   },
   {
     "word": "接受",
     "pinyin": "jiēshòu",
     "english": "accept; receive (honors, etc.)",
-    "burmese": "—",
-    "level": 4
+    "burmese": "လက်ခံသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我接受你的建议。",
+        "pinyin": "Wǒ jiēshòu nǐ de jiànyì.",
+        "english": "I accept your suggestion.",
+        "burmese": "မင်းရဲ့ အကြံပြုချက်ကို ကျွန်တော် လက်ခံတယ်။"
+      }
+    ]
   },
   {
     "word": "接着",
     "pinyin": "jiēzhe",
     "english": "continue; carry on; to catch; follow",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဆက်ပြီး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他休息了一会儿，接着工作。",
+        "pinyin": "Tā xiūxi le yíhuìr, jiēzhe gōngzuò.",
+        "english": "He rested for a while and then continued working.",
+        "burmese": "သူ ခဏနားပြီးနောက် အလုပ်ကို ဆက်လုပ်တယ်။"
+      }
+    ]
   },
   {
     "word": "节",
     "pinyin": "jié",
     "english": "section; part; festival; moral integrity; save; (mw for class periods)",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အပိုင်း; ပွဲတော်; သင်ခန်းစာချိန်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "今天我们有两节中文课。",
+        "pinyin": "Jīntiān wǒmen yǒu liǎng jié Zhōngwén kè.",
+        "english": "We have two Chinese lessons today.",
+        "burmese": "ဒီနေ့ ငါတို့မှာ တရုတ်စာသင်ချိန် နှစ်ချိန်ရှိတယ်။"
+      }
+    ]
   },
   {
     "word": "节约",
     "pinyin": "jiéyuē",
     "english": "frugal; to save",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ချွေတာသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我们应该节约用水。",
+        "pinyin": "Wǒmen yīnggāi jiéyuē yòngshuǐ.",
+        "english": "We should save water.",
+        "burmese": "ငါတို့ ရေကို ချွေတာသုံးစွဲသင့်တယ်။"
+      }
+    ]
   },
   {
     "word": "结果",
     "pinyin": "jiéguǒ",
     "english": "result; outcome; finally",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ရလဒ်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "考试结果明天公布。",
+        "pinyin": "Kǎoshì jiéguǒ míngtiān gōngbù.",
+        "english": "The exam results will be announced tomorrow.",
+        "burmese": "စာမေးပွဲရလဒ်ကို မနက်ဖြန် ကြေညာမယ်။"
+      }
+    ]
   },
   {
     "word": "解释",
     "pinyin": "jiěshì",
     "english": "to explain",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ရှင်းပြသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请你解释这个词的意思。",
+        "pinyin": "Qǐng nǐ jiěshì zhège cí de yìsi.",
+        "english": "Please explain the meaning of this word.",
+        "burmese": "ဒီစကားလုံးရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြပေးပါ။"
+      }
+    ]
   },
   {
     "word": "尽管",
     "pinyin": "jǐnguǎn",
     "english": "despite; although; even though; freely; without hesitation",
-    "burmese": "—",
-    "level": 4
+    "burmese": "…ပေမဲ့; သော်လည်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "尽管很累，他还是继续学习。",
+        "pinyin": "Jǐnguǎn hěn lèi, tā háishi jìxù xuéxí.",
+        "english": "Although he is tired, he continues studying.",
+        "burmese": "သူ အရမ်းပင်ပန်းပေမဲ့ စာဆက်လေ့လာနေတယ်။"
+      }
+    ]
   },
   {
     "word": "紧张",
     "pinyin": "jǐnzhāng",
     "english": "nervous; tension; strain",
-    "burmese": "—",
-    "level": 4
+    "burmese": "စိတ်လှုပ်ရှားတင်းမာသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "考试前我有点儿紧张。",
+        "pinyin": "Kǎoshì qián wǒ yǒudiǎnr jǐnzhāng.",
+        "english": "I feel a little nervous before the exam.",
+        "burmese": "စာမေးပွဲမတိုင်ခင် ကျွန်တော် နည်းနည်း စိတ်လှုပ်ရှားတယ်။"
+      }
+    ]
   },
   {
     "word": "进行",
     "pinyin": "jìnxíng",
     "english": "carry on; carry out; undertake",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဆောင်ရွက်သည်; ပြုလုပ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "会议正在进行。",
+        "pinyin": "Huìyì zhèngzài jìnxíng.",
+        "english": "The meeting is in progress.",
+        "burmese": "အစည်းအဝေးကို လုပ်ဆောင်နေတယ်။"
+      }
+    ]
   },
   {
     "word": "禁止",
     "pinyin": "jìnzhǐ",
     "english": "to ban; prohibit",
-    "burmese": "—",
-    "level": 4
+    "burmese": "တားမြစ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这里禁止吸烟。",
+        "pinyin": "Zhèlǐ jìnzhǐ xīyān.",
+        "english": "Smoking is prohibited here.",
+        "burmese": "ဒီနေရာမှာ ဆေးလိပ်သောက်ခြင်းကို တားမြစ်ထားတယ်။"
+      }
+    ]
   },
   {
     "word": "京剧",
     "pinyin": "jīngjù",
     "english": "Beijing Opera",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ပေကျင်းအော်ပရာ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "爷爷喜欢听京剧。",
+        "pinyin": "Yéye xǐhuan tīng Jīngjù.",
+        "english": "Grandpa likes listening to Beijing Opera.",
+        "burmese": "အဘိုးက ပေကျင်းအော်ပရာ နားထောင်ရတာ ကြိုက်တယ်။"
+      }
+    ]
   },
   {
     "word": "经济",
     "pinyin": "jīngjì",
     "english": "economy; economic",
-    "burmese": "—",
-    "level": 4
+    "burmese": "စီးပွားရေး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这个国家的经济发展很快。",
+        "pinyin": "Zhège guójiā de jīngjì fāzhǎn hěn kuài.",
+        "english": "This country's economy is developing quickly.",
+        "burmese": "ဒီနိုင်ငံရဲ့ စီးပွားရေးက မြန်မြန်ဆန်ဆန် တိုးတက်နေတယ်။"
+      }
+    ]
   },
   {
     "word": "经历",
     "pinyin": "jīnglì",
     "english": "undergo; to experience",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ကြုံတွေ့သည်; အတွေ့အကြုံ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他经历了很多困难。",
+        "pinyin": "Tā jīnglì le hěn duō kùnnan.",
+        "english": "He has experienced many difficulties.",
+        "burmese": "သူ အခက်အခဲများစွာကို ကြုံတွေ့ခဲ့ရတယ်။"
+      }
+    ]
   },
   {
     "word": "经验",
     "pinyin": "jīngyàn",
     "english": "experience",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အတွေ့အကြုံ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "她有丰富的教学经验。",
+        "pinyin": "Tā yǒu fēngfù de jiàoxué jīngyàn.",
+        "english": "She has extensive teaching experience.",
+        "burmese": "သူမမှာ သင်ကြားရေးအတွေ့အကြုံ အများကြီးရှိတယ်။"
+      }
+    ]
   },
   {
     "word": "精彩",
     "pinyin": "jīngcǎi",
     "english": "brilliant; spectacular; wonderful",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အလွန်ကောင်းမွန်သော; စိတ်လှုပ်ရှားဖွယ်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这场比赛非常精彩。",
+        "pinyin": "Zhè chǎng bǐsài fēicháng jīngcǎi.",
+        "english": "This match was very exciting.",
+        "burmese": "ဒီပြိုင်ပွဲက အရမ်းစိတ်လှုပ်ရှားဖို့ကောင်းတယ်။"
+      }
+    ]
   },
   {
     "word": "景色",
     "pinyin": "jǐngsè",
     "english": "scenery; landscape; scene; view",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ရှုခင်း",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "这里的景色很美。",
+        "pinyin": "Zhèlǐ de jǐngsè hěn měi.",
+        "english": "The scenery here is beautiful.",
+        "burmese": "ဒီနေရာရဲ့ ရှုခင်းက အရမ်းလှတယ်။"
+      }
+    ]
   },
   {
     "word": "警察",
     "pinyin": "jǐngchá",
     "english": "police",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ရဲ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "警察帮助了那个孩子。",
+        "pinyin": "Jǐngchá bāngzhù le nàge háizi.",
+        "english": "The police helped that child.",
+        "burmese": "ရဲက အဲဒီကလေးကို ကူညီပေးခဲ့တယ်။"
+      }
+    ]
   },
   {
     "word": "竞争",
     "pinyin": "jìngzhēng",
     "english": "compete",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ယှဉ်ပြိုင်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "几家公司正在竞争。",
+        "pinyin": "Jǐ jiā gōngsī zhèngzài jìngzhēng.",
+        "english": "Several companies are competing.",
+        "burmese": "ကုမ္ပဏီအချို့ ယှဉ်ပြိုင်နေကြတယ်။"
+      }
+    ]
   },
   {
     "word": "竟然",
     "pinyin": "jìngrán",
     "english": "unexpectedly; to one's surprise; go so far as to",
-    "burmese": "—",
-    "level": 4
+    "burmese": "မမျှော်လင့်ဘဲ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他竟然忘了我的生日。",
+        "pinyin": "Tā jìngrán wàng le wǒ de shēngrì.",
+        "english": "He actually forgot my birthday.",
+        "burmese": "သူက ကျွန်တော့်မွေးနေ့ကို မမျှော်လင့်ဘဲ မေ့သွားတယ်။"
+      }
+    ]
   },
   {
     "word": "镜子",
     "pinyin": "jìngzi",
     "english": "mirror",
-    "burmese": "—",
-    "level": 4
+    "burmese": "မှန်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "她在镜子前整理头发。",
+        "pinyin": "Tā zài jìngzi qián zhěnglǐ tóufa.",
+        "english": "She fixes her hair in front of the mirror.",
+        "burmese": "သူမက မှန်ရှေ့မှာ ဆံပင်ကို ပြင်နေတယ်။"
+      }
+    ]
   },
   {
     "word": "究竟",
     "pinyin": "jiūjìng",
     "english": "after all; when all is said and done; actually",
-    "burmese": "—",
-    "level": 4
+    "burmese": "တကယ်တော့; နောက်ဆုံးတွင်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你究竟想做什么？",
+        "pinyin": "Nǐ jiūjìng xiǎng zuò shénme?",
+        "english": "What exactly do you want to do?",
+        "burmese": "မင်း တကယ် ဘာလုပ်ချင်တာလဲ။"
+      }
+    ]
   },
   {
     "word": "举",
     "pinyin": "jǔ",
     "english": "lift; raise; cite",
-    "burmese": "—",
-    "level": 4
+    "burmese": "မြှောက်သည်; ဖော်ပြသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "请举手回答问题。",
+        "pinyin": "Qǐng jǔ shǒu huídá wèntí.",
+        "english": "Please raise your hand to answer the question.",
+        "burmese": "မေးခွန်းဖြေဖို့ လက်ထောင်ပါ။"
+      }
+    ]
   },
   {
     "word": "举办",
     "pinyin": "jǔbàn",
     "english": "to conduct; to hold",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ကျင်းပသည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "学校下个月举办运动会。",
+        "pinyin": "Xuéxiào xià ge yuè jǔbàn yùndònghuì.",
+        "english": "The school will hold a sports meet next month.",
+        "burmese": "နောက်လမှာ ကျောင်းက အားကစားပွဲ ကျင်းပမယ်။"
+      }
+    ]
   },
   {
     "word": "举行",
     "pinyin": "jǔxíng",
     "english": "convene; to hold (a meeting, ceremony, etc.)",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ကျင်းပပြုလုပ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "会议将在明天举行。",
+        "pinyin": "Huìyì jiāng zài míngtiān jǔxíng.",
+        "english": "The meeting will be held tomorrow.",
+        "burmese": "အစည်းအဝေးကို မနက်ဖြန် ကျင်းပမယ်။"
+      }
+    ]
   },
   {
     "word": "拒绝",
     "pinyin": "jùjué",
     "english": "to refuse; to decline; to reject",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ငြင်းပယ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "他拒绝了我的邀请。",
+        "pinyin": "Tā jùjué le wǒ de yāoqǐng.",
+        "english": "He declined my invitation.",
+        "burmese": "သူက ကျွန်တော့်ဖိတ်ကြားချက်ကို ငြင်းပယ်ခဲ့တယ်။"
+      }
+    ]
   },
   {
     "word": "距离",
     "pinyin": "jùlí",
     "english": "distance; be apart; away from",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အကွာအဝေး",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我家距离学校很近。",
+        "pinyin": "Wǒ jiā jùlí xuéxiào hěn jìn.",
+        "english": "My home is very close to the school.",
+        "burmese": "ကျွန်တော့်အိမ်က ကျောင်းနဲ့ အရမ်းနီးတယ်။"
+      }
+    ]
   },
   {
     "word": "聚会",
     "pinyin": "jùhuì",
     "english": "hold a meeting; get together; a party",
-    "burmese": "—",
-    "level": 4
+    "burmese": "စုဝေးပွဲ; တွေ့ဆုံပွဲ",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "周末我们有一个朋友聚会。",
+        "pinyin": "Zhōumò wǒmen yǒu yí ge péngyou jùhuì.",
+        "english": "We have a gathering with friends this weekend.",
+        "burmese": "ဒီအပတ်ကုန်မှာ သူငယ်ချင်းတွေနဲ့ တွေ့ဆုံပွဲရှိတယ်။"
+      }
+    ]
   },
   {
     "word": "开玩笑",
     "pinyin": "kāi wánxiào",
     "english": "joke; play a joke; make fun of",
-    "burmese": "—",
-    "level": 4
+    "burmese": "နောက်ပြောင်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我只是开玩笑，别生气。",
+        "pinyin": "Wǒ zhǐshì kāi wánxiào, bié shēngqì.",
+        "english": "I was only joking; don’t be angry.",
+        "burmese": "ကျွန်တော် နောက်ပြောင်တာပါ၊ စိတ်မဆိုးပါနဲ့။"
+      }
+    ]
   },
   {
     "word": "开心",
     "pinyin": "kāixīn",
     "english": "feel happy; have a great time; make fun of somebody",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ပျော်ရွှင်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "和朋友在一起，我很开心。",
+        "pinyin": "Hé péngyou zài yìqǐ, wǒ hěn kāixīn.",
+        "english": "I’m happy when I’m with friends.",
+        "burmese": "သူငယ်ချင်းတွေနဲ့ အတူရှိရင် ကျွန်တော် ပျော်တယ်။"
+      }
+    ]
   },
   {
     "word": "看法",
     "pinyin": "kànfǎ",
     "english": "point of view; opinion",
-    "burmese": "—",
-    "level": 4
+    "burmese": "အမြင်; သဘောထား",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "你对这件事有什么看法？",
+        "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ?",
+        "english": "What is your opinion about this matter?",
+        "burmese": "ဒီကိစ္စနဲ့ပတ်သက်ပြီး မင်းရဲ့အမြင်က ဘာလဲ။"
+      }
+    ]
   },
   {
     "word": "考虑",
     "pinyin": "kǎolǜ",
     "english": "think over; consider",
-    "burmese": "—",
-    "level": 4
+    "burmese": "စဉ်းစားသုံးသပ်သည်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "我需要时间考虑一下。",
+        "pinyin": "Wǒ xūyào shíjiān kǎolǜ yíxià.",
+        "english": "I need some time to think it over.",
+        "burmese": "ကျွန်တော် စဉ်းစားဖို့ အချိန်နည်းနည်းလိုတယ်။"
+      }
+    ]
   },
   {
     "word": "烤鸭",
     "pinyin": "kǎoyā",
     "english": "roast duck",
-    "burmese": "—",
-    "level": 4
+    "burmese": "ဘဲကင်",
+    "level": 4,
+    "examples": [
+      {
+        "chinese": "北京烤鸭很好吃。",
+        "pinyin": "Běijīng kǎoyā hěn hǎochī.",
+        "english": "Beijing roast duck is delicious.",
+        "burmese": "ပေကျင်းဘဲကင်က အရမ်းစားလို့ကောင်းတယ်。"
+      }
+    ]
   },
   {
     "word": "科学",
