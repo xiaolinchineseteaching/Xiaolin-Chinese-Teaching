@@ -8821,6 +8821,630 @@ const quizBank={
       "why": "重新 (chóngxīn) means again; anew; once more.",
       "example": "这句话请你重新说一遍。",
       "level": 4
+    },
+    {
+      "q": "What does 抽烟 (chōuyān) mean?",
+      "options": [
+        "to smoke a cigarette, pipe, etc.",
+        "exist; deposit; store",
+        "doctor; physician",
+        "place; site; location"
+      ],
+      "answer": 0,
+      "why": "抽烟 means to smoke a cigarette, pipe, etc..",
+      "example": "请解释“抽烟”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 出差 (chūchāi) mean?",
+      "options": [
+        "go on a business trip",
+        "error; mistake; mistaken",
+        "put on; wear; respect",
+        "the Earth; planet"
+      ],
+      "answer": 0,
+      "why": "出差 means go on a business trip.",
+      "example": "请解释“出差”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 出发 (chūfā) mean?",
+      "options": [
+        "start out; set off",
+        "answer; solution",
+        "should; act as; work as; manage; match",
+        "address"
+      ],
+      "answer": 0,
+      "why": "出发 means start out; set off.",
+      "example": "请解释“出发”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 出生 (chūshēng) mean?",
+      "options": [
+        "be born",
+        "dress up; put on makeup",
+        "then; at that time",
+        "investigate; survey; inquiry"
+      ],
+      "answer": 0,
+      "why": "出生 means be born.",
+      "example": "请解释“出生”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 出现 (chūxiàn) mean?",
+      "options": [
+        "appear; arise; emerge",
+        "disturb; bother",
+        "knife; blade",
+        "drop; fall"
+      ],
+      "answer": 0,
+      "why": "出现 means appear; arise; emerge.",
+      "example": "请解释“出现”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 厨房 (chúfáng) mean?",
+      "options": [
+        "kitchen",
+        "print",
+        "tour guide",
+        "lose something; throw; put aside"
+      ],
+      "answer": 0,
+      "why": "厨房 means kitchen.",
+      "example": "请解释“厨房”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 传真 (chuánzhēn) mean?",
+      "options": [
+        "fax; facsimile",
+        "greet; say hello; notify",
+        "everywhere; in all places; all over",
+        "movement; motion; action"
+      ],
+      "answer": 0,
+      "why": "传真 means fax; facsimile.",
+      "example": "请解释“传真”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 窗户 (chuānghu) mean?",
+      "options": [
+        "window",
+        "sell at a discount; discount",
+        "after all; in the end; used in questions",
+        "traffic jam; traffic is congested"
+      ],
+      "answer": 0,
+      "why": "窗户 means window.",
+      "example": "请解释“窗户”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 词语 (cíyǔ) mean?",
+      "options": [
+        "words and expressions; terms",
+        "give/get an injection; get a shot",
+        "fall/collapse; exchange; pour; contrary to expectations",
+        "belly; abdomen; stomach"
+      ],
+      "answer": 0,
+      "why": "词语 means words and expressions; terms.",
+      "example": "请解释“词语”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 从来 (cónglái) mean?",
+      "options": [
+        "always; at all times; ever (with negation)",
+        "probably; roughly; approximate",
+        "apologize; make an apology",
+        "text message; SMS"
+      ],
+      "answer": 0,
+      "why": "从来 means always; at all times; ever (with negation).",
+      "example": "请解释“从来”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 粗心 (cūxīn) mean?",
+      "options": [
+        "careless; inadvertent; negligent",
+        "embassy",
+        "proud of oneself; complacent",
+        "dialogue; conversation"
+      ],
+      "answer": 0,
+      "why": "粗心 means careless; inadvertent; negligent.",
+      "example": "请解释“粗心”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 存 (cún) mean?",
+      "options": [
+        "exist; deposit; store",
+        "approximately; about",
+        "boarding pass",
+        null
+      ],
+      "answer": 0,
+      "why": "存 means exist; deposit; store.",
+      "example": "请解释“存”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 错误 (cuòwù) mean?",
+      "options": [
+        "error; mistake; mistaken",
+        "doctor; physician",
+        "low; lower one's head; droop",
+        null
+      ],
+      "answer": 0,
+      "why": "错误 means error; mistake; mistaken.",
+      "example": "请解释“错误”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 答案 (dá'àn) mean?",
+      "options": [
+        "answer; solution",
+        "put on; wear; respect",
+        "bottom; background; base",
+        "to smoke a cigarette, pipe, etc."
+      ],
+      "answer": 0,
+      "why": "答案 means answer; solution.",
+      "example": "请解释“答案”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打扮 (dǎban) mean?",
+      "options": [
+        "dress up; put on makeup",
+        "should; act as; work as; manage; match",
+        "place; site; location",
+        "go on a business trip"
+      ],
+      "answer": 0,
+      "why": "打扮 means dress up; put on makeup.",
+      "example": "请解释“打扮”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打扰 (dǎrǎo) mean?",
+      "options": [
+        "disturb; bother",
+        "then; at that time",
+        "the Earth; planet",
+        "start out; set off"
+      ],
+      "answer": 0,
+      "why": "打扰 means disturb; bother.",
+      "example": "请解释“打扰”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打印 (dǎyìn) mean?",
+      "options": [
+        "print",
+        "knife; blade",
+        "address",
+        "be born"
+      ],
+      "answer": 0,
+      "why": "打印 means print.",
+      "example": "请解释“打印”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打招呼 (dǎzhāohu) mean?",
+      "options": [
+        "greet; say hello; notify",
+        "tour guide",
+        "investigate; survey; inquiry",
+        "appear; arise; emerge"
+      ],
+      "answer": 0,
+      "why": "打招呼 means greet; say hello; notify.",
+      "example": "请解释“打招呼”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打折 (dǎzhé) mean?",
+      "options": [
+        "sell at a discount; discount",
+        "everywhere; in all places; all over",
+        "drop; fall",
+        "kitchen"
+      ],
+      "answer": 0,
+      "why": "打折 means sell at a discount; discount.",
+      "example": "请解释“打折”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 打针 (dǎzhēn) mean?",
+      "options": [
+        "give/get an injection; get a shot",
+        "after all; in the end; used in questions",
+        "lose something; throw; put aside",
+        "fax; facsimile"
+      ],
+      "answer": 0,
+      "why": "打针 means give/get an injection; get a shot.",
+      "example": "请解释“打针”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 大概 (dàgài) mean?",
+      "options": [
+        "probably; roughly; approximate",
+        "fall/collapse; exchange; pour; contrary to expectations",
+        "movement; motion; action",
+        "window"
+      ],
+      "answer": 0,
+      "why": "大概 means probably; roughly; approximate.",
+      "example": "请解释“大概”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 大使馆 (dàshǐguǎn) mean?",
+      "options": [
+        "embassy",
+        "apologize; make an apology",
+        "traffic jam; traffic is congested",
+        "words and expressions; terms"
+      ],
+      "answer": 0,
+      "why": "大使馆 means embassy.",
+      "example": "请解释“大使馆”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 大约 (dàyuē) mean?",
+      "options": [
+        "approximately; about",
+        "proud of oneself; complacent",
+        "belly; abdomen; stomach",
+        "always; at all times; ever (with negation)"
+      ],
+      "answer": 0,
+      "why": "大约 means approximately; about.",
+      "example": "请解释“大约”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 大夫 (dàifu) mean?",
+      "options": [
+        "doctor; physician",
+        "boarding pass",
+        "text message; SMS",
+        "careless; inadvertent; negligent"
+      ],
+      "answer": 0,
+      "why": "大夫 means doctor; physician.",
+      "example": "请解释“大夫”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 戴 (dài) mean?",
+      "options": [
+        "put on; wear; respect",
+        "low; lower one's head; droop",
+        "dialogue; conversation",
+        "exist; deposit; store"
+      ],
+      "answer": 0,
+      "why": "戴 means put on; wear; respect.",
+      "example": "请解释“戴”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 当 (dāng) mean?",
+      "options": [
+        "should; act as; work as; manage; match",
+        "bottom; background; base",
+        null,
+        "error; mistake; mistaken"
+      ],
+      "answer": 0,
+      "why": "当 means should; act as; work as; manage; match.",
+      "example": "请解释“当”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 当时 (dāngshí) mean?",
+      "options": [
+        "then; at that time",
+        "place; site; location",
+        null,
+        "answer; solution"
+      ],
+      "answer": 0,
+      "why": "当时 means then; at that time.",
+      "example": "请解释“当时”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 刀 (dāo) mean?",
+      "options": [
+        "knife; blade",
+        "the Earth; planet",
+        "to smoke a cigarette, pipe, etc.",
+        "dress up; put on makeup"
+      ],
+      "answer": 0,
+      "why": "刀 means knife; blade.",
+      "example": "请解释“刀”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 导游 (dǎoyóu) mean?",
+      "options": [
+        "tour guide",
+        "address",
+        "go on a business trip",
+        "disturb; bother"
+      ],
+      "answer": 0,
+      "why": "导游 means tour guide.",
+      "example": "请解释“导游”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 到处 (dàochù) mean?",
+      "options": [
+        "everywhere; in all places; all over",
+        "investigate; survey; inquiry",
+        "start out; set off",
+        "print"
+      ],
+      "answer": 0,
+      "why": "到处 means everywhere; in all places; all over.",
+      "example": "请解释“到处”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 到底 (dàodǐ) mean?",
+      "options": [
+        "after all; in the end; used in questions",
+        "drop; fall",
+        "be born",
+        "greet; say hello; notify"
+      ],
+      "answer": 0,
+      "why": "到底 means after all; in the end; used in questions.",
+      "example": "请解释“到底”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 倒 (dǎo, dào) mean?",
+      "options": [
+        "fall/collapse; exchange; pour; contrary to expectations",
+        "lose something; throw; put aside",
+        "appear; arise; emerge",
+        "sell at a discount; discount"
+      ],
+      "answer": 0,
+      "why": "倒 means fall/collapse; exchange; pour; contrary to expectations.",
+      "example": "请解释“倒”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 道歉 (dàoqiàn) mean?",
+      "options": [
+        "apologize; make an apology",
+        "movement; motion; action",
+        "kitchen",
+        "give/get an injection; get a shot"
+      ],
+      "answer": 0,
+      "why": "道歉 means apologize; make an apology.",
+      "example": "请解释“道歉”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 得意 (déyì) mean?",
+      "options": [
+        "proud of oneself; complacent",
+        "traffic jam; traffic is congested",
+        "fax; facsimile",
+        "probably; roughly; approximate"
+      ],
+      "answer": 0,
+      "why": "得意 means proud of oneself; complacent.",
+      "example": "请解释“得意”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 登机牌 (dēngjīpái) mean?",
+      "options": [
+        "boarding pass",
+        "belly; abdomen; stomach",
+        "window",
+        "embassy"
+      ],
+      "answer": 0,
+      "why": "登机牌 means boarding pass.",
+      "example": "请解释“登机牌”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 低 (dī) mean?",
+      "options": [
+        "low; lower one's head; droop",
+        "text message; SMS",
+        "words and expressions; terms",
+        "approximately; about"
+      ],
+      "answer": 0,
+      "why": "低 means low; lower one's head; droop.",
+      "example": "请解释“低”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 底 (dǐ) mean?",
+      "options": [
+        "bottom; background; base",
+        "dialogue; conversation",
+        "always; at all times; ever (with negation)",
+        "doctor; physician"
+      ],
+      "answer": 0,
+      "why": "底 means bottom; background; base.",
+      "example": "请解释“底”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 地点 (dìdiǎn) mean?",
+      "options": [
+        "place; site; location",
+        null,
+        "careless; inadvertent; negligent",
+        "put on; wear; respect"
+      ],
+      "answer": 0,
+      "why": "地点 means place; site; location.",
+      "example": "请解释“地点”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 地球 (dìqiú) mean?",
+      "options": [
+        "the Earth; planet",
+        null,
+        "exist; deposit; store",
+        "should; act as; work as; manage; match"
+      ],
+      "answer": 0,
+      "why": "地球 means the Earth; planet.",
+      "example": "请解释“地球”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 地址 (dìzhǐ) mean?",
+      "options": [
+        "address",
+        "to smoke a cigarette, pipe, etc.",
+        "error; mistake; mistaken",
+        "then; at that time"
+      ],
+      "answer": 0,
+      "why": "地址 means address.",
+      "example": "请解释“地址”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 调查 (diàochá) mean?",
+      "options": [
+        "investigate; survey; inquiry",
+        "go on a business trip",
+        "answer; solution",
+        "knife; blade"
+      ],
+      "answer": 0,
+      "why": "调查 means investigate; survey; inquiry.",
+      "example": "请解释“调查”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 掉 (diào) mean?",
+      "options": [
+        "drop; fall",
+        "start out; set off",
+        "dress up; put on makeup",
+        "tour guide"
+      ],
+      "answer": 0,
+      "why": "掉 means drop; fall.",
+      "example": "请解释“掉”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 丢 (diū) mean?",
+      "options": [
+        "lose something; throw; put aside",
+        "be born",
+        "disturb; bother",
+        "everywhere; in all places; all over"
+      ],
+      "answer": 0,
+      "why": "丢 means lose something; throw; put aside.",
+      "example": "请解释“丢”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 动作 (dòngzuò) mean?",
+      "options": [
+        "movement; motion; action",
+        "appear; arise; emerge",
+        "print",
+        "after all; in the end; used in questions"
+      ],
+      "answer": 0,
+      "why": "动作 means movement; motion; action.",
+      "example": "请解释“动作”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 堵车 (dǔchē) mean?",
+      "options": [
+        "traffic jam; traffic is congested",
+        "kitchen",
+        "greet; say hello; notify",
+        "fall/collapse; exchange; pour; contrary to expectations"
+      ],
+      "answer": 0,
+      "why": "堵车 means traffic jam; traffic is congested.",
+      "example": "请解释“堵车”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 肚子 (dùzi) mean?",
+      "options": [
+        "belly; abdomen; stomach",
+        "fax; facsimile",
+        "sell at a discount; discount",
+        "apologize; make an apology"
+      ],
+      "answer": 0,
+      "why": "肚子 means belly; abdomen; stomach.",
+      "example": "请解释“肚子”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 短信 (duǎnxìn) mean?",
+      "options": [
+        "text message; SMS",
+        "window",
+        "give/get an injection; get a shot",
+        "proud of oneself; complacent"
+      ],
+      "answer": 0,
+      "why": "短信 means text message; SMS.",
+      "example": "请解释“短信”的意思。",
+      "level": 4
+    },
+    {
+      "q": "What does 对话 (duìhuà) mean?",
+      "options": [
+        "dialogue; conversation",
+        "words and expressions; terms",
+        "probably; roughly; approximate",
+        "boarding pass"
+      ],
+      "answer": 0,
+      "why": "对话 means dialogue; conversation.",
+      "example": "请解释“对话”的意思。",
+      "level": 4
     }],
   "tf": [
     {
@@ -12898,6 +13522,294 @@ const quizBank={
       "answer": 0,
       "why": "重新 means again; anew; once more.",
       "level": 4
+    },
+    {
+      "q": "抽烟 (chōuyān) means \"to smoke a cigarette, pipe, etc.\".",
+      "answer": true,
+      "why": "抽烟 means \"to smoke a cigarette, pipe, etc.\".",
+      "level": 4
+    },
+    {
+      "q": "出差 (chūchāi) means \"probably; roughly; approximate\".",
+      "answer": false,
+      "why": "出差 means \"go on a business trip\".",
+      "level": 4
+    },
+    {
+      "q": "出发 (chūfā) means \"start out; set off\".",
+      "answer": true,
+      "why": "出发 means \"start out; set off\".",
+      "level": 4
+    },
+    {
+      "q": "出生 (chūshēng) means \"approximately; about\".",
+      "answer": false,
+      "why": "出生 means \"be born\".",
+      "level": 4
+    },
+    {
+      "q": "出现 (chūxiàn) means \"appear; arise; emerge\".",
+      "answer": true,
+      "why": "出现 means \"appear; arise; emerge\".",
+      "level": 4
+    },
+    {
+      "q": "厨房 (chúfáng) means \"put on; wear; respect\".",
+      "answer": false,
+      "why": "厨房 means \"kitchen\".",
+      "level": 4
+    },
+    {
+      "q": "传真 (chuánzhēn) means \"fax; facsimile\".",
+      "answer": true,
+      "why": "传真 means \"fax; facsimile\".",
+      "level": 4
+    },
+    {
+      "q": "窗户 (chuānghu) means \"then; at that time\".",
+      "answer": false,
+      "why": "窗户 means \"window\".",
+      "level": 4
+    },
+    {
+      "q": "词语 (cíyǔ) means \"words and expressions; terms\".",
+      "answer": true,
+      "why": "词语 means \"words and expressions; terms\".",
+      "level": 4
+    },
+    {
+      "q": "从来 (cónglái) means \"tour guide\".",
+      "answer": false,
+      "why": "从来 means \"always; at all times; ever (with negation)\".",
+      "level": 4
+    },
+    {
+      "q": "粗心 (cūxīn) means \"careless; inadvertent; negligent\".",
+      "answer": true,
+      "why": "粗心 means \"careless; inadvertent; negligent\".",
+      "level": 4
+    },
+    {
+      "q": "存 (cún) means \"after all; in the end; used in questions\".",
+      "answer": false,
+      "why": "存 means \"exist; deposit; store\".",
+      "level": 4
+    },
+    {
+      "q": "错误 (cuòwù) means \"error; mistake; mistaken\".",
+      "answer": true,
+      "why": "错误 means \"error; mistake; mistaken\".",
+      "level": 4
+    },
+    {
+      "q": "答案 (dá'àn) means \"apologize; make an apology\".",
+      "answer": false,
+      "why": "答案 means \"answer; solution\".",
+      "level": 4
+    },
+    {
+      "q": "打扮 (dǎban) means \"dress up; put on makeup\".",
+      "answer": true,
+      "why": "打扮 means \"dress up; put on makeup\".",
+      "level": 4
+    },
+    {
+      "q": "打扰 (dǎrǎo) means \"boarding pass\".",
+      "answer": false,
+      "why": "打扰 means \"disturb; bother\".",
+      "level": 4
+    },
+    {
+      "q": "打印 (dǎyìn) means \"print\".",
+      "answer": true,
+      "why": "打印 means \"print\".",
+      "level": 4
+    },
+    {
+      "q": "打招呼 (dǎzhāohu) means \"bottom; background; base\".",
+      "answer": false,
+      "why": "打招呼 means \"greet; say hello; notify\".",
+      "level": 4
+    },
+    {
+      "q": "打折 (dǎzhé) means \"sell at a discount; discount\".",
+      "answer": true,
+      "why": "打折 means \"sell at a discount; discount\".",
+      "level": 4
+    },
+    {
+      "q": "打针 (dǎzhēn) means \"the Earth; planet\".",
+      "answer": false,
+      "why": "打针 means \"give/get an injection; get a shot\".",
+      "level": 4
+    },
+    {
+      "q": "大概 (dàgài) means \"probably; roughly; approximate\".",
+      "answer": true,
+      "why": "大概 means \"probably; roughly; approximate\".",
+      "level": 4
+    },
+    {
+      "q": "大使馆 (dàshǐguǎn) means \"investigate; survey; inquiry\".",
+      "answer": false,
+      "why": "大使馆 means \"embassy\".",
+      "level": 4
+    },
+    {
+      "q": "大约 (dàyuē) means \"approximately; about\".",
+      "answer": true,
+      "why": "大约 means \"approximately; about\".",
+      "level": 4
+    },
+    {
+      "q": "大夫 (dàifu) means \"lose something; throw; put aside\".",
+      "answer": false,
+      "why": "大夫 means \"doctor; physician\".",
+      "level": 4
+    },
+    {
+      "q": "戴 (dài) means \"put on; wear; respect\".",
+      "answer": true,
+      "why": "戴 means \"put on; wear; respect\".",
+      "level": 4
+    },
+    {
+      "q": "当 (dāng) means \"traffic jam; traffic is congested\".",
+      "answer": false,
+      "why": "当 means \"should; act as; work as; manage; match\".",
+      "level": 4
+    },
+    {
+      "q": "当时 (dāngshí) means \"then; at that time\".",
+      "answer": true,
+      "why": "当时 means \"then; at that time\".",
+      "level": 4
+    },
+    {
+      "q": "刀 (dāo) means \"text message; SMS\".",
+      "answer": false,
+      "why": "刀 means \"knife; blade\".",
+      "level": 4
+    },
+    {
+      "q": "导游 (dǎoyóu) means \"tour guide\".",
+      "answer": true,
+      "why": "导游 means \"tour guide\".",
+      "level": 4
+    },
+    {
+      "q": "到处 (dàochù) means \"undefined\".",
+      "answer": false,
+      "why": "到处 means \"everywhere; in all places; all over\".",
+      "level": 4
+    },
+    {
+      "q": "到底 (dàodǐ) means \"after all; in the end; used in questions\".",
+      "answer": true,
+      "why": "到底 means \"after all; in the end; used in questions\".",
+      "level": 4
+    },
+    {
+      "q": "倒 (dǎo, dào) means \"to smoke a cigarette, pipe, etc.\".",
+      "answer": false,
+      "why": "倒 means \"fall/collapse; exchange; pour; contrary to expectations\".",
+      "level": 4
+    },
+    {
+      "q": "道歉 (dàoqiàn) means \"apologize; make an apology\".",
+      "answer": true,
+      "why": "道歉 means \"apologize; make an apology\".",
+      "level": 4
+    },
+    {
+      "q": "得意 (déyì) means \"start out; set off\".",
+      "answer": false,
+      "why": "得意 means \"proud of oneself; complacent\".",
+      "level": 4
+    },
+    {
+      "q": "登机牌 (dēngjīpái) means \"boarding pass\".",
+      "answer": true,
+      "why": "登机牌 means \"boarding pass\".",
+      "level": 4
+    },
+    {
+      "q": "低 (dī) means \"appear; arise; emerge\".",
+      "answer": false,
+      "why": "低 means \"low; lower one's head; droop\".",
+      "level": 4
+    },
+    {
+      "q": "底 (dǐ) means \"bottom; background; base\".",
+      "answer": true,
+      "why": "底 means \"bottom; background; base\".",
+      "level": 4
+    },
+    {
+      "q": "地点 (dìdiǎn) means \"fax; facsimile\".",
+      "answer": false,
+      "why": "地点 means \"place; site; location\".",
+      "level": 4
+    },
+    {
+      "q": "地球 (dìqiú) means \"the Earth; planet\".",
+      "answer": true,
+      "why": "地球 means \"the Earth; planet\".",
+      "level": 4
+    },
+    {
+      "q": "地址 (dìzhǐ) means \"words and expressions; terms\".",
+      "answer": false,
+      "why": "地址 means \"address\".",
+      "level": 4
+    },
+    {
+      "q": "调查 (diàochá) means \"investigate; survey; inquiry\".",
+      "answer": true,
+      "why": "调查 means \"investigate; survey; inquiry\".",
+      "level": 4
+    },
+    {
+      "q": "掉 (diào) means \"careless; inadvertent; negligent\".",
+      "answer": false,
+      "why": "掉 means \"drop; fall\".",
+      "level": 4
+    },
+    {
+      "q": "丢 (diū) means \"lose something; throw; put aside\".",
+      "answer": true,
+      "why": "丢 means \"lose something; throw; put aside\".",
+      "level": 4
+    },
+    {
+      "q": "动作 (dòngzuò) means \"error; mistake; mistaken\".",
+      "answer": false,
+      "why": "动作 means \"movement; motion; action\".",
+      "level": 4
+    },
+    {
+      "q": "堵车 (dǔchē) means \"traffic jam; traffic is congested\".",
+      "answer": true,
+      "why": "堵车 means \"traffic jam; traffic is congested\".",
+      "level": 4
+    },
+    {
+      "q": "肚子 (dùzi) means \"dress up; put on makeup\".",
+      "answer": false,
+      "why": "肚子 means \"belly; abdomen; stomach\".",
+      "level": 4
+    },
+    {
+      "q": "短信 (duǎnxìn) means \"text message; SMS\".",
+      "answer": true,
+      "why": "短信 means \"text message; SMS\".",
+      "level": 4
+    },
+    {
+      "q": "对话 (duìhuà) means \"print\".",
+      "answer": false,
+      "why": "对话 means \"dialogue; conversation\".",
+      "level": 4
     }],
   "matching": [
     {
@@ -16670,6 +17582,258 @@ const quizBank={
         ]
       ],
       "why": "Match each HSK 4 word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "抽烟",
+          "to smoke a cigarette, pipe, etc."
+        ],
+        [
+          "出差",
+          "go on a business trip"
+        ],
+        [
+          "出发",
+          "start out; set off"
+        ],
+        [
+          "出生",
+          "be born"
+        ],
+        [
+          "出现",
+          "appear; arise; emerge"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "厨房",
+          "kitchen"
+        ],
+        [
+          "传真",
+          "fax; facsimile"
+        ],
+        [
+          "窗户",
+          "window"
+        ],
+        [
+          "词语",
+          "words and expressions; terms"
+        ],
+        [
+          "从来",
+          "always; at all times; ever (with negation)"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "粗心",
+          "careless; inadvertent; negligent"
+        ],
+        [
+          "存",
+          "exist; deposit; store"
+        ],
+        [
+          "错误",
+          "error; mistake; mistaken"
+        ],
+        [
+          "答案",
+          "answer; solution"
+        ],
+        [
+          "打扮",
+          "dress up; put on makeup"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "打扰",
+          "disturb; bother"
+        ],
+        [
+          "打印",
+          "print"
+        ],
+        [
+          "打招呼",
+          "greet; say hello; notify"
+        ],
+        [
+          "打折",
+          "sell at a discount; discount"
+        ],
+        [
+          "打针",
+          "give/get an injection; get a shot"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "大概",
+          "probably; roughly; approximate"
+        ],
+        [
+          "大使馆",
+          "embassy"
+        ],
+        [
+          "大约",
+          "approximately; about"
+        ],
+        [
+          "大夫",
+          "doctor; physician"
+        ],
+        [
+          "戴",
+          "put on; wear; respect"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "当",
+          "should; act as; work as; manage; match"
+        ],
+        [
+          "当时",
+          "then; at that time"
+        ],
+        [
+          "刀",
+          "knife; blade"
+        ],
+        [
+          "导游",
+          "tour guide"
+        ],
+        [
+          "到处",
+          "everywhere; in all places; all over"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "到底",
+          "after all; in the end; used in questions"
+        ],
+        [
+          "倒",
+          "fall/collapse; exchange; pour; contrary to expectations"
+        ],
+        [
+          "道歉",
+          "apologize; make an apology"
+        ],
+        [
+          "得意",
+          "proud of oneself; complacent"
+        ],
+        [
+          "登机牌",
+          "boarding pass"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "低",
+          "low; lower one's head; droop"
+        ],
+        [
+          "底",
+          "bottom; background; base"
+        ],
+        [
+          "地点",
+          "place; site; location"
+        ],
+        [
+          "地球",
+          "the Earth; planet"
+        ],
+        [
+          "地址",
+          "address"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "调查",
+          "investigate; survey; inquiry"
+        ],
+        [
+          "掉",
+          "drop; fall"
+        ],
+        [
+          "丢",
+          "lose something; throw; put aside"
+        ],
+        [
+          "动作",
+          "movement; motion; action"
+        ],
+        [
+          "堵车",
+          "traffic jam; traffic is congested"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
+      "level": 4
+    },
+    {
+      "pairs": [
+        [
+          "肚子",
+          "belly; abdomen; stomach"
+        ],
+        [
+          "短信",
+          "text message; SMS"
+        ],
+        [
+          "对话",
+          "dialogue; conversation"
+        ]
+      ],
+      "why": "Match each Chinese word with its English meaning.",
       "level": 4
     }],
   "reorder": [
@@ -21491,6 +22655,122 @@ const quizBank={
       ],
       "answer": "如果做错了我们可以重新开始。",
       "why": "Arrange the words into a natural Chinese sentence.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我",
+        "明天",
+        "早上",
+        "七点",
+        "出发"
+      ],
+      "answer": "我明天早上七点出发",
+      "why": "I will set off at seven tomorrow morning.",
+      "level": 4
+    },
+    {
+      "words": [
+        "妈妈",
+        "正在",
+        "厨房",
+        "做饭"
+      ],
+      "answer": "妈妈正在厨房做饭",
+      "why": "Mom is cooking in the kitchen.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "把",
+        "窗户",
+        "打开"
+      ],
+      "answer": "请把窗户打开",
+      "why": "Please open the window.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我",
+        "想",
+        "把",
+        "钱",
+        "存在",
+        "银行里"
+      ],
+      "answer": "我想把钱存在银行里",
+      "why": "I want to deposit the money in the bank.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "把",
+        "答案",
+        "写在",
+        "纸上"
+      ],
+      "answer": "请把答案写在纸上",
+      "why": "Please write the answer on the paper.",
+      "level": 4
+    },
+    {
+      "words": [
+        "她",
+        "今天",
+        "打扮得",
+        "很漂亮"
+      ],
+      "answer": "她今天打扮得很漂亮",
+      "why": "She is dressed very nicely today.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我",
+        "需要",
+        "打印",
+        "这份文件"
+      ],
+      "answer": "我需要打印这份文件",
+      "why": "I need to print this document.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我们",
+        "到处",
+        "找",
+        "老师"
+      ],
+      "answer": "我们到处找老师",
+      "why": "We looked everywhere for the teacher.",
+      "level": 4
+    },
+    {
+      "words": [
+        "请",
+        "告诉",
+        "我",
+        "见面的",
+        "地点"
+      ],
+      "answer": "请告诉我见面的地点",
+      "why": "Please tell me the meeting place.",
+      "level": 4
+    },
+    {
+      "words": [
+        "我们",
+        "来",
+        "练习",
+        "一段",
+        "对话"
+      ],
+      "answer": "我们来练习一段对话",
+      "why": "Let's practise a dialogue.",
       "level": 4
     }]
 }
