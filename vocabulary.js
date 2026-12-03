@@ -30827,8 +30827,8 @@ const vocabulary=[
   {
     "word": "否定",
     "pinyin": "fǒudìng",
-    "english": "否定; negate; negative",
-    "burmese": "ငြင်းပယ်သည်; အ否သဘော",
+    "english": "negate; negative",
+    "burmese": "ငြင်းပယ်သည်; အနုတ်သဘော",
     "level": 5,
     "example": "我们不能轻易否定别人的努力。",
     "examplePinyin": "Wǒmen bù néng qīngyì fǒudìng biérén de nǔlì.",
