@@ -4,7 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=story-idiom-pages-v1-20261203"><style>.idiom-extra{margin-top:14px;border-top:1px solid #f0ece7;padding-top:9px}.idiom-extra p{font-size:11px;line-height:1.8;color:#6f665e;margin:8px 0}.idiom-extra b{color:#9b7856;font-size:11px}.idiom-card{cursor:pointer;transition:box-shadow .2s,transform .2s}.idiom-card:hover{transform:translateY(-2px)}.idiom-card:focus-visible{outline:3px solid #b77b54;outline-offset:3px}.idiom-card .idiom-example,.idiom-card .idiom-extra{display:none}.idiom-card.expanded .idiom-example,.idiom-card.expanded .idiom-extra{display:block}.idiom-card .learning-card-top:after{content:"Click to study ↗";font-size:10px;color:#9b7856;margin-left:auto}.idiom-card.expanded .learning-card-top:after{content:"Close details ↑"}
-.idiom-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.learning-card-grid.idiom-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px;align-items:stretch}
 .idiom-card{cursor:pointer;display:flex;flex-direction:column;min-height:230px;transition:transform .2s,box-shadow .2s}
 .idiom-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(44,34,24,.09)}
 .idiom-card:focus-visible{outline:3px solid #b77b54;outline-offset:3px}
@@ -15,8 +15,8 @@
 .idiom-speaker:hover{background:#f4e5d9}
 .idiom-card h3{margin-top:15px}
 .idiom-card .idiom-meaning,.idiom-card .idiom-burmese{margin-bottom:0}
-@media(max-width:900px){.idiom-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.idiom-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.learning-card-grid.idiom-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px}}
+@media(max-width:600px){.learning-card-grid.idiom-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}.learning-card-grid.idiom-grid .learning-card{padding:12px 9px}.learning-card-grid.idiom-grid .idiom-card h3{font-size:18px}.learning-card-grid.idiom-grid .idiom-meaning,.learning-card-grid.idiom-grid .idiom-burmese{font-size:11px;line-height:1.55}.learning-card-grid.idiom-grid .pinyin{font-size:10px}.learning-card-grid.idiom-grid .idiom-speaker{width:28px;height:28px}}
 </style></head><body>
 <div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
 <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
