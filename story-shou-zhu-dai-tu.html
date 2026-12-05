@@ -52,4 +52,4 @@
 document.getElementById('year').textContent=new Date().getFullYear();
 document.getElementById('menuToggle').addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
 document.getElementById('storyQuiz').addEventListener('submit',e=>{e.preventDefault();const answers=[1,2,1,0];let score=0;answers.forEach((a,i)=>{const v=document.querySelector('input[name="q'+(i+1)+'"]:checked');if(v&&Number(v.value)===a)score++;});document.getElementById('quizResult').textContent='Your score: '+score+' / 4'+(score===4?' · Excellent!':' · Review the story and try again.');});
-</script></body></html>
+</script><script src="story-audio.js"></script></body></html>
