@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#982b2d"><title>Study Chinese Idiom | Xiaolin Chinese Teaching</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=story-idiom-pages-v1-20261203">
+<style>
+.idiom-study{max-width:900px;margin:55px auto 90px;padding:0 24px}.idiom-study-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(24px,5vw,48px);box-shadow:0 8px 26px rgba(44,34,24,.04)}
+.idiom-back{display:inline-block;color:var(--red);font-weight:700;text-decoration:none;margin-bottom:24px}.idiom-study h1{font-family:"Noto Sans SC",sans-serif;font-size:clamp(32px,5vw,48px);margin:8px 0}.study-pinyin{color:var(--muted);font-size:17px}.study-meaning{font-size:18px;line-height:1.8;margin:25px 0 8px}.study-burmese{line-height:1.9;color:#675c53}.study-section{border-top:1px solid #eee7e0;margin-top:28px;padding-top:22px}.study-section h2{font-size:19px;margin:0 0 13px;color:var(--red)}.study-example-cn{font-family:"Noto Sans SC",sans-serif;font-size:21px;line-height:1.9}.study-translation{line-height:1.8;margin:8px 0;color:#665c54}.study-speaker{border:1px solid #eadfd5;background:#fff8f2;border-radius:30px;padding:10px 16px;cursor:pointer;font-weight:700}.study-source,.study-story{line-height:1.9;color:#51483f}.study-empty{padding:50px;text-align:center}
+</style></head><body>
+<div class="announcement"><span>欢迎来到 Xiaolin Chinese Teaching</span><span>Learn Chinese step by step · 一步一步，学好中文</span></div>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+<nav id="mainNav"><a href="index.html">Home</a><div class="nav-course-menu"><a class="nav-course-trigger" href="courses.html">Courses <span aria-hidden="true">⌄</span></a><div class="nav-course-dropdown"><a class="course-category-link" href="courses.html?category=hsk">HSK</a><a class="course-category-link" href="courses.html?category=hanyu">Hanyu</a><a class="course-category-link" href="courses.html?category=developing-chinese">Developing Chinese</a><a class="course-category-link" href="courses.html?category=psle">PSLE</a><a class="course-category-link" href="courses.html?category=all">All courses</a></div></div><a href="vocabulary.html">Vocabulary</a><a href="practice.html">Practice</a><a href="story.html">Story</a><a href="idiom.html" aria-current="page">Idiom</a><a href="index.html#membership">Membership</a></nav>
+<div class="header-actions"><a class="login-link" href="index.html#student-account">Student login</a><a class="header-cta" href="courses.html">Explore courses <span>↗</span></a><div class="language-picker"><img id="languageFlag" class="language-flag" src="https://flagcdn.com/w40/gb.png" alt="United Kingdom flag"><select id="pageLanguage" aria-label="Select language"><option value="en">English</option><option value="my">မြန်မာ</option><option value="zh">中文</option></select></div></div></header>
+<main class="idiom-study"><a class="idiom-back" href="idiom.html">← Back to all idioms</a><div id="idiomStudyContent" class="idiom-study-card"><p>Loading idiom…</p></div></main>
+<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a><p>Making Chinese learning clear, simple and enjoyable.</p><div class="footer-links"><a href="courses.html">Courses</a><a href="vocabulary.html">Vocabulary</a><a href="practice.html">Practice</a><a href="psle.html">PSLE</a><a href="story.html">Story</a><a href="idiom.html">Idiom</a><a href="index.html#membership">Membership</a><a href="https://www.youtube.com/@XiaolinChineseTeaching" target="_blank" rel="noopener">YouTube</a></div><span>© <span id="year"></span> Xiaolin Chinese Teaching.</span></footer>
+<script src="site-language.js?v=global-language-v1-20261203"></script><script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('menuToggle')?.addEventListener('click',()=>document.getElementById('mainNav').classList.toggle('open'));
+const esc=s=>String(s||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+(async()=>{
+ const id=new URLSearchParams(location.search).get('id');
+ const target=document.getElementById('idiomStudyContent');
+ try{
+  const response=await fetch('idiom.html');if(!response.ok)throw new Error('Unable to load idiom data');
+  const html=await response.text();const doc=new DOMParser().parseFromString(html,'text/html');
+  const card=doc.querySelector('.idiom-card[data-idiom-id="'+CSS.escape(id||'')+'"]');
+  if(!card)throw new Error('Idiom not found');
+  const get=selector=>card.querySelector(selector)?.textContent.trim()||'';
+  const example=card.querySelector('.idiom-example');
+  const extra=card.querySelector('.idiom-extra');
+  const ex=example?.querySelector('strong')?.textContent.trim()||'';
+  const en=example?.querySelector('span')?.textContent.trim()||'';
+  const my=example?.querySelector('em')?.textContent.trim()||'';
+  const details=extra?.querySelectorAll('p')||[];
+  const source=details[0]?.innerText.replace(/^出处 · Source\s*/,'').trim()||'';
+  const story=details[1]?.innerText.replace(/^典故 · Story\s*/,'').trim()||'';
+  const idiom=get('h3'),pinyin=get('.pinyin'),meaning=get('.idiom-meaning'),burmese=get('.idiom-burmese');
+  document.title=idiom+' | Study Chinese Idiom';
+  target.innerHTML=`<div class="eyebrow">CHINESE IDIOM · 成语</div><h1>${esc(idiom)}</h1><p class="study-pinyin">${esc(pinyin)}</p><button class="study-speaker" id="studySpeak" type="button">🔊 Listen to pronunciation</button><p class="study-meaning">${esc(meaning)}</p><p class="study-burmese">${esc(burmese)}</p>
+  <section class="study-section"><h2>例句 · Example sentence</h2><p class="study-example-cn">${esc(ex)}</p><p class="study-translation"><strong>English:</strong> ${esc(en)}</p><p class="study-translation"><strong>မြန်မာ:</strong> ${esc(my)}</p></section>
+  <section class="study-section"><h2>出处 · Source</h2><p class="study-source">${esc(source)}</p></section>
+  <section class="study-section"><h2>典故 · Historical story</h2><p class="study-story">${esc(story)}</p></section>`;
+  document.getElementById('studySpeak').addEventListener('click',()=>{if(!('speechSynthesis'in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(idiom);u.lang='zh-CN';u.rate=.82;speechSynthesis.speak(u)});
+ }catch(error){target.innerHTML='<div class="study-empty"><h2>Idiom not found</h2><p>Please return to the idiom list and choose an idiom.</p></div>'}
+})();
+</script></body></html>
