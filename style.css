@@ -278,7 +278,7 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .learning-section-heading .eyebrow{font-size:10px;color:var(--red);font-weight:800;letter-spacing:.18em}
 .learning-section-heading h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.04em;margin:8px 0 0}
 .learning-count{font-size:12px;color:var(--muted);white-space:nowrap}
-.learning-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.learning-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .learning-card{border:1px solid var(--line);border-radius:8px;padding:25px;background:#fff;box-shadow:0 8px 26px rgba(44,34,24,.035);min-width:0}
 .learning-card[hidden]{display:none}
 .learning-card-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -347,3 +347,8 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 .nav-psle-menu .nav-course-dropdown a{padding:11px 12px;font-size:12px;color:#514c47;border-radius:3px;white-space:nowrap}
 .nav-psle-menu .nav-course-dropdown a:hover{background:var(--cream);color:var(--red)}
 @media(max-width:760px){.nav-psle-menu{display:block;width:100%}.nav-psle-menu .nav-course-trigger{padding:12px 0}.nav-psle-menu .nav-course-dropdown{position:static;box-shadow:none;border:0;border-left:2px solid var(--line);border-radius:0;margin:0 0 8px 10px;padding:0 0 0 8px}.nav-psle-menu:hover .nav-course-dropdown,.nav-psle-menu:focus-within .nav-course-dropdown,.nav-psle-menu.is-open .nav-course-dropdown{display:grid}}
+
+/* Story library: three book-style columns on desktop */
+@media(max-width:900px){.learning-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.learning-card-grid{grid-template-columns:1fr}}
+.story-book-cover{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:160px}.story-book-cover h3{margin:0;font-family:'Noto Sans SC',sans-serif;font-size:1.45rem}.story-book-cover .story-pinyin{margin:0;color:#98754f;font-size:.95rem}.story-book-cover .learning-subtitle{margin:0 0 8px;color:#514c47;line-height:1.6}.story-book-cover .button{margin-top:auto}
