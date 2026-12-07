@@ -848,3 +848,16 @@ footer > span {
 .art-card-top strong{font-size:23px}.art-card-bottom strong,.art-card-bottom small{font-size:8px}
 .trust-strip{grid-template-columns:minmax(0,1fr)}
 }
+
+
+/* Desktop footer should span the full viewport width */
+@media (min-width: 761px) {
+  footer {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: max(6%, calc((100% - 1240px) / 2)) !important;
+    padding-right: max(6%, calc((100% - 1240px) / 2)) !important;
+  }
+}
