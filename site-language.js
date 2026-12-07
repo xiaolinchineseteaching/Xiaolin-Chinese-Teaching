@@ -95,7 +95,6 @@ function applyAttributes(lang){
  document.querySelectorAll('input[placeholder],textarea[placeholder],button[aria-label],input[aria-label],select[aria-label],img[alt],[title]').forEach(el=>{
   ['placeholder','aria-label','title','alt'].forEach(attr=>{if(!el.hasAttribute(attr))return;const original=el.dataset['original'+attr]||el.getAttribute(attr);el.dataset['original'+attr]=original;const translated=translateText(original,lang);el.setAttribute(attr,translated);});
  });
- document.querySelectorAll('option').forEach(el=>{const original=el.dataset.originalText||el.textContent.trim();el.dataset.originalText=original;el.textContent=translateText(original,lang);});
 }
 function apply(lang){
  if(!labels[lang])lang='en';current=lang;
