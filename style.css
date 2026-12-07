@@ -352,3 +352,22 @@ footer{max-width:1440px;margin:auto;padding:30px max(8%,calc((100% - 1180px)/2))
 @media(max-width:900px){.learning-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.learning-card-grid{grid-template-columns:1fr}}
 .story-book-cover{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:160px}.story-book-cover h3{margin:0;font-family:'Noto Sans SC',sans-serif;font-size:1.45rem}.story-book-cover .story-pinyin{margin:0;color:#98754f;font-size:.95rem}.story-book-cover .learning-subtitle{margin:0 0 8px;color:#514c47;line-height:1.6}.story-book-cover .button{margin-top:auto}
+
+/* Footer theme update: black background with high-contrast text */
+footer {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+footer p,
+footer > span,
+footer small,
+footer .footer-brand strong,
+footer .footer-brand small {
+  color: #cccccc !important;
+}
+footer a {
+  color: #ffffff !important;
+}
+footer a:hover {
+  color: #ffd700 !important;
+}
