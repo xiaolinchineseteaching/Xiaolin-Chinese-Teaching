@@ -16,7 +16,59 @@ let completed=JSON.parse(localStorage.getItem(progressKey)||'[]');
 const courseGrid=document.getElementById('courseGrid');
 let currentCourse=null;
 function isComplete(id){return completed.includes(id);}
+
 const categoryParam=new URLSearchParams(location.search).get('category')||'all';
+const comingSoonCategories={
+ hanyu:{title:'Hanyu',subtitle:'A thoughtful Chinese learning journey is on its way.'},
+ 'developing-chinese':{title:'Developing Chinese',subtitle:'We are preparing a structured programme to support your next step in Chinese.'},
+ psle:{title:'PSLE Chinese',subtitle:'Focused learning resources for Singapore PSLE Chinese students are coming soon.'}
+};
+const comingSoon=comingSoonCategories[categoryParam];
+if(comingSoon){
+ document.title=comingSoon.title+' | Coming Soon | Xiaolin Chinese Teaching';
+ const heading=document.querySelector('#courses h2');
+ if(heading)heading.textContent=comingSoon.title;
+ const intro=document.querySelector('#courses .section-heading p');
+ if(intro)intro.textContent='A new learning experience is being prepared for you.';
+ document.querySelector('.course-intro-banner')?.remove();
+ courseGrid.hidden=true;
+ document.getElementById('lessonWorkspace').hidden=true;
+ document.querySelector('#courses .table-note')?.setAttribute('hidden','');
+ const panel=document.createElement('section');
+ panel.className='course-coming-soon';
+ panel.setAttribute('aria-labelledby','comingSoonTitle');
+ panel.innerHTML='<div class="coming-soon-orbit" aria-hidden="true"><span>林</span><i></i><i></i><i></i></div><div class="coming-soon-copy"><span class="eyebrow">A NEW LEARNING EXPERIENCE</span><h3 id="comingSoonTitle"><span class="coming-word">Coming</span> <span class="soon-word">Soon</span><span class="coming-dots" aria-hidden="true">...</span></h3><p class="coming-soon-subtitle"></p><p class="coming-soon-thanks">Thank you for your interest, patience, and understanding.</p><span class="coming-soon-note">We look forward to learning Chinese together with you.</span></div>';
+ panel.querySelector('.coming-soon-subtitle').textContent=comingSoon.subtitle;
+ document.querySelector('#courses .section-heading').after(panel);
+ const motionStyle=document.createElement('style');
+ motionStyle.textContent=`
+ #courses .course-coming-soon{position:relative;isolation:isolate;overflow:hidden;min-height:390px;margin-top:12px;padding:58px 30px;display:flex;align-items:center;justify-content:center;gap:clamp(30px,7vw,90px);background:linear-gradient(125deg,#fbf6f0 0%,#fff 52%,#f5eee6 100%);border:1px solid #eee3d7;border-radius:18px;text-align:center}
+ #courses .course-coming-soon:before,#courses .course-coming-soon:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(169,50,44,.09);border-radius:50%;z-index:-1}
+ #courses .course-coming-soon:before{left:-100px;top:-120px}
+ #courses .course-coming-soon:after{right:-100px;bottom:-150px;width:340px;height:340px}
+ .coming-soon-orbit{position:relative;display:grid;place-items:center;width:150px;height:150px;flex:0 0 150px;border:1px solid #d9c5ad;border-radius:50%;background:#fffaf4;box-shadow:0 15px 40px rgba(91,58,35,.08);animation:comingFloat 4s ease-in-out infinite}
+ .coming-soon-orbit span{font:64px "Noto Sans SC",serif;color:#a9322c}
+ .coming-soon-orbit i{position:absolute;width:10px;height:10px;border-radius:50%;background:#c69b58;top:8px;left:50%;transform:translateX(-50%);box-shadow:0 0 0 6px rgba(198,155,88,.12)}
+ .coming-soon-orbit i:nth-child(2){top:auto;left:12px;bottom:34px;background:#a9322c}
+ .coming-soon-orbit i:nth-child(3){top:auto;left:auto;right:10px;bottom:38px;background:#d9b58b}
+ .coming-soon-copy{max-width:570px}
+ .coming-soon-copy>.eyebrow{justify-content:center}
+ .coming-soon-copy h3{margin:18px 0 16px;font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-.065em;color:#292522}
+ .coming-word{color:#a9322c;display:inline-block;animation:comingReveal 1.1s both}
+ .soon-word{display:inline-block;animation:comingReveal 1.1s .2s both}
+ .coming-dots{display:inline-block;color:#c69b58;animation:dotPulse 1.5s ease-in-out infinite}
+ .coming-soon-subtitle{margin:0 auto 14px;max-width:460px;color:#71685f;font-size:15px;line-height:1.8}
+ .coming-soon-thanks{margin:0 0 10px;color:#a9322c;font-size:14px;font-weight:700}
+ .coming-soon-note{font-size:11px;letter-spacing:.04em;color:#93877b}
+ @keyframes comingFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+ @keyframes comingReveal{from{opacity:0;transform:translateY(15px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+ @keyframes dotPulse{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+ @media(max-width:680px){#courses .course-coming-soon{min-height:350px;padding:42px 20px;flex-direction:column;gap:25px}.coming-soon-orbit{width:112px;height:112px;flex-basis:112px}.coming-soon-orbit span{font-size:48px}.coming-soon-copy h3{font-size:clamp(40px,12vw,56px)}.coming-soon-subtitle{font-size:13px}}
+ @media(prefers-reduced-motion:reduce){.coming-soon-orbit,.coming-word,.soon-word,.coming-dots{animation:none!important}}
+ `;
+ document.head.appendChild(motionStyle);
+}
+
 const visibleCourses=categoryParam==='hsk'?courses.filter(c=>/^hsk[1-6]/.test(c.id)):categoryParam==='all'?courses:[];
 function renderCourses(){
  const heading=document.querySelector('#courses h2');if(heading)heading.textContent=categoryParam==='hsk'?'HSK Courses':categoryParam==='all'?'Explore our courses':categoryParam.toUpperCase()+' Courses';
