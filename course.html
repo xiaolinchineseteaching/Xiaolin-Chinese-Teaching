@@ -7,11 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-</head>
+<style>.classroom-header-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.classroom-header-tools select{padding:8px 10px;border:1px solid #e5d9ce;border-radius:6px;background:#fff;color:#514c47;font:600 12px "DM Sans",sans-serif}.classroom-header-tools .language-flag{width:22px;height:16px;object-fit:cover;border-radius:2px}.classroom-language-label{font-size:12px;font-weight:700;color:#786e66}@media(max-width:600px){.classroom-header{align-items:flex-start;gap:12px;flex-direction:column}}</style></head>
 <body class="classroom-body">
 <header class="classroom-header">
 <a class="brand" href="index.html"><span class="brand-mark">林</span><span><strong>Xiaolin</strong><small>CHINESE TEACHING</small></span></a>
-<a class="back-to-courses" href="index.html#courses">← Back to courses</a>
+<div class="classroom-header-tools"><a class="back-to-courses" href="index.html#courses">← Back to courses</a><label class="classroom-language-label" for="pageLanguage">Language</label><select id="pageLanguage" aria-label="Select language"><option value="en">English</option><option value="my">မြန်မာ</option><option value="zh">中文</option></select><img id="languageFlag" class="language-flag" src="https://flagcdn.com/w40/gb.png" alt="United Kingdom flag"></div>
 </header>
 <main class="classroom-shell">
 <section class="classroom-coursebar">
@@ -59,6 +59,7 @@
 </div>
 </main>
 <footer class="classroom-footer"><span>© <span id="year"></span> Xiaolin Chinese Teaching</span><a href="index.html#courses">Browse more courses</a></footer>
+<script src="site-language.js?v=multilingual-site-v2"></script>
 <script src="https://www.youtube.com/iframe_api"></script>
 <script src="course.js"></script>
 </body></html>
