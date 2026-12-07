@@ -124,6 +124,22 @@ document.addEventListener('DOMContentLoaded',()=>{
  apply((()=>{try{return localStorage.getItem('xiaolinSiteLanguage')||'en';}catch(e){return 'en';}})());
  const select=document.getElementById('pageLanguage');if(select)select.addEventListener('change',()=>apply(select.value));
  observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\\s*/)?.[0]||'',trailing=node.nodeValue.match(/\\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});
+
+ const menuButton=document.getElementById('menuToggle');
+ const mainNav=document.getElementById('mainNav');
+ if(menuButton&&mainNav){
+  const closeMenu=()=>{mainNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰';};
+  const openMenu=()=>{mainNav.classList.add('open');menuButton.setAttribute('aria-expanded','true');menuButton.setAttribute('aria-label','Close navigation');menuButton.textContent='✕';};
+  menuButton.type='button';
+  menuButton.setAttribute('aria-controls','mainNav');
+  menuButton.setAttribute('aria-expanded','false');
+  menuButton.addEventListener('click',()=>mainNav.classList.contains('open')?closeMenu():openMenu());
+  mainNav.addEventListener('click',event=>{if(event.target.closest('a')&&!event.target.closest('.nav-course-trigger'))closeMenu();});
+  document.addEventListener('click',event=>{if(!mainNav.contains(event.target)&&!menuButton.contains(event.target))closeMenu();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mainNav.classList.contains('open')){closeMenu();menuButton.focus();}});
+  window.addEventListener('resize',()=>{if(window.matchMedia('(min-width: 681px)').matches)closeMenu();});
+ }
+
  observer.observe(document.body,{childList:true,subtree:true});
 });
 })();
