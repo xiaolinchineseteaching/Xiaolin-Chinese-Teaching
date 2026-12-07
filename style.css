@@ -861,3 +861,65 @@ footer > span {
     padding-right: max(6%, calc((100% - 1240px) / 2)) !important;
   }
 }
+
+
+/* Compact the Stay Connected section and display recognizable platform marks */
+.social-section {
+  padding: 34px 7%;
+}
+.social-inner h2 {
+  margin: 8px 0 5px;
+}
+.social-inner > p {
+  margin-bottom: 16px;
+}
+.social-grid {
+  gap: 14px;
+}
+.social-card {
+  width: 52px;
+  height: 52px;
+  padding: 7px;
+  border-radius: 12px;
+}
+.social-card .social-icon {
+  width: 36px;
+  height: 36px;
+  flex-basis: 36px;
+  border-radius: 9px;
+}
+.social-card .social-icon svg {
+  display: block;
+  width: 23px;
+  height: 23px;
+  fill: currentColor;
+  overflow: visible;
+}
+.social-card .social-instagram svg rect,
+.social-card .social-instagram svg circle:not(:last-child) {
+  fill: none;
+}
+.social-card .social-instagram svg circle:last-child {
+  fill: currentColor;
+}
+@media (max-width: 700px) {
+  .social-section {
+    padding: 28px 6%;
+  }
+  .social-grid {
+    gap: 10px;
+  }
+  .social-card {
+    width: 48px;
+    height: 48px;
+  }
+  .social-card .social-icon {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+  }
+  .social-card .social-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+}
