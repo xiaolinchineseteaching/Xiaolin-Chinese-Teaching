@@ -37,7 +37,7 @@ if(comingSoon){
  const panel=document.createElement('section');
  panel.className='course-coming-soon';
  panel.setAttribute('aria-labelledby','comingSoonTitle');
- panel.innerHTML='<div class="coming-soon-orbit" aria-hidden="true"><span>林</span><i></i><i></i><i></i></div><div class="coming-soon-copy"><span class="eyebrow">A NEW LEARNING EXPERIENCE</span><h3 id="comingSoonTitle"><span class="coming-word">Coming</span> <span class="soon-word">Soon</span><span class="coming-dots" aria-hidden="true">...</span></h3><p class="coming-soon-subtitle"></p><p class="coming-soon-thanks">Thank you for your interest, patience, and understanding.</p><span class="coming-soon-note">We look forward to learning Chinese together with you.</span></div>';
+ panel.innerHTML='<div class="coming-panda" role="img" aria-label="A cheerful panda greeting with its paws clasped together"><svg viewBox="0 0 220 230" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><ellipse cx="110" cy="214" rx="65" ry="9" fill="#d8c7b5" opacity=".5"/><g class="panda-body"><path d="M53 147Q55 112 110 110Q165 112 167 147L178 203Q110 225 42 203Z" fill="#fff"/><path d="M67 145Q83 128 110 130Q137 128 153 145L160 204Q110 218 60 204Z" fill="#242124"/><path d="M75 151Q110 137 145 151L151 199Q110 211 69 199Z" fill="#fff"/><path d="M63 162Q35 156 39 187Q43 207 70 198L84 176Z" fill="#252226"/><path d="M157 162Q185 156 181 187Q177 207 150 198L136 176Z" fill="#252226"/><circle cx="110" cy="171" r="22" fill="#fff"/><path d="M95 174Q110 190 125 174" fill="none" stroke="#29252a" stroke-width="3" stroke-linecap="round"/></g><g class="panda-head"><circle cx="64" cy="52" r="29" fill="#252226"/><circle cx="156" cy="52" r="29" fill="#252226"/><ellipse cx="110" cy="77" rx="67" ry="61" fill="#fff"/><ellipse cx="82" cy="83" rx="19" ry="25" transform="rotate(28 82 83)" fill="#252226"/><ellipse cx="138" cy="83" rx="19" ry="25" transform="rotate(-28 138 83)" fill="#252226"/><circle cx="86" cy="83" r="5" fill="#fff"/><circle cx="134" cy="83" r="5" fill="#fff"/><ellipse cx="110" cy="103" rx="7" ry="5" fill="#252226"/><path d="M110 108Q102 119 94 110M110 108Q118 119 126 110" fill="none" stroke="#252226" stroke-width="3" stroke-linecap="round"/><ellipse cx="57" cy="105" rx="10" ry="5" fill="#f5b7ae" opacity=".65"/><ellipse cx="163" cy="105" rx="10" ry="5" fill="#f5b7ae" opacity=".65"/></g><g class="panda-greeting"><path d="M71 143Q82 117 98 132L110 155Q116 169 104 176Q91 181 84 164Z" fill="#252226"/><path d="M149 143Q138 117 122 132L110 155Q104 169 116 176Q129 181 136 164Z" fill="#252226"/><ellipse cx="102" cy="158" rx="13" ry="20" transform="rotate(-22 102 158)" fill="#fff"/><ellipse cx="118" cy="158" rx="13" ry="20" transform="rotate(22 118 158)" fill="#fff"/><path d="M110 145V171" stroke="#e7d8ca" stroke-width="2" stroke-linecap="round"/></g><path d="M44 34Q28 21 34 10M176 34Q192 21 186 10" fill="none" stroke="#d6a64f" stroke-width="4" stroke-linecap="round" class="panda-spark"/></svg><span class="panda-greeting-label">你好！</span></div><div class="coming-soon-copy"><span class="eyebrow">A NEW LEARNING EXPERIENCE</span><h3 id="comingSoonTitle"><span class="coming-word">Coming</span> <span class="soon-word">Soon</span><span class="coming-dots" aria-hidden="true">...</span></h3><p class="coming-soon-subtitle"></p><p class="coming-soon-thanks">Thank you for your interest, patience, and understanding.</p><span class="coming-soon-note">We look forward to learning Chinese together with you.</span></div>';
  panel.querySelector('.coming-soon-subtitle').textContent=comingSoon.subtitle;
  document.querySelector('#courses .section-heading').after(panel);
  const motionStyle=document.createElement('style');
@@ -46,11 +46,17 @@ if(comingSoon){
  #courses .course-coming-soon:before,#courses .course-coming-soon:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(169,50,44,.09);border-radius:50%;z-index:-1}
  #courses .course-coming-soon:before{left:-100px;top:-120px}
  #courses .course-coming-soon:after{right:-100px;bottom:-150px;width:340px;height:340px}
- .coming-soon-orbit{position:relative;display:grid;place-items:center;width:150px;height:150px;flex:0 0 150px;border:1px solid #d9c5ad;border-radius:50%;background:#fffaf4;box-shadow:0 15px 40px rgba(91,58,35,.08);animation:comingFloat 4s ease-in-out infinite}
- .coming-soon-orbit span{font:64px "Noto Sans SC",serif;color:#a9322c}
- .coming-soon-orbit i{position:absolute;width:10px;height:10px;border-radius:50%;background:#c69b58;top:8px;left:50%;transform:translateX(-50%);box-shadow:0 0 0 6px rgba(198,155,88,.12)}
- .coming-soon-orbit i:nth-child(2){top:auto;left:12px;bottom:34px;background:#a9322c}
- .coming-soon-orbit i:nth-child(3){top:auto;left:auto;right:10px;bottom:38px;background:#d9b58b}
+ .coming-panda{position:relative;width:190px;flex:0 0 190px;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 12px 15px rgba(91,58,35,.12));animation:comingFloat 3.6s ease-in-out infinite}
+ .coming-panda svg{display:block;width:100%;overflow:visible}
+ .panda-body{transform-origin:110px 205px;animation:pandaBody 3.6s ease-in-out infinite}
+ .panda-head{transform-origin:110px 105px;animation:pandaNod 3.6s ease-in-out infinite}
+ .panda-greeting{transform-origin:110px 155px;animation:pandaGreeting 1.8s ease-in-out infinite}
+ .panda-spark{animation:pandaSpark 1.8s ease-in-out infinite}
+ .panda-greeting-label{margin-top:-5px;padding:5px 14px;border-radius:20px;background:#fff8eb;color:#a9322c;font-size:13px;font-weight:800;letter-spacing:.12em;border:1px solid #f0dfc8}
+ @keyframes pandaBody{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+ @keyframes pandaNod{0%,100%{transform:rotate(0)}35%{transform:rotate(-3deg)}65%{transform:rotate(3deg)}}
+ @keyframes pandaGreeting{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.04)}}
+ @keyframes pandaSpark{0%,100%{opacity:.4}50%{opacity:1}}
  .coming-soon-copy{max-width:570px}
  .coming-soon-copy>.eyebrow{justify-content:center}
  .coming-soon-copy h3{margin:18px 0 16px;font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-.065em;color:#292522}
@@ -63,8 +69,8 @@ if(comingSoon){
  @keyframes comingFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
  @keyframes comingReveal{from{opacity:0;transform:translateY(15px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
  @keyframes dotPulse{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
- @media(max-width:680px){#courses .course-coming-soon{min-height:350px;padding:42px 20px;flex-direction:column;gap:25px}.coming-soon-orbit{width:112px;height:112px;flex-basis:112px}.coming-soon-orbit span{font-size:48px}.coming-soon-copy h3{font-size:clamp(40px,12vw,56px)}.coming-soon-subtitle{font-size:13px}}
- @media(prefers-reduced-motion:reduce){.coming-soon-orbit,.coming-word,.soon-word,.coming-dots{animation:none!important}}
+ @media(max-width:680px){#courses .course-coming-soon{min-height:350px;padding:42px 20px;flex-direction:column;gap:25px}.coming-panda{width:145px;flex-basis:145px}.coming-soon-copy h3{font-size:clamp(40px,12vw,56px)}.coming-soon-subtitle{font-size:13px}}
+ @media(prefers-reduced-motion:reduce){.coming-panda,.panda-body,.panda-head,.panda-greeting,.panda-spark,.coming-word,.soon-word,.coming-dots{animation:none!important}}
  `;
  document.head.appendChild(motionStyle);
 }
