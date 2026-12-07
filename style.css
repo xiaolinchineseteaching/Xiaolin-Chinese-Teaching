@@ -736,3 +736,20 @@ footer > span {
     font-size: 12px !important;
   }
 }
+
+
+/* YouTube social icon: explicit dimensions and brand-colour treatment */
+.social-youtube {
+  background: #ff0033;
+  color: #ffffff;
+}
+.social-card .social-youtube svg {
+  display: block;
+  width: 26px;
+  height: 19px;
+  max-width: none;
+  overflow: visible;
+}
+.social-card .social-youtube svg path {
+  fill: #ffffff;
+}
