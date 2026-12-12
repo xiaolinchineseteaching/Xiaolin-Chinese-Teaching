@@ -32198,6 +32198,481 @@ const vocabulary=[
         "burmese": "ဆရာဝန်နဲ့ မပြခင် လူနာစာရင်း အရင်သွင်းရမယ်။"
       }
     ]
+  },
+  {
+    "word": "乖",
+    "pinyin": "guāi",
+    "english": "(of a child) obedient; well-behaved; clever; perverse; contrary to reason",
+    "burmese": "လိမ္မာသော; နာခံသော; ထက်မြက်သော; ဆန့်ကျင်ဘက်ဖြစ်သော",
+    "level": 5,
+    "example": "这个孩子很乖，从来不让父母担心。",
+    "examplePinyin": "Zhège háizi hěn guāi, cónglái bù ràng fùmǔ dānxīn.",
+    "exampleEnglish": "This child is very well-behaved and never makes their parents worry.",
+    "exampleBurmese": "ဒီကလေးက အရမ်းလိမ္မာပြီး မိဘတွေကို ဘယ်တော့မှ စိတ်မပူစေဘူး။",
+    "examples": [
+      {
+        "chinese": "这个孩子很乖，从来不让父母担心。",
+        "pinyin": "Zhège háizi hěn guāi, cónglái bù ràng fùmǔ dānxīn.",
+        "english": "This child is very well-behaved and never makes their parents worry.",
+        "burmese": "ဒီကလေးက အရမ်းလိမ္မာပြီး မိဘတွေကို ဘယ်တော့မှ စိတ်မပူစေဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "拐弯",
+    "pinyin": "guǎi wān",
+    "english": "turn a corner; make a turn",
+    "burmese": "လမ်းထောင့်ချိုးသည်; ကွေ့သည်",
+    "level": 5,
+    "example": "过了银行以后向右拐弯。",
+    "examplePinyin": "Guò le yínháng yǐhòu xiàng yòu guǎiwān.",
+    "exampleEnglish": "Turn right after passing the bank.",
+    "exampleBurmese": "ဘဏ်ကို ကျော်သွားပြီးနောက် ညာဘက်ကို ကွေ့ပါ။",
+    "examples": [
+      {
+        "chinese": "过了银行以后向右拐弯。",
+        "pinyin": "Guò le yínháng yǐhòu xiàng yòu guǎiwān.",
+        "english": "Turn right after passing the bank.",
+        "burmese": "ဘဏ်ကို ကျော်သွားပြီးနောက် ညာဘက်ကို ကွေ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "怪不得",
+    "pinyin": "guài bu de",
+    "english": "no wonder; so that's why",
+    "burmese": "အံ့ဩစရာမရှိပါ; ဒါကြောင့်ကိုး",
+    "level": 5,
+    "example": "他每天练习，怪不得汉语说得这么好。",
+    "examplePinyin": "Tā měitiān liànxí, guài bu de Hànyǔ shuō de zhème hǎo.",
+    "exampleEnglish": "He practises every day; no wonder he speaks Chinese so well.",
+    "exampleBurmese": "သူ နေ့တိုင်း လေ့ကျင့်တယ်၊ ဒါကြောင့် တရုတ်စကား ဒီလောက်ကောင်းကောင်း ပြောနိုင်တာကိုး။",
+    "examples": [
+      {
+        "chinese": "他每天练习，怪不得汉语说得这么好。",
+        "pinyin": "Tā měitiān liànxí, guài bu de Hànyǔ shuō de zhème hǎo.",
+        "english": "He practises every day; no wonder he speaks Chinese so well.",
+        "burmese": "သူ နေ့တိုင်း လေ့ကျင့်တယ်၊ ဒါကြောင့် တရုတ်စကား ဒီလောက်ကောင်းကောင်း ပြောနိုင်တာကိုး။"
+      }
+    ]
+  },
+  {
+    "word": "关闭",
+    "pinyin": "guānbì",
+    "english": "close; shut",
+    "burmese": "ပိတ်သည်; ပိတ်ထားသည်",
+    "level": 5,
+    "example": "离开办公室前，请关闭电脑。",
+    "examplePinyin": "Líkāi bàngōngshì qián, qǐng guānbì diànnǎo.",
+    "exampleEnglish": "Please shut down the computer before leaving the office.",
+    "exampleBurmese": "ရုံးခန်းမှ မထွက်ခွာမီ ကွန်ပျူတာကို ပိတ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "离开办公室前，请关闭电脑。",
+        "pinyin": "Líkāi bàngōngshì qián, qǐng guānbì diànnǎo.",
+        "english": "Please shut down the computer before leaving the office.",
+        "burmese": "ရုံးခန်းမှ မထွက်ခွာမီ ကွန်ပျူတာကို ပိတ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "观察",
+    "pinyin": "guānchá",
+    "english": "observe; to watch; to survey",
+    "burmese": "လေ့လာကြည့်ရှုသည်; စောင့်ကြည့်သည်",
+    "level": 5,
+    "example": "医生需要观察病人的情况。",
+    "examplePinyin": "Yīshēng xūyào guānchá bìngrén de qíngkuàng.",
+    "exampleEnglish": "The doctor needs to observe the patient's condition.",
+    "exampleBurmese": "ဆရာဝန်က လူနာရဲ့ အခြေအနေကို စောင့်ကြည့်ဖို့ လိုအပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "医生需要观察病人的情况。",
+        "pinyin": "Yīshēng xūyào guānchá bìngrén de qíngkuàng.",
+        "english": "The doctor needs to observe the patient's condition.",
+        "burmese": "ဆရာဝန်က လူနာရဲ့ အခြေအနေကို စောင့်ကြည့်ဖို့ လိုအပ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "观点",
+    "pinyin": "guāndiǎn",
+    "english": "point of view; standpoint",
+    "burmese": "အမြင်; ရှုထောင့်",
+    "level": 5,
+    "example": "我同意你的观点。",
+    "examplePinyin": "Wǒ tóngyì nǐ de guāndiǎn.",
+    "exampleEnglish": "I agree with your point of view.",
+    "exampleBurmese": "မင်းရဲ့အမြင်ကို ကျွန်တော် သဘောတူတယ်။",
+    "examples": [
+      {
+        "chinese": "我同意你的观点。",
+        "pinyin": "Wǒ tóngyì nǐ de guāndiǎn.",
+        "english": "I agree with your point of view.",
+        "burmese": "မင်းရဲ့အမြင်ကို ကျွန်တော် သဘောတူတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "观念",
+    "pinyin": "guānniàn",
+    "english": "notion; thought; concept",
+    "burmese": "အယူအဆ; အတွေးအခေါ်",
+    "level": 5,
+    "example": "随着社会的发展，人们的观念也在改变。",
+    "examplePinyin": "Suízhe shèhuì de fāzhǎn, rénmen de guānniàn yě zài gǎibiàn.",
+    "exampleEnglish": "As society develops, people's ideas are also changing.",
+    "exampleBurmese": "လူ့အဖွဲ့အစည်း တိုးတက်လာတာနဲ့အမျှ လူတွေရဲ့ အယူအဆတွေလည်း ပြောင်းလဲလာတယ်။",
+    "examples": [
+      {
+        "chinese": "随着社会的发展，人们的观念也在改变。",
+        "pinyin": "Suízhe shèhuì de fāzhǎn, rénmen de guānniàn yě zài gǎibiàn.",
+        "english": "As society develops, people's ideas are also changing.",
+        "burmese": "လူ့အဖွဲ့အစည်း တိုးတက်လာတာနဲ့အမျှ လူတွေရဲ့ အယူအဆတွေလည်း ပြောင်းလဲလာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "官",
+    "pinyin": "guān",
+    "english": "an official; organ; governmental",
+    "burmese": "အရာရှိ; အစိုးရနှင့်ဆိုင်သော",
+    "level": 5,
+    "example": "这位官员认真地听取了大家的意见。",
+    "examplePinyin": "Zhè wèi guānyuán rènzhēn de tīngqǔ le dàjiā de yìjiàn.",
+    "exampleEnglish": "This official carefully listened to everyone's opinions.",
+    "exampleBurmese": "ဒီအရာရှိက လူတိုင်းရဲ့ အကြံပြုချက်တွေကို သေချာနားထောင်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "这位官员认真地听取了大家的意见。",
+        "pinyin": "Zhè wèi guānyuán rènzhēn de tīngqǔ le dàjiā de yìjiàn.",
+        "english": "This official carefully listened to everyone's opinions.",
+        "burmese": "ဒီအရာရှိက လူတိုင်းရဲ့ အကြံပြုချက်တွေကို သေချာနားထောင်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "管子",
+    "pinyin": "guǎnzi",
+    "english": "tube; pipe; drinking straw",
+    "burmese": "ပိုက်; ပြွန်; စုပ်ပိုက်",
+    "level": 5,
+    "example": "水从这根管子里流出来。",
+    "examplePinyin": "Shuǐ cóng zhè gēn guǎnzi lǐ liú chūlái.",
+    "exampleEnglish": "Water flows out of this pipe.",
+    "exampleBurmese": "ဒီပိုက်ထဲကနေ ရေစီးထွက်လာတယ်။",
+    "examples": [
+      {
+        "chinese": "水从这根管子里流出来。",
+        "pinyin": "Shuǐ cóng zhè gēn guǎnzi lǐ liú chūlái.",
+        "english": "Water flows out of this pipe.",
+        "burmese": "ဒီပိုက်ထဲကနေ ရေစီးထွက်လာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "冠军",
+    "pinyin": "guànjūn",
+    "english": "champion",
+    "burmese": "ချန်ပီယံ; ဗိုလ်စွဲသူ",
+    "level": 5,
+    "example": "她在比赛中获得了冠军。",
+    "examplePinyin": "Tā zài bǐsài zhōng huòdé le guànjūn.",
+    "exampleEnglish": "She won the championship in the competition.",
+    "exampleBurmese": "သူမက ပြိုင်ပွဲမှာ ချန်ပီယံဆုကို ရရှိခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "她在比赛中获得了冠军。",
+        "pinyin": "Tā zài bǐsài zhōng huòdé le guànjūn.",
+        "english": "She won the championship in the competition.",
+        "burmese": "သူမက ပြိုင်ပွဲမှာ ချန်ပီယံဆုကို ရရှိခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "光滑",
+    "pinyin": "guānghuá",
+    "english": "glossy; sleek; smooth",
+    "burmese": "ချောမွေ့သော; ပြောင်လက်သော",
+    "level": 5,
+    "example": "这块石头的表面很光滑。",
+    "examplePinyin": "Zhè kuài shítou de biǎomiàn hěn guānghuá.",
+    "exampleEnglish": "The surface of this stone is very smooth.",
+    "exampleBurmese": "ဒီကျောက်တုံးရဲ့ မျက်နှာပြင်က အရမ်းချောမွေ့တယ်။",
+    "examples": [
+      {
+        "chinese": "这块石头的表面很光滑。",
+        "pinyin": "Zhè kuài shítou de biǎomiàn hěn guānghuá.",
+        "english": "The surface of this stone is very smooth.",
+        "burmese": "ဒီကျောက်တုံးရဲ့ မျက်နှာပြင်က အရမ်းချောမွေ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "光临",
+    "pinyin": "guānglín",
+    "english": "(polite) welcome; honor somebody with one's presence",
+    "burmese": "ကြွရောက်လာခြင်း; လာရောက်အားပေးခြင်း (ယဉ်ကျေးသောအသုံး)",
+    "level": 5,
+    "example": "欢迎各位光临我们的商店。",
+    "examplePinyin": "Huānyíng gèwèi guānglín wǒmen de shāngdiàn.",
+    "exampleEnglish": "We welcome everyone to visit our shop.",
+    "exampleBurmese": "ကျွန်ုပ်တို့ဆိုင်သို့ ကြွရောက်လာကြတဲ့ အားလုံးကို ကြိုဆိုပါတယ်။",
+    "examples": [
+      {
+        "chinese": "欢迎各位光临我们的商店。",
+        "pinyin": "Huānyíng gèwèi guānglín wǒmen de shāngdiàn.",
+        "english": "We welcome everyone to visit our shop.",
+        "burmese": "ကျွန်ုပ်တို့ဆိုင်သို့ ကြွရောက်လာကြတဲ့ အားလုံးကို ကြိုဆိုပါတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "光明",
+    "pinyin": "guāngmíng",
+    "english": "bright (future); promising; illuminate",
+    "burmese": "တောက်ပသော; မျှော်လင့်ချက်ရှိသော; အလင်းရောင်",
+    "level": 5,
+    "example": "只要努力，未来就会更加光明。",
+    "examplePinyin": "Zhǐyào nǔlì, wèilái jiù huì gèngjiā guāngmíng.",
+    "exampleEnglish": "As long as we work hard, the future will be brighter.",
+    "exampleBurmese": "ကြိုးစားနေသရွေ့ အနာဂတ်က ပိုမိုတောက်ပလာလိမ့်မယ်။",
+    "examples": [
+      {
+        "chinese": "只要努力，未来就会更加光明。",
+        "pinyin": "Zhǐyào nǔlì, wèilái jiù huì gèngjiā guāngmíng.",
+        "english": "As long as we work hard, the future will be brighter.",
+        "burmese": "ကြိုးစားနေသရွေ့ အနာဂတ်က ပိုမိုတောက်ပလာလိမ့်မယ်။"
+      }
+    ]
+  },
+  {
+    "word": "光盘",
+    "pinyin": "guāngpán",
+    "english": "CD (compact disc)",
+    "burmese": "စီဒီပြား; အချက်အလက်သိမ်းဆည်းသည့် အပြား",
+    "level": 5,
+    "example": "我把照片刻录在光盘上了。",
+    "examplePinyin": "Wǒ bǎ zhàopiàn kèlù zài guāngpán shàng le.",
+    "exampleEnglish": "I burned the photos onto a CD.",
+    "exampleBurmese": "ဓာတ်ပုံတွေကို စီဒီပြားထဲမှာ ကူးထည့်ထားတယ်။",
+    "examples": [
+      {
+        "chinese": "我把照片刻录在光盘上了。",
+        "pinyin": "Wǒ bǎ zhàopiàn kèlù zài guāngpán shàng le.",
+        "english": "I burned the photos onto a CD.",
+        "burmese": "ဓာတ်ပုံတွေကို စီဒီပြားထဲမှာ ကူးထည့်ထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "广场",
+    "pinyin": "guǎngchǎng",
+    "english": "public square; plaza",
+    "burmese": "အများပြည်သူရင်ပြင်; ပလာဇာ",
+    "level": 5,
+    "example": "晚上很多人在广场上散步。",
+    "examplePinyin": "Wǎnshang hěn duō rén zài guǎngchǎng shàng sànbù.",
+    "exampleEnglish": "Many people take walks in the square in the evening.",
+    "exampleBurmese": "ညနေခင်းမှာ လူအများကြီးက ရင်ပြင်ပေါ်မှာ လမ်းလျှောက်ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "晚上很多人在广场上散步。",
+        "pinyin": "Wǎnshang hěn duō rén zài guǎngchǎng shàng sànbù.",
+        "english": "Many people take walks in the square in the evening.",
+        "burmese": "ညနေခင်းမှာ လူအများကြီးက ရင်ပြင်ပေါ်မှာ လမ်းလျှောက်ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "广大",
+    "pinyin": "guǎngdà",
+    "english": "vast; extensive",
+    "burmese": "ကျယ်ပြန့်သော; များပြားသော",
+    "level": 5,
+    "example": "这项活动得到了广大群众的支持。",
+    "examplePinyin": "Zhè xiàng huódòng dédào le guǎngdà qúnzhòng de zhīchí.",
+    "exampleEnglish": "This activity received support from the general public.",
+    "exampleBurmese": "ဒီလှုပ်ရှားမှုကို ပြည်သူအများအပြားက ထောက်ခံခဲ့ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "这项活动得到了广大群众的支持。",
+        "pinyin": "Zhè xiàng huódòng dédào le guǎngdà qúnzhòng de zhīchí.",
+        "english": "This activity received support from the general public.",
+        "burmese": "ဒီလှုပ်ရှားမှုကို ပြည်သူအများအပြားက ထောက်ခံခဲ့ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "广泛",
+    "pinyin": "guǎngfàn",
+    "english": "extensive; wide ranging",
+    "burmese": "ကျယ်ပြန့်သော; အနှံ့အပြားဖြစ်သော",
+    "level": 5,
+    "example": "这本书受到了广泛的关注。",
+    "examplePinyin": "Zhè běn shū shòudào le guǎngfàn de guānzhù.",
+    "exampleEnglish": "This book has received widespread attention.",
+    "exampleBurmese": "ဒီစာအုပ်က ကျယ်ကျယ်ပြန့်ပြန့် အာရုံစိုက်ခံခဲ့ရတယ်။",
+    "examples": [
+      {
+        "chinese": "这本书受到了广泛的关注。",
+        "pinyin": "Zhè běn shū shòudào le guǎngfàn de guānzhù.",
+        "english": "This book has received widespread attention.",
+        "burmese": "ဒီစာအုပ်က ကျယ်ကျယ်ပြန့်ပြန့် အာရုံစိုက်ခံခဲ့ရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "归纳",
+    "pinyin": "guīnà",
+    "english": "conclude from the facts; induce; sum up from the facts",
+    "burmese": "အချက်အလက်များမှ ကောက်ချက်ချသည်; အနှစ်ချုပ်သည်",
+    "level": 5,
+    "example": "请把今天学到的内容归纳一下。",
+    "examplePinyin": "Qǐng bǎ jīntiān xuédào de nèiróng guīnà yíxià.",
+    "exampleEnglish": "Please summarise what you learned today.",
+    "exampleBurmese": "ဒီနေ့ သင်ယူခဲ့တာတွေကို အနှစ်ချုပ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请把今天学到的内容归纳一下。",
+        "pinyin": "Qǐng bǎ jīntiān xuédào de nèiróng guīnà yíxià.",
+        "english": "Please summarise what you learned today.",
+        "burmese": "ဒီနေ့ သင်ယူခဲ့တာတွေကို အနှစ်ချုပ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "规矩",
+    "pinyin": "guīju",
+    "english": "rule; custom",
+    "burmese": "စည်းကမ်း; ထုံးစံ",
+    "level": 5,
+    "example": "每个地方都有自己的规矩。",
+    "examplePinyin": "Měi ge dìfang dōu yǒu zìjǐ de guīju.",
+    "exampleEnglish": "Every place has its own rules and customs.",
+    "exampleBurmese": "နေရာတိုင်းမှာ ကိုယ်ပိုင်စည်းကမ်းနဲ့ ထုံးစံတွေ ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "每个地方都有自己的规矩。",
+        "pinyin": "Měi ge dìfang dōu yǒu zìjǐ de guīju.",
+        "english": "Every place has its own rules and customs.",
+        "burmese": "နေရာတိုင်းမှာ ကိုယ်ပိုင်စည်းကမ်းနဲ့ ထုံးစံတွေ ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "规律",
+    "pinyin": "guīlǜ",
+    "english": "law (e.g. of science); regular pattern; discipline",
+    "burmese": "နိယာမ; ပုံမှန်ဖြစ်ပေါ်သည့် ပုံစံ; စည်းကမ်း",
+    "level": 5,
+    "example": "我们应该按照自然规律生活。",
+    "examplePinyin": "Wǒmen yīnggāi ànzhào zìrán guīlǜ shēnghuó.",
+    "exampleEnglish": "We should live according to the laws of nature.",
+    "exampleBurmese": "သဘာဝနိယာမတွေအတိုင်း ကျွန်တော်တို့ နေထိုင်သင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "我们应该按照自然规律生活。",
+        "pinyin": "Wǒmen yīnggāi ànzhào zìrán guīlǜ shēnghuó.",
+        "english": "We should live according to the laws of nature.",
+        "burmese": "သဘာဝနိယာမတွေအတိုင်း ကျွန်တော်တို့ နေထိုင်သင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "规模",
+    "pinyin": "guīmó",
+    "english": "scale; scope; extent",
+    "burmese": "အရွယ်အစား; အတိုင်းအတာ; ပမာဏ",
+    "level": 5,
+    "example": "这家公司的规模越来越大。",
+    "examplePinyin": "Zhè jiā gōngsī de guīmó yuèláiyuè dà.",
+    "exampleEnglish": "This company's scale is getting bigger and bigger.",
+    "exampleBurmese": "ဒီကုမ္ပဏီရဲ့ အရွယ်အစားက တဖြည်းဖြည်း ပိုကြီးလာတယ်။",
+    "examples": [
+      {
+        "chinese": "这家公司的规模越来越大。",
+        "pinyin": "Zhè jiā gōngsī de guīmó yuèláiyuè dà.",
+        "english": "This company's scale is getting bigger and bigger.",
+        "burmese": "ဒီကုမ္ပဏီရဲ့ အရွယ်အစားက တဖြည်းဖြည်း ပိုကြီးလာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "规则",
+    "pinyin": "guīzé",
+    "english": "rule; law; regulation",
+    "burmese": "စည်းမျဉ်း; စည်းကမ်း; နည်းဥပဒေ",
+    "level": 5,
+    "example": "参加比赛的人必须遵守规则。",
+    "examplePinyin": "Cānjiā bǐsài de rén bìxū zūnshǒu guīzé.",
+    "exampleEnglish": "People taking part in the competition must follow the rules.",
+    "exampleBurmese": "ပြိုင်ပွဲဝင်သူတွေက စည်းမျဉ်းတွေကို မဖြစ်မနေ လိုက်နာရမယ်။",
+    "examples": [
+      {
+        "chinese": "参加比赛的人必须遵守规则。",
+        "pinyin": "Cānjiā bǐsài de rén bìxū zūnshǒu guīzé.",
+        "english": "People taking part in the competition must follow the rules.",
+        "burmese": "ပြိုင်ပွဲဝင်သူတွေက စည်းမျဉ်းတွေကို မဖြစ်မနေ လိုက်နာရမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "柜台",
+    "pinyin": "guìtái",
+    "english": "counter; bar; front desk",
+    "burmese": "ကောင်တာ; ဧည့်ကြိုကောင်တာ",
+    "level": 5,
+    "example": "请到服务柜台咨询。",
+    "examplePinyin": "Qǐng dào fúwù guìtái zīxún.",
+    "exampleEnglish": "Please ask at the service counter.",
+    "exampleBurmese": "ဝန်ဆောင်မှုကောင်တာမှာ မေးမြန်းပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请到服务柜台咨询。",
+        "pinyin": "Qǐng dào fúwù guìtái zīxún.",
+        "english": "Please ask at the service counter.",
+        "burmese": "ဝန်ဆောင်မှုကောင်တာမှာ မေးမြန်းပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "滚",
+    "pinyin": "gǔn",
+    "english": "to roll; get lost; to boil",
+    "burmese": "လိမ့်သည်; လှိမ့်သည်; ဆူပွက်သည်; ထွက်သွား (ရိုင်းသောအသုံး)",
+    "level": 5,
+    "example": "水开了，锅里的汤正在滚。",
+    "examplePinyin": "Shuǐ kāi le, guō lǐ de tāng zhèngzài gǔn.",
+    "exampleEnglish": "The water has boiled, and the soup in the pot is bubbling.",
+    "exampleBurmese": "ရေဆူသွားပြီ၊ အိုးထဲက ဟင်းရည်လည်း ဆူပွက်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "水开了，锅里的汤正在滚。",
+        "pinyin": "Shuǐ kāi le, guō lǐ de tāng zhèngzài gǔn.",
+        "english": "The water has boiled, and the soup in the pot is bubbling.",
+        "burmese": "ရေဆူသွားပြီ၊ အိုးထဲက ဟင်းရည်လည်း ဆူပွက်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "锅",
+    "pinyin": "guō",
+    "english": "pot; pan; boiler",
+    "burmese": "အိုး; ဒယ်အိုး",
+    "level": 5,
+    "example": "妈妈正在锅里煮面条。",
+    "examplePinyin": "Māma zhèngzài guō lǐ zhǔ miàntiáo.",
+    "exampleEnglish": "Mom is cooking noodles in the pot.",
+    "exampleBurmese": "အမေက အိုးထဲမှာ ခေါက်ဆွဲပြုတ်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "妈妈正在锅里煮面条。",
+        "pinyin": "Māma zhèngzài guō lǐ zhǔ miàntiáo.",
+        "english": "Mom is cooking noodles in the pot.",
+        "burmese": "အမေက အိုးထဲမှာ ခေါက်ဆွဲပြုတ်နေတယ်။"
+      }
+    ]
   }
 ];
 
