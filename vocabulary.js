@@ -34573,6 +34573,481 @@ const vocabulary=[
         "burmese": "အလုပ်လျှောက်တဲ့အခါ ကိုယ်ရေးရာဇဝင်နဲ့ အလုပ်လျှောက်စာကို ကုမ္ပဏီဆီ အတူပို့ပေးပါ။"
       }
     ]
+  },
+  {
+    "word": "简直",
+    "pinyin": "jiǎnzhí",
+    "english": "simply; at all",
+    "burmese": "简直; 实在; 根本（用于强调）",
+    "level": 5,
+    "example": "这道题简直太难了。",
+    "examplePinyin": "Zhè dào tí jiǎnzhí tài nán le.",
+    "exampleEnglish": "This question is simply too difficult.",
+    "exampleBurmese": "ဒီမေးခွန်းက တကယ်ကို အရမ်းခက်တယ်။",
+    "examples": [
+      {
+        "chinese": "这道题简直太难了。",
+        "pinyin": "Zhè dào tí jiǎnzhí tài nán le.",
+        "english": "This question is simply too difficult.",
+        "burmese": "ဒီမေးခွန်းက တကယ်ကို အရမ်းခက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "建立",
+    "pinyin": "jiànlì",
+    "english": "establish; construct; set up",
+    "burmese": "တည်ထောင်သည်; တည်ဆောက်သည်",
+    "level": 5,
+    "example": "两家公司建立了长期合作关系。",
+    "examplePinyin": "Liǎng jiā gōngsī jiànlì le chángqī hézuò guānxì.",
+    "exampleEnglish": "The two companies established a long-term partnership.",
+    "exampleBurmese": "ကုမ္ပဏီနှစ်ခုက ရေရှည်ပူးပေါင်းဆောင်ရွက်ရေး ဆက်ဆံရေးကို တည်ထောင်ခဲ့ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "两家公司建立了长期合作关系。",
+        "pinyin": "Liǎng jiā gōngsī jiànlì le chángqī hézuò guānxì.",
+        "english": "The two companies established a long-term partnership.",
+        "burmese": "ကုမ္ပဏီနှစ်ခုက ရေရှည်ပူးပေါင်းဆောင်ရွက်ရေး ဆက်ဆံရေးကို တည်ထောင်ခဲ့ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "建设",
+    "pinyin": "jiànshè",
+    "english": "build; construct; construction",
+    "burmese": "တည်ဆောက်သည်; ဆောက်လုပ်ရေး",
+    "level": 5,
+    "example": "大家一起努力建设美好的家园。",
+    "examplePinyin": "Dàjiā yìqǐ nǔlì jiànshè měihǎo de jiāyuán.",
+    "exampleEnglish": "Everyone works together to build a beautiful home.",
+    "exampleBurmese": "လူတိုင်း အတူတကွ ကြိုးစားပြီး သာယာလှပတဲ့ နေအိမ်အသိုင်းအဝိုင်းကို တည်ဆောက်ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "大家一起努力建设美好的家园。",
+        "pinyin": "Dàjiā yìqǐ nǔlì jiànshè měihǎo de jiāyuán.",
+        "english": "Everyone works together to build a beautiful home.",
+        "burmese": "လူတိုင်း အတူတကွ ကြိုးစားပြီး သာယာလှပတဲ့ နေအိမ်အသိုင်းအဝိုင်းကို တည်ဆောက်ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "建筑",
+    "pinyin": "jiànzhù",
+    "english": "building; construct; architecture",
+    "burmese": "အဆောက်အအုံ; ဗိသုကာပညာ; ဆောက်လုပ်သည်",
+    "level": 5,
+    "example": "这座古老的建筑有几百年的历史。",
+    "examplePinyin": "Zhè zuò gǔlǎo de jiànzhù yǒu jǐ bǎi nián de lìshǐ.",
+    "exampleEnglish": "This ancient building has a history of several hundred years.",
+    "exampleBurmese": "ဒီရှေးဟောင်းအဆောက်အအုံမှာ နှစ်ပေါင်းရာချီတဲ့ သမိုင်းရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "这座古老的建筑有几百年的历史。",
+        "pinyin": "Zhè zuò gǔlǎo de jiànzhù yǒu jǐ bǎi nián de lìshǐ.",
+        "english": "This ancient building has a history of several hundred years.",
+        "burmese": "ဒီရှေးဟောင်းအဆောက်အအုံမှာ နှစ်ပေါင်းရာချီတဲ့ သမိုင်းရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "健身",
+    "pinyin": "jiànshēn",
+    "english": "work out; bodybuilding; keep fit",
+    "burmese": "ကိုယ်လက်လေ့ကျင့်ခန်းလုပ်သည်; ကိုယ်ခန္ဓာကြံ့ခိုင်ရေး",
+    "level": 5,
+    "example": "他每天下班后去健身房健身。",
+    "examplePinyin": "Tā měitiān xiàbān hòu qù jiànshēnfáng jiànshēn.",
+    "exampleEnglish": "He goes to the gym to work out after work every day.",
+    "exampleBurmese": "သူက နေ့တိုင်း အလုပ်ဆင်းပြီးနောက် အားကစားရုံကို သွားပြီး ကိုယ်လက်လေ့ကျင့်ခန်းလုပ်တယ်။",
+    "examples": [
+      {
+        "chinese": "他每天下班后去健身房健身。",
+        "pinyin": "Tā měitiān xiàbān hòu qù jiànshēnfáng jiànshēn.",
+        "english": "He goes to the gym to work out after work every day.",
+        "burmese": "သူက နေ့တိုင်း အလုပ်ဆင်းပြီးနောက် အားကစားရုံကို သွားပြီး ကိုယ်လက်လေ့ကျင့်ခန်းလုပ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "键盘",
+    "pinyin": "jiànpán",
+    "english": "keyboard",
+    "burmese": "ကီးဘုတ်",
+    "level": 5,
+    "example": "我的键盘坏了，需要换一个新的。",
+    "examplePinyin": "Wǒ de jiànpán huài le, xūyào huàn yí ge xīn de.",
+    "exampleEnglish": "My keyboard is broken, so I need to replace it with a new one.",
+    "exampleBurmese": "ကျွန်တော့်ကီးဘုတ် ပျက်သွားလို့ အသစ်တစ်ခု လဲဖို့လိုတယ်။",
+    "examples": [
+      {
+        "chinese": "我的键盘坏了，需要换一个新的。",
+        "pinyin": "Wǒ de jiànpán huài le, xūyào huàn yí ge xīn de.",
+        "english": "My keyboard is broken, so I need to replace it with a new one.",
+        "burmese": "ကျွန်တော့်ကီးဘုတ် ပျက်သွားလို့ အသစ်တစ်ခု လဲဖို့လိုတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "讲究",
+    "pinyin": "jiǎngjiu",
+    "english": "be particular about; fastidious; stress; exquisite; careful study",
+    "burmese": "ဂရုတစိုက်ရွေးချယ်သည်; အလေးထားသည်; စနစ်တကျရှိသည်",
+    "level": 5,
+    "example": "这家餐厅很讲究食材的新鲜。",
+    "examplePinyin": "Zhè jiā cāntīng hěn jiǎngjiu shícái de xīnxiān.",
+    "exampleEnglish": "This restaurant pays great attention to the freshness of its ingredients.",
+    "exampleBurmese": "ဒီစားသောက်ဆိုင်က ပါဝင်ပစ္စည်းတွေရဲ့ လတ်ဆတ်မှုကို အလွန်အလေးထားတယ်။",
+    "examples": [
+      {
+        "chinese": "这家餐厅很讲究食材的新鲜。",
+        "pinyin": "Zhè jiā cāntīng hěn jiǎngjiu shícái de xīnxiān.",
+        "english": "This restaurant pays great attention to the freshness of its ingredients.",
+        "burmese": "ဒီစားသောက်ဆိုင်က ပါဝင်ပစ္စည်းတွေရဲ့ လတ်ဆတ်မှုကို အလွန်အလေးထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "讲座",
+    "pinyin": "jiǎngzuò",
+    "english": "lecture; series of lectures",
+    "burmese": "ဟောပြောပွဲ; ပို့ချချက်",
+    "level": 5,
+    "example": "学校邀请了一位专家来做讲座。",
+    "examplePinyin": "Xuéxiào yāoqǐng le yí wèi zhuānjiā lái zuò jiǎngzuò.",
+    "exampleEnglish": "The school invited an expert to give a lecture.",
+    "exampleBurmese": "ကျောင်းက ကျွမ်းကျင်သူတစ်ဦးကို ဟောပြောပွဲလာလုပ်ဖို့ ဖိတ်ကြားခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "学校邀请了一位专家来做讲座。",
+        "pinyin": "Xuéxiào yāoqǐng le yí wèi zhuānjiā lái zuò jiǎngzuò.",
+        "english": "The school invited an expert to give a lecture.",
+        "burmese": "ကျောင်းက ကျွမ်းကျင်သူတစ်ဦးကို ဟောပြောပွဲလာလုပ်ဖို့ ဖိတ်ကြားခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "酱油",
+    "pinyin": "jiàngyóu",
+    "english": "soy sauce",
+    "burmese": "ပဲငံပြာရည်",
+    "level": 5,
+    "example": "做这道菜时，别忘了加一点儿酱油。",
+    "examplePinyin": "Zuò zhè dào cài shí, bié wàng le jiā yìdiǎnr jiàngyóu.",
+    "exampleEnglish": "When making this dish, don't forget to add a little soy sauce.",
+    "exampleBurmese": "ဒီဟင်းချက်တဲ့အခါ ပဲငံပြာရည် နည်းနည်းထည့်ဖို့ မမေ့နဲ့။",
+    "examples": [
+      {
+        "chinese": "做这道菜时，别忘了加一点儿酱油。",
+        "pinyin": "Zuò zhè dào cài shí, bié wàng le jiā yìdiǎnr jiàngyóu.",
+        "english": "When making this dish, don't forget to add a little soy sauce.",
+        "burmese": "ဒီဟင်းချက်တဲ့အခါ ပဲငံပြာရည် နည်းနည်းထည့်ဖို့ မမေ့နဲ့။"
+      }
+    ]
+  },
+  {
+    "word": "交换",
+    "pinyin": "jiāohuàn",
+    "english": "exchange; swap; switch",
+    "burmese": "လဲလှယ်သည်; အပြန်အလှန်ဖလှယ်သည်",
+    "level": 5,
+    "example": "同学们交换了电话号码。",
+    "examplePinyin": "Tóngxuémen jiāohuàn le diànhuà hàomǎ.",
+    "exampleEnglish": "The classmates exchanged phone numbers.",
+    "exampleBurmese": "အတန်းဖော်တွေက ဖုန်းနံပါတ်တွေ အပြန်အလှန် လဲလှယ်ခဲ့ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "同学们交换了电话号码。",
+        "pinyin": "Tóngxuémen jiāohuàn le diànhuà hàomǎ.",
+        "english": "The classmates exchanged phone numbers.",
+        "burmese": "အတန်းဖော်တွေက ဖုန်းနံပါတ်တွေ အပြန်အလှန် လဲလှယ်ခဲ့ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "交际",
+    "pinyin": "jiāojì",
+    "english": "socialize; social intercourse; communication",
+    "burmese": "လူမှုဆက်ဆံရေး; ပေါင်းသင်းဆက်ဆံသည်",
+    "level": 5,
+    "example": "学习中文可以帮助我们提高交际能力。",
+    "examplePinyin": "Xuéxí Zhōngwén kěyǐ bāngzhù wǒmen tígāo jiāojì nénglì.",
+    "exampleEnglish": "Learning Chinese can help us improve our communication skills.",
+    "exampleBurmese": "တရုတ်စာလေ့လာခြင်းက ကျွန်တော်တို့ရဲ့ လူမှုဆက်ဆံရေးစွမ်းရည်ကို တိုးတက်စေတယ်။",
+    "examples": [
+      {
+        "chinese": "学习中文可以帮助我们提高交际能力。",
+        "pinyin": "Xuéxí Zhōngwén kěyǐ bāngzhù wǒmen tígāo jiāojì nénglì.",
+        "english": "Learning Chinese can help us improve our communication skills.",
+        "burmese": "တရုတ်စာလေ့လာခြင်းက ကျွန်တော်တို့ရဲ့ လူမှုဆက်ဆံရေးစွမ်းရည်ကို တိုးတက်စေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "交往",
+    "pinyin": "jiāowǎng",
+    "english": "associate with; have contact with",
+    "burmese": "ပေါင်းသင်းဆက်ဆံသည်; အဆက်အသွယ်ရှိသည်",
+    "level": 5,
+    "example": "他喜欢和不同国家的人交往。",
+    "examplePinyin": "Tā xǐhuan hé bùtóng guójiā de rén jiāowǎng.",
+    "exampleEnglish": "He likes associating with people from different countries.",
+    "exampleBurmese": "သူက နိုင်ငံအသီးသီးက လူတွေနဲ့ ပေါင်းသင်းဆက်ဆံရတာ ကြိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "他喜欢和不同国家的人交往。",
+        "pinyin": "Tā xǐhuan hé bùtóng guójiā de rén jiāowǎng.",
+        "english": "He likes associating with people from different countries.",
+        "burmese": "သူက နိုင်ငံအသီးသီးက လူတွေနဲ့ ပေါင်းသင်းဆက်ဆံရတာ ကြိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "浇",
+    "pinyin": "jiāo",
+    "english": "water; irrigate; pour; sprinkle",
+    "burmese": "ရေလောင်းသည်; သွန်းလောင်းသည်",
+    "level": 5,
+    "example": "天气很热，记得每天给花浇水。",
+    "examplePinyin": "Tiānqì hěn rè, jìde měitiān gěi huā jiāo shuǐ.",
+    "exampleEnglish": "It's very hot; remember to water the flowers every day.",
+    "exampleBurmese": "ရာသီဥတု အရမ်းပူတယ်၊ ပန်းတွေကို နေ့တိုင်း ရေလောင်းဖို့ သတိရပါ။",
+    "examples": [
+      {
+        "chinese": "天气很热，记得每天给花浇水。",
+        "pinyin": "Tiānqì hěn rè, jìde měitiān gěi huā jiāo shuǐ.",
+        "english": "It's very hot; remember to water the flowers every day.",
+        "burmese": "ရာသီဥတု အရမ်းပူတယ်၊ ပန်းတွေကို နေ့တိုင်း ရေလောင်းဖို့ သတိရပါ။"
+      }
+    ]
+  },
+  {
+    "word": "胶水",
+    "pinyin": "jiāoshuǐ",
+    "english": "glue; gum",
+    "burmese": "ကော်; ကပ်ဆေး",
+    "level": 5,
+    "example": "请用胶水把这两张纸粘在一起。",
+    "examplePinyin": "Qǐng yòng jiāoshuǐ bǎ zhè liǎng zhāng zhǐ zhān zài yìqǐ.",
+    "exampleEnglish": "Please use glue to stick these two sheets of paper together.",
+    "exampleBurmese": "ဒီစာရွက်နှစ်ရွက်ကို ကော်နဲ့ ကပ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请用胶水把这两张纸粘在一起。",
+        "pinyin": "Qǐng yòng jiāoshuǐ bǎ zhè liǎng zhāng zhǐ zhān zài yìqǐ.",
+        "english": "Please use glue to stick these two sheets of paper together.",
+        "burmese": "ဒီစာရွက်နှစ်ရွက်ကို ကော်နဲ့ ကပ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "角度",
+    "pinyin": "jiǎodù",
+    "english": "angle; point of view",
+    "burmese": "ထောင့်; ရှုထောင့်",
+    "level": 5,
+    "example": "我们应该从不同的角度看待这个问题。",
+    "examplePinyin": "Wǒmen yīnggāi cóng bùtóng de jiǎodù kàndài zhège wèntí.",
+    "exampleEnglish": "We should look at this issue from different points of view.",
+    "exampleBurmese": "ဒီပြဿနာကို မတူညီတဲ့ ရှုထောင့်တွေကနေ ကြည့်သင့်တယ်။",
+    "examples": [
+      {
+        "chinese": "我们应该从不同的角度看待这个问题。",
+        "pinyin": "Wǒmen yīnggāi cóng bùtóng de jiǎodù kàndài zhège wèntí.",
+        "english": "We should look at this issue from different points of view.",
+        "burmese": "ဒီပြဿနာကို မတူညီတဲ့ ရှုထောင့်တွေကနေ ကြည့်သင့်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "狡猾",
+    "pinyin": "jiǎohuá",
+    "english": "crafty; cunning; sly",
+    "burmese": "ကောက်ကျစ်သော; လှည့်စားတတ်သော",
+    "level": 5,
+    "example": "那只狡猾的狐狸躲过了猎人的追捕。",
+    "examplePinyin": "Nà zhī jiǎohuá de húli duǒguò le lièrén de zhuībǔ.",
+    "exampleEnglish": "That cunning fox escaped the hunter's pursuit.",
+    "exampleBurmese": "အဲဒီကောက်ကျစ်တဲ့ မြေခွေးက မုဆိုးရဲ့ လိုက်ဖမ်းမှုကနေ လွတ်မြောက်သွားတယ်။",
+    "examples": [
+      {
+        "chinese": "那只狡猾的狐狸躲过了猎人的追捕。",
+        "pinyin": "Nà zhī jiǎohuá de húli duǒguò le lièrén de zhuībǔ.",
+        "english": "That cunning fox escaped the hunter's pursuit.",
+        "burmese": "အဲဒီကောက်ကျစ်တဲ့ မြေခွေးက မုဆိုးရဲ့ လိုက်ဖမ်းမှုကနေ လွတ်မြောက်သွားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "教材",
+    "pinyin": "jiàocái",
+    "english": "teaching materials; textbook",
+    "burmese": "သင်ထောက်ကူပစ္စည်းများ; ပြဋ္ဌာန်းစာအုပ်",
+    "level": 5,
+    "example": "老师正在准备下学期的教材。",
+    "examplePinyin": "Lǎoshī zhèngzài zhǔnbèi xià xuéqī de jiàocái.",
+    "exampleEnglish": "The teacher is preparing teaching materials for next semester.",
+    "exampleBurmese": "ဆရာက နောက်စာသင်နှစ်ဝက်အတွက် သင်ထောက်ကူပစ္စည်းတွေကို ပြင်ဆင်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "老师正在准备下学期的教材。",
+        "pinyin": "Lǎoshī zhèngzài zhǔnbèi xià xuéqī de jiàocái.",
+        "english": "The teacher is preparing teaching materials for next semester.",
+        "burmese": "ဆရာက နောက်စာသင်နှစ်ဝက်အတွက် သင်ထောက်ကူပစ္စည်းတွေကို ပြင်ဆင်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "教练",
+    "pinyin": "jiàoliàn",
+    "english": "coach; sports coach; instructor",
+    "burmese": "နည်းပြဆရာ; လေ့ကျင့်ရေးနည်းပြ",
+    "level": 5,
+    "example": "教练每天带队员训练两个小时。",
+    "examplePinyin": "Jiàoliàn měitiān dài duìyuán xùnliàn liǎng ge xiǎoshí.",
+    "exampleEnglish": "The coach trains the team members for two hours every day.",
+    "exampleBurmese": "နည်းပြက အသင်းဝင်တွေကို နေ့တိုင်း နှစ်နာရီကြာ လေ့ကျင့်ပေးတယ်။",
+    "examples": [
+      {
+        "chinese": "教练每天带队员训练两个小时。",
+        "pinyin": "Jiàoliàn měitiān dài duìyuán xùnliàn liǎng ge xiǎoshí.",
+        "english": "The coach trains the team members for two hours every day.",
+        "burmese": "နည်းပြက အသင်းဝင်တွေကို နေ့တိုင်း နှစ်နာရီကြာ လေ့ကျင့်ပေးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "教训",
+    "pinyin": "jiàoxun",
+    "english": "lesson; teach someone or learn a lesson; moral",
+    "burmese": "သင်ခန်းစာ; ဆုံးမသွန်သင်သည်",
+    "level": 5,
+    "example": "这次失败给了我们一个深刻的教训。",
+    "examplePinyin": "Zhè cì shībài gěi le wǒmen yí ge shēnkè de jiàoxun.",
+    "exampleEnglish": "This failure taught us a profound lesson.",
+    "exampleBurmese": "ဒီတစ်ကြိမ် ရှုံးနိမ့်မှုက ကျွန်တော်တို့ကို နက်နဲတဲ့ သင်ခန်းစာတစ်ခု ပေးခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "这次失败给了我们一个深刻的教训。",
+        "pinyin": "Zhè cì shībài gěi le wǒmen yí ge shēnkè de jiàoxun.",
+        "english": "This failure taught us a profound lesson.",
+        "burmese": "ဒီတစ်ကြိမ် ရှုံးနိမ့်မှုက ကျွန်တော်တို့ကို နက်နဲတဲ့ သင်ခန်းစာတစ်ခု ပေးခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "阶段",
+    "pinyin": "jiēduàn",
+    "english": "stage; phase",
+    "burmese": "အဆင့်; ကာလအပိုင်းအခြား",
+    "level": 5,
+    "example": "目前项目已经进入最后阶段。",
+    "examplePinyin": "Mùqián xiàngmù yǐjīng jìnrù zuìhòu jiēduàn.",
+    "exampleEnglish": "The project has now entered its final stage.",
+    "exampleBurmese": "လက်ရှိမှာ စီမံကိန်းက နောက်ဆုံးအဆင့်ကို ရောက်ရှိနေပြီ။",
+    "examples": [
+      {
+        "chinese": "目前项目已经进入最后阶段。",
+        "pinyin": "Mùqián xiàngmù yǐjīng jìnrù zuìhòu jiēduàn.",
+        "english": "The project has now entered its final stage.",
+        "burmese": "လက်ရှိမှာ စီမံကိန်းက နောက်ဆုံးအဆင့်ကို ရောက်ရှိနေပြီ။"
+      }
+    ]
+  },
+  {
+    "word": "结实",
+    "pinyin": "jiēshi",
+    "english": "sturdy; strong (also jiēshí: bear fruit)",
+    "burmese": "ခိုင်ခံ့သော; သန်မာသော (jiēshí: အသီးသီးသည်)",
+    "level": 5,
+    "example": "这张桌子做得很结实。",
+    "examplePinyin": "Zhè zhāng zhuōzi zuò de hěn jiēshi.",
+    "exampleEnglish": "This table is very sturdy.",
+    "exampleBurmese": "ဒီစားပွဲကို အလွန်ခိုင်ခံ့အောင် လုပ်ထားတယ်။",
+    "examples": [
+      {
+        "chinese": "这张桌子做得很结实。",
+        "pinyin": "Zhè zhāng zhuōzi zuò de hěn jiēshi.",
+        "english": "This table is very sturdy.",
+        "burmese": "ဒီစားပွဲကို အလွန်ခိုင်ခံ့အောင် လုပ်ထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "接触",
+    "pinyin": "jiēchù",
+    "english": "come into contact with",
+    "burmese": "ထိတွေ့သည်; ဆက်သွယ်ထိတွေ့သည်",
+    "level": 5,
+    "example": "通过这份工作，我有机会接触不同的文化。",
+    "examplePinyin": "Tōngguò zhè fèn gōngzuò, wǒ yǒu jīhuì jiēchù bùtóng de wénhuà.",
+    "exampleEnglish": "Through this job, I have the opportunity to come into contact with different cultures.",
+    "exampleBurmese": "ဒီအလုပ်ကတစ်ဆင့် မတူညီတဲ့ ယဉ်ကျေးမှုတွေနဲ့ ထိတွေ့ခွင့်ရတယ်။",
+    "examples": [
+      {
+        "chinese": "通过这份工作，我有机会接触不同的文化。",
+        "pinyin": "Tōngguò zhè fèn gōngzuò, wǒ yǒu jīhuì jiēchù bùtóng de wénhuà.",
+        "english": "Through this job, I have the opportunity to come into contact with different cultures.",
+        "burmese": "ဒီအလုပ်ကတစ်ဆင့် မတူညီတဲ့ ယဉ်ကျေးမှုတွေနဲ့ ထိတွေ့ခွင့်ရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "接待",
+    "pinyin": "jiēdài",
+    "english": "receive; welcome (a visitor); admit",
+    "burmese": "ဧည့်ခံသည်; ကြိုဆိုလက်ခံသည်",
+    "level": 5,
+    "example": "前台负责接待来访的客人。",
+    "examplePinyin": "Qiántái fùzé jiēdài láifǎng de kèrén.",
+    "exampleEnglish": "The front desk is responsible for receiving visitors.",
+    "exampleBurmese": "ဧည့်ကြိုကောင်တာက လာရောက်လည်ပတ်သူတွေကို ဧည့်ခံဖို့ တာဝန်ယူထားတယ်။",
+    "examples": [
+      {
+        "chinese": "前台负责接待来访的客人。",
+        "pinyin": "Qiántái fùzé jiēdài láifǎng de kèrén.",
+        "english": "The front desk is responsible for receiving visitors.",
+        "burmese": "ဧည့်ကြိုကောင်တာက လာရောက်လည်ပတ်သူတွေကို ဧည့်ခံဖို့ တာဝန်ယူထားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "接近",
+    "pinyin": "jiējìn",
+    "english": "near; be close to; approach",
+    "burmese": "နီးကပ်သည်; ချဉ်းကပ်သည်",
+    "level": 5,
+    "example": "学校接近地铁站，交通很方便。",
+    "examplePinyin": "Xuéxiào jiējìn dìtiě zhàn, jiāotōng hěn fāngbiàn.",
+    "exampleEnglish": "The school is close to the subway station, so transportation is convenient.",
+    "exampleBurmese": "ကျောင်းက မြေအောက်ရထားဘူတာနဲ့ နီးတဲ့အတွက် သွားလာရေး အဆင်ပြေတယ်။",
+    "examples": [
+      {
+        "chinese": "学校接近地铁站，交通很方便。",
+        "pinyin": "Xuéxiào jiējìn dìtiě zhàn, jiāotōng hěn fāngbiàn.",
+        "english": "The school is close to the subway station, so transportation is convenient.",
+        "burmese": "ကျောင်းက မြေအောက်ရထားဘူတာနဲ့ နီးတဲ့အတွက် သွားလာရေး အဆင်ပြေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "节省",
+    "pinyin": "jiéshěng",
+    "english": "save; use sparingly; be frugal",
+    "burmese": "ချွေတာသည်; ချွေတာသုံးစွဲသည်",
+    "level": 5,
+    "example": "为了节省时间，我们提前做好了准备。",
+    "examplePinyin": "Wèile jiéshěng shíjiān, wǒmen tíqián zuò hǎo le zhǔnbèi.",
+    "exampleEnglish": "To save time, we prepared in advance.",
+    "exampleBurmese": "အချိန်ချွေတာဖို့ ကျွန်တော်တို့ ကြိုတင်ပြင်ဆင်ထားခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "为了节省时间，我们提前做好了准备。",
+        "pinyin": "Wèile jiéshěng shíjiān, wǒmen tíqián zuò hǎo le zhǔnbèi.",
+        "english": "To save time, we prepared in advance.",
+        "burmese": "အချိန်ချွေတာဖို့ ကျွန်တော်တို့ ကြိုတင်ပြင်ဆင်ထားခဲ့တယ်။"
+      }
+    ]
   }
 ];
 
