@@ -43381,7 +43381,7 @@ const vocabulary=[
     "word": "熟练",
     "pinyin": "shúliàn",
     "english": "practiced; proficient; skilled",
-    "burmese": "ကျွမ်းကျင်သော; လက်熟သော",
+    "burmese": "ကျွမ်းကျင်သော; ကျွမ်းကျင်လေ့ကျင့်ထားသော",
     "level": 5,
     "example": "我学会了“熟练”这个词。",
     "examplePinyin": "Wǒ xuéhuì le “shúliàn” zhège cí.",
