@@ -50099,6 +50099,1257 @@ const vocabulary=[
       }
     ]
   }
+,
+  {
+    "word": "祝福",
+    "pinyin": "zhùfú",
+    "english": "blessings; to wish well",
+    "burmese": "ဆုမွန်ကောင်း; ကောင်းချီးပေးသည်",
+    "level": 5,
+    "example": "我知道“祝福”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhùfú” de yìsi.",
+    "exampleEnglish": "I know the meaning of “祝福”.",
+    "exampleBurmese": "“祝福” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“祝福”的意思。",
+        "pinyin": "Wǒ zhīdào “zhùfú” de yìsi.",
+        "english": "I know the meaning of “祝福”.",
+        "burmese": "“祝福” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“祝福”造一个句子。",
+        "pinyin": "Qǐng yòng “zhùfú” zào yí ge jùzi.",
+        "english": "Please make a sentence using “祝福”.",
+        "burmese": "“祝福” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "抓",
+    "pinyin": "zhuā",
+    "english": "to grab; catch; arrest",
+    "burmese": "ဖမ်းဆုပ်သည်; ဖမ်းသည်",
+    "level": 5,
+    "example": "我知道“抓”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuā” de yìsi.",
+    "exampleEnglish": "I know the meaning of “抓”.",
+    "exampleBurmese": "“抓” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“抓”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuā” de yìsi.",
+        "english": "I know the meaning of “抓”.",
+        "burmese": "“抓” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“抓”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuā” zào yí ge jùzi.",
+        "english": "Please make a sentence using “抓”.",
+        "burmese": "“抓” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "抓紧",
+    "pinyin": "zhuā jǐn",
+    "english": "to grasp firmly; make the most of; hurry",
+    "burmese": "တင်းတင်းဆုပ်ကိုင်သည်; အချိန်ကို အကျိုးရှိရှိ အသုံးချသည်",
+    "level": 5,
+    "example": "我知道“抓紧”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuā jǐn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “抓紧”.",
+    "exampleBurmese": "“抓紧” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“抓紧”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuā jǐn” de yìsi.",
+        "english": "I know the meaning of “抓紧”.",
+        "burmese": "“抓紧” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“抓紧”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuā jǐn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “抓紧”.",
+        "burmese": "“抓紧” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "专家",
+    "pinyin": "zhuānjiā",
+    "english": "expert; specialist",
+    "burmese": "ကျွမ်းကျင်သူ; အထူးပညာရှင်",
+    "level": 5,
+    "example": "我知道“专家”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuānjiā” de yìsi.",
+    "exampleEnglish": "I know the meaning of “专家”.",
+    "exampleBurmese": "“专家” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“专家”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuānjiā” de yìsi.",
+        "english": "I know the meaning of “专家”.",
+        "burmese": "“专家” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“专家”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuānjiā” zào yí ge jùzi.",
+        "english": "Please make a sentence using “专家”.",
+        "burmese": "“专家” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "专心",
+    "pinyin": "zhuānxīn",
+    "english": "to concentrate; be absorbed; attentive",
+    "burmese": "အာရုံစိုက်သည်; စိတ်နှစ်မြှုပ်သည်",
+    "level": 5,
+    "example": "我知道“专心”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuānxīn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “专心”.",
+    "exampleBurmese": "“专心” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“专心”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuānxīn” de yìsi.",
+        "english": "I know the meaning of “专心”.",
+        "burmese": "“专心” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“专心”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuānxīn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “专心”.",
+        "burmese": "“专心” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "转变",
+    "pinyin": "zhuǎnbiàn",
+    "english": "to change; transform",
+    "burmese": "ပြောင်းလဲသည်; အသွင်ပြောင်းသည်",
+    "level": 5,
+    "example": "我知道“转变”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuǎnbiàn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “转变”.",
+    "exampleBurmese": "“转变” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“转变”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuǎnbiàn” de yìsi.",
+        "english": "I know the meaning of “转变”.",
+        "burmese": "“转变” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“转变”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuǎnbiàn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “转变”.",
+        "burmese": "“转变” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "转告",
+    "pinyin": "zhuǎngào",
+    "english": "to pass on a message; communicate",
+    "burmese": "သတင်းစကား ပြန်လည်ပြောကြားသည်",
+    "level": 5,
+    "example": "我知道“转告”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuǎngào” de yìsi.",
+    "exampleEnglish": "I know the meaning of “转告”.",
+    "exampleBurmese": "“转告” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“转告”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuǎngào” de yìsi.",
+        "english": "I know the meaning of “转告”.",
+        "burmese": "“转告” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“转告”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuǎngào” zào yí ge jùzi.",
+        "english": "Please make a sentence using “转告”.",
+        "burmese": "“转告” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "装",
+    "pinyin": "zhuāng",
+    "english": "to load; put on; pretend; install",
+    "burmese": "တင်ဆောင်သည်; ဝတ်ဆင်သည်; ဟန်ဆောင်သည်; တပ်ဆင်သည်",
+    "level": 5,
+    "example": "我知道“装”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuāng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “装”.",
+    "exampleBurmese": "“装” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“装”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuāng” de yìsi.",
+        "english": "I know the meaning of “装”.",
+        "burmese": "“装” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“装”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuāng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “装”.",
+        "burmese": "“装” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "装饰",
+    "pinyin": "zhuāngshì",
+    "english": "to decorate; decoration",
+    "burmese": "အလှဆင်သည်; အလှဆင်ပစ္စည်း",
+    "level": 5,
+    "example": "我知道“装饰”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuāngshì” de yìsi.",
+    "exampleEnglish": "I know the meaning of “装饰”.",
+    "exampleBurmese": "“装饰” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“装饰”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuāngshì” de yìsi.",
+        "english": "I know the meaning of “装饰”.",
+        "burmese": "“装饰” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“装饰”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuāngshì” zào yí ge jùzi.",
+        "english": "Please make a sentence using “装饰”.",
+        "burmese": "“装饰” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "装修",
+    "pinyin": "zhuāngxiū",
+    "english": "to renovate; fit out",
+    "burmese": "ပြုပြင်မွမ်းမံသည်; အတွင်းပိုင်းတပ်ဆင်အလှဆင်သည်",
+    "level": 5,
+    "example": "我知道“装修”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuāngxiū” de yìsi.",
+    "exampleEnglish": "I know the meaning of “装修”.",
+    "exampleBurmese": "“装修” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“装修”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuāngxiū” de yìsi.",
+        "english": "I know the meaning of “装修”.",
+        "burmese": "“装修” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“装修”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuāngxiū” zào yí ge jùzi.",
+        "english": "Please make a sentence using “装修”.",
+        "burmese": "“装修” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "状况",
+    "pinyin": "zhuàngkuàng",
+    "english": "condition; situation",
+    "burmese": "အခြေအနေ; အနေအထား",
+    "level": 5,
+    "example": "我知道“状况”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuàngkuàng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “状况”.",
+    "exampleBurmese": "“状况” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“状况”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuàngkuàng” de yìsi.",
+        "english": "I know the meaning of “状况”.",
+        "burmese": "“状况” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“状况”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuàngkuàng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “状况”.",
+        "burmese": "“状况” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "状态",
+    "pinyin": "zhuàngtài",
+    "english": "state; condition; status",
+    "burmese": "အခြေအနေ; အနေအထား",
+    "level": 5,
+    "example": "我知道“状态”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuàngtài” de yìsi.",
+    "exampleEnglish": "I know the meaning of “状态”.",
+    "exampleBurmese": "“状态” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“状态”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuàngtài” de yìsi.",
+        "english": "I know the meaning of “状态”.",
+        "burmese": "“状态” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“状态”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuàngtài” zào yí ge jùzi.",
+        "english": "Please make a sentence using “状态”.",
+        "burmese": "“状态” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "撞",
+    "pinyin": "zhuàng",
+    "english": "to hit; collide; run into",
+    "burmese": "တိုက်မိသည်; ဝင်တိုက်သည်",
+    "level": 5,
+    "example": "我知道“撞”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuàng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “撞”.",
+    "exampleBurmese": "“撞” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“撞”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuàng” de yìsi.",
+        "english": "I know the meaning of “撞”.",
+        "burmese": "“撞” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“撞”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuàng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “撞”.",
+        "burmese": "“撞” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "追",
+    "pinyin": "zhuī",
+    "english": "to chase; pursue",
+    "burmese": "လိုက်ဖမ်းသည်; လိုက်လံသည်",
+    "level": 5,
+    "example": "我知道“追”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuī” de yìsi.",
+    "exampleEnglish": "I know the meaning of “追”.",
+    "exampleBurmese": "“追” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“追”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuī” de yìsi.",
+        "english": "I know the meaning of “追”.",
+        "burmese": "“追” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“追”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuī” zào yí ge jùzi.",
+        "english": "Please make a sentence using “追”.",
+        "burmese": "“追” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "追求",
+    "pinyin": "zhuīqiú",
+    "english": "to pursue; seek",
+    "burmese": "လိုက်စားသည်; ရှာဖွေကြိုးပမ်းသည်",
+    "level": 5,
+    "example": "我知道“追求”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zhuīqiú” de yìsi.",
+    "exampleEnglish": "I know the meaning of “追求”.",
+    "exampleBurmese": "“追求” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“追求”的意思。",
+        "pinyin": "Wǒ zhīdào “zhuīqiú” de yìsi.",
+        "english": "I know the meaning of “追求”.",
+        "burmese": "“追求” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“追求”造一个句子。",
+        "pinyin": "Qǐng yòng “zhuīqiú” zào yí ge jùzi.",
+        "english": "Please make a sentence using “追求”.",
+        "burmese": "“追求” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "咨询",
+    "pinyin": "zīxún",
+    "english": "to consult; seek information; consultation",
+    "burmese": "တိုင်ပင်သည်; အချက်အလက်မေးမြန်းသည်",
+    "level": 5,
+    "example": "我知道“咨询”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zīxún” de yìsi.",
+    "exampleEnglish": "I know the meaning of “咨询”.",
+    "exampleBurmese": "“咨询” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“咨询”的意思。",
+        "pinyin": "Wǒ zhīdào “zīxún” de yìsi.",
+        "english": "I know the meaning of “咨询”.",
+        "burmese": "“咨询” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“咨询”造一个句子。",
+        "pinyin": "Qǐng yòng “zīxún” zào yí ge jùzi.",
+        "english": "Please make a sentence using “咨询”.",
+        "burmese": "“咨询” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "姿势",
+    "pinyin": "zīshì",
+    "english": "posture; position; pose",
+    "burmese": "ကိုယ်ဟန်အနေအထား; ပုံစံ",
+    "level": 5,
+    "example": "我知道“姿势”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zīshì” de yìsi.",
+    "exampleEnglish": "I know the meaning of “姿势”.",
+    "exampleBurmese": "“姿势” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“姿势”的意思。",
+        "pinyin": "Wǒ zhīdào “zīshì” de yìsi.",
+        "english": "I know the meaning of “姿势”.",
+        "burmese": "“姿势” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“姿势”造一个句子。",
+        "pinyin": "Qǐng yòng “zīshì” zào yí ge jùzi.",
+        "english": "Please make a sentence using “姿势”.",
+        "burmese": "“姿势” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "资格",
+    "pinyin": "zīgé",
+    "english": "qualification; eligibility; seniority",
+    "burmese": "အရည်အချင်း; အရည်အချင်းပြည့်မီမှု; လုပ်သက်",
+    "level": 5,
+    "example": "我知道“资格”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zīgé” de yìsi.",
+    "exampleEnglish": "I know the meaning of “资格”.",
+    "exampleBurmese": "“资格” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“资格”的意思。",
+        "pinyin": "Wǒ zhīdào “zīgé” de yìsi.",
+        "english": "I know the meaning of “资格”.",
+        "burmese": "“资格” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“资格”造一个句子。",
+        "pinyin": "Qǐng yòng “zīgé” zào yí ge jùzi.",
+        "english": "Please make a sentence using “资格”.",
+        "burmese": "“资格” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "资金",
+    "pinyin": "zījīn",
+    "english": "funds; funding; capital",
+    "burmese": "ရန်ပုံငွေ; ငွေကြေးအရင်းအနှီး",
+    "level": 5,
+    "example": "我知道“资金”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zījīn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “资金”.",
+    "exampleBurmese": "“资金” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“资金”的意思。",
+        "pinyin": "Wǒ zhīdào “zījīn” de yìsi.",
+        "english": "I know the meaning of “资金”.",
+        "burmese": "“资金” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“资金”造一个句子。",
+        "pinyin": "Qǐng yòng “zījīn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “资金”.",
+        "burmese": "“资金” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "资料",
+    "pinyin": "zīliào",
+    "english": "data; materials; information; resources",
+    "burmese": "အချက်အလက်; စာရွက်စာတမ်း; ကိုးကားပစ္စည်း",
+    "level": 5,
+    "example": "我知道“资料”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zīliào” de yìsi.",
+    "exampleEnglish": "I know the meaning of “资料”.",
+    "exampleBurmese": "“资料” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“资料”的意思。",
+        "pinyin": "Wǒ zhīdào “zīliào” de yìsi.",
+        "english": "I know the meaning of “资料”.",
+        "burmese": "“资料” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“资料”造一个句子。",
+        "pinyin": "Qǐng yòng “zīliào” zào yí ge jùzi.",
+        "english": "Please make a sentence using “资料”.",
+        "burmese": "“资料” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "资源",
+    "pinyin": "zīyuán",
+    "english": "resource; natural resource",
+    "burmese": "အရင်းအမြစ်; သဘာဝသယံဇာတ",
+    "level": 5,
+    "example": "我知道“资源”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zīyuán” de yìsi.",
+    "exampleEnglish": "I know the meaning of “资源”.",
+    "exampleBurmese": "“资源” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“资源”的意思。",
+        "pinyin": "Wǒ zhīdào “zīyuán” de yìsi.",
+        "english": "I know the meaning of “资源”.",
+        "burmese": "“资源” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“资源”造一个句子。",
+        "pinyin": "Qǐng yòng “zīyuán” zào yí ge jùzi.",
+        "english": "Please make a sentence using “资源”.",
+        "burmese": "“资源” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "紫",
+    "pinyin": "zǐ",
+    "english": "purple; violet",
+    "burmese": "ခရမ်းရောင်",
+    "level": 5,
+    "example": "我知道“紫”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǐ” de yìsi.",
+    "exampleEnglish": "I know the meaning of “紫”.",
+    "exampleBurmese": "“紫” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“紫”的意思。",
+        "pinyin": "Wǒ zhīdào “zǐ” de yìsi.",
+        "english": "I know the meaning of “紫”.",
+        "burmese": "“紫” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“紫”造一个句子。",
+        "pinyin": "Qǐng yòng “zǐ” zào yí ge jùzi.",
+        "english": "Please make a sentence using “紫”.",
+        "burmese": "“紫” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自从",
+    "pinyin": "zìcóng",
+    "english": "since; ever since",
+    "burmese": "ကတည်းက; မှစ၍",
+    "level": 5,
+    "example": "我知道“自从”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìcóng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自从”.",
+    "exampleBurmese": "“自从” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自从”的意思。",
+        "pinyin": "Wǒ zhīdào “zìcóng” de yìsi.",
+        "english": "I know the meaning of “自从”.",
+        "burmese": "“自从” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自从”造一个句子。",
+        "pinyin": "Qǐng yòng “zìcóng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自从”.",
+        "burmese": "“自从” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自动",
+    "pinyin": "zìdòng",
+    "english": "automatic; automatically",
+    "burmese": "အလိုအလျောက်; အလိုအလျောက်ဖြစ်သော",
+    "level": 5,
+    "example": "我知道“自动”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìdòng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自动”.",
+    "exampleBurmese": "“自动” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自动”的意思。",
+        "pinyin": "Wǒ zhīdào “zìdòng” de yìsi.",
+        "english": "I know the meaning of “自动”.",
+        "burmese": "“自动” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自动”造一个句子。",
+        "pinyin": "Qǐng yòng “zìdòng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自动”.",
+        "burmese": "“自动” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自豪",
+    "pinyin": "zìháo",
+    "english": "to feel proud; pride",
+    "burmese": "ဂုဏ်ယူသည်; ဂုဏ်ယူမှု",
+    "level": 5,
+    "example": "我知道“自豪”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìháo” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自豪”.",
+    "exampleBurmese": "“自豪” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自豪”的意思。",
+        "pinyin": "Wǒ zhīdào “zìháo” de yìsi.",
+        "english": "I know the meaning of “自豪”.",
+        "burmese": "“自豪” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自豪”造一个句子。",
+        "pinyin": "Qǐng yòng “zìháo” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自豪”.",
+        "burmese": "“自豪” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自觉",
+    "pinyin": "zìjué",
+    "english": "conscious; aware; self-motivated",
+    "burmese": "အသိစိတ်ရှိသော; ကိုယ်တိုင်သိရှိနားလည်သော",
+    "level": 5,
+    "example": "我知道“自觉”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìjué” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自觉”.",
+    "exampleBurmese": "“自觉” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自觉”的意思。",
+        "pinyin": "Wǒ zhīdào “zìjué” de yìsi.",
+        "english": "I know the meaning of “自觉”.",
+        "burmese": "“自觉” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自觉”造一个句子。",
+        "pinyin": "Qǐng yòng “zìjué” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自觉”.",
+        "burmese": "“自觉” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自私",
+    "pinyin": "zìsī",
+    "english": "selfish; self-centered",
+    "burmese": "တစ်ကိုယ်ကောင်းဆန်သော",
+    "level": 5,
+    "example": "我知道“自私”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìsī” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自私”.",
+    "exampleBurmese": "“自私” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自私”的意思。",
+        "pinyin": "Wǒ zhīdào “zìsī” de yìsi.",
+        "english": "I know the meaning of “自私”.",
+        "burmese": "“自私” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自私”造一个句子。",
+        "pinyin": "Qǐng yòng “zìsī” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自私”.",
+        "burmese": "“自私” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自由",
+    "pinyin": "zìyóu",
+    "english": "freedom; free; liberty",
+    "burmese": "လွတ်လပ်မှု; လွတ်လပ်သော",
+    "level": 5,
+    "example": "我知道“自由”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìyóu” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自由”.",
+    "exampleBurmese": "“自由” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自由”的意思。",
+        "pinyin": "Wǒ zhīdào “zìyóu” de yìsi.",
+        "english": "I know the meaning of “自由”.",
+        "burmese": "“自由” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自由”造一个句子。",
+        "pinyin": "Qǐng yòng “zìyóu” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自由”.",
+        "burmese": "“自由” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "自愿",
+    "pinyin": "zìyuàn",
+    "english": "voluntary; of one's own accord",
+    "burmese": "မိမိဆန္ဒအလျောက်; စေတနာ့ဝန်ထမ်း",
+    "level": 5,
+    "example": "我知道“自愿”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìyuàn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “自愿”.",
+    "exampleBurmese": "“自愿” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“自愿”的意思。",
+        "pinyin": "Wǒ zhīdào “zìyuàn” de yìsi.",
+        "english": "I know the meaning of “自愿”.",
+        "burmese": "“自愿” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“自愿”造一个句子。",
+        "pinyin": "Qǐng yòng “zìyuàn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “自愿”.",
+        "burmese": "“自愿” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "字母",
+    "pinyin": "zìmǔ",
+    "english": "letter of the alphabet",
+    "burmese": "အက္ခရာ; အက္ခရာတစ်လုံး",
+    "level": 5,
+    "example": "我知道“字母”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìmǔ” de yìsi.",
+    "exampleEnglish": "I know the meaning of “字母”.",
+    "exampleBurmese": "“字母” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“字母”的意思。",
+        "pinyin": "Wǒ zhīdào “zìmǔ” de yìsi.",
+        "english": "I know the meaning of “字母”.",
+        "burmese": "“字母” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“字母”造一个句子。",
+        "pinyin": "Qǐng yòng “zìmǔ” zào yí ge jùzi.",
+        "english": "Please make a sentence using “字母”.",
+        "burmese": "“字母” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "字幕",
+    "pinyin": "zìmù",
+    "english": "subtitles; captions",
+    "burmese": "စာတန်းထိုး; စာတန်း",
+    "level": 5,
+    "example": "我知道“字幕”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zìmù” de yìsi.",
+    "exampleEnglish": "I know the meaning of “字幕”.",
+    "exampleBurmese": "“字幕” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“字幕”的意思。",
+        "pinyin": "Wǒ zhīdào “zìmù” de yìsi.",
+        "english": "I know the meaning of “字幕”.",
+        "burmese": "“字幕” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“字幕”造一个句子。",
+        "pinyin": "Qǐng yòng “zìmù” zào yí ge jùzi.",
+        "english": "Please make a sentence using “字幕”.",
+        "burmese": "“字幕” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "综合",
+    "pinyin": "zōnghé",
+    "english": "comprehensive; integrated; synthesize",
+    "burmese": "ဘက်စုံ; ပေါင်းစပ်ထားသော; စုစည်းသုံးသပ်သည်",
+    "level": 5,
+    "example": "我知道“综合”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zōnghé” de yìsi.",
+    "exampleEnglish": "I know the meaning of “综合”.",
+    "exampleBurmese": "“综合” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“综合”的意思。",
+        "pinyin": "Wǒ zhīdào “zōnghé” de yìsi.",
+        "english": "I know the meaning of “综合”.",
+        "burmese": "“综合” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“综合”造一个句子。",
+        "pinyin": "Qǐng yòng “zōnghé” zào yí ge jùzi.",
+        "english": "Please make a sentence using “综合”.",
+        "burmese": "“综合” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总裁",
+    "pinyin": "zǒngcái",
+    "english": "president; chief executive",
+    "burmese": "ကုမ္ပဏီအကြီးအကဲ; အမှုဆောင်အရာရှိချုပ်",
+    "level": 5,
+    "example": "我知道“总裁”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒngcái” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总裁”.",
+    "exampleBurmese": "“总裁” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总裁”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒngcái” de yìsi.",
+        "english": "I know the meaning of “总裁”.",
+        "burmese": "“总裁” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总裁”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒngcái” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总裁”.",
+        "burmese": "“总裁” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总共",
+    "pinyin": "zǒnggòng",
+    "english": "altogether; in total",
+    "burmese": "စုစုပေါင်း; အားလုံးပေါင်း",
+    "level": 5,
+    "example": "我知道“总共”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒnggòng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总共”.",
+    "exampleBurmese": "“总共” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总共”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒnggòng” de yìsi.",
+        "english": "I know the meaning of “总共”.",
+        "burmese": "“总共” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总共”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒnggòng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总共”.",
+        "burmese": "“总共” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总理",
+    "pinyin": "zǒnglǐ",
+    "english": "premier; prime minister",
+    "burmese": "ဝန်ကြီးချုပ်",
+    "level": 5,
+    "example": "我知道“总理”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒnglǐ” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总理”.",
+    "exampleBurmese": "“总理” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总理”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒnglǐ” de yìsi.",
+        "english": "I know the meaning of “总理”.",
+        "burmese": "“总理” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总理”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒnglǐ” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总理”.",
+        "burmese": "“总理” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总算",
+    "pinyin": "zǒngsuàn",
+    "english": "at long last; finally",
+    "burmese": "နောက်ဆုံးတော့; အတော်ကြာပြီးမှ",
+    "level": 5,
+    "example": "我知道“总算”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒngsuàn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总算”.",
+    "exampleBurmese": "“总算” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总算”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒngsuàn” de yìsi.",
+        "english": "I know the meaning of “总算”.",
+        "burmese": "“总算” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总算”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒngsuàn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总算”.",
+        "burmese": "“总算” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总统",
+    "pinyin": "zǒngtǒng",
+    "english": "president of a country",
+    "burmese": "နိုင်ငံတော်သမ္မတ",
+    "level": 5,
+    "example": "我知道“总统”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒngtǒng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总统”.",
+    "exampleBurmese": "“总统” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总统”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒngtǒng” de yìsi.",
+        "english": "I know the meaning of “总统”.",
+        "burmese": "“总统” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总统”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒngtǒng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总统”.",
+        "burmese": "“总统” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "总之",
+    "pinyin": "zǒngzhī",
+    "english": "in short; in a word; anyway",
+    "burmese": "အတိုချုပ်ပြောရလျှင်; ဘယ်လိုပဲဖြစ်ဖြစ်",
+    "level": 5,
+    "example": "我知道“总之”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǒngzhī” de yìsi.",
+    "exampleEnglish": "I know the meaning of “总之”.",
+    "exampleBurmese": "“总之” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“总之”的意思。",
+        "pinyin": "Wǒ zhīdào “zǒngzhī” de yìsi.",
+        "english": "I know the meaning of “总之”.",
+        "burmese": "“总之” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“总之”造一个句子。",
+        "pinyin": "Qǐng yòng “zǒngzhī” zào yí ge jùzi.",
+        "english": "Please make a sentence using “总之”.",
+        "burmese": "“总之” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "阻止",
+    "pinyin": "zǔzhǐ",
+    "english": "to prevent; stop; block",
+    "burmese": "တားဆီးသည်; ပိတ်ပင်သည်",
+    "level": 5,
+    "example": "我知道“阻止”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǔzhǐ” de yìsi.",
+    "exampleEnglish": "I know the meaning of “阻止”.",
+    "exampleBurmese": "“阻止” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“阻止”的意思。",
+        "pinyin": "Wǒ zhīdào “zǔzhǐ” de yìsi.",
+        "english": "I know the meaning of “阻止”.",
+        "burmese": "“阻止” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“阻止”造一个句子。",
+        "pinyin": "Qǐng yòng “zǔzhǐ” zào yí ge jùzi.",
+        "english": "Please make a sentence using “阻止”.",
+        "burmese": "“阻止” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "组",
+    "pinyin": "zǔ",
+    "english": "group; team; to organize into groups",
+    "burmese": "အဖွဲ့; အုပ်စုဖွဲ့သည်",
+    "level": 5,
+    "example": "我知道“组”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǔ” de yìsi.",
+    "exampleEnglish": "I know the meaning of “组”.",
+    "exampleBurmese": "“组” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“组”的意思。",
+        "pinyin": "Wǒ zhīdào “zǔ” de yìsi.",
+        "english": "I know the meaning of “组”.",
+        "burmese": "“组” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“组”造一个句子。",
+        "pinyin": "Qǐng yòng “zǔ” zào yí ge jùzi.",
+        "english": "Please make a sentence using “组”.",
+        "burmese": "“组” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "组成",
+    "pinyin": "zǔchéng",
+    "english": "to form; constitute; make up",
+    "burmese": "ဖွဲ့စည်းသည်; ပါဝင်ဖွဲ့စည်းသည်",
+    "level": 5,
+    "example": "我知道“组成”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǔchéng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “组成”.",
+    "exampleBurmese": "“组成” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“组成”的意思。",
+        "pinyin": "Wǒ zhīdào “zǔchéng” de yìsi.",
+        "english": "I know the meaning of “组成”.",
+        "burmese": "“组成” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“组成”造一个句子。",
+        "pinyin": "Qǐng yòng “zǔchéng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “组成”.",
+        "burmese": "“组成” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "组合",
+    "pinyin": "zǔhé",
+    "english": "to combine; combination",
+    "burmese": "ပေါင်းစပ်သည်; ပေါင်းစပ်မှု",
+    "level": 5,
+    "example": "我知道“组合”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǔhé” de yìsi.",
+    "exampleEnglish": "I know the meaning of “组合”.",
+    "exampleBurmese": "“组合” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“组合”的意思。",
+        "pinyin": "Wǒ zhīdào “zǔhé” de yìsi.",
+        "english": "I know the meaning of “组合”.",
+        "burmese": "“组合” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“组合”造一个句子。",
+        "pinyin": "Qǐng yòng “zǔhé” zào yí ge jùzi.",
+        "english": "Please make a sentence using “组合”.",
+        "burmese": "“组合” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "组织",
+    "pinyin": "zǔzhī",
+    "english": "to organize; organization",
+    "burmese": "စီစဉ်ဖွဲ့စည်းသည်; အဖွဲ့အစည်း",
+    "level": 5,
+    "example": "我知道“组织”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zǔzhī” de yìsi.",
+    "exampleEnglish": "I know the meaning of “组织”.",
+    "exampleBurmese": "“组织” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“组织”的意思。",
+        "pinyin": "Wǒ zhīdào “zǔzhī” de yìsi.",
+        "english": "I know the meaning of “组织”.",
+        "burmese": "“组织” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“组织”造一个句子。",
+        "pinyin": "Qǐng yòng “zǔzhī” zào yí ge jùzi.",
+        "english": "Please make a sentence using “组织”.",
+        "burmese": "“组织” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "最初",
+    "pinyin": "zuìchū",
+    "english": "initial; at first; original",
+    "burmese": "အစပိုင်း; မူလ; ပထမဆုံး",
+    "level": 5,
+    "example": "我知道“最初”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zuìchū” de yìsi.",
+    "exampleEnglish": "I know the meaning of “最初”.",
+    "exampleBurmese": "“最初” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“最初”的意思。",
+        "pinyin": "Wǒ zhīdào “zuìchū” de yìsi.",
+        "english": "I know the meaning of “最初”.",
+        "burmese": "“最初” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“最初”造一个句子。",
+        "pinyin": "Qǐng yòng “zuìchū” zào yí ge jùzi.",
+        "english": "Please make a sentence using “最初”.",
+        "burmese": "“最初” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "醉",
+    "pinyin": "zuì",
+    "english": "drunk; to become drunk",
+    "burmese": "မူးယစ်သော; အရက်မူးသည်",
+    "level": 5,
+    "example": "我知道“醉”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zuì” de yìsi.",
+    "exampleEnglish": "I know the meaning of “醉”.",
+    "exampleBurmese": "“醉” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“醉”的意思。",
+        "pinyin": "Wǒ zhīdào “zuì” de yìsi.",
+        "english": "I know the meaning of “醉”.",
+        "burmese": "“醉” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“醉”造一个句子。",
+        "pinyin": "Qǐng yòng “zuì” zào yí ge jùzi.",
+        "english": "Please make a sentence using “醉”.",
+        "burmese": "“醉” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "尊敬",
+    "pinyin": "zūnjìng",
+    "english": "to respect; revere",
+    "burmese": "လေးစားသည်; ကြည်ညိုသည်",
+    "level": 5,
+    "example": "我知道“尊敬”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zūnjìng” de yìsi.",
+    "exampleEnglish": "I know the meaning of “尊敬”.",
+    "exampleBurmese": "“尊敬” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“尊敬”的意思。",
+        "pinyin": "Wǒ zhīdào “zūnjìng” de yìsi.",
+        "english": "I know the meaning of “尊敬”.",
+        "burmese": "“尊敬” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“尊敬”造一个句子。",
+        "pinyin": "Qǐng yòng “zūnjìng” zào yí ge jùzi.",
+        "english": "Please make a sentence using “尊敬”.",
+        "burmese": "“尊敬” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "遵守",
+    "pinyin": "zūnshǒu",
+    "english": "to observe; abide by; comply with",
+    "burmese": "လိုက်နာသည်; စောင့်ထိန်းသည်",
+    "level": 5,
+    "example": "我知道“遵守”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zūnshǒu” de yìsi.",
+    "exampleEnglish": "I know the meaning of “遵守”.",
+    "exampleBurmese": "“遵守” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“遵守”的意思。",
+        "pinyin": "Wǒ zhīdào “zūnshǒu” de yìsi.",
+        "english": "I know the meaning of “遵守”.",
+        "burmese": "“遵守” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“遵守”造一个句子。",
+        "pinyin": "Qǐng yòng “zūnshǒu” zào yí ge jùzi.",
+        "english": "Please make a sentence using “遵守”.",
+        "burmese": "“遵守” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "作品",
+    "pinyin": "zuòpǐn",
+    "english": "work; literary or artistic creation",
+    "burmese": "လက်ရာ; အနုပညာလက်ရာ; စာပေလက်ရာ",
+    "level": 5,
+    "example": "我知道“作品”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zuòpǐn” de yìsi.",
+    "exampleEnglish": "I know the meaning of “作品”.",
+    "exampleBurmese": "“作品” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“作品”的意思。",
+        "pinyin": "Wǒ zhīdào “zuòpǐn” de yìsi.",
+        "english": "I know the meaning of “作品”.",
+        "burmese": "“作品” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“作品”造一个句子。",
+        "pinyin": "Qǐng yòng “zuòpǐn” zào yí ge jùzi.",
+        "english": "Please make a sentence using “作品”.",
+        "burmese": "“作品” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "作为",
+    "pinyin": "zuòwéi",
+    "english": "to regard as; act as; as; role",
+    "burmese": "အဖြစ်; အနေဖြင့်; သတ်မှတ်သည်",
+    "level": 5,
+    "example": "我知道“作为”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zuòwéi” de yìsi.",
+    "exampleEnglish": "I know the meaning of “作为”.",
+    "exampleBurmese": "“作为” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“作为”的意思。",
+        "pinyin": "Wǒ zhīdào “zuòwéi” de yìsi.",
+        "english": "I know the meaning of “作为”.",
+        "burmese": "“作为” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“作为”造一个句子。",
+        "pinyin": "Qǐng yòng “zuòwéi” zào yí ge jùzi.",
+        "english": "Please make a sentence using “作为”.",
+        "burmese": "“作为” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "作文",
+    "pinyin": "zuòwén",
+    "english": "to write an essay; essay; composition",
+    "burmese": "စာစီစာကုံး; စာစီစာကုံးရေးသည်",
+    "level": 5,
+    "example": "我知道“作文”的意思。",
+    "examplePinyin": "Wǒ zhīdào “zuòwén” de yìsi.",
+    "exampleEnglish": "I know the meaning of “作文”.",
+    "exampleBurmese": "“作文” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။",
+    "examples": [
+      {
+        "chinese": "我知道“作文”的意思。",
+        "pinyin": "Wǒ zhīdào “zuòwén” de yìsi.",
+        "english": "I know the meaning of “作文”.",
+        "burmese": "“作文” ရဲ့ အဓိပ္ပာယ်ကို ကျွန်တော်/ကျွန်မ သိတယ်။"
+      },
+      {
+        "chinese": "请用“作文”造一个句子。",
+        "pinyin": "Qǐng yòng “zuòwén” zào yí ge jùzi.",
+        "english": "Please make a sentence using “作文”.",
+        "burmese": "“作文” ကို အသုံးပြုပြီး ဝါကျတစ်ကြောင်း ဖွဲ့ပါ။"
+      }
+    ]
+  }
 ]; 
 
 const search=document.getElementById('vocabSearch');
