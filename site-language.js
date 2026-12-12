@@ -142,7 +142,7 @@ const init=()=>{
    document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mainNav.classList.contains('open')){closeMenu();menuButton.focus();}});
    window.addEventListener('resize',()=>{if(window.matchMedia('(min-width: 681px)').matches)closeMenu();});
   }
-  if(!observer){observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\\s*/)?.[0]||'',trailing=node.nodeValue.match(/\\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});observer.observe(document.body,{childList:true,subtree:true});}
+  if(!observer){observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\s*/)?.[0]||'',trailing=node.nodeValue.match(/\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});observer.observe(document.body,{childList:true,subtree:true});}
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
  window.addEventListener('storage',event=>{if(event.key==='xiaolinSiteLanguage'&&event.newValue)apply(event.newValue);});})();
