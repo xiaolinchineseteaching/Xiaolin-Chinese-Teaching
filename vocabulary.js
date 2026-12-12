@@ -42601,6 +42601,1256 @@ const vocabulary=[
         "burmese": "ဆရာ/ဆရာမက “时尚” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
       }
     ]
+  },
+  {
+    "word": "实话",
+    "pinyin": "shíhuà",
+    "english": "truth",
+    "burmese": "အမှန်တရား; အမှန်အတိုင်းပြောသောစကား",
+    "level": 5,
+    "example": "我学会了“实话”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíhuà” zhège cí.",
+    "exampleEnglish": "I learned the word “实话.”",
+    "exampleBurmese": "“实话” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实话”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíhuà” zhège cí.",
+        "english": "I learned the word “实话.”",
+        "burmese": "“实话” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实话”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíhuà” de yìsi.",
+        "english": "The teacher explained the meaning of “实话.”",
+        "burmese": "ဆရာ/ဆရာမက “实话” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "实践",
+    "pinyin": "shíjiàn",
+    "english": "practice; put into practice; carry out",
+    "burmese": "လက်တွေ့ကျင့်သုံးသည်; အကောင်အထည်ဖော်သည်",
+    "level": 5,
+    "example": "我学会了“实践”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíjiàn” zhège cí.",
+    "exampleEnglish": "I learned the word “实践.”",
+    "exampleBurmese": "“实践” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实践”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíjiàn” zhège cí.",
+        "english": "I learned the word “实践.”",
+        "burmese": "“实践” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实践”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíjiàn” de yìsi.",
+        "english": "The teacher explained the meaning of “实践.”",
+        "burmese": "ဆရာ/ဆရာမက “实践” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "实习",
+    "pinyin": "shíxí",
+    "english": "to practice; field work; work as an intern",
+    "burmese": "အလုပ်သင်ဆင်းသည်; လက်တွေ့လေ့ကျင့်မှု",
+    "level": 5,
+    "example": "我学会了“实习”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíxí” zhège cí.",
+    "exampleEnglish": "I learned the word “实习.”",
+    "exampleBurmese": "“实习” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实习”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíxí” zhège cí.",
+        "english": "I learned the word “实习.”",
+        "burmese": "“实习” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实习”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíxí” de yìsi.",
+        "english": "The teacher explained the meaning of “实习.”",
+        "burmese": "ဆရာ/ဆရာမက “实习” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "实现",
+    "pinyin": "shíxiàn",
+    "english": "achieve; to implement",
+    "burmese": "အကောင်အထည်ဖော်သည်; အောင်မြင်စွာရရှိသည်",
+    "level": 5,
+    "example": "我学会了“实现”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíxiàn” zhège cí.",
+    "exampleEnglish": "I learned the word “实现.”",
+    "exampleBurmese": "“实现” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实现”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíxiàn” zhège cí.",
+        "english": "I learned the word “实现.”",
+        "burmese": "“实现” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实现”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíxiàn” de yìsi.",
+        "english": "The teacher explained the meaning of “实现.”",
+        "burmese": "ဆရာ/ဆရာမက “实现” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "实验",
+    "pinyin": "shíyàn",
+    "english": "experiment; test",
+    "burmese": "စမ်းသပ်မှု; လက်တွေ့စမ်းသပ်သည်",
+    "level": 5,
+    "example": "我学会了“实验”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíyàn” zhège cí.",
+    "exampleEnglish": "I learned the word “实验.”",
+    "exampleBurmese": "“实验” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实验”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíyàn” zhège cí.",
+        "english": "I learned the word “实验.”",
+        "burmese": "“实验” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实验”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíyàn” de yìsi.",
+        "english": "The teacher explained the meaning of “实验.”",
+        "burmese": "ဆရာ/ဆရာမက “实验” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "实用",
+    "pinyin": "shíyòng",
+    "english": "practical; pragmatic; functional",
+    "burmese": "လက်တွေ့အသုံးဝင်သော",
+    "level": 5,
+    "example": "我学会了“实用”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíyòng” zhège cí.",
+    "exampleEnglish": "I learned the word “实用.”",
+    "exampleBurmese": "“实用” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“实用”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíyòng” zhège cí.",
+        "english": "I learned the word “实用.”",
+        "burmese": "“实用” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“实用”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíyòng” de yìsi.",
+        "english": "The teacher explained the meaning of “实用.”",
+        "burmese": "ဆရာ/ဆရာမက “实用” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "食物",
+    "pinyin": "shíwù",
+    "english": "food",
+    "burmese": "အစားအစာ",
+    "level": 5,
+    "example": "我学会了“食物”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shíwù” zhège cí.",
+    "exampleEnglish": "I learned the word “食物.”",
+    "exampleBurmese": "“食物” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“食物”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shíwù” zhège cí.",
+        "english": "I learned the word “食物.”",
+        "burmese": "“食物” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“食物”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shíwù” de yìsi.",
+        "english": "The teacher explained the meaning of “食物.”",
+        "burmese": "ဆရာ/ဆရာမက “食物” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "使劲儿",
+    "pinyin": "shǐjìnr",
+    "english": "exert all one's strength",
+    "burmese": "အားကုန်သုံးသည်; အစွမ်းကုန်ကြိုးစားသည်",
+    "level": 5,
+    "example": "我学会了“使劲儿”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǐjìnr” zhège cí.",
+    "exampleEnglish": "I learned the word “使劲儿.”",
+    "exampleBurmese": "“使劲儿” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“使劲儿”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǐjìnr” zhège cí.",
+        "english": "I learned the word “使劲儿.”",
+        "burmese": "“使劲儿” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“使劲儿”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǐjìnr” de yìsi.",
+        "english": "The teacher explained the meaning of “使劲儿.”",
+        "burmese": "ဆရာ/ဆရာမက “使劲儿” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "始终",
+    "pinyin": "shǐzhōng",
+    "english": "from beginning to end; all along",
+    "burmese": "အစမှအဆုံးတိုင်; တစ်လျှောက်လုံး",
+    "level": 5,
+    "example": "我学会了“始终”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǐzhōng” zhège cí.",
+    "exampleEnglish": "I learned the word “始终.”",
+    "exampleBurmese": "“始终” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“始终”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǐzhōng” zhège cí.",
+        "english": "I learned the word “始终.”",
+        "burmese": "“始终” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“始终”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǐzhōng” de yìsi.",
+        "english": "The teacher explained the meaning of “始终.”",
+        "burmese": "ဆရာ/ဆရာမက “始终” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "士兵",
+    "pinyin": "shìbīng",
+    "english": "soldier",
+    "burmese": "စစ်သား",
+    "level": 5,
+    "example": "我学会了“士兵”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìbīng” zhège cí.",
+    "exampleEnglish": "I learned the word “士兵.”",
+    "exampleBurmese": "“士兵” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“士兵”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìbīng” zhège cí.",
+        "english": "I learned the word “士兵.”",
+        "burmese": "“士兵” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“士兵”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìbīng” de yìsi.",
+        "english": "The teacher explained the meaning of “士兵.”",
+        "burmese": "ဆရာ/ဆရာမက “士兵” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "市场",
+    "pinyin": "shìchǎng",
+    "english": "market",
+    "burmese": "ဈေးကွက်; ဈေး",
+    "level": 5,
+    "example": "我学会了“市场”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìchǎng” zhège cí.",
+    "exampleEnglish": "I learned the word “市场.”",
+    "exampleBurmese": "“市场” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“市场”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìchǎng” zhège cí.",
+        "english": "I learned the word “市场.”",
+        "burmese": "“市场” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“市场”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìchǎng” de yìsi.",
+        "english": "The teacher explained the meaning of “市场.”",
+        "burmese": "ဆရာ/ဆရာမက “市场” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "似的",
+    "pinyin": "shìde",
+    "english": "seems as if; rather like",
+    "burmese": "သကဲ့သို့; လိုပဲ",
+    "level": 5,
+    "example": "我学会了“似的”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìde” zhège cí.",
+    "exampleEnglish": "I learned the word “似的.”",
+    "exampleBurmese": "“似的” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“似的”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìde” zhège cí.",
+        "english": "I learned the word “似的.”",
+        "burmese": "“似的” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“似的”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìde” de yìsi.",
+        "english": "The teacher explained the meaning of “似的.”",
+        "burmese": "ဆရာ/ဆရာမက “似的” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "事实",
+    "pinyin": "shìshí",
+    "english": "fact; in fact",
+    "burmese": "အချက်အလက်မှန်; အမှန်တရား",
+    "level": 5,
+    "example": "我学会了“事实”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìshí” zhège cí.",
+    "exampleEnglish": "I learned the word “事实.”",
+    "exampleBurmese": "“事实” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“事实”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìshí” zhège cí.",
+        "english": "I learned the word “事实.”",
+        "burmese": "“事实” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“事实”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìshí” de yìsi.",
+        "english": "The teacher explained the meaning of “事实.”",
+        "burmese": "ဆရာ/ဆရာမက “事实” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "事物",
+    "pinyin": "shìwù",
+    "english": "thing; object",
+    "burmese": "အရာဝတ္ထု; အကြောင်းအရာ",
+    "level": 5,
+    "example": "我学会了“事物”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìwù” zhège cí.",
+    "exampleEnglish": "I learned the word “事物.”",
+    "exampleBurmese": "“事物” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“事物”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìwù” zhège cí.",
+        "english": "I learned the word “事物.”",
+        "burmese": "“事物” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“事物”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìwù” de yìsi.",
+        "english": "The teacher explained the meaning of “事物.”",
+        "burmese": "ဆရာ/ဆရာမက “事物” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "事先",
+    "pinyin": "shìxiān",
+    "english": "in advance; beforehand; prior",
+    "burmese": "ကြိုတင်၍; အရင်ကတည်းက",
+    "level": 5,
+    "example": "我学会了“事先”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìxiān” zhège cí.",
+    "exampleEnglish": "I learned the word “事先.”",
+    "exampleBurmese": "“事先” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“事先”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìxiān” zhège cí.",
+        "english": "I learned the word “事先.”",
+        "burmese": "“事先” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“事先”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìxiān” de yìsi.",
+        "english": "The teacher explained the meaning of “事先.”",
+        "burmese": "ဆရာ/ဆရာမက “事先” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "试卷",
+    "pinyin": "shìjuàn",
+    "english": "exam paper; test paper",
+    "burmese": "စာမေးပွဲမေးခွန်းလွှာ",
+    "level": 5,
+    "example": "我学会了“试卷”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shìjuàn” zhège cí.",
+    "exampleEnglish": "I learned the word “试卷.”",
+    "exampleBurmese": "“试卷” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“试卷”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shìjuàn” zhège cí.",
+        "english": "I learned the word “试卷.”",
+        "burmese": "“试卷” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“试卷”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shìjuàn” de yìsi.",
+        "english": "The teacher explained the meaning of “试卷.”",
+        "burmese": "ဆရာ/ဆရာမက “试卷” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "收获",
+    "pinyin": "shōuhuò",
+    "english": "harvest; acquisition; gain",
+    "burmese": "ရိတ်သိမ်းရရှိမှု; အကျိုးအမြတ်; ရရှိလာသောအတွေ့အကြုံ",
+    "level": 5,
+    "example": "我学会了“收获”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shōuhuò” zhège cí.",
+    "exampleEnglish": "I learned the word “收获.”",
+    "exampleBurmese": "“收获” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“收获”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shōuhuò” zhège cí.",
+        "english": "I learned the word “收获.”",
+        "burmese": "“收获” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“收获”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shōuhuò” de yìsi.",
+        "english": "The teacher explained the meaning of “收获.”",
+        "burmese": "ဆရာ/ဆရာမက “收获” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "收据",
+    "pinyin": "shōujù",
+    "english": "receipt",
+    "burmese": "ပြေစာ",
+    "level": 5,
+    "example": "我学会了“收据”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shōujù” zhège cí.",
+    "exampleEnglish": "I learned the word “收据.”",
+    "exampleBurmese": "“收据” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“收据”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shōujù” zhège cí.",
+        "english": "I learned the word “收据.”",
+        "burmese": "“收据” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“收据”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shōujù” de yìsi.",
+        "english": "The teacher explained the meaning of “收据.”",
+        "burmese": "ဆရာ/ဆရာမက “收据” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "手工",
+    "pinyin": "shǒugōng",
+    "english": "hand-made; handicraft; manual",
+    "burmese": "လက်လုပ်; လက်မှုပညာ",
+    "level": 5,
+    "example": "我学会了“手工”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒugōng” zhège cí.",
+    "exampleEnglish": "I learned the word “手工.”",
+    "exampleBurmese": "“手工” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“手工”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒugōng” zhège cí.",
+        "english": "I learned the word “手工.”",
+        "burmese": "“手工” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“手工”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒugōng” de yìsi.",
+        "english": "The teacher explained the meaning of “手工.”",
+        "burmese": "ဆရာ/ဆရာမက “手工” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "手术",
+    "pinyin": "shǒushù",
+    "english": "surgery; operation",
+    "burmese": "ခွဲစိတ်ကုသမှု",
+    "level": 5,
+    "example": "我学会了“手术”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒushù” zhège cí.",
+    "exampleEnglish": "I learned the word “手术.”",
+    "exampleBurmese": "“手术” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“手术”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒushù” zhège cí.",
+        "english": "I learned the word “手术.”",
+        "burmese": "“手术” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“手术”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒushù” de yìsi.",
+        "english": "The teacher explained the meaning of “手术.”",
+        "burmese": "ဆရာ/ဆရာမက “手术” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "手套",
+    "pinyin": "shǒutào",
+    "english": "glove; mitten",
+    "burmese": "လက်အိတ်",
+    "level": 5,
+    "example": "我学会了“手套”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒutào” zhège cí.",
+    "exampleEnglish": "I learned the word “手套.”",
+    "exampleBurmese": "“手套” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“手套”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒutào” zhège cí.",
+        "english": "I learned the word “手套.”",
+        "burmese": "“手套” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“手套”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒutào” de yìsi.",
+        "english": "The teacher explained the meaning of “手套.”",
+        "burmese": "ဆရာ/ဆရာမက “手套” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "手续",
+    "pinyin": "shǒuxù",
+    "english": "formalities; procedure",
+    "burmese": "လုပ်ထုံးလုပ်နည်း; လိုအပ်သောအဆင့်ဆင့်",
+    "level": 5,
+    "example": "我学会了“手续”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒuxù” zhège cí.",
+    "exampleEnglish": "I learned the word “手续.”",
+    "exampleBurmese": "“手续” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“手续”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒuxù” zhège cí.",
+        "english": "I learned the word “手续.”",
+        "burmese": "“手续” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“手续”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒuxù” de yìsi.",
+        "english": "The teacher explained the meaning of “手续.”",
+        "burmese": "ဆရာ/ဆရာမက “手续” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "手指",
+    "pinyin": "shǒuzhǐ",
+    "english": "finger",
+    "burmese": "လက်ချောင်း",
+    "level": 5,
+    "example": "我学会了“手指”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒuzhǐ” zhège cí.",
+    "exampleEnglish": "I learned the word “手指.”",
+    "exampleBurmese": "“手指” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“手指”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒuzhǐ” zhège cí.",
+        "english": "I learned the word “手指.”",
+        "burmese": "“手指” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“手指”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒuzhǐ” de yìsi.",
+        "english": "The teacher explained the meaning of “手指.”",
+        "burmese": "ဆရာ/ဆရာမက “手指” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "首",
+    "pinyin": "shǒu",
+    "english": "head; chief; first; (mw for poems and songs) (Kangxi radical 185)",
+    "burmese": "ဦးခေါင်း; အကြီးအကဲ; ပထမ; ကဗျာနှင့်သီချင်းအတွက် ရေတွက်စကားလုံး",
+    "level": 5,
+    "example": "我学会了“首”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǒu” zhège cí.",
+    "exampleEnglish": "I learned the word “首.”",
+    "exampleBurmese": "“首” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“首”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǒu” zhège cí.",
+        "english": "I learned the word “首.”",
+        "burmese": "“首” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“首”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǒu” de yìsi.",
+        "english": "The teacher explained the meaning of “首.”",
+        "burmese": "ဆရာ/ဆရာမက “首” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "寿命",
+    "pinyin": "shòumìng",
+    "english": "life span; life expectancy",
+    "burmese": "သက်တမ်း; အသက်ရှည်နိုင်သည့်ကာလ",
+    "level": 5,
+    "example": "我学会了“寿命”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shòumìng” zhège cí.",
+    "exampleEnglish": "I learned the word “寿命.”",
+    "exampleBurmese": "“寿命” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“寿命”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shòumìng” zhège cí.",
+        "english": "I learned the word “寿命.”",
+        "burmese": "“寿命” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“寿命”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shòumìng” de yìsi.",
+        "english": "The teacher explained the meaning of “寿命.”",
+        "burmese": "ဆရာ/ဆရာမက “寿命” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "受伤",
+    "pinyin": "shòu shāng",
+    "english": "sustain injuries (in an accident, etc.); be injured",
+    "burmese": "ဒဏ်ရာရသည်; ထိခိုက်ဒဏ်ရာရသည်",
+    "level": 5,
+    "example": "我学会了“受伤”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shòushāng” zhège cí.",
+    "exampleEnglish": "I learned the word “受伤.”",
+    "exampleBurmese": "“受伤” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“受伤”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shòushāng” zhège cí.",
+        "english": "I learned the word “受伤.”",
+        "burmese": "“受伤” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“受伤”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shòushāng” de yìsi.",
+        "english": "The teacher explained the meaning of “受伤.”",
+        "burmese": "ဆရာ/ဆရာမက “受伤” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "书架",
+    "pinyin": "shūjià",
+    "english": "bookshelf",
+    "burmese": "စာအုပ်စင်",
+    "level": 5,
+    "example": "我学会了“书架”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shūjià” zhège cí.",
+    "exampleEnglish": "I learned the word “书架.”",
+    "exampleBurmese": "“书架” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“书架”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shūjià” zhège cí.",
+        "english": "I learned the word “书架.”",
+        "burmese": "“书架” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“书架”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shūjià” de yìsi.",
+        "english": "The teacher explained the meaning of “书架.”",
+        "burmese": "ဆရာ/ဆရာမက “书架” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "梳子",
+    "pinyin": "shūzi",
+    "english": "comb; hairbrush",
+    "burmese": "ဘီး; ဆံပင်ဖြီးဘီး",
+    "level": 5,
+    "example": "我学会了“梳子”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shūzi” zhège cí.",
+    "exampleEnglish": "I learned the word “梳子.”",
+    "exampleBurmese": "“梳子” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“梳子”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shūzi” zhège cí.",
+        "english": "I learned the word “梳子.”",
+        "burmese": "“梳子” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“梳子”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shūzi” de yìsi.",
+        "english": "The teacher explained the meaning of “梳子.”",
+        "burmese": "ဆရာ/ဆရာမက “梳子” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "舒适",
+    "pinyin": "shūshì",
+    "english": "cozy; comfortable; snug",
+    "burmese": "သက်သောင့်သက်သာရှိသော; နွေးထွေးအဆင်ပြေသော",
+    "level": 5,
+    "example": "我学会了“舒适”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shūshì” zhège cí.",
+    "exampleEnglish": "I learned the word “舒适.”",
+    "exampleBurmese": "“舒适” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“舒适”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shūshì” zhège cí.",
+        "english": "I learned the word “舒适.”",
+        "burmese": "“舒适” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“舒适”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shūshì” de yìsi.",
+        "english": "The teacher explained the meaning of “舒适.”",
+        "burmese": "ဆရာ/ဆရာမက “舒适” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "输入",
+    "pinyin": "shūrù",
+    "english": "input; enter; import",
+    "burmese": "ထည့်သွင်းသည်; အချက်အလက်ရိုက်ထည့်သည်",
+    "level": 5,
+    "example": "我学会了“输入”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shūrù” zhège cí.",
+    "exampleEnglish": "I learned the word “输入.”",
+    "exampleBurmese": "“输入” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“输入”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shūrù” zhège cí.",
+        "english": "I learned the word “输入.”",
+        "burmese": "“输入” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“输入”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shūrù” de yìsi.",
+        "english": "The teacher explained the meaning of “输入.”",
+        "burmese": "ဆရာ/ဆရာမက “输入” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "蔬菜",
+    "pinyin": "shūcài",
+    "english": "vegetables; produce",
+    "burmese": "ဟင်းသီးဟင်းရွက်",
+    "level": 5,
+    "example": "我学会了“蔬菜”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shūcài” zhège cí.",
+    "exampleEnglish": "I learned the word “蔬菜.”",
+    "exampleBurmese": "“蔬菜” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“蔬菜”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shūcài” zhège cí.",
+        "english": "I learned the word “蔬菜.”",
+        "burmese": "“蔬菜” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“蔬菜”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shūcài” de yìsi.",
+        "english": "The teacher explained the meaning of “蔬菜.”",
+        "burmese": "ဆရာ/ဆရာမက “蔬菜” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "熟练",
+    "pinyin": "shúliàn",
+    "english": "practiced; proficient; skilled",
+    "burmese": "ကျွမ်းကျင်သော; လက်熟သော",
+    "level": 5,
+    "example": "我学会了“熟练”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shúliàn” zhège cí.",
+    "exampleEnglish": "I learned the word “熟练.”",
+    "exampleBurmese": "“熟练” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“熟练”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shúliàn” zhège cí.",
+        "english": "I learned the word “熟练.”",
+        "burmese": "“熟练” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“熟练”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shúliàn” de yìsi.",
+        "english": "The teacher explained the meaning of “熟练.”",
+        "burmese": "ဆရာ/ဆရာမက “熟练” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "属于",
+    "pinyin": "shǔyú",
+    "english": "belong to; be part of",
+    "burmese": "ပိုင်ဆိုင်သည်; ပါဝင်သည်",
+    "level": 5,
+    "example": "我学会了“属于”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǔyú” zhège cí.",
+    "exampleEnglish": "I learned the word “属于.”",
+    "exampleBurmese": "“属于” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“属于”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǔyú” zhège cí.",
+        "english": "I learned the word “属于.”",
+        "burmese": "“属于” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“属于”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǔyú” de yìsi.",
+        "english": "The teacher explained the meaning of “属于.”",
+        "burmese": "ဆရာ/ဆရာမက “属于” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "鼠标",
+    "pinyin": "shǔ biāo",
+    "english": "mouse (computer)",
+    "burmese": "ကွန်ပျူတာမောက်စ်",
+    "level": 5,
+    "example": "我学会了“鼠标”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shǔbiāo” zhège cí.",
+    "exampleEnglish": "I learned the word “鼠标.”",
+    "exampleBurmese": "“鼠标” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“鼠标”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shǔbiāo” zhège cí.",
+        "english": "I learned the word “鼠标.”",
+        "burmese": "“鼠标” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“鼠标”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shǔbiāo” de yìsi.",
+        "english": "The teacher explained the meaning of “鼠标.”",
+        "burmese": "ဆရာ/ဆရာမက “鼠标” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "数",
+    "pinyin": "shù, shǔ",
+    "english": "number | to count; to rank",
+    "burmese": "ကိန်းဂဏန်း | ရေတွက်သည်; အဆင့်သတ်မှတ်သည်",
+    "level": 5,
+    "example": "我学会了“数”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shù,shǔ” zhège cí.",
+    "exampleEnglish": "I learned the word “数.”",
+    "exampleBurmese": "“数” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“数”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shù,shǔ” zhège cí.",
+        "english": "I learned the word “数.”",
+        "burmese": "“数” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“数”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shù,shǔ” de yìsi.",
+        "english": "The teacher explained the meaning of “数.”",
+        "burmese": "ဆရာ/ဆရာမက “数” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "数据",
+    "pinyin": "shùjù",
+    "english": "data; numbers; digital",
+    "burmese": "ဒေတာ; အချက်အလက်ကိန်းဂဏန်းများ",
+    "level": 5,
+    "example": "我学会了“数据”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shùjù” zhège cí.",
+    "exampleEnglish": "I learned the word “数据.”",
+    "exampleBurmese": "“数据” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“数据”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shùjù” zhège cí.",
+        "english": "I learned the word “数据.”",
+        "burmese": "“数据” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“数据”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shùjù” de yìsi.",
+        "english": "The teacher explained the meaning of “数据.”",
+        "burmese": "ဆရာ/ဆရာမက “数据” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "数码",
+    "pinyin": "shùmǎ",
+    "english": "numeral; number; amount; digital",
+    "burmese": "ဂဏန်း; အရေအတွက်; ဒစ်ဂျစ်တယ်",
+    "level": 5,
+    "example": "我学会了“数码”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shùmǎ” zhège cí.",
+    "exampleEnglish": "I learned the word “数码.”",
+    "exampleBurmese": "“数码” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“数码”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shùmǎ” zhège cí.",
+        "english": "I learned the word “数码.”",
+        "burmese": "“数码” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“数码”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shùmǎ” de yìsi.",
+        "english": "The teacher explained the meaning of “数码.”",
+        "burmese": "ဆရာ/ဆရာမက “数码” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "摔倒",
+    "pinyin": "shuāidǎo",
+    "english": "fall down; slip and fall; tumble; trip",
+    "burmese": "ချော်လဲသည်; လဲကျသည်",
+    "level": 5,
+    "example": "我学会了“摔倒”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuāidǎo” zhège cí.",
+    "exampleEnglish": "I learned the word “摔倒.”",
+    "exampleBurmese": "“摔倒” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“摔倒”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuāidǎo” zhège cí.",
+        "english": "I learned the word “摔倒.”",
+        "burmese": "“摔倒” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“摔倒”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuāidǎo” de yìsi.",
+        "english": "The teacher explained the meaning of “摔倒.”",
+        "burmese": "ဆရာ/ဆရာမက “摔倒” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "甩",
+    "pinyin": "shuǎi",
+    "english": "to throw; to fling; to swing; cast off",
+    "burmese": "ပစ်လွှတ်သည်; ခါထုတ်သည်; လွှဲယမ်းသည်",
+    "level": 5,
+    "example": "我学会了“甩”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuǎi” zhège cí.",
+    "exampleEnglish": "I learned the word “甩.”",
+    "exampleBurmese": "“甩” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“甩”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuǎi” zhège cí.",
+        "english": "I learned the word “甩.”",
+        "burmese": "“甩” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“甩”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuǎi” de yìsi.",
+        "english": "The teacher explained the meaning of “甩.”",
+        "burmese": "ဆရာ/ဆရာမက “甩” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "双方",
+    "pinyin": "shuāngfāng",
+    "english": "bilateral; both sides; both parties involved",
+    "burmese": "နှစ်ဖက်စလုံး; နှစ်ဖက်ပါတီများ",
+    "level": 5,
+    "example": "我学会了“双方”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuāngfāng” zhège cí.",
+    "exampleEnglish": "I learned the word “双方.”",
+    "exampleBurmese": "“双方” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“双方”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuāngfāng” zhège cí.",
+        "english": "I learned the word “双方.”",
+        "burmese": "“双方” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“双方”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuāngfāng” de yìsi.",
+        "english": "The teacher explained the meaning of “双方.”",
+        "burmese": "ဆရာ/ဆရာမက “双方” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "税",
+    "pinyin": "shuì",
+    "english": "tax",
+    "burmese": "အခွန်",
+    "level": 5,
+    "example": "我学会了“税”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuì” zhège cí.",
+    "exampleEnglish": "I learned the word “税.”",
+    "exampleBurmese": "“税” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“税”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuì” zhège cí.",
+        "english": "I learned the word “税.”",
+        "burmese": "“税” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“税”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuì” de yìsi.",
+        "english": "The teacher explained the meaning of “税.”",
+        "burmese": "ဆရာ/ဆရာမက “税” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "说不定",
+    "pinyin": "shuōbudìng",
+    "english": "can't say for sure; perhaps; maybe",
+    "burmese": "သေချာမပြောနိုင်; ဖြစ်ကောင်းဖြစ်နိုင်သည်",
+    "level": 5,
+    "example": "我学会了“说不定”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuōbudìng” zhège cí.",
+    "exampleEnglish": "I learned the word “说不定.”",
+    "exampleBurmese": "“说不定” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“说不定”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuōbudìng” zhège cí.",
+        "english": "I learned the word “说不定.”",
+        "burmese": "“说不定” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“说不定”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuōbudìng” de yìsi.",
+        "english": "The teacher explained the meaning of “说不定.”",
+        "burmese": "ဆရာ/ဆရာမက “说不定” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "说服",
+    "pinyin": "shuō fú",
+    "english": "persuade; convince",
+    "burmese": "စည်းရုံးပြောဆိုသည်; ယုံကြည်လက်ခံလာအောင် ပြောသည်",
+    "level": 5,
+    "example": "我学会了“说服”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “shuōfú” zhège cí.",
+    "exampleEnglish": "I learned the word “说服.”",
+    "exampleBurmese": "“说服” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“说服”这个词。",
+        "pinyin": "Wǒ xuéhuì le “shuōfú” zhège cí.",
+        "english": "I learned the word “说服.”",
+        "burmese": "“说服” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“说服”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “shuōfú” de yìsi.",
+        "english": "The teacher explained the meaning of “说服.”",
+        "burmese": "ဆရာ/ဆရာမက “说服” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "丝绸",
+    "pinyin": "sīchóu",
+    "english": "silk",
+    "burmese": "ပိုးထည်",
+    "level": 5,
+    "example": "我学会了“丝绸”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sīchóu” zhège cí.",
+    "exampleEnglish": "I learned the word “丝绸.”",
+    "exampleBurmese": "“丝绸” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“丝绸”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sīchóu” zhège cí.",
+        "english": "I learned the word “丝绸.”",
+        "burmese": "“丝绸” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“丝绸”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sīchóu” de yìsi.",
+        "english": "The teacher explained the meaning of “丝绸.”",
+        "burmese": "ဆရာ/ဆရာမက “丝绸” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "丝毫",
+    "pinyin": "sīháo",
+    "english": "the slightest amount or degree; a very little bit",
+    "burmese": "အနည်းငယ်မျှ; နည်းနည်းလေးတောင်",
+    "level": 5,
+    "example": "我学会了“丝毫”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sīháo” zhège cí.",
+    "exampleEnglish": "I learned the word “丝毫.”",
+    "exampleBurmese": "“丝毫” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“丝毫”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sīháo” zhège cí.",
+        "english": "I learned the word “丝毫.”",
+        "burmese": "“丝毫” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“丝毫”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sīháo” de yìsi.",
+        "english": "The teacher explained the meaning of “丝毫.”",
+        "burmese": "ဆရာ/ဆရာမက “丝毫” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "私人",
+    "pinyin": "sīrén",
+    "english": "private (citizen); personal; individual",
+    "burmese": "ပုဂ္ဂလိက; ကိုယ်ပိုင်",
+    "level": 5,
+    "example": "我学会了“私人”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sīrén” zhège cí.",
+    "exampleEnglish": "I learned the word “私人.”",
+    "exampleBurmese": "“私人” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“私人”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sīrén” zhège cí.",
+        "english": "I learned the word “私人.”",
+        "burmese": "“私人” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“私人”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sīrén” de yìsi.",
+        "english": "The teacher explained the meaning of “私人.”",
+        "burmese": "ဆရာ/ဆရာမက “私人” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "思考",
+    "pinyin": "sīkǎo",
+    "english": "reflect on; ponder; consider",
+    "burmese": "စဉ်းစားသုံးသပ်သည်; ဆင်ခြင်သည်",
+    "level": 5,
+    "example": "我学会了“思考”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sīkǎo” zhège cí.",
+    "exampleEnglish": "I learned the word “思考.”",
+    "exampleBurmese": "“思考” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“思考”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sīkǎo” zhège cí.",
+        "english": "I learned the word “思考.”",
+        "burmese": "“思考” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“思考”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sīkǎo” de yìsi.",
+        "english": "The teacher explained the meaning of “思考.”",
+        "burmese": "ဆရာ/ဆရာမက “思考” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "思想",
+    "pinyin": "sīxiǎng",
+    "english": "thought; thinking; idea; ideology",
+    "burmese": "အတွေးအခေါ်; အယူအဆ; သဘောတရား",
+    "level": 5,
+    "example": "我学会了“思想”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sīxiǎng” zhège cí.",
+    "exampleEnglish": "I learned the word “思想.”",
+    "exampleBurmese": "“思想” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“思想”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sīxiǎng” zhège cí.",
+        "english": "I learned the word “思想.”",
+        "burmese": "“思想” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“思想”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sīxiǎng” de yìsi.",
+        "english": "The teacher explained the meaning of “思想.”",
+        "burmese": "ဆရာ/ဆရာမက “思想” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "撕",
+    "pinyin": "sī",
+    "english": "to tear (something)",
+    "burmese": "ဆုတ်ဖြဲသည်",
+    "level": 5,
+    "example": "我学会了“撕”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sī” zhège cí.",
+    "exampleEnglish": "I learned the word “撕.”",
+    "exampleBurmese": "“撕” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“撕”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sī” zhège cí.",
+        "english": "I learned the word “撕.”",
+        "burmese": "“撕” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“撕”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sī” de yìsi.",
+        "english": "The teacher explained the meaning of “撕.”",
+        "burmese": "ဆရာ/ဆရာမက “撕” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "似乎",
+    "pinyin": "sìhū",
+    "english": "it seems; as if; seemingly",
+    "burmese": "ထင်ရသည်; သကဲ့သို့ဖြစ်သည်",
+    "level": 5,
+    "example": "我学会了“似乎”这个词。",
+    "examplePinyin": "Wǒ xuéhuì le “sìhū” zhège cí.",
+    "exampleEnglish": "I learned the word “似乎.”",
+    "exampleBurmese": "“似乎” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。",
+    "examples": [
+      {
+        "chinese": "我学会了“似乎”这个词。",
+        "pinyin": "Wǒ xuéhuì le “sìhū” zhège cí.",
+        "english": "I learned the word “似乎.”",
+        "burmese": "“似乎” ဆိုတဲ့ စကားလုံးကို ကျွန်တော်/ကျွန်မ သင်ယူခဲ့တယ်。"
+      },
+      {
+        "chinese": "老师解释了“似乎”的意思。",
+        "pinyin": "Lǎoshī jiěshì le “sìhū” de yìsi.",
+        "english": "The teacher explained the meaning of “似乎.”",
+        "burmese": "ဆရာ/ဆရာမက “似乎” ရဲ့ အဓိပ္ပာယ်ကို ရှင်းပြခဲ့တယ်။"
+      }
+    ]
   }]; 
 
 const search=document.getElementById('vocabSearch');
