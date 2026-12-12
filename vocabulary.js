@@ -48492,10 +48492,10 @@ const vocabulary=[
         "burmese": "မကြာသေးခင်က ကုန်ဈေးနှုန်းတွေ ထပ်မြင့်လာတယ်။"
       },
       {
-        "chinese": "他的脚被虫子咬后有点儿肿涨。",
-        "pinyin": "Tā de jiǎo bèi chóngzi yǎo hòu yǒudiǎnr zhǒngzhàng.",
-        "english": "His foot swelled a little after an insect bite.",
-        "burmese": "ပိုးကိုက်ပြီးနောက် သူ့ခြေထောက် နည်းနည်း ဖောင်းလာတယ်။"
+        "chinese": "他的脚被虫子咬后肿起来了。",
+        "pinyin": "Tā de jiǎo bèi chóngzi yǎo hòu zhǒng qǐlái le.",
+        "english": "His foot swelled after an insect bite.",
+        "burmese": "ပိုးကိုက်ပြီးနောက် သူ့ခြေထောက် ဖောင်းလာတယ်။"
       }
     ]
   },
@@ -48767,10 +48767,10 @@ const vocabulary=[
         "burmese": "အခြေအနေအမှန်ကို ကျွန်တော့်ကို ပြောပြပါ။"
       },
       {
-        "chinese": "这个故事 based on 真实事件。",
-        "pinyin": "Zhège gùshi shì based on zhēnshí shìjiàn.",
+        "chinese": "这个故事以真实事件为基础。",
+        "pinyin": "Zhège gùshi yǐ zhēnshí shìjiàn wéi jīchǔ.",
         "english": "This story is based on real events.",
-        "burmese": "ဒီဇာတ်လမ်းက အဖြစ်အပျက်အမှန်တွေကို အခြေခံထားတယ်။"
+        "burmese": "ဒီဇာတ်လမ်းက ဖြစ်ရပ်မှန်တွေကို အခြေခံထားတယ်။"
       }
     ]
   },
