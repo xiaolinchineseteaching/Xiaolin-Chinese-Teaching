@@ -70965,7 +70965,7 @@ function renderQuiz(retryCurrent=false){
   el.innerHTML='<div class="practice-level-empty"><p>'+tr('selectBegin')+'</p></div>';
   document.getElementById('checkQuiz').disabled=true;document.getElementById('nextQuiz').disabled=true;document.getElementById('startQuiz').disabled=true;return;
  }
- if(selectedLevel!=='1'&&selectedLevel!=='2'&&selectedLevel!=='3'&&selectedLevel!=='4'){
+ if(selectedLevel!=='1'&&selectedLevel!=='2'&&selectedLevel!=='3'&&selectedLevel!=='4'&&selectedLevel!=='5'){
   currentQuestion=null;quizState={};
   el.innerHTML=`<div class="practice-level-empty"><h3>${tr('coming').replace('{n}',selectedLevel)}</h3><p>${tr('levelInfo').replaceAll('{n}',selectedLevel)}</p><p><strong>${tr('chooseAvailable')}</strong></p></div>`;
   feedback.textContent='';
