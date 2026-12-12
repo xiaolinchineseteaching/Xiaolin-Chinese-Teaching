@@ -83,7 +83,12 @@ Object.assign(burmeseTranslations,{
 'Hanyu':'Hanyu သင်တန်း','Developing Chinese':'Developing Chinese','All courses':'သင်တန်းအားလုံး','Loading course…':'သင်တန်းကို ဖွင့်နေသည်…','Please select an HSK level and a question type to begin.':'စတင်ရန် HSK အဆင့်နှင့် မေးခွန်းအမျိုးအစားကို ရွေးချယ်ပါ။','HSK LEVEL PRACTICE':'HSK အဆင့်လိုက် လေ့ကျင့်ခန်း','Check answer':'အဖြေစစ်ဆေးရန်','Next':'နောက်တစ်ခု','START':'စတင်ရန်',
 'Build your foundation with essential words and simple sentences.':'အခြေခံဝေါဟာရများနှင့် ရိုးရှင်းသောဝါကျများဖြင့် တရုတ်စာအခြေခံကို တည်ဆောက်ပါ။','Expand everyday vocabulary and communicate in familiar situations.':'နေ့စဉ်သုံးဝေါဟာရများ တိုးချဲ့ပြီး ရင်းနှီးသောအခြေအနေများတွင် ဆက်သွယ်ပြောဆိုပါ။','Build longer sentences and strengthen reading and listening skills.':'ပိုမိုရှည်လျားသောဝါကျများ တည်ဆောက်ပြီး ဖတ်ရှုခြင်းနှင့် နားထောင်ခြင်းစွမ်းရည်ကို မြှင့်တင်ပါ။','Study the first part of HSK 4 vocabulary, grammar and practical communication.':'HSK 4 ပထမပိုင်း၏ ဝေါဟာရ၊ သဒ္ဒါနှင့် လက်တွေ့ဆက်သွယ်ရေးကို လေ့လာပါ။','Continue HSK 4 with the second part of the course.':'သင်တန်း၏ ဒုတိယပိုင်းဖြင့် HSK 4 ကို ဆက်လက်လေ့လာပါ။','Develop advanced reading, vocabulary and expression in the first part of HSK 5.':'HSK 5 ပထမပိုင်းတွင် အဆင့်မြင့်ဖတ်ရှုမှု၊ ဝေါဟာရနှင့် ဖော်ပြမှုကို တိုးတက်စေပါ။','Continue your HSK 5 studies with the second part of the course.':'ဒုတိယပိုင်းဖြင့် HSK 5 ကို ဆက်လက်လေ့လာပါ။','Challenge yourself with advanced Chinese and exam preparation.':'အဆင့်မြင့်တရုတ်စာနှင့် စာမေးပွဲပြင်ဆင်မှုကို စိန်ခေါ်လေ့လာပါ။','Practise spoken Chinese with elementary, intermediate and advanced mock tests.':'အခြေခံ၊ အလယ်အလတ်နှင့် အဆင့်မြင့် စမ်းသပ်မေးခွန်းများဖြင့် တရုတ်စကားပြောကို လေ့ကျင့်ပါ။','Find listening practice and mock tests across HSK levels 1–6.':'HSK 1–6 အဆင့်များအတွက် နားထောင်မှုလေ့ကျင့်ခန်းနှင့် စမ်းသပ်စာမေးပွဲများကို ရှာဖွေပါ။','Explore grammar explanations, vocabulary lessons, podcasts and other channel topics.':'သဒ္ဒါရှင်းလင်းချက်၊ ဝေါဟာရသင်ခန်းစာ၊ Podcast နှင့် အခြားအကြောင်းအရာများကို လေ့လာပါ။'
 });
-const flags={en:['https://flagcdn.com/w40/gb.png','United Kingdom flag'],my:['https://flagcdn.com/w40/mm.png','Myanmar flag'],zh:['https://flagcdn.com/w40/cn.png','China flag']};
+const svgFlag=svg=>'data:image/svg+xml;charset=UTF-8,'+encodeURIComponent(svg);
+const flags={
+ en:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="10"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="4"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="16"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="8"/></svg>'),'United Kingdom flag'],
+ my:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><path fill="#FECB00" d="M0 0h60v13.33H0z"/><path fill="#34B233" d="M0 13.33h60v13.34H0z"/><path fill="#EA2839" d="M0 26.67h60V40H0z"/><path fill="#fff" d="m30 7 3.2 9.2 9.8.2-7.8 5.7 2.9 9.3-8.1-5.5-8.1 5.5 2.9-9.3-7.8-5.7 9.8-.2z"/></svg>'),'Myanmar flag'],
+ zh:[svgFlag('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40"><rect width="60" height="40" fill="#DE2910"/><path fill="#FFDE00" d="m12 5 2.2 6.2 6.6.1-5.2 3.8 2 6.2-5.6-3.7-5.6 3.7 2-6.2-5.2-3.8 6.6-.1z"/></svg>'),'China flag']
+};
 let current='en',observer=null;
 function translateText(text,lang){const value=translations[text];if(value&&typeof value==='object')return value[lang]||value.en||text;if(value&&lang==='zh')return value;if(lang==='my')return burmeseTranslations[text]||text;return text;}
 function applyText(root,lang){
@@ -113,33 +118,31 @@ function apply(lang){
  const select=document.getElementById('pageLanguage');if(select&&select.value!==lang)select.value=lang;
  applyText(document.body,lang);applyAttributes(lang);
 }
-document.addEventListener('DOMContentLoaded',()=>{
- document.querySelectorAll('.nav-course-menu').forEach(menu=>{
-  const trigger=menu.querySelector('.nav-course-trigger');if(!trigger)return;
-  trigger.setAttribute('aria-haspopup','true');trigger.setAttribute('aria-expanded','false');
-  trigger.addEventListener('click',event=>{if(menu.querySelector('.nav-course-dropdown')){event.preventDefault();const opened=menu.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(opened));}});
-  document.addEventListener('click',event=>{if(!menu.contains(event.target)){menu.classList.remove('is-open');trigger.setAttribute('aria-expanded','false');}});
-  document.addEventListener('keydown',event=>{if(event.key==='Escape'){menu.classList.remove('is-open');trigger.setAttribute('aria-expanded','false');trigger.focus();}});
- });
- apply((()=>{try{return localStorage.getItem('xiaolinSiteLanguage')||'en';}catch(e){return 'en';}})());
- const select=document.getElementById('pageLanguage');if(select)select.addEventListener('change',()=>apply(select.value));
- observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\\s*/)?.[0]||'',trailing=node.nodeValue.match(/\\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});
-
- const menuButton=document.getElementById('menuToggle');
- const mainNav=document.getElementById('mainNav');
- if(menuButton&&mainNav){
-  const closeMenu=()=>{mainNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰';};
-  const openMenu=()=>{mainNav.classList.add('open');menuButton.setAttribute('aria-expanded','true');menuButton.setAttribute('aria-label','Close navigation');menuButton.textContent='✕';};
-  menuButton.type='button';
-  menuButton.setAttribute('aria-controls','mainNav');
-  menuButton.setAttribute('aria-expanded','false');
-  menuButton.addEventListener('click',()=>mainNav.classList.contains('open')?closeMenu():openMenu());
-  mainNav.addEventListener('click',event=>{if(event.target.closest('a')&&!event.target.closest('.nav-course-trigger'))closeMenu();});
-  document.addEventListener('click',event=>{if(!mainNav.contains(event.target)&&!menuButton.contains(event.target))closeMenu();});
-  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mainNav.classList.contains('open')){closeMenu();menuButton.focus();}});
-  window.addEventListener('resize',()=>{if(window.matchMedia('(min-width: 681px)').matches)closeMenu();});
- }
-
- observer.observe(document.body,{childList:true,subtree:true});
-});
-})();
+const init=()=>{
+  document.querySelectorAll('.nav-course-menu').forEach(menu=>{
+   const trigger=menu.querySelector('.nav-course-trigger');if(!trigger||trigger.dataset.languageMenuReady)return;
+   trigger.dataset.languageMenuReady='1';trigger.setAttribute('aria-haspopup','true');trigger.setAttribute('aria-expanded','false');
+   trigger.addEventListener('click',event=>{if(menu.querySelector('.nav-course-dropdown')){event.preventDefault();const opened=menu.classList.toggle('is-open');trigger.setAttribute('aria-expanded',String(opened));}});
+   document.addEventListener('click',event=>{if(!menu.contains(event.target)){menu.classList.remove('is-open');trigger.setAttribute('aria-expanded','false');}});
+   document.addEventListener('keydown',event=>{if(event.key==='Escape'){menu.classList.remove('is-open');trigger.setAttribute('aria-expanded','false');}});
+  });
+  const select=document.getElementById('pageLanguage');
+  const saved=(()=>{try{return localStorage.getItem('xiaolinSiteLanguage')||'en';}catch(e){return 'en';}})();
+  apply(saved);
+  if(select&&!select.dataset.languageReady){select.dataset.languageReady='1';select.addEventListener('change',()=>apply(select.value));}
+  const menuButton=document.getElementById('menuToggle'),mainNav=document.getElementById('mainNav');
+  if(menuButton&&mainNav&&!menuButton.dataset.menuReady){
+   menuButton.dataset.menuReady='1';
+   const closeMenu=()=>{mainNav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');menuButton.textContent='☰';};
+   const openMenu=()=>{mainNav.classList.add('open');menuButton.setAttribute('aria-expanded','true');menuButton.setAttribute('aria-label','Close navigation');menuButton.textContent='✕';};
+   menuButton.type='button';menuButton.setAttribute('aria-controls','mainNav');menuButton.setAttribute('aria-expanded','false');
+   menuButton.addEventListener('click',()=>mainNav.classList.contains('open')?closeMenu():openMenu());
+   mainNav.addEventListener('click',event=>{if(event.target.closest('a')&&!event.target.closest('.nav-course-trigger'))closeMenu();});
+   document.addEventListener('click',event=>{if(!mainNav.contains(event.target)&&!menuButton.contains(event.target))closeMenu();});
+   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&mainNav.classList.contains('open')){closeMenu();menuButton.focus();}});
+   window.addEventListener('resize',()=>{if(window.matchMedia('(min-width: 681px)').matches)closeMenu();});
+  }
+  if(!observer){observer=new MutationObserver(records=>{records.forEach(record=>{record.addedNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE){const original=node.__xiaolinOriginal||node.nodeValue.trim();if(!node.__xiaolinOriginal)node.__xiaolinOriginal=original;const translated=translateText(original,current);const leading=node.nodeValue.match(/^\\s*/)?.[0]||'',trailing=node.nodeValue.match(/\\s*$/)?.[0]||'';node.nodeValue=leading+translated+trailing;}else if(node.nodeType===Node.ELEMENT_NODE){applyText(node,current);applyAttributes(current);}});});});observer.observe(document.body,{childList:true,subtree:true});}
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+ window.addEventListener('storage',event=>{if(event.key==='xiaolinSiteLanguage'&&event.newValue)apply(event.newValue);});})();
