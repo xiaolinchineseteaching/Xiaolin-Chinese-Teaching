@@ -33148,6 +33148,481 @@ const vocabulary=[
         "burmese": "သူက စောစောကတည်းက မကြိုးစားခဲ့မိတာကို နောင်တရနေတယ်။"
       }
     ]
+  },
+  {
+    "word": "猴子",
+    "pinyin": "hóuzi",
+    "english": "monkey",
+    "burmese": "မျောက်",
+    "level": 5,
+    "example": "猴子在树上吃香蕉。",
+    "examplePinyin": "Hóuzi zài shù shàng chī xiāngjiāo.",
+    "exampleEnglish": "The monkey is eating a banana in the tree.",
+    "exampleBurmese": "မျောက်က သစ်ပင်ပေါ်မှာ ငှက်ပျောသီးစားနေတယ်။",
+    "examples": [
+      {
+        "chinese": "猴子在树上吃香蕉。",
+        "pinyin": "Hóuzi zài shù shàng chī xiāngjiāo.",
+        "english": "The monkey is eating a banana in the tree.",
+        "burmese": "မျောက်က သစ်ပင်ပေါ်မှာ ငှက်ပျောသီးစားနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "后背",
+    "pinyin": "hòubèi",
+    "english": "back (of the body)",
+    "burmese": "ကျော背; ကျောဘက်",
+    "level": 5,
+    "example": "我的后背有点儿疼。",
+    "examplePinyin": "Wǒ de hòubèi yǒudiǎnr téng.",
+    "exampleEnglish": "My back hurts a little.",
+    "exampleBurmese": "ကျွန်တော့်ကျော နည်းနည်းနာနေတယ်။",
+    "examples": [
+      {
+        "chinese": "我的后背有点儿疼。",
+        "pinyin": "Wǒ de hòubèi yǒudiǎnr téng.",
+        "english": "My back hurts a little.",
+        "burmese": "ကျွန်တော့်ကျော နည်းနည်းနာနေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "后果",
+    "pinyin": "hòuguǒ",
+    "english": "consequences; aftermath",
+    "burmese": "အကျိုးဆက်; နောက်ဆက်တွဲရလဒ်",
+    "level": 5,
+    "example": "做事以前要考虑后果。",
+    "examplePinyin": "Zuò shì yǐqián yào kǎolǜ hòuguǒ.",
+    "exampleEnglish": "Think about the consequences before doing something.",
+    "exampleBurmese": "တစ်ခုခုမလုပ်ခင် အကျိုးဆက်ကို စဉ်းစားရမယ်။",
+    "examples": [
+      {
+        "chinese": "做事以前要考虑后果。",
+        "pinyin": "Zuò shì yǐqián yào kǎolǜ hòuguǒ.",
+        "english": "Think about the consequences before doing something.",
+        "burmese": "တစ်ခုခုမလုပ်ခင် အကျိုးဆက်ကို စဉ်းစားရမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "呼吸",
+    "pinyin": "hūxī",
+    "english": "breathe",
+    "burmese": "အသက်ရှူသည်",
+    "level": 5,
+    "example": "请慢慢呼吸，放松一点儿。",
+    "examplePinyin": "Qǐng mànmàn hūxī, fàngsōng yìdiǎnr.",
+    "exampleEnglish": "Please breathe slowly and relax a little.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်းအသက်ရှူပြီး နည်းနည်းအနားယူပါ။",
+    "examples": [
+      {
+        "chinese": "请慢慢呼吸，放松一点儿。",
+        "pinyin": "Qǐng mànmàn hūxī, fàngsōng yìdiǎnr.",
+        "english": "Please breathe slowly and relax a little.",
+        "burmese": "ကျေးဇူးပြုပြီး ဖြည်းဖြည်းအသက်ရှူပြီး နည်းနည်းအနားယူပါ။"
+      }
+    ]
+  },
+  {
+    "word": "忽然",
+    "pinyin": "hūrán",
+    "english": "suddenly; all of a sudden",
+    "burmese": "ရုတ်တရက်; ရုတ်ခြည်း",
+    "level": 5,
+    "example": "天忽然下起雨来了。",
+    "examplePinyin": "Tiān hūrán xià qǐ yǔ lái le.",
+    "exampleEnglish": "It suddenly started raining.",
+    "exampleBurmese": "ရုတ်တရက် မိုးရွာလာတယ်။",
+    "examples": [
+      {
+        "chinese": "天忽然下起雨来了。",
+        "pinyin": "Tiān hūrán xià qǐ yǔ lái le.",
+        "english": "It suddenly started raining.",
+        "burmese": "ရုတ်တရက် မိုးရွာလာတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "忽视",
+    "pinyin": "hūshì",
+    "english": "neglect; ignore; to overlook",
+    "burmese": "လျစ်လျူရှုသည်; ဂရုမစိုက်ဘဲနေသည်",
+    "level": 5,
+    "example": "我们不能忽视这个问题。",
+    "examplePinyin": "Wǒmen bù néng hūshì zhège wèntí.",
+    "exampleEnglish": "We cannot ignore this problem.",
+    "exampleBurmese": "ဒီပြဿနာကို ကျွန်တော်တို့ လျစ်လျူရှုလို့မရဘူး။",
+    "examples": [
+      {
+        "chinese": "我们不能忽视这个问题。",
+        "pinyin": "Wǒmen bù néng hūshì zhège wèntí.",
+        "english": "We cannot ignore this problem.",
+        "burmese": "ဒီပြဿနာကို ကျွန်တော်တို့ လျစ်လျူရှုလို့မရဘူး။"
+      }
+    ]
+  },
+  {
+    "word": "胡说",
+    "pinyin": "húshuō",
+    "english": "talk nonsense; drivel",
+    "burmese": "အဓိပ္ပာယ်မရှိတာ ပြောသည်; မဟုတ်မမှန်ပြောသည်",
+    "level": 5,
+    "example": "别胡说，这件事是真的。",
+    "examplePinyin": "Bié húshuō, zhè jiàn shì shì zhēn de.",
+    "exampleEnglish": "Don't talk nonsense; this is true.",
+    "exampleBurmese": "အဓိပ္ပာယ်မရှိတာ မပြောနဲ့၊ ဒီကိစ္စက တကယ်ပါ။",
+    "examples": [
+      {
+        "chinese": "别胡说，这件事是真的。",
+        "pinyin": "Bié húshuō, zhè jiàn shì shì zhēn de.",
+        "english": "Don't talk nonsense; this is true.",
+        "burmese": "အဓိပ္ပာယ်မရှိတာ မပြောနဲ့၊ ဒီကိစ္စက တကယ်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "胡同",
+    "pinyin": "hútòng",
+    "english": "lane; alley",
+    "burmese": "လမ်းကြား; လမ်းသွယ်",
+    "level": 5,
+    "example": "这条胡同很安静。",
+    "examplePinyin": "Zhè tiáo hútòng hěn ānjìng.",
+    "exampleEnglish": "This alley is very quiet.",
+    "exampleBurmese": "ဒီလမ်းကြားလေးက အရမ်းတိတ်ဆိတ်တယ်။",
+    "examples": [
+      {
+        "chinese": "这条胡同很安静。",
+        "pinyin": "Zhè tiáo hútòng hěn ānjìng.",
+        "english": "This alley is very quiet.",
+        "burmese": "ဒီလမ်းကြားလေးက အရမ်းတိတ်ဆိတ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "壶",
+    "pinyin": "hú",
+    "english": "pot; kettle; jug; (mw for bottled liquids)",
+    "burmese": "ရေနွေးအိုး; အိုး; ဘူး (ရေဘူးစသည်ကို ရေတွက်ရာတွင်)",
+    "level": 5,
+    "example": "桌子上有一壶茶。",
+    "examplePinyin": "Zhuōzi shàng yǒu yì hú chá.",
+    "exampleEnglish": "There is a pot of tea on the table.",
+    "exampleBurmese": "စားပွဲပေါ်မှာ လက်ဖက်ရည်တစ်အိုးရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "桌子上有一壶茶。",
+        "pinyin": "Zhuōzi shàng yǒu yì hú chá.",
+        "english": "There is a pot of tea on the table.",
+        "burmese": "စားပွဲပေါ်မှာ လက်ဖက်ရည်တစ်အိုးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "蝴蝶",
+    "pinyin": "húdié",
+    "english": "butterfly",
+    "burmese": "လိပ်ပြာ",
+    "level": 5,
+    "example": "花园里有很多蝴蝶。",
+    "examplePinyin": "Huāyuán lǐ yǒu hěn duō húdié.",
+    "exampleEnglish": "There are many butterflies in the garden.",
+    "exampleBurmese": "ဥယျာဉ်ထဲမှာ လိပ်ပြာတွေအများကြီးရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "花园里有很多蝴蝶。",
+        "pinyin": "Huāyuán lǐ yǒu hěn duō húdié.",
+        "english": "There are many butterflies in the garden.",
+        "burmese": "ဥယျာဉ်ထဲမှာ လိပ်ပြာတွေအများကြီးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "糊涂",
+    "pinyin": "hútu",
+    "english": "confused; bewildered; muddled",
+    "burmese": "ရှုပ်ထွေးနေသော; နားမလည်ဖြစ်နေသော",
+    "level": 5,
+    "example": "他今天有点儿糊涂，忘了带钥匙。",
+    "examplePinyin": "Tā jīntiān yǒudiǎnr hútu, wàng le dài yàoshi.",
+    "exampleEnglish": "He is a little muddled today and forgot to bring his keys.",
+    "exampleBurmese": "ဒီနေ့ သူ နည်းနည်းရှုပ်ထွေးနေပြီး သော့ယူလာဖို့ မေ့သွားတယ်။",
+    "examples": [
+      {
+        "chinese": "他今天有点儿糊涂，忘了带钥匙。",
+        "pinyin": "Tā jīntiān yǒudiǎnr hútu, wàng le dài yàoshi.",
+        "english": "He is a little muddled today and forgot to bring his keys.",
+        "burmese": "ဒီနေ့ သူ နည်းနည်းရှုပ်ထွေးနေပြီး သော့ယူလာဖို့ မေ့သွားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "花生",
+    "pinyin": "huāshēng",
+    "english": "peanut",
+    "burmese": "မြေပဲ",
+    "level": 5,
+    "example": "我喜欢吃花生。",
+    "examplePinyin": "Wǒ xǐhuan chī huāshēng.",
+    "exampleEnglish": "I like eating peanuts.",
+    "exampleBurmese": "ကျွန်တော် မြေပဲစားရတာ ကြိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "我喜欢吃花生。",
+        "pinyin": "Wǒ xǐhuan chī huāshēng.",
+        "english": "I like eating peanuts.",
+        "burmese": "ကျွန်တော် မြေပဲစားရတာ ကြိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "划",
+    "pinyin": "huà, huá",
+    "english": "delimit; to transfer; assign | to row; to paddle; to scratch",
+    "burmese": "နယ်နိမိတ်သတ်မှတ်သည်; လွှဲပြောင်းပေးသည်; ခွဲဝေသတ်မှတ်သည် | လှော်သည်; ခြစ်သည်",
+    "level": 5,
+    "example": "他用笔在地图上划了一条线。",
+    "examplePinyin": "Tā yòng bǐ zài dìtú shàng huà le yì tiáo xiàn.",
+    "exampleEnglish": "He drew a line on the map with a pen.",
+    "exampleBurmese": "သူက ဘောပင်နဲ့ မြေပုံပေါ်မှာ မျဉ်းတစ်ကြောင်း ဆွဲလိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "他用笔在地图上划了一条线。",
+        "pinyin": "Tā yòng bǐ zài dìtú shàng huà le yì tiáo xiàn.",
+        "english": "He drew a line on the map with a pen.",
+        "burmese": "သူက ဘောပင်နဲ့ မြေပုံပေါ်မှာ မျဉ်းတစ်ကြောင်း ဆွဲလိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "华裔",
+    "pinyin": "Huáyì",
+    "english": "person of Chinese descent",
+    "burmese": "တရုတ်မျိုးနွယ်ဖွားသူ",
+    "level": 5,
+    "example": "她是一位华裔作家。",
+    "examplePinyin": "Tā shì yí wèi Huáyì zuòjiā.",
+    "exampleEnglish": "She is a writer of Chinese descent.",
+    "exampleBurmese": "သူမက တရုတ်မျိုးနွယ်ဖွား စာရေးဆရာမတစ်ယောက်ပါ။",
+    "examples": [
+      {
+        "chinese": "她是一位华裔作家。",
+        "pinyin": "Tā shì yí wèi Huáyì zuòjiā.",
+        "english": "She is a writer of Chinese descent.",
+        "burmese": "သူမက တရုတ်မျိုးနွယ်ဖွား စာရေးဆရာမတစ်ယောက်ပါ။"
+      }
+    ]
+  },
+  {
+    "word": "滑",
+    "pinyin": "huá",
+    "english": "slippery; cunning; crafty",
+    "burmese": "ချော်သော; ကောက်ကျစ်သော",
+    "level": 5,
+    "example": "地上有水，小心别滑倒。",
+    "examplePinyin": "Dìshang yǒu shuǐ, xiǎoxīn bié huádǎo.",
+    "exampleEnglish": "There is water on the ground; be careful not to slip.",
+    "exampleBurmese": "မြေကြီးပေါ်မှာ ရေရှိတယ်၊ ချော်မလဲအောင် သတိထားပါ။",
+    "examples": [
+      {
+        "chinese": "地上有水，小心别滑倒。",
+        "pinyin": "Dìshang yǒu shuǐ, xiǎoxīn bié huádǎo.",
+        "english": "There is water on the ground; be careful not to slip.",
+        "burmese": "မြေကြီးပေါ်မှာ ရေရှိတယ်၊ ချော်မလဲအောင် သတိထားပါ။"
+      }
+    ]
+  },
+  {
+    "word": "化学",
+    "pinyin": "huàxué",
+    "english": "chemistry",
+    "burmese": "ဓာတုဗေဒ",
+    "level": 5,
+    "example": "我对化学很感兴趣。",
+    "examplePinyin": "Wǒ duì huàxué hěn gǎn xìngqù.",
+    "exampleEnglish": "I am very interested in chemistry.",
+    "exampleBurmese": "ကျွန်တော် ဓာတုဗေဒဘာသာရပ်ကို အရမ်းစိတ်ဝင်စားတယ်။",
+    "examples": [
+      {
+        "chinese": "我对化学很感兴趣。",
+        "pinyin": "Wǒ duì huàxué hěn gǎn xìngqù.",
+        "english": "I am very interested in chemistry.",
+        "burmese": "ကျွန်တော် ဓာတုဗေဒဘာသာရပ်ကို အရမ်းစိတ်ဝင်စားတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "话题",
+    "pinyin": "huàtí",
+    "english": "subject (of a talk or conversation)",
+    "burmese": "ဆွေးနွေးစရာအကြောင်းအရာ; စကားဝိုင်းခေါင်းစဉ်",
+    "level": 5,
+    "example": "这个话题很有意思。",
+    "examplePinyin": "Zhège huàtí hěn yǒu yìsi.",
+    "exampleEnglish": "This topic is very interesting.",
+    "exampleBurmese": "ဒီအကြောင်းအရာက အရမ်းစိတ်ဝင်စားဖို့ကောင်းတယ်။",
+    "examples": [
+      {
+        "chinese": "这个话题很有意思。",
+        "pinyin": "Zhège huàtí hěn yǒu yìsi.",
+        "english": "This topic is very interesting.",
+        "burmese": "ဒီအကြောင်းအရာက အရမ်းစိတ်ဝင်စားဖို့ကောင်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "怀念",
+    "pinyin": "huáiniàn",
+    "english": "cherish the memory of; think fondly of",
+    "burmese": "အောက်မေ့သတိရသည်; လွမ်းဆွတ်သည်",
+    "level": 5,
+    "example": "我很怀念小时候的生活。",
+    "examplePinyin": "Wǒ hěn huáiniàn xiǎoshíhou de shēnghuó.",
+    "exampleEnglish": "I fondly remember my childhood life.",
+    "exampleBurmese": "ကျွန်တော် ငယ်ဘဝက ဘဝကို အရမ်းလွမ်းဆွတ်သတိရတယ်။",
+    "examples": [
+      {
+        "chinese": "我很怀念小时候的生活。",
+        "pinyin": "Wǒ hěn huáiniàn xiǎoshíhou de shēnghuó.",
+        "english": "I fondly remember my childhood life.",
+        "burmese": "ကျွန်တော် ငယ်ဘဝက ဘဝကို အရမ်းလွမ်းဆွတ်သတိရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "怀孕",
+    "pinyin": "huáiyùn",
+    "english": "become pregnant; have conceived",
+    "burmese": "ကိုယ်ဝန်ရှိသည်; ကိုယ်ဝန်ဆောင်သည်",
+    "level": 5,
+    "example": "她已经怀孕三个月了。",
+    "examplePinyin": "Tā yǐjīng huáiyùn sān ge yuè le.",
+    "exampleEnglish": "She has been pregnant for three months.",
+    "exampleBurmese": "သူမ ကိုယ်ဝန်သုံးလရှိပြီ။",
+    "examples": [
+      {
+        "chinese": "她已经怀孕三个月了。",
+        "pinyin": "Tā yǐjīng huáiyùn sān ge yuè le.",
+        "english": "She has been pregnant for three months.",
+        "burmese": "သူမ ကိုယ်ဝန်သုံးလရှိပြီ။"
+      }
+    ]
+  },
+  {
+    "word": "缓解",
+    "pinyin": "huǎnjiě",
+    "english": "to alleviate",
+    "burmese": "သက်သာစေသည်; လျော့ပါးစေသည်",
+    "level": 5,
+    "example": "休息一下可以缓解疲劳。",
+    "examplePinyin": "Xiūxi yíxià kěyǐ huǎnjiě píláo.",
+    "exampleEnglish": "Taking a break can relieve fatigue.",
+    "exampleBurmese": "ခဏအနားယူတာက ပင်ပန်းနွမ်းနယ်မှုကို သက်သာစေနိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "休息一下可以缓解疲劳。",
+        "pinyin": "Xiūxi yíxià kěyǐ huǎnjiě píláo.",
+        "english": "Taking a break can relieve fatigue.",
+        "burmese": "ခဏအနားယူတာက ပင်ပန်းနွမ်းနယ်မှုကို သက်သာစေနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "幻想",
+    "pinyin": "huànxiǎng",
+    "english": "delusion; fantasy; illusion",
+    "burmese": "စိတ်ကူးယဉ်မှု; ယောင်မှားသောအတွေး",
+    "level": 5,
+    "example": "他总是幻想自己成为一名宇航员。",
+    "examplePinyin": "Tā zǒngshì huànxiǎng zìjǐ chéngwéi yì míng yǔhángyuán.",
+    "exampleEnglish": "He is always imagining himself becoming an astronaut.",
+    "exampleBurmese": "သူက ကိုယ့်ကိုယ်ကို အာကာသယာဉ်မှူးဖြစ်လာမယ်လို့ အမြဲစိတ်ကူးယဉ်နေတယ်။",
+    "examples": [
+      {
+        "chinese": "他总是幻想自己成为一名宇航员。",
+        "pinyin": "Tā zǒngshì huànxiǎng zìjǐ chéngwéi yì míng yǔhángyuán.",
+        "english": "He is always imagining himself becoming an astronaut.",
+        "burmese": "သူက ကိုယ့်ကိုယ်ကို အာကာသယာဉ်မှူးဖြစ်လာမယ်လို့ အမြဲစိတ်ကူးယဉ်နေတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "慌张",
+    "pinyin": "huāngzhāng",
+    "english": "flustered; flurried",
+    "burmese": "ထိတ်လန့်တုန်လှုပ်သော; ပျာယာခတ်သော",
+    "level": 5,
+    "example": "遇到问题时不要慌张。",
+    "examplePinyin": "Yùdào wèntí shí bú yào huāngzhāng.",
+    "exampleEnglish": "Don't panic when you encounter a problem.",
+    "exampleBurmese": "ပြဿနာကြုံတဲ့အခါ မပျာယာခတ်ပါနဲ့။",
+    "examples": [
+      {
+        "chinese": "遇到问题时不要慌张。",
+        "pinyin": "Yùdào wèntí shí bú yào huāngzhāng.",
+        "english": "Don't panic when you encounter a problem.",
+        "burmese": "ပြဿနာကြုံတဲ့အခါ မပျာယာခတ်ပါနဲ့။"
+      }
+    ]
+  },
+  {
+    "word": "黄金",
+    "pinyin": "huángjīn",
+    "english": "gold",
+    "burmese": "ရွှေ",
+    "level": 5,
+    "example": "黄金是一种贵重金属。",
+    "examplePinyin": "Huángjīn shì yì zhǒng guìzhòng jīnshǔ.",
+    "exampleEnglish": "Gold is a precious metal.",
+    "exampleBurmese": "ရွှေဟာ တန်ဖိုးကြီးတဲ့ သတ္တုတစ်မျိုးဖြစ်တယ်။",
+    "examples": [
+      {
+        "chinese": "黄金是一种贵重金属。",
+        "pinyin": "Huángjīn shì yì zhǒng guìzhòng jīnshǔ.",
+        "english": "Gold is a precious metal.",
+        "burmese": "ရွှေဟာ တန်ဖိုးကြီးတဲ့ သတ္တုတစ်မျိုးဖြစ်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "灰",
+    "pinyin": "huī",
+    "english": "ash; gray (grey); dust; lime",
+    "burmese": "ပြာ; မီးခိုးရောင်; ဖုန်မှုန့်; ထုံး",
+    "level": 5,
+    "example": "墙上有一层灰。",
+    "examplePinyin": "Qiáng shàng yǒu yì céng huī.",
+    "exampleEnglish": "There is a layer of dust on the wall.",
+    "exampleBurmese": "နံရံပေါ်မှာ ဖုန်မှုန့်တစ်လွှာရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "墙上有一层灰。",
+        "pinyin": "Qiáng shàng yǒu yì céng huī.",
+        "english": "There is a layer of dust on the wall.",
+        "burmese": "နံရံပေါ်မှာ ဖုန်မှုန့်တစ်လွှာရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "灰尘",
+    "pinyin": "huīchén",
+    "english": "dust; dirt",
+    "burmese": "ဖုန်မှုန့်; အညစ်အကြေး",
+    "level": 5,
+    "example": "请把桌子上的灰尘擦干净。",
+    "examplePinyin": "Qǐng bǎ zhuōzi shàng de huīchén cā gānjìng.",
+    "exampleEnglish": "Please wipe the dust off the table.",
+    "exampleBurmese": "ကျေးဇူးပြုပြီး စားပွဲပေါ်က ဖုန်မှုန့်တွေကို သန့်ရှင်းအောင် သုတ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请把桌子上的灰尘擦干净。",
+        "pinyin": "Qǐng bǎ zhuōzi shàng de huīchén cā gānjìng.",
+        "english": "Please wipe the dust off the table.",
+        "burmese": "ကျေးဇူးပြုပြီး စားပွဲပေါ်က ဖုန်မှုန့်တွေကို သန့်ရှင်းအောင် သုတ်ပေးပါ။"
+      }
+    ]
   }
 ];
 
