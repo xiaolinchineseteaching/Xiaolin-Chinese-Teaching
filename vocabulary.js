@@ -34098,6 +34098,481 @@ const vocabulary=[
         "burmese": "သူက ကမ္ဘာ့စံချိန်ကို ချိုးဖျက်ခဲ့တယ်။"
       }
     ]
+  },
+  {
+    "word": "纪律",
+    "pinyin": "jìlǜ",
+    "english": "discipline; morale; laws and regulations",
+    "burmese": "စည်းကမ်း; စည်းမျဉ်းစည်းကမ်း",
+    "level": 5,
+    "example": "学校有严格的纪律。",
+    "examplePinyin": "Xuéxiào yǒu yángé de jìlǜ.",
+    "exampleEnglish": "The school has strict rules.",
+    "exampleBurmese": "ကျောင်းမှာ တင်းကျပ်တဲ့ စည်းကမ်းတွေရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "学校有严格的纪律。",
+        "pinyin": "Xuéxiào yǒu yángé de jìlǜ.",
+        "english": "The school has strict rules.",
+        "burmese": "ကျောင်းမှာ တင်းကျပ်တဲ့ စည်းကမ်းတွေရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "纪念",
+    "pinyin": "jìniàn",
+    "english": "commemorate; remember",
+    "burmese": "အမှတ်တရအဖြစ် ကျင်းပသည်; အမှတ်ရသည်",
+    "level": 5,
+    "example": "我们举行活动来纪念这一天。",
+    "examplePinyin": "Wǒmen jǔxíng huódòng lái jìniàn zhè yì tiān.",
+    "exampleEnglish": "We held an event to commemorate this day.",
+    "exampleBurmese": "ဒီနေ့ကို အမှတ်တရအဖြစ် ကျင်းပဖို့ ကျွန်တော်တို့ အခမ်းအနားတစ်ခု ပြုလုပ်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "我们举行活动来纪念这一天。",
+        "pinyin": "Wǒmen jǔxíng huódòng lái jìniàn zhè yì tiān.",
+        "english": "We held an event to commemorate this day.",
+        "burmese": "ဒီနေ့ကို အမှတ်တရအဖြစ် ကျင်းပဖို့ ကျွန်တော်တို့ အခမ်းအနားတစ်ခု ပြုလုပ်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "系领带",
+    "pinyin": "jìlǐngdài",
+    "english": "tie a necktie",
+    "burmese": "လည်စည်းတပ်သည်",
+    "level": 5,
+    "example": "他每天上班前都要系领带。",
+    "examplePinyin": "Tā měitiān shàngbān qián dōu yào jì lǐngdài.",
+    "exampleEnglish": "He ties a necktie before going to work every day.",
+    "exampleBurmese": "သူ နေ့တိုင်း အလုပ်မသွားခင် လည်စည်းတပ်ရတယ်။",
+    "examples": [
+      {
+        "chinese": "他每天上班前都要系领带。",
+        "pinyin": "Tā měitiān shàngbān qián dōu yào jì lǐngdài.",
+        "english": "He ties a necktie before going to work every day.",
+        "burmese": "သူ နေ့တိုင်း အလုပ်မသွားခင် လည်စည်းတပ်ရတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "寂寞",
+    "pinyin": "jìmò",
+    "english": "lonely; lonesome",
+    "burmese": "အထီးကျန်သည်; အဖော်မဲ့သည်",
+    "level": 5,
+    "example": "一个人在外地生活，有时会觉得寂寞。",
+    "examplePinyin": "Yí ge rén zài wàidì shēnghuó, yǒushí huì juéde jìmò.",
+    "exampleEnglish": "Living alone away from home can sometimes feel lonely.",
+    "exampleBurmese": "အိမ်နဲ့ဝေးတဲ့နေရာမှာ တစ်ယောက်တည်း နေရတာ တစ်ခါတလေ အထီးကျန်တယ်လို့ ခံစားရနိုင်တယ်။",
+    "examples": [
+      {
+        "chinese": "一个人在外地生活，有时会觉得寂寞。",
+        "pinyin": "Yí ge rén zài wàidì shēnghuó, yǒushí huì juéde jìmò.",
+        "english": "Living alone away from home can sometimes feel lonely.",
+        "burmese": "အိမ်နဲ့ဝေးတဲ့နေရာမှာ တစ်ယောက်တည်း နေရတာ တစ်ခါတလေ အထီးကျန်တယ်လို့ ခံစားရနိုင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "夹子",
+    "pinyin": "jiāzi",
+    "english": "clip; tongs; folder",
+    "burmese": "ညှပ်ကလစ်; ညှပ်ကိရိယာ; ဖိုင်တွဲ",
+    "level": 5,
+    "example": "请用夹子把这些文件夹在一起。",
+    "examplePinyin": "Qǐng yòng jiāzi bǎ zhèxiē wénjiàn jiā zài yìqǐ.",
+    "exampleEnglish": "Please use a clip to fasten these documents together.",
+    "exampleBurmese": "ဒီစာရွက်စာတမ်းတွေကို ကလစ်နဲ့ ညှပ်ထားပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请用夹子把这些文件夹在一起。",
+        "pinyin": "Qǐng yòng jiāzi bǎ zhèxiē wénjiàn jiā zài yìqǐ.",
+        "english": "Please use a clip to fasten these documents together.",
+        "burmese": "ဒီစာရွက်စာတမ်းတွေကို ကလစ်နဲ့ ညှပ်ထားပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "家庭",
+    "pinyin": "jiātíng",
+    "english": "family; household",
+    "burmese": "မိသားစု; အိမ်ထောင်စု",
+    "level": 5,
+    "example": "家庭教育对孩子的成长很重要。",
+    "examplePinyin": "Jiātíng jiàoyù duì háizi de chéngzhǎng hěn zhòngyào.",
+    "exampleEnglish": "Family education is very important for a child's development.",
+    "exampleBurmese": "မိသားစုအတွင်း ပညာပေးမှုက ကလေးတွေရဲ့ ကြီးပြင်းဖွံ့ဖြိုးမှုအတွက် အလွန်အရေးကြီးတယ်။",
+    "examples": [
+      {
+        "chinese": "家庭教育对孩子的成长很重要。",
+        "pinyin": "Jiātíng jiàoyù duì háizi de chéngzhǎng hěn zhòngyào.",
+        "english": "Family education is very important for a child's development.",
+        "burmese": "မိသားစုအတွင်း ပညာပေးမှုက ကလေးတွေရဲ့ ကြီးပြင်းဖွံ့ဖြိုးမှုအတွက် အလွန်အရေးကြီးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "家务",
+    "pinyin": "jiāwù",
+    "english": "household duties; chores; housework",
+    "burmese": "အိမ်မှုကိစ္စများ; အိမ်အလုပ်",
+    "level": 5,
+    "example": "周末我常常帮父母做家务。",
+    "examplePinyin": "Zhōumò wǒ chángcháng bāng fùmǔ zuò jiāwù.",
+    "exampleEnglish": "I often help my parents with the housework on weekends.",
+    "exampleBurmese": "စနေ၊ တနင်္ဂနွေမှာ ကျွန်တော် မိဘတွေကို အိမ်မှုကိစ္စတွေ ကူလုပ်ပေးလေ့ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "周末我常常帮父母做家务。",
+        "pinyin": "Zhōumò wǒ chángcháng bāng fùmǔ zuò jiāwù.",
+        "english": "I often help my parents with the housework on weekends.",
+        "burmese": "စနေ၊ တနင်္ဂနွေမှာ ကျွန်တော် မိဘတွေကို အိမ်မှုကိစ္စတွေ ကူလုပ်ပေးလေ့ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "家乡",
+    "pinyin": "jiāxiāng",
+    "english": "hometown",
+    "burmese": "ဇာတိမြို့; မွေးရပ်မြေ",
+    "level": 5,
+    "example": "虽然我住在城市，但我很想念家乡。",
+    "examplePinyin": "Suīrán wǒ zhù zài chéngshì, dàn wǒ hěn xiǎngniàn jiāxiāng.",
+    "exampleEnglish": "Although I live in the city, I miss my hometown very much.",
+    "exampleBurmese": "မြို့မှာ နေပေမဲ့ ကျွန်တော် မွေးရပ်မြေကို အရမ်းလွမ်းတယ်။",
+    "examples": [
+      {
+        "chinese": "虽然我住在城市，但我很想念家乡。",
+        "pinyin": "Suīrán wǒ zhù zài chéngshì, dàn wǒ hěn xiǎngniàn jiāxiāng.",
+        "english": "Although I live in the city, I miss my hometown very much.",
+        "burmese": "မြို့မှာ နေပေမဲ့ ကျွန်တော် မွေးရပ်မြေကို အရမ်းလွမ်းတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "嘉宾",
+    "pinyin": "jiābīn",
+    "english": "honored guest",
+    "burmese": "ဂုဏ်ထူးဆောင်ဧည့်သည်; အထူးဧည့်သည်",
+    "level": 5,
+    "example": "今天的嘉宾将分享他们的学习经验。",
+    "examplePinyin": "Jīntiān de jiābīn jiāng fēnxiǎng tāmen de xuéxí jīngyàn.",
+    "exampleEnglish": "Today's honored guests will share their learning experiences.",
+    "exampleBurmese": "ဒီနေ့ အထူးဧည့်သည်တွေက သူတို့ရဲ့ သင်ယူမှုအတွေ့အကြုံတွေကို မျှဝေပေးကြမယ်။",
+    "examples": [
+      {
+        "chinese": "今天的嘉宾将分享他们的学习经验。",
+        "pinyin": "Jīntiān de jiābīn jiāng fēnxiǎng tāmen de xuéxí jīngyàn.",
+        "english": "Today's honored guests will share their learning experiences.",
+        "burmese": "ဒီနေ့ အထူးဧည့်သည်တွေက သူတို့ရဲ့ သင်ယူမှုအတွေ့အကြုံတွေကို မျှဝေပေးကြမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "甲",
+    "pinyin": "jiǎ",
+    "english": "first; armor; first of the ten Heavenly Stems",
+    "burmese": "ပထမ; သံချပ်ကာ; တရုတ်ရိုးရာ ကောင်းကင်တိုင်ဆယ်ခုအနက် ပထမခု",
+    "level": 5,
+    "example": "在传统排序中，甲排在乙的前面。",
+    "examplePinyin": "Zài chuántǒng páixù zhōng, jiǎ pái zài yǐ de qiánmiàn.",
+    "exampleEnglish": "In the traditional sequence, jia comes before yi.",
+    "exampleBurmese": "ရိုးရာအစဉ်လိုက်စီစဉ်မှုမှာ 甲 က 乙 ရဲ့ရှေ့မှာ ရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "在传统排序中，甲排在乙的前面。",
+        "pinyin": "Zài chuántǒng páixù zhōng, jiǎ pái zài yǐ de qiánmiàn.",
+        "english": "In the traditional sequence, jia comes before yi.",
+        "burmese": "ရိုးရာအစဉ်လိုက်စီစဉ်မှုမှာ 甲 က 乙 ရဲ့ရှေ့မှာ ရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "假如",
+    "pinyin": "jiǎrú",
+    "english": "if; supposing; in case",
+    "burmese": "အကယ်၍; ...ဆိုပါက",
+    "level": 5,
+    "example": "假如明天下雨，我们就改在室内上课。",
+    "examplePinyin": "Jiǎrú míngtiān xiàyǔ, wǒmen jiù gǎi zài shìnèi shàngkè.",
+    "exampleEnglish": "If it rains tomorrow, we'll have class indoors instead.",
+    "exampleBurmese": "မနက်ဖြန် မိုးရွာရင် ကျွန်တော်တို့ အိမ်တွင်းမှာပဲ စာသင်ကြမယ်။",
+    "examples": [
+      {
+        "chinese": "假如明天下雨，我们就改在室内上课。",
+        "pinyin": "Jiǎrú míngtiān xiàyǔ, wǒmen jiù gǎi zài shìnèi shàngkè.",
+        "english": "If it rains tomorrow, we'll have class indoors instead.",
+        "burmese": "မနက်ဖြန် မိုးရွာရင် ကျွန်တော်တို့ အိမ်တွင်းမှာပဲ စာသင်ကြမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "假设",
+    "pinyin": "jiǎshè",
+    "english": "suppose that; hypothesis; conjecture",
+    "burmese": "ယူဆသည်; အယူအဆ; ခန့်မှန်းချက်",
+    "level": 5,
+    "example": "我们先假设这个答案是正确的。",
+    "examplePinyin": "Wǒmen xiān jiǎshè zhège dá'àn shì zhèngquè de.",
+    "exampleEnglish": "Let's first assume that this answer is correct.",
+    "exampleBurmese": "ဒီအဖြေက မှန်တယ်လို့ အရင်ဆုံး ယူဆကြည့်ရအောင်။",
+    "examples": [
+      {
+        "chinese": "我们先假设这个答案是正确的。",
+        "pinyin": "Wǒmen xiān jiǎshè zhège dá'àn shì zhèngquè de.",
+        "english": "Let's first assume that this answer is correct.",
+        "burmese": "ဒီအဖြေက မှန်တယ်လို့ အရင်ဆုံး ယူဆကြည့်ရအောင်။"
+      }
+    ]
+  },
+  {
+    "word": "假装",
+    "pinyin": "jiǎzhuāng",
+    "english": "pretend to be; feign",
+    "burmese": "ဟန်ဆောင်သည်; အယောင်ဆောင်သည်",
+    "level": 5,
+    "example": "他假装没听见老师的问题。",
+    "examplePinyin": "Tā jiǎzhuāng méi tīngjiàn lǎoshī de wèntí.",
+    "exampleEnglish": "He pretended not to hear the teacher's question.",
+    "exampleBurmese": "သူက ဆရာ့မေးခွန်းကို မကြားသလို ဟန်ဆောင်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "他假装没听见老师的问题。",
+        "pinyin": "Tā jiǎzhuāng méi tīngjiàn lǎoshī de wèntí.",
+        "english": "He pretended not to hear the teacher's question.",
+        "burmese": "သူက ဆရာ့မေးခွန်းကို မကြားသလို ဟန်ဆောင်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "价值",
+    "pinyin": "jiàzhí",
+    "english": "value; worth",
+    "burmese": "တန်ဖိုး; အဖိုးတန်မှု",
+    "level": 5,
+    "example": "这本书对学习中文很有价值。",
+    "examplePinyin": "Zhè běn shū duì xuéxí Zhōngwén hěn yǒu jiàzhí.",
+    "exampleEnglish": "This book is very valuable for learning Chinese.",
+    "exampleBurmese": "ဒီစာအုပ်က တရုတ်စာလေ့လာဖို့ အလွန်တန်ဖိုးရှိတယ်။",
+    "examples": [
+      {
+        "chinese": "这本书对学习中文很有价值。",
+        "pinyin": "Zhè běn shū duì xuéxí Zhōngwén hěn yǒu jiàzhí.",
+        "english": "This book is very valuable for learning Chinese.",
+        "burmese": "ဒီစာအုပ်က တရုတ်စာလေ့လာဖို့ အလွန်တန်ဖိုးရှိတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "驾驶",
+    "pinyin": "jiàshǐ",
+    "english": "drive; pilot (a ship, an airplane, etc.)",
+    "burmese": "မောင်းနှင်သည်; လေယာဉ်/သင်္ဘောကို မောင်းနှင်သည်",
+    "level": 5,
+    "example": "驾驶汽车时必须遵守交通规则。",
+    "examplePinyin": "Jiàshǐ qìchē shí bìxū zūnshǒu jiāotōng guīzé.",
+    "exampleEnglish": "You must obey traffic rules when driving a car.",
+    "exampleBurmese": "ကားမောင်းတဲ့အခါ ယာဉ်စည်းကမ်းတွေကို မဖြစ်မနေ လိုက်နာရမယ်။",
+    "examples": [
+      {
+        "chinese": "驾驶汽车时必须遵守交通规则。",
+        "pinyin": "Jiàshǐ qìchē shí bìxū zūnshǒu jiāotōng guīzé.",
+        "english": "You must obey traffic rules when driving a car.",
+        "burmese": "ကားမောင်းတဲ့အခါ ယာဉ်စည်းကမ်းတွေကို မဖြစ်မနေ လိုက်နာရမယ်။"
+      }
+    ]
+  },
+  {
+    "word": "嫁",
+    "pinyin": "jià",
+    "english": "marry (a husband); take a husband",
+    "burmese": "အိမ်ထောင်ပြုသည် (အမျိုးသမီးက ခင်ပွန်းယူသည်)",
+    "level": 5,
+    "example": "她决定嫁给一个尊重她的人。",
+    "examplePinyin": "Tā juédìng jià gěi yí ge zūnzhòng tā de rén.",
+    "exampleEnglish": "She decided to marry someone who respects her.",
+    "exampleBurmese": "သူမက သူမကို လေးစားတဲ့သူတစ်ယောက်နဲ့ အိမ်ထောင်ပြုဖို့ ဆုံးဖြတ်ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "她决定嫁给一个尊重她的人。",
+        "pinyin": "Tā juédìng jià gěi yí ge zūnzhòng tā de rén.",
+        "english": "She decided to marry someone who respects her.",
+        "burmese": "သူမက သူမကို လေးစားတဲ့သူတစ်ယောက်နဲ့ အိမ်ထောင်ပြုဖို့ ဆုံးဖြတ်ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "坚决",
+    "pinyin": "jiānjué",
+    "english": "resolute; determined; uncompromising",
+    "burmese": "ပြတ်သားခိုင်မာသော; မလျှော့သော",
+    "level": 5,
+    "example": "我们坚决反对这种不公平的做法。",
+    "examplePinyin": "Wǒmen jiānjué fǎnduì zhè zhǒng bù gōngpíng de zuòfǎ.",
+    "exampleEnglish": "We firmly oppose this unfair practice.",
+    "exampleBurmese": "ဒီလို မမျှတတဲ့ လုပ်ရပ်မျိုးကို ကျွန်တော်တို့ ပြတ်ပြတ်သားသား ဆန့်ကျင်တယ်။",
+    "examples": [
+      {
+        "chinese": "我们坚决反对这种不公平的做法。",
+        "pinyin": "Wǒmen jiānjué fǎnduì zhè zhǒng bù gōngpíng de zuòfǎ.",
+        "english": "We firmly oppose this unfair practice.",
+        "burmese": "ဒီလို မမျှတတဲ့ လုပ်ရပ်မျိုးကို ကျွန်တော်တို့ ပြတ်ပြတ်သားသား ဆန့်ကျင်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "坚强",
+    "pinyin": "jiānqiáng",
+    "english": "strong; staunch",
+    "burmese": "စိတ်ဓာတ်ခိုင်မာသော; ကြံ့ခိုင်သော",
+    "level": 5,
+    "example": "遇到困难时，她表现得非常坚强。",
+    "examplePinyin": "Yùdào kùnnan shí, tā biǎoxiàn de fēicháng jiānqiáng.",
+    "exampleEnglish": "She showed great strength when facing difficulties.",
+    "exampleBurmese": "အခက်အခဲတွေ ကြုံရတဲ့အခါ သူမက အလွန်စိတ်ဓာတ်ခိုင်မာကြောင်း ပြသခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "遇到困难时，她表现得非常坚强。",
+        "pinyin": "Yùdào kùnnan shí, tā biǎoxiàn de fēicháng jiānqiáng.",
+        "english": "She showed great strength when facing difficulties.",
+        "burmese": "အခက်အခဲတွေ ကြုံရတဲ့အခါ သူမက အလွန်စိတ်ဓာတ်ခိုင်မာကြောင်း ပြသခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "肩膀",
+    "pinyin": "jiānbǎng",
+    "english": "shoulder",
+    "burmese": "ပခုံး",
+    "level": 5,
+    "example": "他把书包放在肩膀上。",
+    "examplePinyin": "Tā bǎ shūbāo fàng zài jiānbǎng shàng.",
+    "exampleEnglish": "He put the schoolbag on his shoulder.",
+    "exampleBurmese": "သူက ကျောင်းလွယ်အိတ်ကို ပခုံးပေါ် တင်လိုက်တယ်။",
+    "examples": [
+      {
+        "chinese": "他把书包放在肩膀上。",
+        "pinyin": "Tā bǎ shūbāo fàng zài jiānbǎng shàng.",
+        "english": "He put the schoolbag on his shoulder.",
+        "burmese": "သူက ကျောင်းလွယ်အိတ်ကို ပခုံးပေါ် တင်လိုက်တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "艰巨",
+    "pinyin": "jiānjù",
+    "english": "very difficult; arduous; hard",
+    "burmese": "ခက်ခဲကြမ်းတမ်းသော; ကြီးမားခက်ခဲသော",
+    "level": 5,
+    "example": "完成这项任务是一项艰巨的挑战。",
+    "examplePinyin": "Wánchéng zhè xiàng rènwu shì yí xiàng jiānjù de tiǎozhàn.",
+    "exampleEnglish": "Completing this task is an arduous challenge.",
+    "exampleBurmese": "ဒီတာဝန်ကို ပြီးမြောက်အောင်လုပ်ဖို့က ခက်ခဲကြီးမားတဲ့ စိန်ခေါ်မှုတစ်ခုပါ။",
+    "examples": [
+      {
+        "chinese": "完成这项任务是一项艰巨的挑战。",
+        "pinyin": "Wánchéng zhè xiàng rènwu shì yí xiàng jiānjù de tiǎozhàn.",
+        "english": "Completing this task is an arduous challenge.",
+        "burmese": "ဒီတာဝန်ကို ပြီးမြောက်အောင်လုပ်ဖို့က ခက်ခဲကြီးမားတဲ့ စိန်ခေါ်မှုတစ်ခုပါ။"
+      }
+    ]
+  },
+  {
+    "word": "艰苦",
+    "pinyin": "jiānkǔ",
+    "english": "difficult; hard; arduous",
+    "burmese": "ပင်ပန်းခက်ခဲသော; ကြမ်းတမ်းသော",
+    "level": 5,
+    "example": "他们在艰苦的条件下坚持工作。",
+    "examplePinyin": "Tāmen zài jiānkǔ de tiáojiàn xià jiānchí gōngzuò.",
+    "exampleEnglish": "They kept working under difficult conditions.",
+    "exampleBurmese": "သူတို့ဟာ ခက်ခဲကြမ်းတမ်းတဲ့ အခြေအနေတွေကြားမှာ ဆက်လက်အလုပ်လုပ်ခဲ့ကြတယ်။",
+    "examples": [
+      {
+        "chinese": "他们在艰苦的条件下坚持工作。",
+        "pinyin": "Tāmen zài jiānkǔ de tiáojiàn xià jiānchí gōngzuò.",
+        "english": "They kept working under difficult conditions.",
+        "burmese": "သူတို့ဟာ ခက်ခဲကြမ်းတမ်းတဲ့ အခြေအနေတွေကြားမှာ ဆက်လက်အလုပ်လုပ်ခဲ့ကြတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "兼职",
+    "pinyin": "jiānzhí",
+    "english": "part-time job; work part-time",
+    "burmese": "အချိန်ပိုင်းအလုပ်; အချိန်ပိုင်းလုပ်ကိုင်သည်",
+    "level": 5,
+    "example": "她在大学期间做过兼职。",
+    "examplePinyin": "Tā zài dàxué qījiān zuò guo jiānzhí.",
+    "exampleEnglish": "She worked part-time while at university.",
+    "exampleBurmese": "သူမက တက္ကသိုလ်တက်နေစဉ် အချိန်ပိုင်းအလုပ် လုပ်ခဲ့ဖူးတယ်။",
+    "examples": [
+      {
+        "chinese": "她在大学期间做过兼职。",
+        "pinyin": "Tā zài dàxué qījiān zuò guo jiānzhí.",
+        "english": "She worked part-time while at university.",
+        "burmese": "သူမက တက္ကသိုလ်တက်နေစဉ် အချိန်ပိုင်းအလုပ် လုပ်ခဲ့ဖူးတယ်။"
+      }
+    ]
+  },
+  {
+    "word": "捡",
+    "pinyin": "jiǎn",
+    "english": "pick up; collect; gather",
+    "burmese": "ကောက်ယူသည်; ကောက်သိမ်းသည်",
+    "level": 5,
+    "example": "他在路上捡到了一把钥匙。",
+    "examplePinyin": "Tā zài lùshang jiǎn dào le yì bǎ yàoshi.",
+    "exampleEnglish": "He found a key on the road.",
+    "exampleBurmese": "သူ လမ်းပေါ်မှာ သော့တစ်ချောင်း ကောက်တွေ့ခဲ့တယ်။",
+    "examples": [
+      {
+        "chinese": "他在路上捡到了一把钥匙。",
+        "pinyin": "Tā zài lùshang jiǎn dào le yì bǎ yàoshi.",
+        "english": "He found a key on the road.",
+        "burmese": "သူ လမ်းပေါ်မှာ သော့တစ်ချောင်း ကောက်တွေ့ခဲ့တယ်။"
+      }
+    ]
+  },
+  {
+    "word": "剪刀",
+    "pinyin": "jiǎndāo",
+    "english": "scissors",
+    "burmese": "ကတ်ကြေး",
+    "level": 5,
+    "example": "请用剪刀把这张纸剪成两半。",
+    "examplePinyin": "Qǐng yòng jiǎndāo bǎ zhè zhāng zhǐ jiǎn chéng liǎng bàn.",
+    "exampleEnglish": "Please use scissors to cut this sheet of paper in half.",
+    "exampleBurmese": "ဒီစာရွက်ကို ကတ်ကြေးနဲ့ နှစ်ပိုင်းဖြတ်ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "请用剪刀把这张纸剪成两半。",
+        "pinyin": "Qǐng yòng jiǎndāo bǎ zhè zhāng zhǐ jiǎn chéng liǎng bàn.",
+        "english": "Please use scissors to cut this sheet of paper in half.",
+        "burmese": "ဒီစာရွက်ကို ကတ်ကြေးနဲ့ နှစ်ပိုင်းဖြတ်ပေးပါ။"
+      }
+    ]
+  },
+  {
+    "word": "简历",
+    "pinyin": "jiǎnlì",
+    "english": "resume; curriculum vitae",
+    "burmese": "ကိုယ်ရေးရာဇဝင်; အလုပ်လျှောက်လွှာအတွက် ကိုယ်ရေးအကျဉ်း",
+    "level": 5,
+    "example": "申请工作时，请把简历和求职信一起发给公司。",
+    "examplePinyin": "Shēnqǐng gōngzuò shí, qǐng bǎ jiǎnlì hé qiúzhíxìn yìqǐ fā gěi gōngsī.",
+    "exampleEnglish": "When applying for a job, please send your résumé and cover letter to the company together.",
+    "exampleBurmese": "အလုပ်လျှောက်တဲ့အခါ ကိုယ်ရေးရာဇဝင်နဲ့ အလုပ်လျှောက်စာကို ကုမ္ပဏီဆီ အတူပို့ပေးပါ။",
+    "examples": [
+      {
+        "chinese": "申请工作时，请把简历和求职信一起发给公司。",
+        "pinyin": "Shēnqǐng gōngzuò shí, qǐng bǎ jiǎnlì hé qiúzhíxìn yìqǐ fā gěi gōngsī.",
+        "english": "When applying for a job, please send your résumé and cover letter to the company together.",
+        "burmese": "အလုပ်လျှောက်တဲ့အခါ ကိုယ်ရေးရာဇဝင်နဲ့ အလုပ်လျှောက်စာကို ကုမ္ပဏီဆီ အတူပို့ပေးပါ။"
+      }
+    ]
   }
 ];
 
